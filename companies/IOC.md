@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 19 | 14 | 0 | 1.05 |
+| 2026-12 | 20 | 14 | 0 | 1.00 |
 | 2026-11 | 18 | 3 | 4 | 0.00 |
 | 2026-10 | 15 | 2 | 0 | 0.20 |
 | 2026-09 | 6 | 3 | 0 | 0.50 |
@@ -37,6 +37,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Pune: 20-Year-Old Engineering Student Crushed To Death By Indian Oil Tanker In Pimpri-Chinchwad](https://www.freepressjournal.in/pune/pune-20-year-old-engineering-student-crushed-to-death-by-indian-oil-tanker-in-pimpri-chinchwad) | freepressjournal.in | nc0720a7024 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
 | 2026-12-25 | 3 | [Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch](https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html) | Mint | n8442f67c61 |
 | 2026-12-24 | 1 | [Indian Oil Corporation dividend 2026: PSU stock announces interim payout   Here's amount, record date, history, returns](https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html) | Mint | n3714d85f0f |

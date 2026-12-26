@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 59 | 2 | 32 | -1.34 |
+| 2026-12 | 60 | 2 | 32 | -1.32 |
 | 2026-11 | 8 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 7 | 2 | 0.67 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -34,6 +34,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Bank of Maharashtra's ₹92 cr cyberattack: What's Pune auto driver's connection to case? Details here](https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html) | Mint | nc091ccf0a2 |
 | 2026-12-25 | 0 | [Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html) | Mint | n67c90d5fd9 |
 | 2026-12-25 | -3 | [Pune police question 30 in ₹92-crore Bank of Maharashtra cyber fraud probe](https://www.business-standard.com/india-news/pune-police-question-30-in-92-crore-bank-of-maharashtra-cyber-fraud-probe-126122500351_1.html) | Business Standard | n2737a48a6b |
 | 2026-12-24 | 1 | [Bank of Maharashtra contributes ₹11 crore to CM's drought relief fund](https://www.business-standard.com/economy/news/bank-of-maharashtra-contributes-11-crore-to-cm-s-drought-relief-fund-126122401242_1.html) | Business Standard | nb4b80cec4d |
@@ -93,4 +94,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-07 | 0 | [Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%](https://www.livemint.com/money/personal-finance/bank-of-maharashtra-hikes-fd-interest-rates-by-up-to-125-bps-super-senior-citizens-to-get-76-11796575622622.html) | Mint | nf7a779be7f |
 | 2026-12-06 | 0 | [Bank of Maharashtra introduces 'FurEver' accounts for pet parents](https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-introduces-furever-accounts-for-pet-parents/article71784127.ece) | BusinessLine | n0d3e287adf |
 | 2026-12-04 | 0 | [RBI's 50-bps hike: Banks raise lending rates, Bank of Maharashtra hikes FD rates by up to 125 bps](https://economictimes.indiatimes.com/industry/banking/finance/banking/rbis-50-bps-hike-banks-raise-lending-rates-bank-of-maharashtra-hikes-fd-rates-by-up-to-125-bps/articleshow/136458389.cms) | Economic Times | nb4cacb3967 |
-| 2026-11-29 | 0 | [Best stocks to buy under ₹100: Niva Bupa, Bank of Maharashtra, IFCI by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html) | Mint | nf38c264e58 |

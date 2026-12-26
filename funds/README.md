@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2026-12-25.
+Stories and average tone cover the 90 days up to 2026-12-26.
 
 | Fund house | Stories | Tone |
 |---|---|---|
@@ -18,11 +18,11 @@ Stories and average tone cover the 90 days up to 2026-12-25.
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |
 | [Franklin Templeton Mutual Fund](franklin-templeton.md) | 17 | 0.18 |
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
-| [HDFC Mutual Fund](hdfc.md) | 61 | 0.16 |
+| [HDFC Mutual Fund](hdfc.md) | 62 | 0.16 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
 | [HSBC Mutual Fund](hsbc.md) | 6 | -0.17 |
 | [ICICI Prudential Mutual Fund](icici-prudential.md) | 42 | 0.40 |
-| [Invesco Mutual Fund](invesco.md) | 12 | 0.00 |
+| [Invesco Mutual Fund](invesco.md) | 11 | 0.09 |
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |
 | [Jio BlackRock Mutual Fund](jio-blackrock.md) | 23 | 0.00 |
 | JM Financial Mutual Fund | 0 | - |

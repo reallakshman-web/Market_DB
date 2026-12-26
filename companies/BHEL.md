@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 19 | 4 | 0 | 0.58 |
+| 2026-12 | 20 | 4 | 0 | 0.55 |
 | 2026-11 | 31 | 11 | 3 | 0.68 |
 | 2026-10 | 38 | 16 | 9 | 0.63 |
 | 2026-09 | 3 | 3 | 0 | 2.33 |
@@ -60,6 +60,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [BHEL clears key testing milestone for propulsion systems of 80 Vande Bharat trains](https://www.livemint.com/companies/news/bhel-clears-key-testing-milestone-for-propulsion-systems-of-80-vande-bharat-trains-key-details-11798269750012.html) | Mint | nb672669c3b |
 | 2026-12-22 | 0 | [DEE Development Engineers Ltd receives LoI from BHEL for Rs. 50 crores](https://www.equitybulls.com/news/381033/dee-development-engineers-ltd-receives-loi-bhel-rs) | equitybulls.com | n8c5c12f874 |
 | 2026-12-22 | 3 | [Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns](https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html) | Mint | n73c09d49ea |
 | 2026-12-17 | 0 | [Stocks to buy: Lupin, BHEL, PVR Inox signal fresh breakout on charts: Jatin Gedia](https://www.business-standard.com/markets/news/stocks-to-buy-today-lupin-bhel-pvr-inox-signal-fresh-breakout-on-charts-jatin-gedia-126121700092_1.html) | Business Standard | nd4a8937472 |
@@ -119,4 +120,3 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 | 2026-10-15 | -1 | [BHEL shares fall 4% despite Q2 profit jumping 119% YoY. Should you buy, sell or hold?](https://economictimes.indiatimes.com/markets/stocks/news/bhel-shares-fall-4-despite-q2-profit-jumping-119-yoy-should-you-buy-sell-or-hold/articleshow/134957918.cms) | Economic Times | nef064af333 |
 | 2026-10-15 | 1 | [BHEL shares fall over 4% despite stellar Q2; CLSA flags rich valuations, JM Financial raises target](https://www.moneycontrol.com/news/business/stocks/bhel-shares-fall-over-3-despite-stellar-q2-clsa-flags-rich-valuations-jm-financial-raises-target-14052651.html) | Moneycontrol | nff9c33c2ce |
 | 2026-10-15 | -1 | [BHEL, Vedanta, IDBI Bank: Target stocks to trade — Check key levels, target prices & stop loss](https://www.businesstoday.in/markets/stocks/story/bhel-vedanta-idbi-bank-target-stocks-to-trade-check-key-levels-target-prices-stop-loss-561686-2026-10-15) | Business Today | n24df009532 |
-| 2026-10-14 | 1 | [BHEL Reports Exceptional Q2 and H1 FY27 Results with Q2 Net Profit Rising 120 Percent](https://www.equitybulls.com/category.php?id=376948) | equitybulls.com | ned53658779 |

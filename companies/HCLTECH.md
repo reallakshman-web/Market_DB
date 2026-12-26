@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 21 | 3 | 0 | 0.14 |
+| 2026-12 | 22 | 4 | 0 | 0.27 |
 | 2026-11 | 13 | 2 | 1 | 0.08 |
 | 2026-10 | 74 | 26 | 3 | 0.57 |
 | 2026-09 | 8 | 0 | 1 | -0.25 |
@@ -15,6 +15,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | results | n0a925c4989 |
 | 2026-12-15 | 0 | [To build the next TCS, Infosys, mandate India Inc to invest 2% of dividends in startups: Former HCLTech CEO Vineet Nayar](https://www.moneycontrol.com/news/business/information-technology/to-build-the-next-tcs-infosys-mandate-india-inc-to-invest-2-of-dividends-in-startups-former-hcltech-ceo-vineet-nayar-14103100.html) | Moneycontrol | management, payout | n711c24d34d |
 | 2026-12-07 | 0 | [HCLTech plans $500 million AI fund; Sauce raises Rs 660 crore](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms) | Economic Times | capital | n9e9ebefe8c |
 | 2026-12-04 | 1 | [Dividend yield stocks: ONGC, Coal India, PFC, REC, TCS, HCLTech among top 10 names](https://www.businesstoday.in/markets/stocks/story/dividend-yield-stocks-ongc-coal-india-pfc-rec-tcs-hcltech-among-top-10-names-571330-2026-12-04) | Business Today | payout | n8a55615e35 |
@@ -56,6 +57,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
 | 2026-12-22 | 1 | [HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems](https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html) | Mint | nad67d16fba |
 | 2026-12-22 | 0 | [HCLTech secures Societe Generale IT outsourcing deal worth up to $250 million](https://economictimes.indiatimes.com/tech/information-tech/hcltech-secures-societe-generale-it-outsourcing-deal-worth-up-to-250-million/articleshow/136958056.cms) | Economic Times | ne1b1838f2c |
 | 2026-12-22 | 0 | [HCLTech AI Hub facility launches in Chennai](https://www.deccanherald.com/business/hcltech-ai-hub-facility-launches-in-chennai-4263956) | deccanherald.com | nc4cb21a9b5 |
@@ -115,4 +117,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-13 | 1 | [HCLTech jumps as margin beat, deal wins outweigh software weakness](https://www.thehindubusinessline.com/markets/hcltech-jumps-as-margin-beat-deal-wins-outweigh-software-weakness/article71577962.ece) | BusinessLine | n1f3269226d |
 | 2026-10-13 | 0 | [Buy HCL Technologies; target of Rs 1435: Anand Rathi](https://www.moneycontrol.com/news/business/buy-hcl-technologies-target-of-rs-1435-anand-rathi-14050746.html) | Moneycontrol | n28898e5258 |
 | 2026-10-13 | 3 | [HCLTech Q2 FY27 Results: Net Profit Soars 21.2% To ₹5,132 Crore, AI Revenue Jumps 78% As FY27 Growth Guidance Rises](https://www.freepressjournal.in/tech/hcltech-q2-fy27-results-net-profit-soars-212-to-5132-crore-ai-revenue-jumps-78-as-fy27-growth-guidance-rises) | freepressjournal.in | nef848f9a10 |
-| 2026-10-13 | 0 | [HCLTech Adds 6,450 Employees In September Quarter, Headcount Hits Record 2.3 Lakh As Freshers Drive Hiring](https://www.freepressjournal.in/tech/hcltech-adds-6450-employees-in-september-quarter-headcount-hits-record-23-lakh-as-freshers-drive-hiring) | freepressjournal.in | n9d525a3dd8 |

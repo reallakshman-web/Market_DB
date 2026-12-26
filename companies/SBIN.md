@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 134 | 25 | 15 | 0.07 |
+| 2026-12 | 137 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe](https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html) | Mint | n909da96f6c |
+| 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
+| 2026-12-26 | 0 | [Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule](https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html) | Mint | n45e2b95433 |
 | 2026-12-25 | 0 | [Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more](https://www.livemint.com/money/personal-finance/pharma-mutual-funds-performance-sbi-healthcare-hdfc-pharma-nippon-india-pharma-and-more-returns-comparison-11798201658175.html) | Mint | n4faa8a2241 |
 | 2026-12-25 | 0 | [SBI Raises ₹10,000 Crore Through 10-Year Infra Bonds At 7.86% Coupon Rate](https://www.freepressjournal.in/business/sbi-raises-10000-crore-through-10-year-infra-bonds-at-786-coupon-rate) | freepressjournal.in | nfa2d4d3584 |
 | 2026-12-25 | 1 | [Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027](https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html) | Mint | n1c67c3758a |
@@ -117,6 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | 0 | [Nexus Select Trust: Nexus Select Trust secures Rs 1,080 crore long-term financing from SBI in first major deal under new RBI rules](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/nexus-select-trust-secures-rs-1080-crore-long-term-financing-from-sbi-in-first-major-deal-under-new-rbi-rules/articleshow/136791661.cms) | Economic Times | n4c5d305421 |
 | 2026-12-16 | 0 | [HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag](https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html) | Mint | nfbd2666c0f |
 | 2026-12-16 | 1 | [SBI lending rates rise by 50 bps: Check revised EBLR, RLLR and MCLR rates and their impact on loan EMIs](https://www.livemint.com/money/personal-finance/sbi-lending-rates-rise-by-50-bps-check-revised-eblr-rllr-and-mclr-rates-and-their-impact-on-loan-emis-11797415052301.html) | Mint | n504a1f011d |
-| 2026-12-16 | 0 | [SBI to discontinue YONO Lite app soon: What customers must do to avoid disruption in mobile banking](https://www.moneycontrol.com/news/business/personal-finance/sbi-to-discontinue-yono-lite-app-soon-what-customers-must-do-to-avoid-disruption-in-mobile-banking-14105414.html) | Moneycontrol | n6eb63fa235 |
-| 2026-12-16 | 0 | [SBI Sapta Nidhi 777-day FD calculator: How much interest you can get on Rs 5 lakh investment? Check calculations](https://economictimes.indiatimes.com/wealth/invest/sbi-sapta-nidhi-777-day-fd-calculator-how-much-interest-you-can-get-on-rs-5-lakh-investment-check-calculations/articleshow/136789288.cms) | Economic Times | n0ece93f7cb |
-| 2026-12-16 | 0 | [FD rates rise after RBI repo rate hike: SBI, HDFC Bank, AU SFB, BoB revise rates; should you lock in?](https://www.businesstoday.in/personal-finance/investment/story/fd-rates-rise-after-rbi-repo-rate-hike-sbi-hdfc-bank-au-sfb-bob-revise-rates-should-you-lock-in-573723-2026-12-16) | Business Today | n15d0f759b5 |

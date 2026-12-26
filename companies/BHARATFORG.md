@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 28 | 14 | 1 | 0.82 |
+| 2026-12 | 30 | 15 | 1 | 0.80 |
 | 2026-11 | 9 | 2 | 2 | -0.22 |
 | 2026-10 | 3 | 1 | 0 | 1.00 |
 
@@ -26,6 +26,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 1 | [Bharat Forge beats Tata and L&T to build India's fifth-generation fighter; Baba Kalyani calls it 'defining moment'](https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html) | Mint | n9c14d909a5 |
+| 2026-12-26 | 0 | [Bharat Forge-Led Consortium Selected for AMCA, India's First Indigenous Fifth Generation Fighter Aircraft](https://www.equitybulls.com/news/381259/bharat-forge-led-consortium-selected-amca-india-s) | equitybulls.com | nbb5ac33061 |
 | 2026-12-25 | 0 | [DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal](https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece) | BusinessLine | ncaca67bc68 |
 | 2026-12-25 | 0 | [Bharat Forge, BEML And Data Patterns Selected As L1 Bidder For India's Indigenous 5th-Generation AMCA Fighter Jet Programme](https://www.freepressjournal.in/business/bharat-forge-beml-and-data-patterns-selected-as-l1-bidder-for-indias-indigenous-5th-generation-amca-fighter-jet-programme) | freepressjournal.in | n147699d257 |
 | 2026-12-24 | -3 | [Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears](https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html) | Moneycontrol | n3ba2534445 |

@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 4 | 0 | 0.64 |
+| 2026-12 | 13 | 4 | 1 | 0.46 |
 | 2026-11 | 14 | 5 | 1 | 0.43 |
 | 2026-10 | 15 | 4 | 5 | -0.27 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal](https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece) | The Hindu | regulator | n9c6a92b1fe |
+| 2026-12-26 | -1 | [Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal](https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece) | BusinessLine | regulator | n1151164a22 |
 | 2026-12-21 | 2 | [LCC Projects shares rally 9% after bagging Rs 565 crore orders from Adani Cement and Ambuja Cements](https://economictimes.indiatimes.com/markets/stocks/news/lcc-projects-shares-rally-9-after-bagging-rs-565-crore-orders-from-adani-cement-and-ambuja-cements/articleshow/136912310.cms) | Economic Times | order | n53b9e82a73 |
 | 2026-12-20 | 3 | [LCC Projects Wins Service Orders Worth ₹565.07 Crore from Adani Cement and Ambuja Cements](https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07) | equitybulls.com | order | n25f5c7653f |
 | 2026-12-17 | 1 | [NCLT approves Orient Cement merger with Ambuja Cements, clears way for Adani Group consolidation](https://www.moneycontrol.com/news/business/nclt-approves-orient-cement-merger-with-ambuja-cements-clears-way-for-adani-group-consolidation-14106044.html) | Moneycontrol | deal, regulator | n8d8f47bd2c |
@@ -37,6 +39,8 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal](https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece) | The Hindu | n9c6a92b1fe |
+| 2026-12-26 | -1 | [Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal](https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece) | BusinessLine | n1151164a22 |
 | 2026-12-22 | 0 | [Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows](https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html) | Business Standard | n50c4118c02 |
 | 2026-12-21 | 2 | [LCC Projects shares rally 9% after bagging Rs 565 crore orders from Adani Cement and Ambuja Cements](https://economictimes.indiatimes.com/markets/stocks/news/lcc-projects-shares-rally-9-after-bagging-rs-565-crore-orders-from-adani-cement-and-ambuja-cements/articleshow/136912310.cms) | Economic Times | n53b9e82a73 |
 | 2026-12-20 | 3 | [LCC Projects Wins Service Orders Worth ₹565.07 Crore from Adani Cement and Ambuja Cements](https://www.equitybulls.com/news/380958/lcc-projects-wins-service-orders-worth-565-07) | equitybulls.com | n25f5c7653f |

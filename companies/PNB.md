@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 60 | 2 | 32 | -1.22 |
+| 2026-12 | 61 | 2 | 32 | -1.20 |
 | 2026-11 | 55 | 18 | 6 | 0.40 |
 | 2026-10 | 75 | 19 | 23 | -0.32 |
 | 2026-09 | 9 | 1 | 8 | -1.67 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom](https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html) | Mint | n07f7421bc7 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
 | 2026-12-24 | -3 | [Who is Purvi Modi? Nirav Modi's sister gets pardon, turns CBI approver in 2 PNB fraud cases](https://www.livemint.com/news/india/who-is-purvi-modi-nirav-modi-s-sister-gets-pardon-turns-cbi-approver-in-2-pnb-fraud-cases-11798117155526.html) | Mint | n8c010b8da4 |
 | 2026-12-24 | -3 | [Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers](https://www.livemint.com/news/india/nirav-modis-sister-purvi-gets-pardon-in-pnb-fraud-cases-what-she-told-cbi-about-overseas-transactions-fund-transfers-11798080618408.html) | Mint | nba9ba2abfa |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | -2 | [Bank Nifty falls below 63,500; HDFC, PNB fall up to 2% - check key levels to trade](https://www.moneycontrol.com/news/business/markets/bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade-14093633.html) | Moneycontrol | nbd5d5e5c8f |
 | 2026-12-01 | 0 | [PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details](https://www.livemint.com/money/personal-finance/pnb-bank-of-india-raise-mclr-rates-from-december-1-which-borrowers-will-pay-more-check-details-11796127320538.html) | Mint | n11c8c7888b |
 | 2026-12-01 | 0 | [PNB and Bank of India hike MCLR from December 1, 2026: Check revised lending rates](https://economictimes.indiatimes.com/wealth/borrow/pnb-and-bank-of-india-hike-mclr-from-december-1-2026-check-revised-lending-rates/articleshow/136324340.cms) | Economic Times | nc7a23b522c |
-| 2026-12-01 | 0 | [PNB Raises MCLR By 10 Basis Points, One-Year Lending Benchmark Hits 9%](https://www.freepressjournal.in/business/pnb-raises-mclr-by-10-basis-points-one-year-lending-benchmark-hits-9) | freepressjournal.in | n15bf9cfe82 |

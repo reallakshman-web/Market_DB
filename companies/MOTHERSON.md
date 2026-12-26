@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 5 | 0 | 0.56 |
+| 2026-12 | 17 | 5 | 0 | 0.53 |
 | 2026-11 | 13 | 5 | 0 | 0.46 |
 | 2026-10 | 4 | 0 | 1 | -0.25 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -28,6 +28,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom](https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html) | Mint | n07f7421bc7 |
 | 2026-12-21 | 1 | [Samvardhana Motherson's twin buys could power growth beyond auto components](https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html) | Mint | n09891a7e37 |
 | 2026-12-17 | 3 | [Samvardhana Motherson stock outlook: Twin overseas acquisitions may boost revenue by 10%, expand growth avenues](https://www.moneycontrol.com/news/business/markets/samvardhana-motherson-stock-outlook-twin-overseas-acquisitions-may-boost-revenue-by-10-expand-growth-avenues-14105753.html) | Moneycontrol | n425dd1eb81 |
 | 2026-12-16 | 0 | [Motherson bets on brakes, electronics with $533 million acquisitions](https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html) | Mint | n2c46d07da5 |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 48 | 15 | 2 | 0.40 |
+| 2026-12 | 49 | 15 | 2 | 0.39 |
 | 2026-11 | 87 | 25 | 15 | 0.10 |
 | 2026-10 | 79 | 19 | 3 | 0.29 |
 | 2026-09 | 12 | 0 | 3 | -0.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
 | 2026-12-22 | 0 | [JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout](https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html) | Business Standard | na6f426e336 |
 | 2026-12-22 | 1 | [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece) | BusinessLine | ndf34167c01 |
 | 2026-12-22 | 0 | [Foxconn's Model A+ EV barred from India after Tata Motors alleges it copied the new Sierra's design](https://www.livemint.com/auto-news/foxconns-model-a-ev-barred-from-india-after-tata-motors-alleges-it-copied-the-new-sierra-s-design-11797876890903.html) | Mint | nf6db6ae1be |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-25 | 0 | [Tata Motors, Hyundai Motor India to raise prices; check stock reaction](https://www.businesstoday.in/markets/stocks/story/tata-motors-hyundai-motor-india-to-raise-prices-check-stock-reaction-569279-2026-11-25) | Business Today | n003890ee91 |
 | 2026-11-25 | 0 | [Stocks to watch: Tata Motors PV, Hyundai Motor, Lenskart, Gland Pharma](https://www.business-standard.com/markets/news/stocks-to-watch-tata-motors-pv-hyundai-motor-lenskart-gland-pharma-126112500074_1.html) | Business Standard | n77dc95ad8f |
 | 2026-11-24 | 0 | [Tata Motors, Audi India raise vehicle prices following Maruti Suzuki's move](https://www.business-standard.com/companies/news/tata-motors-audi-india-raise-vehicle-prices-following-maruti-suzuki-s-move-126112400984_1.html) | Business Standard | nadd69065d4 |
-| 2026-11-24 | 1 | [Rising input costs drive Tata Motors, Hyundai, Audi and Maruti to raise vehicle prices](https://www.thehindu.com/business/Industry/rising-input-costs-drive-tata-motors-hyundai-audi-and-maruti-to-raise-vehicle-prices/article71738772.ece) | The Hindu | n2eb539f3df |

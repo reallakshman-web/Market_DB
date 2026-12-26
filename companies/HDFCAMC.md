@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 0 | 3 | -0.23 |
+| 2026-12 | 14 | 0 | 3 | -0.21 |
 | 2026-11 | 5 | 2 | 0 | 0.60 |
 | 2026-10 | 17 | 6 | 0 | 0.41 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -32,6 +32,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | ['Indian SIP investors are compounding the Snowball way': HDFC AMC chief on Buffett's wealth mantra](https://www.businesstoday.in/mutual-funds/story/indian-sip-investors-are-compounding-the-snowball-way-hdfc-amc-chief-on-buffetts-wealth-mantra-575734-2026-12-26) | Business Today | n02c26dd5b1 |
 | 2026-12-18 | 0 | [HDFC AMC Structured Credit Fund – I achieves final close at over ₹1,800 crore](https://www.equitybulls.com/news/380876/hdfc-amc-structured-credit-fund-i-achieves-final) | equitybulls.com | n5529b0d564 |
 | 2026-12-18 | 0 | [Sensex@1,00,000! LG India, BEML, Zen Tech, HUL, Axis Bank HDFC AMC among top picks for 2027](https://www.businesstoday.in/markets/trending-stocks/story/sensex100000-lg-india-beml-zen-tech-hul-axis-bank-hdfc-amc-among-top-picks-for-2027-574352-2026-12-18) | Business Today | n67244c619c |
 | 2026-12-18 | 0 | [HDFC AMC hits final close of maiden credit fund, gets IFC as anchor investor](https://www.vccircle.com/hdfcamc-hits-final-close-of-maiden-credit-fund-gets-ifc-as-anchor-investor) | vccircle.com | nba6f0efe03 |

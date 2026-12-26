@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 1 | 1 | 0.00 |
+| 2026-12 | 25 | 1 | 1 | 0.00 |
 | 2026-11 | 66 | 20 | 8 | 0.42 |
 | 2026-10 | 40 | 10 | 3 | 0.30 |
 | 2026-09 | 2 | 1 | 0 | 1.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Govt extends full-capacity mandate for Tata Power plant till May 2027](https://dailypioneer.com/business/govt-extends-full-capacity-mandate-for-tata-power-plant-till-may-2027) | dailypioneer.com | n665737dae5 |
 | 2026-12-25 | 0 | [Govt extends special operating norms for Tata Power's Mundra till May 2027](https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html) | Business Standard | n57dd48fe1f |
 | 2026-12-25 | 0 | [Tata Power's Mundra power plant to operate at full capacity till May 2027](https://www.livemint.com/industry/energy/tata-powers-mundra-power-plant-to-operate-at-full-capacity-till-may-2027-11798196443375.html) | Mint | n6a5327faf4 |
 | 2026-12-25 | 0 | [Centre extends order for Tata Power's 4,000 MW Mundra plant to run at full capacity till May 2027](https://www.moneycontrol.com/news/business/centre-extends-order-for-tata-power-s-4-000-mw-mundra-plant-to-run-at-full-capacity-till-may-2027-14111364.html) | Moneycontrol | nbef939043c |
@@ -119,4 +120,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-11 | 0 | [Tata Power appoints renewable energy head Sanjay Banga as next CEO and MD](https://www.moneycontrol.com/news/business/companies/tata-power-appoints-renewable-energy-head-sanjay-banga-as-next-ceo-and-md-14077410.html) | Moneycontrol | n32af3eecb8 |
 | 2026-11-11 | 2 | [Q2 Results 11th Nov Oct Highlights: GRSE & Power Mech's Q2 profit rise, Tata Power, Hindustan Copper, Lalithaa Jewellery, MIDHANI to announce Q2 results](https://www.thehindubusinessline.com/markets/q2-results-today-highlights-tata-power-company-cupid-hindustan-copper-garden-reach-shipbuilders-lalithaa-jewellery-triveni-turbine-tsf-mrf-kalyan-jewellers-company-results-11-november-2026/article71685748.ece) | BusinessLine | n64d6d7cc59 |
 | 2026-11-11 | 0 | [Who is Sanjay Banga? Meet Tata Power's new CEO, a Harvard alumnus with 37 years of power sector experience](https://www.livemint.com/companies/people/who-is-sanjay-banga-meet-tata-powers-new-ceo-a-harvard-alumnus-with-37-years-of-power-sector-experience-11794409947305.html) | Mint | n99f78f4fd9 |
-| 2026-11-11 | 2 | [Tata Power Q2 profit jumps 32% to ₹1,652 crore](https://www.thehindu.com/business/Industry/tata-power-q2-profit-jumps-32-to-1652-crore/article71690514.ece) | The Hindu | n310d8e41ed |

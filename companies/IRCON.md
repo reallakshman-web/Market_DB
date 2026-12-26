@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 5 | 0 | 0.89 |
+| 2026-12 | 10 | 6 | 0 | 1.10 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 4 | 0 | 0.67 |
 | 2026-09 | 2 | 2 | 0 | 1.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | order | n58ce8b4672 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | payout | n43a8f67255 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | order | n3a306ec9d1 |
 | 2026-12-25 | 2 | [Ircon International Ltd approves interim dividend of Rs. 2](https://www.equitybulls.com/news/381252/ircon-international-ltd-approves-interim-dividend-rs-2) | equitybulls.com | payout | n0e6c9690a7 |
@@ -34,6 +35,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | n58ce8b4672 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | n3a306ec9d1 |
 | 2026-12-25 | 2 | [Ircon International Ltd approves interim dividend of Rs. 2](https://www.equitybulls.com/news/381252/ircon-international-ltd-approves-interim-dividend-rs-2) | equitybulls.com | n0e6c9690a7 |

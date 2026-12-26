@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 27 | 1 | 8 | -0.41 |
+| 2026-12 | 29 | 1 | 8 | -0.38 |
 | 2026-11 | 17 | 4 | 2 | 0.29 |
 | 2026-10 | 43 | 16 | 11 | 0.07 |
 
@@ -55,6 +55,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
+| 2026-12-26 | 0 | [Canara Bank e-Passbook app to discontinue from this date; What it means for customers and & how to check your statements](https://www.livemint.com/money/canara-bank-e-passbook-app-to-discontinue-from-this-date-what-it-means-for-customers-and-how-to-check-your-state-11798215494991.html) | Mint | n01ba35fee5 |
 | 2026-12-24 | 0 | [Canara Bank revises MCLR rates from December 12, 2026; Check latest interest rates across all seven tenures](https://www.livemint.com/money/personal-finance/canara-bank-revises-mclr-rates-from-december-12-2026-check-latest-interest-rates-across-all-seven-tenures-11798108597652.html) | Mint | n309c4f7cfc |
 | 2026-12-24 | 0 | [Bank of India, Canara Bank to change cheque, SMS alert rules from 1 January: What customers should know](https://www.livemint.com/industry/banking/bank-of-india-canara-bank-to-change-cheque-sms-alert-rules-from-1-january-what-customers-should-know-11798043659196.html) | Mint | nce16656c1d |
 | 2026-12-23 | 0 | [Indian Bank, Canara Bank raise ₹9,000 crore through infra, Tier-II bonds](https://www.business-standard.com/finance/news/indian-bank-canara-bank-raise-9-000-crore-through-infra-tier-ii-bonds-126122300820_1.html) | Business Standard | n06a94e06e4 |
@@ -113,5 +115,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-15 | 0 | [Canara Bank has Rs 47000 crore corporate loan pipeline](https://economictimes.indiatimes.com/industry/banking/finance/banking/canara-bank-has-rs-47000-crore-corporate-loan-pipeline/articleshow/134961702.cms) | Economic Times | n725735c585 |
 | 2026-10-15 | -3 | [Canara Bank Share Price Falls 6% Near 52-Week Low After ₹15,000 Crore ECL Provision Warning](https://www.indiainfoline.com/news/companies/canara-bank-share-price-falls-6-near-52-week-low-after-15000-crore-ecl-provision-warning) | indiainfoline.com | nb68925efe9 |
 | 2026-10-15 | 0 | [Canara Bank shares slide over 6% after Q2 earnings. Buy, sell or hold the state lender?](https://economictimes.indiatimes.com/markets/stocks/news/canara-bank-shares-slide-over-6-after-q2-earnings-buy-sell-or-hold-the-state-lender/articleshow/134958573.cms) | Economic Times | n93b6c78bfc |
-| 2026-10-15 | -3 | [Canara Bank shares tumble 6% to hover near 52 week low; what brokerages say](https://www.businesstoday.in/markets/stocks/story/canara-bank-shares-tumble-6-to-hover-near-52-week-low-what-brokerages-say-561712-2026-10-15) | Business Today | nb0e88fa3f1 |
-| 2026-10-15 | 0 | [Buy Canara Bank; target of Rs 160: Prabhudas Lilladher](https://www.moneycontrol.com/news/business/buy-canara-bank-target-of-rs-160-prabhudas-lilladher-14052710.html) | Moneycontrol | ncf6db09234 |

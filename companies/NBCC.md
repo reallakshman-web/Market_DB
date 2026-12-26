@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 6 | 0 | 0.50 |
+| 2026-12 | 25 | 6 | 0 | 0.48 |
 | 2026-11 | 24 | 6 | 0 | 0.46 |
 | 2026-10 | 8 | 0 | 1 | -0.13 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -36,6 +36,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said](https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html) | Mint | n6c8ce428bb |
 | 2026-12-25 | 0 | [NBCC raises ₹1,892cr in e-auction of premium flats in Delhi](https://www.hindustantimes.com/cities/delhi-news/nbcc-raises-1-892cr-in-e-auction-of-premium-flats-in-delhi-101798137445324.html) | Hindustan Times | n20b81d3635 |
 | 2026-12-24 | 0 | [NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore through e-auction](https://www.thehindubusinessline.com/news/real-estate/nbccs-sarojini-nagar-e-auction-fetches-1892-crore-top-bid-crosses-134-lakh-per-sq-ft/article71852156.ece) | BusinessLine | n5340bf4dc8 |
 | 2026-12-24 | 0 | [NBCC sells 71 apartments in Delhi's Sarojini Nagar for ₹1,892 crore](https://www.business-standard.com/companies/news/nbcc-sells-71-apartments-in-delhi-s-sarojini-nagar-for-1-892-crore-126122400495_1.html) | Business Standard | n61788a9940 |

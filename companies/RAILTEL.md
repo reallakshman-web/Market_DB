@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 7 | 0 | 0.81 |
+| 2026-12 | 17 | 7 | 0 | 0.76 |
 | 2026-11 | 12 | 2 | 2 | 0.08 |
 | 2026-10 | 23 | 2 | 0 | 0.17 |
 | 2026-09 | 6 | 4 | 0 | 1.17 |
@@ -15,6 +15,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [RailTel Corporation of India Ltd receives order worth Rs. 40.50 crore](https://www.equitybulls.com/news/381269/railtel-corporation-india-ltd-receives-order-worth-rs) | equitybulls.com | order | n501f384905 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | payout | na1b61674ac |
 | 2026-12-25 | 0 | [RailTel Corporation of India Ltd receives order worth Rs. 14.25 crores](https://www.equitybulls.com/news/381203/railtel-corporation-india-ltd-receives-order-worth-rs) | equitybulls.com | order | n84382ba536 |
 | 2026-12-24 | 3 | [RailTel Bags ₹14.25 Crore Order From ARCI, Network Infrastructure & Surveillance Upgrade In Focus](https://www.freepressjournal.in/business/railtel-bags-1425-crore-order-from-arci-network-infrastructure-surveillance-upgrade-in-focus) | freepressjournal.in | target, order | ne3e965b617 |
@@ -47,6 +48,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [RailTel Corporation of India Ltd receives order worth Rs. 40.50 crore](https://www.equitybulls.com/news/381269/railtel-corporation-india-ltd-receives-order-worth-rs) | equitybulls.com | n501f384905 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | na1b61674ac |
 | 2026-12-25 | 0 | [RailTel Corporation of India Ltd receives order worth Rs. 14.25 crores](https://www.equitybulls.com/news/381203/railtel-corporation-india-ltd-receives-order-worth-rs) | equitybulls.com | n84382ba536 |
 | 2026-12-24 | 3 | [RailTel Bags ₹14.25 Crore Order From ARCI, Network Infrastructure & Surveillance Upgrade In Focus](https://www.freepressjournal.in/business/railtel-bags-1425-crore-order-from-arci-network-infrastructure-surveillance-upgrade-in-focus) | freepressjournal.in | ne3e965b617 |

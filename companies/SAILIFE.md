@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 2 | 0 | 1.00 |
+| 2026-12 | 5 | 2 | 1 | 0.60 |
 | 2026-11 | 6 | 4 | 0 | 2.00 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | -1 | [Chartist Talk: Will Nifty's 25,000 support come under pressure? Sudeep Shah bets on 2 smallcaps, cautions on Sai Life](https://www.moneycontrol.com/news/business/markets/chartist-talk-will-nifty-s-25-000-support-come-under-pressure-next-week-sudeep-shah-bets-on-2-smallcaps-flags-profit-booking-risk-in-sai-life-sciences-14111499.html) | Moneycontrol | neb8d4515d6 |
 | 2026-12-24 | 1 | [Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD](https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html) | Business Standard | n230e329795 |
 | 2026-12-13 | 0 | [Divi's Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight](https://www.thehindubusinessline.com/portfolio/big-story/divis-labs-laurus-labs-anthem-biosciences-gland-pharma-and-sai-life-sciences-cdmo-sector-in-spotlight/article71805237.ece) | BusinessLine | nd60cf50fd8 |
 | 2026-12-02 | 3 | [CDMO Stocks: Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine](https://www.business-standard.com/markets/news/divi-s-labs-gains-2-hits-record-high-laurus-labs-sai-life-also-shine-126120200579_1.html) | Business Standard | na14c9a5c52 |

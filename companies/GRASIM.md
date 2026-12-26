@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 0 | 1 | -0.07 |
+| 2026-12 | 16 | 0 | 1 | -0.06 |
 | 2026-11 | 18 | 6 | 3 | 0.50 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB](https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece) | BusinessLine | capital | nde9efb3e84 |
+| 2026-12-26 | 0 | [Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue](https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html) | Business Standard | capital | n918263fd65 |
 | 2026-12-17 | 0 | [Grasim Industries to acquire 50 acres in Odisha for chemicals project](https://www.thehindubusinessline.com/news/national/grasim-industries-signs-mou-for-50-acre-land-acquisition-in-odisha-plans-chemicals-project/article71824406.ece) | BusinessLine | deal | na5b48339c1 |
 | 2026-12-15 | 0 | [Aditya Birla Renewables to raise Rs 2,100 crore from Grasim, Global Infrastructure Partners](https://economictimes.indiatimes.com/industry/renewables/aditya-birla-renewables-to-raise-rs-2100-crore-from-grasim-global-infrastructure-partners/articleshow/136757618.cms) | Economic Times | capital | n24312f113a |
 | 2026-12-03 | -1 | [TCS, Grasim, LTM: Top stocks to trade — Check key levels, target price & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/tcs-grasim-ltm-top-stocks-to-trade-check-key-levels-target-price-stop-loss-570880-2026-12-03) | Business Today | target | nac1c1a59dc |
@@ -34,6 +36,8 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB](https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece) | BusinessLine | nde9efb3e84 |
+| 2026-12-26 | 0 | [Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue](https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html) | Business Standard | n918263fd65 |
 | 2026-12-23 | 0 | [GIFT Nifty down 25 pts; Svatantra Microfin, Grasim, L&T, Maruti, DRL, NSE among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-25-pts-svatantra-microfin-grasim-lt-maruti-drl-nse-among-top-stocks-in-focus-575173-2026-12-23) | Business Today | n0e12b0b517 |
 | 2026-12-22 | 0 | [Grasim Industries achieves S&P Global CSA score of 78 in 2026](https://www.equitybulls.com/news/381063/grasim-industries-achieves-s-p-global-csa-score) | equitybulls.com | n34874c763e |
 | 2026-12-20 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) | Mint | n80fa255b2f |

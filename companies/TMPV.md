@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 52 | 17 | 2 | 0.42 |
+| 2026-12 | 53 | 17 | 2 | 0.42 |
 | 2026-11 | 95 | 27 | 17 | 0.05 |
 | 2026-10 | 82 | 21 | 3 | 0.33 |
 | 2026-09 | 14 | 0 | 4 | -0.29 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
 | 2026-12-22 | 0 | [JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout](https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html) | Business Standard | na6f426e336 |
 | 2026-12-22 | 1 | [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece) | BusinessLine | ndf34167c01 |
 | 2026-12-22 | 0 | [Foxconn's Model A+ EV barred from India after Tata Motors alleges it copied the new Sierra's design](https://www.livemint.com/auto-news/foxconns-model-a-ev-barred-from-india-after-tata-motors-alleges-it-copied-the-new-sierra-s-design-11797876890903.html) | Mint | nf6db6ae1be |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | -3 | [S&P downgrades Tata Motors PV on JLRs weak performance - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sp-downgrades-tata-motors-pv-on-jlrs-weak-performance/article71750380.ece) | BusinessLine | n87d8414e11 |
 | 2026-11-27 | 0 | [Tata Power, Tata Steel, Tata Motors, Tata Chemicals: Tata stocks in focus as Tata Trusts sues Tata Sons](https://www.businesstoday.in/markets/stocks/story/tata-power-tata-steel-tata-motors-tata-chemicals-tata-stocks-in-focus-as-tata-trusts-sue-tata-sons-569795-2026-11-27) | Business Today | ndaa17fc74b |
 | 2026-11-27 | 0 | [Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-nse-tata-group-texmaco-rail-tata-motors-shares-in-focus-on-friday-27-november-full-list-11795742921342.html) | Mint | ncfca814638 |
-| 2026-11-25 | 0 | [Tata Motors Passenger Vehicles to increase prices of its Cars & SUVs from December 2026](https://www.equitybulls.com/news/379549/tata-motors-passenger-vehicles-increase-prices-cars-suvs) | equitybulls.com | n5cb6691969 |

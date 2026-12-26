@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 29 | 5 | 5 | 0.00 |
+| 2026-12 | 30 | 5 | 5 | 0.00 |
 | 2026-11 | 12 | 4 | 0 | 0.58 |
 | 2026-10 | 31 | 4 | 8 | -0.42 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027) | dailypioneer.com | management | n595b9ece4d |
 | 2026-12-25 | -1 | [Dr Reddy's CEO Erez Israeli resigns, to step down on March 31](https://www.siasat.com/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-3607959/) | siasat.com | management | nf638babda9 |
 | 2026-12-25 | 0 | [Dr Reddy's CEO Erez Israeli to step down on March 31, 2027; G V Prasad to oversee transition](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/dr-reddys-ceo-erez-israeli-to-step-down-on-march-31-2027-g-v-prasad-to-oversee-transition/articleshow/137040802.cms) | Economic Times | management | n6b1b1b1789 |
 | 2026-12-25 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://www.thehindubusinessline.com/companies/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027/article71856378.ece) | BusinessLine | management | n2bba3fb9ae |
@@ -50,6 +51,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027) | dailypioneer.com | n595b9ece4d |
 | 2026-12-25 | -1 | [Dr Reddy's CEO Erez Israeli resigns, to step down on March 31](https://www.siasat.com/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-3607959/) | siasat.com | nf638babda9 |
 | 2026-12-25 | 0 | [Dr Reddy's CEO Erez Israeli to step down on March 31, 2027; G V Prasad to oversee transition](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/dr-reddys-ceo-erez-israeli-to-step-down-on-march-31-2027-g-v-prasad-to-oversee-transition/articleshow/137040802.cms) | Economic Times | n6b1b1b1789 |
 | 2026-12-25 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://www.thehindubusinessline.com/companies/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027/article71856378.ece) | BusinessLine | n2bba3fb9ae |
@@ -109,4 +111,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-22 | -2 | [Pricing pressure in the US to weigh on Dr Reddy's Q2 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/pricing-pressure-in-the-us-to-weigh-on-dr-reddys-q2/article71612424.ece) | BusinessLine | ncf68c74338 |
 | 2026-10-22 | 1 | [Nomura maintains 'Buy' on Dr Reddy's, sees 30% earnings upside from potential abatacept approval](https://www.moneycontrol.com/news/business/stocks/nomura-maintains-buy-on-dr-reddy-s-sees-30-earnings-upside-from-potential-abatacept-approval-14057457.html) | Moneycontrol | n61f99798fe |
 | 2026-10-21 | 0 | [Dr Reddy's gets DCGI nod for cancer drug's second indication in India](https://www.business-standard.com/companies/news/dr-reddys-zytorvi-dcgi-approval-oesophageal-cancer-toripalimab-126102100639_1.html) | Business Standard | nf756a4a666 |
-| 2026-10-21 | 1 | [Dr Reddy's receives DCGI approval for esophageal cancer drug Zytorvi](https://www.business-standard.com/companies/news/dr-reddy-s-receives-dcgi-approval-for-esophageal-cancer-drug-zytorvi-126102100323_1.html) | Business Standard | n5fe73c3d78 |

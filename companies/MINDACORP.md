@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 1 | 0 | 1.00 |
+| 2026-12 | 2 | 1 | 0 | 0.50 |
 | 2026-11 | 5 | 0 | 1 | -0.20 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Minda Corporation Signs Cooperation Agreement With China's Hirain Technologies](https://www.equitybulls.com/news/381261/minda-corporation-signs-cooperation-agreement-china-s) | equitybulls.com | n8d7716dec1 |
 | 2026-12-11 | 1 | [Minda Corporation Approves ₹127 Crore of Investments in a Joint Venture and Two New Plants](https://www.equitybulls.com/news/380466/minda-corporation-approves-127-crore-investments-joint) | equitybulls.com | n6dcec03c46 |
 | 2026-11-12 | 0 | [Stocks to buy: Minda Corporation, RK Forgings, ASK Automotive - MNCL picks 8 auto ancillary stocks with up to 63% upside](https://www.livemint.com/market/stock-market-news/stocks-to-buy-minda-corporation-rk-forgings-ask-automotive-mncl-picks-8-auto-ancillary-stocks-with-up-to-63-upside-11794465564136.html) | Mint | n561f481627 |
 | 2026-11-04 | -1 | [Minda Corporation shares fall 6%; Choice, Monarch retain 'Buy' calls](https://www.businesstoday.in/markets/stocks/story/minda-corporation-shares-fall-choice-monarch-retain-buy-calls-565638-2026-11-04) | Business Today | nd053902024 |

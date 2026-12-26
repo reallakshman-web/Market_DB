@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 10 | 2 | 0.41 |
+| 2026-12 | 23 | 10 | 2 | 0.39 |
 | 2026-11 | 6 | 2 | 2 | 0.17 |
 | 2026-10 | 35 | 13 | 5 | 0.26 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [UltraTech Cement gets ₹42 crore GST relief, but faces ₹3.33 crore interest and penalty](https://www.livemint.com/companies/news/ultratech-cement-gets-42-crore-gst-relief-but-faces-3-33-crore-interest-and-penalty-here-is-why-11798264107225.html) | Mint | regulator | n0d0da9285d |
 | 2026-12-24 | 0 | [UltraTech Cement gets relief in Rs 42.12-cr GST demand, faces Rs 1.92 cr interest and Rs 1.41 cr penalty](https://www.moneycontrol.com/news/business/ultratech-cement-gets-relief-in-rs-42-12-cr-gst-demand-faces-rs-1-92-cr-interest-and-rs-1-41-cr-penalty-14111149.html) | Moneycontrol | regulator | n99b04b77f3 |
 | 2026-12-15 | 1 | [Can capacity expansion cement UltraTech's leadership? Brokerages decode](https://www.business-standard.com/markets/news/can-capacity-expansion-cement-ultratech-s-leadership-brokerages-decode-126121500649_1.html) | Business Standard | target | n6c03a45939 |
 | 2026-12-10 | -1 | [UltraTech Cement Faces ₹14.95 Crore GST Demand; JSW Cement Proceedings Dropped, ETRealty](https://realty.economictimes.indiatimes.com/news/cement/ultratech-cement-faces-14-95-crore-gst-demand-18-62-crore-demand-against-jsw-cement-dropped/136619911) | Economic Times | regulator | n99597aaa29 |
@@ -40,6 +41,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [UltraTech Cement gets ₹42 crore GST relief, but faces ₹3.33 crore interest and penalty](https://www.livemint.com/companies/news/ultratech-cement-gets-42-crore-gst-relief-but-faces-3-33-crore-interest-and-penalty-here-is-why-11798264107225.html) | Mint | n0d0da9285d |
 | 2026-12-24 | 0 | [UltraTech Cement gets relief in Rs 42.12-cr GST demand, faces Rs 1.92 cr interest and Rs 1.41 cr penalty](https://www.moneycontrol.com/news/business/ultratech-cement-gets-relief-in-rs-42-12-cr-gst-demand-faces-rs-1-92-cr-interest-and-rs-1-41-cr-penalty-14111149.html) | Moneycontrol | n99b04b77f3 |
 | 2026-12-21 | -2 | [Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,650; IndiGo, UltraTech slip up to 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms) | Economic Times | nc030ab732b |
 | 2026-12-18 | 0 | [K.C. Jhanwar is preparing UltraTech for India's cement boom](https://www.businesstoday.in/magazine/profile/story/kc-jhanwar-is-preparing-ultratech-for-indias-cement-boom-574429-2026-12-18) | Business Today | n2be7c4a57c |
@@ -99,4 +101,3 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 | 2026-10-16 | 0 | [Polycab Q2: Brokerages share price targets, firm says negligible impact of UltraTech's entry into sector](https://www.businesstoday.in/markets/stocks/story/polycab-q2-brokerages-share-price-targets-firm-says-negligible-impact-of-ultratechs-entry-into-sector-561971-2026-10-16) | Business Today | n3084956631 |
 | 2026-10-12 | 0 | [Nomura sees cement price hikes of Rs 12-15/bag needed to offset fuel costs; UltraTech remains top pick](https://www.moneycontrol.com/news/business/stocks/nomura-sees-cement-price-hikes-of-rs-12-15-bag-needed-to-offset-fuel-costs-ultratech-remains-top-pick-14049970.html) | Moneycontrol | n206862f581 |
 | 2026-10-06 | 1 | [Nomura remains constructive on cement sector; sees pricing recovery, names UltraTech, Dalmia Bharat top picks](https://www.moneycontrol.com/news/business/stocks/nomura-remains-constructive-on-cement-sector-sees-pricing-recovery-names-ultratech-dalmia-bharat-top-picks-14045578.html) | Moneycontrol | na051b0a786 |
-| 2026-10-05 | 0 | [UltraTech becomes first cement company in India to surpass 2 gigawatts of green energy capacity for captive use](https://www.equitybulls.com/category.php?id=376343) | equitybulls.com | nf004e9cb8b |

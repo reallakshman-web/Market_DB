@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 78 | 11 | 23 | -0.33 |
+| 2026-12 | 82 | 12 | 25 | -0.32 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,10 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | -1 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%](https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece) | BusinessLine | ned293f63a3 |
+| 2026-12-26 | -1 | [Infosys, TCS H-1B Visa Registrations Plunge Over 90% After US Imposes $100,000 Fee, Despite Sharp Rise In FY26 Approvals](https://www.freepressjournal.in/business/infosys-tcs-h-1b-visa-registrations-plunge-over-90-after-us-imposes-100000-fee-despite-sharp-rise-in-fy26-approvals) | freepressjournal.in | nc89dc4a980 |
+| 2026-12-26 | 0 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%](https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html) | Business Standard | nb36c0f8017 |
+| 2026-12-26 | 2 | [Amazon tops FY26 H 1B approvals; Google, Infosys, TCS post sharp gains](https://www.businesstoday.in/nri/visa/story/amazon-tops-fy26-h-1b-approvals-google-infosys-tcs-post-sharp-gains-575720-2026-12-26) | Business Today | n11f84681b0 |
 | 2026-12-25 | 0 | [Infosys Banking: AI agents to reshape bank customer relationships by 2027](https://www.deccanherald.com/business/ai-agents-may-have-an-upper-hand-over-traditional-banking-channels-in-2027-infosys-global-banking-head-dennis-gada-4267627) | deccanherald.com | nb576023230 |
 | 2026-12-25 | 0 | [Infosys employees remain on bench for months after training, says report; IT giant makes 60 office hours mandatory](https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html) | Mint | n7d3000efb9 |
 | 2026-12-24 | -1 | [Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms) | Economic Times | na5b845296e |
@@ -116,7 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-11 | 0 | [Infosys, TCS, other IT stocks in focus afterUSraises minimum salaries for H-1B workers. What to expect?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-in-focus-afterusraises-minimum-salaries-for-h-1b-workers-what-to-expect/articleshow/136642192.cms) | Economic Times | n333aebd60b |
 | 2026-12-10 | 0 | [Infosys selected to implement Sri Lanka's digital identity project](https://www.thehindubusinessline.com/info-tech/infosys-selected-to-implement-sri-lankas-digital-identity-project/article71799937.ece) | BusinessLine | n9cc298d0d1 |
 | 2026-12-10 | -1 | [Infosys, TCS, HCL Tech, other IT stocks fall up to 3%, snap four-day winning streak. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-hcl-tech-other-it-stocks-fall-up-to-3-snap-four-day-winning-streak-heres-why/articleshow/136611240.cms) | Economic Times | n1c63d3fba3 |
-| 2026-12-09 | 0 | [TCS, Infosys, HCLTech shares climb; what's driving buying interest in IT stocks?](https://www.businesstoday.in/markets/stocks/story/tcs-infosys-hcltech-shares-climb-whats-driving-buying-interest-in-it-stocks-572151-2026-12-09) | Business Today | ne63fe348f2 |
-| 2026-12-09 | 0 | [Infosys enters AI led digital transformation pact with TITAN Group; check stock reaction](https://www.businesstoday.in/markets/stocks/story/infosys-enters-ai-led-digital-transformation-pact-with-titan-group-check-stock-reaction-572048-2026-12-09) | Business Today | n6284cd25d1 |
-| 2026-12-09 | -1 | [Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html) | Mint | nf9b14f7edb |
-| 2026-12-09 | 2 | [Stock Market Live Updates: Sensex gains over 350 pts, Nifty above 25,950; Eternal, Infosys rise 1% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms) | Economic Times | n4d3871ed5c |

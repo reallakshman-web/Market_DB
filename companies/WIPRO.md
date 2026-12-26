@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 29 | 7 | 4 | 0.14 |
+| 2026-12 | 30 | 8 | 4 | 0.23 |
 | 2026-11 | 49 | 14 | 2 | 0.39 |
 | 2026-10 | 104 | 31 | 20 | 0.26 |
 | 2026-09 | 12 | 3 | 3 | -0.17 |
@@ -15,6 +15,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | results | n0a925c4989 |
 | 2026-12-19 | 2 | [Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison](https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html) | Mint | results | n2219dd2f21 |
 | 2026-12-18 | 0 | [Infosys, Wipro, HCL Tech, TCS shares: Key takeaways for Indian IT after Accenture's Q1 results, guidance](https://www.businesstoday.in/markets/stocks/story/infosys-wipro-hcl-tech-tcs-shares-key-takeaways-for-indian-it-after-accentures-q1-results-guidance-574345-2026-12-18) | Business Today | results | n6271c59897 |
 | 2026-12-18 | -1 | [Explained: What Accenture's Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, others weigh in](https://economictimes.indiatimes.com/markets/stocks/news/explained-what-accentures-q1-earnings-mean-for-tcs-infosys-wipro-ahead-of-q3-jefferies-nomura-others-weigh-in/articleshow/136841712.cms) | Economic Times | results | ne529e56b54 |
@@ -54,12 +55,12 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-15 | 0 | [Tech Mahindra maintains edge over Wipro in September quarter](https://www.livemint.com/companies/company-results/wipro-tech-mahindra-quarterly-results-11792069655235.html) | Mint | results | n298870814a |
 | 2026-10-15 | -3 | [Wipro Q2 profit falls 4.7% sequentially; large-deal bookings plunge 59%](https://www.thehindubusinessline.com/info-tech/wipro-q2-profit-falls-47-sequentially-large-deal-bookings-plunge-59/article71588639.ece) | BusinessLine | results | n96131681e5 |
 | 2026-10-15 | -3 | [Wipro Q2 profit slips 1.4%; large deals plunge 59%](https://www.thehindu.com/business/Industry/wipro-q2-profit-slips-14-large-deals-plunge-59/article71588933.ece) | The Hindu | results | n3b7dd19760 |
-| 2026-10-15 | -1 | [Wipro Q2 FY27 Results: Profit Falls Slightly, Revenue Grows 9% Amidst AI Investments](https://www.rediff.com/business/report/wipro-q2-fy27-results-profit-falls-slightly-revenue-grows-9-amidst-ai-investments/20261015.htm) | rediff.com | results | n38e51f753e |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
 | 2026-12-23 | -2 | [Nifty IT falls 1.5% for second straight session; Tech Mahindra, HCL Tech, Wipro lead losses – Why ICICI Securities is cautious on the sector](https://www.moneycontrol.com/news/business/markets/nifty-it-falls-1-5-for-second-straight-session-tech-mahindra-hcl-tech-wipro-lead-losses-why-icici-securities-is-cautious-on-the-sector-14110205.html) | Moneycontrol | nfee4e7ea1f |
 | 2026-12-22 | -3 | [IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions](https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html) | Mint | n4633888a23 |
 | 2026-12-21 | 0 | [Who is Phanikumar Penukonda? Wipro elevates tech executive to VP, COO and Global Delivery Head of Engineering](https://www.livemint.com/companies/people/who-is-phanikumar-penukonda-wipro-elevates-tech-executive-to-vp-coo-and-global-delivery-head-of-engineering-11797861692224.html) | Mint | nbb311bc2ea |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-11-20 | 0 | [Wipro GE Healthcare Names VS Raghavendra Rao MD, South Asia CEO Role Begins January 4](https://www.freepressjournal.in/business/wipro-ge-healthcare-names-vs-raghavendra-rao-md-south-asia-ceo-role-begins-january-4) | freepressjournal.in | nb0435b8cc6 |
 | 2026-11-20 | 0 | [VS Raghavendra Rao Appointed as the Managing Director of Wipro GE Healthcare and President & CEO, GE HealthCare South Asia](https://news.webindia123.com/news/Articles/Business/20261120/4522303.html) | webindia123.com | n2c878bdd3c |
 | 2026-11-18 | -2 | [Infosys, Wipro, other IT stocks fall as Nvidia earnings beat eases AI concerns](https://www.businesstoday.in/markets/stocks/story/infosys-wipro-other-it-stocks-fall-as-nvidia-earnings-beat-eases-ai-concerns-568132-2026-11-18) | Business Today | ndd884ff21c |
-| 2026-11-17 | 1 | [Wipro 3D ties up with Markforged to expand industrial 3D printing in India](https://www.thehindu.com/business/Industry/wipro-3d-ties-up-with-markforged-to-expand-industrial-3d-printing-in-india/article71712452.ece) | The Hindu | n2afa074e5c |

@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 6 | 5 | 0.23 |
+| 2026-12 | 14 | 7 | 5 | 0.36 |
 | 2026-11 | 13 | 4 | 4 | 0.08 |
 | 2026-10 | 15 | 6 | 3 | 0.07 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 2 | [32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price](https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html) | Mint | target | n623755c1aa |
 | 2026-12-24 | 3 | [Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally](https://www.livemint.com/market/stock-market-news/tata-group-stock-to-buy-why-are-nuvama-jm-financial-bullish-on-tata-capital-brokerages-see-up-to-30-rally-11798082480600.html) | Mint | target | n06a19e1ac4 |
 | 2026-12-21 | 3 | [Belrise shares rally 14%; Aercal acquisition boosts aerospace ambitions, says JM Financial](https://www.businesstoday.in/markets/stocks/story/belrise-shares-rally-13-aercal-acquisition-boosts-aerospace-ambitions-says-jm-financial-574625-2026-12-21) | Business Today | deal | nb1800a7c00 |
 | 2026-12-18 | 2 | [JM Financial initiates coverage of V-Mart Retail with Buy rating. Check target price and upside potential](https://economictimes.indiatimes.com/markets/stocks/news/jm-financial-initiates-coverage-of-v-mart-retail-with-buy-rating-check-target-price-and-upside-potential/articleshow/136851567.cms) | Economic Times | target | ne4c7c36098 |
@@ -40,6 +41,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 2 | [32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price](https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html) | Mint | n623755c1aa |
 | 2026-12-24 | 3 | [Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally](https://www.livemint.com/market/stock-market-news/tata-group-stock-to-buy-why-are-nuvama-jm-financial-bullish-on-tata-capital-brokerages-see-up-to-30-rally-11798082480600.html) | Mint | n06a19e1ac4 |
 | 2026-12-22 | -1 | [Low reservoir levels, weaker Rabi sowing may keep food inflation elevated into 2027: JM Financial](https://news.webindia123.com/news/Articles/Business/20261222/4536196.html) | webindia123.com | n2d291d5640 |
 | 2026-12-21 | -1 | [Paras Healthcare shares fall 3% even as JM Financial sees up to 35% upside](https://www.moneycontrol.com/news/business/markets/paras-healthcare-shares-fall-3-even-as-jm-financial-sees-up-to-35-upside-14108362.html) | Moneycontrol | n7d9063daf2 |

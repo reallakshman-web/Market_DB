@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 109 | 15 | 16 | 0.06 |
+| 2026-12 | 111 | 15 | 16 | 0.05 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
+| 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
 | 2026-12-24 | 0 | [Bank holiday tomorrow, 25 December: SBI, HDFC Bank, ICICI branches shut across India; check when banks will reopen](https://www.livemint.com/money/bank-holiday-tomorrow-25-december-sbi-hdfc-bank-icici-branches-shut-across-india-check-when-banks-will-reopen-11798116627852.html) | Mint | n78b80d167c |
 | 2026-12-24 | -1 | [Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute Is Civil In Nature](https://www.freepressjournal.in/mumbai/thane-sessions-court-dismisses-cheating-case-against-former-hdfc-bank-ceo-aditya-puri-rules-55000-dispute-is-civil-in-nature) | freepressjournal.in | na87f067624 |
 | 2026-12-23 | 1 | ['Potential LTCG tax relief in Union Budget': HDFC Bank, VAML among Emkay's 12 stock picks for 2027](https://www.businesstoday.in/markets/stocks/story/potential-ltcg-tax-relief-in-union-budget-hdfc-bank-vaml-among-emkays-12-stock-picks-for-2027-575306-2026-12-23) | Business Today | n0922147b0e |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-12 | 0 | [HDFC Bank customers receive duplicate debit alerts for November transactions; bank clarifies it was technical error](https://www.livemint.com/money/personal-finance/hdfc-bank-customers-receive-duplicate-debit-alerts-for-november-transactions-bank-clarifies-it-was-technical-error-11797059011903.html) | Mint | naf598f8eae |
 | 2026-12-12 | 0 | [Many HDFC Bank customers in panic mode after receiving transaction alerts dated November; bank clarifies](https://economictimes.indiatimes.com/wealth/invest/many-hdfc-bank-customers-in-panic-mode-after-receiving-transaction-alerts-dated-november-bank-clarifies/articleshow/136674338.cms) | Economic Times | neff747d6e6 |
 | 2026-12-12 | 0 | [JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more](https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms) | Economic Times | na68170a177 |
-| 2026-12-12 | 0 | [HDFC Bank says technical error sent duplicate transaction alerts to some customers](https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-says-technical-error-sent-duplicate-transaction-alerts-to-some-customers/articleshow/136674769.cms) | Economic Times | n2891f6acf1 |
-| 2026-12-11 | 3 | [Bank Nifty rallies 1% to trade above 64,500; Axis, HDFC Bank lead gains: What lies ahead?](https://www.moneycontrol.com/news/business/markets/bank-nifty-rallies-1-to-trade-above-64-500-axis-hdfc-bank-lead-gains-what-lies-ahead-14101853.html) | Moneycontrol | nb3966171e3 |

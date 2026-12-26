@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 67 | 20 | 11 | 0.34 |
+| 2026-12 | 68 | 20 | 11 | 0.34 |
 | 2026-11 | 32 | 5 | 4 | 0.09 |
 | 2026-10 | 103 | 22 | 24 | -0.11 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -15,6 +15,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | regulator | n934b9c5baf |
 | 2026-12-22 | 1 | [Swiggy 2026 Report: India Orders 10.68 Crore Biryanis as Gulab Jamun Tops Dessert Charts, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/india-orders-10-68-crore-biryanis-on-swiggy-in-2026-gulab-jamun-tops-dessert-charts/136937506) | Economic Times | order | n18ad588833 |
 | 2026-12-21 | 0 | [Swiggy's most expensive order of 2026 came from a Delhi NCR customer who spent over ₹45,000 on sweets](https://www.hindustantimes.com/trending/swiggys-most-expensive-order-of-2026-came-from-a-delhi-ncr-customer-who-spent-over-45-000-on-sweets-101797851823069.html) | Hindustan Times | order | n7e2312cb65 |
 | 2026-12-17 | 0 | ['The user is the only honest judge': Swiggy insider reveals why Bolt succeeded and Snacc failed](https://www.businesstoday.in/latest/corporate/story/the-user-is-the-only-honest-judge-swiggy-insider-reveals-why-bolt-succeeded-and-snacc-failed-573991-2026-12-17) | Business Today | owners | nf447a72e9d |
@@ -54,12 +55,12 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-10-23 | 0 | [Swiggy CEO Aims to Strengthen Business Amidst Blinkit's Competitive Edge, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/swiggy-ceo-sriharsha-majety-says-rival-blinkit-has-the-stronger-flywheel-aims-to-fix-basics-before-expanding/135132165) | Economic Times | management | ndac239a60c |
 | 2026-10-23 | 1 | [Swiggy narrows loss in Q2; eMudhra cofounder on what went wrong](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/swiggy-narrows-loss-in-q2-emudhra-cofounder-on-what-went-wrong/articleshow/135131640.cms) | Economic Times | results | n83b5fd727a |
 | 2026-10-23 | -1 | [Swiggy reports Rs 922 crore loss in Q2](https://www.newindianexpress.com/business/2026/Oct/22/swiggy-reports-rs-922-crore-loss-in-q2-2) | newindianexpress.com | results | naf1ed171ac |
-| 2026-10-23 | 1 | [Swiggy CEO Sriharsha Majety says rival Blinkit has the stronger flywheel, aims to fix basics before expanding](https://economictimes.indiatimes.com/tech/startups/swiggy-ceo-sriharsha-majety-says-rival-blinkit-has-strong-flywheel-aims-to-fix-basics-before-expanding/articleshow/135126074.cms) | Economic Times | management | n453b5d6fa7 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | n934b9c5baf |
 | 2026-12-25 | 0 | [Why is Swiggy offering up to ₹1,000 in rewards for scanning red objects? How to participate in the campaign](https://www.livemint.com/news/india/why-is-swiggy-offering-up-to-1-000-in-rewards-for-scanning-red-objects-how-to-participate-in-the-campaign-11798203545274.html) | Mint | n529b08b64a |
 | 2026-12-24 | 1 | ['Ad spend zero, sales zero': Raghav Chadha flags Zomato, Swiggy fees in Rajya Sabha as quick-commerce bills climb](https://www.livemint.com/news/india/ad-spend-zero-sales-zero-raghav-chadha-flags-zomato-swiggy-fees-in-rajya-sabha-as-quick-commerce-bills-climb-11798111557996.html) | Mint | n55abed1e37 |
 | 2026-12-23 | 0 | [Swiggy offers rewards for scanning red objects - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/swiggy-offers-rewards-for-scanning-red-objects/article71848675.ece) | BusinessLine | ne990f338b2 |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-08 | 0 | [Masters' Union University placements 2026: 4 students get ₹1 cr salary package offers; Swiggy, Zomato among top firms](https://www.livemint.com/companies/masters-union-university-placements-2026-4-students-get-1-cr-salary-package-offers-swiggy-zomato-among-top-firms-11796715471897.html) | Mint | n9e2fef1d01 |
 | 2026-12-04 | 0 | [Swiggy Share Price Today, Swiggy Stock Price Live NSE/BSE Updates](https://economictimes.indiatimes.com/swiggy-ltd/stocks/companyid-2232501.cms) | Economic Times | nabba2ee124 |
 | 2026-12-03 | -3 | [Swiggy shares slip 7%, approach 52 week low; here's why](https://www.businesstoday.in/markets/stocks/story/swiggy-shares-slip-7-approach-52-week-low-heres-why-570987-2026-12-03) | Business Today | nba81be7d45 |
-| 2026-12-02 | 0 | [Accel trims Swiggy stake; FabHotels parent sets IPO price](https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/accel-trims-swiggy-stake-fabhotels-parent-sets-ipo-price/articleshow/136373896.cms) | Economic Times | n34187414d6 |

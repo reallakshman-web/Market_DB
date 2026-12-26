@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 67 | 11 | 13 | -0.09 |
+| 2026-12 | 68 | 11 | 13 | -0.09 |
 | 2026-11 | 58 | 20 | 2 | 0.57 |
 | 2026-10 | 74 | 11 | 21 | -0.24 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers](https://www.livemint.com/auto-news/maruti-e-vitara-toyota-urban-cruiser-ebella-get-discounts-of-up-to-7-lakh-check-prices-and-year-end-offers-11798212777944.html) | Mint | n175e7f1c48 |
 | 2026-12-25 | 0 | [Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility](https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html) | Mint | n8e1a2430f9 |
 | 2026-12-24 | -1 | [He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court](https://www.livemint.com/money/he-handed-over-his-maruti-800-but-the-dealer-never-transferred-it-why-a-74-year-old-was-dragged-to-court-11798095348173.html) | Mint | n56e85c7f02 |
 | 2026-12-24 | -3 | [Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears](https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html) | Moneycontrol | n3ba2534445 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | 1 | [Maruti gains ground in SUVs, TaMo rides EVs](https://timesofindia.indiatimes.com/business/india-business/maruti-gains-ground-in-suvs-tamo-rides-evs/articleshow/136351614.cms) | Times of India | na227bfbc00 |
 | 2026-12-01 | 0 | [Maruti overtakes M&M to become India's largest SUV seller in November](https://www.business-standard.com/industry/auto/maruti-overtakes-m-m-to-become-india-s-largest-suv-seller-in-november-126120101160_1.html) | Business Standard | n124232c541 |
 | 2026-12-01 | 0 | [Maruti pips Mahindra in SUV sales for the first time in FY27; M&M leads overall from Jan to Nov](https://www.thehindubusinessline.com/companies/maruti-pips-mahindra-in-suv-sales-for-the-first-time-in-fy27-mm-leads-overall-from-jan-to-nov/article71765788.ece) | BusinessLine | n0283ca2d1c |
-| 2026-12-01 | 0 | [Why is Maruti Suzuki is not offering discounts on popular models? Partho Banerjee explains](https://www.businesstoday.in/auto/story/why-is-maruti-suzuki-is-not-offering-discounts-on-popular-models-partho-banerjee-explains-570597-2026-12-01) | Business Today | n90cc281844 |

@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 74 | 18 | 10 | 0.07 |
+| 2026-12 | 79 | 19 | 12 | 0.06 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
 | 2026-09 | 13 | 3 | 3 | 0.00 |
@@ -60,6 +60,11 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | -1 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%](https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece) | BusinessLine | ned293f63a3 |
+| 2026-12-26 | -1 | [Infosys, TCS H-1B Visa Registrations Plunge Over 90% After US Imposes $100,000 Fee, Despite Sharp Rise In FY26 Approvals](https://www.freepressjournal.in/business/infosys-tcs-h-1b-visa-registrations-plunge-over-90-after-us-imposes-100000-fee-despite-sharp-rise-in-fy26-approvals) | freepressjournal.in | nc89dc4a980 |
+| 2026-12-26 | 0 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%](https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html) | Business Standard | nb36c0f8017 |
+| 2026-12-26 | 2 | [Amazon tops FY26 H 1B approvals; Google, Infosys, TCS post sharp gains](https://www.businesstoday.in/nri/visa/story/amazon-tops-fy26-h-1b-approvals-google-infosys-tcs-post-sharp-gains-575720-2026-12-26) | Business Today | n11f84681b0 |
+| 2026-12-26 | 0 | [Identixweb Ltd's Subsidiary Munim ERP Launches Munim TDS to Simplify Multi-Client TDS and TCS Return Filing](https://www.equitybulls.com/news/381270/identixweb-ltd-s-subsidiary-munim-erp-launches-munim) | equitybulls.com | nf6ab90e2f2 |
 | 2026-12-25 | 0 | [TCS, TPG step up data centre bet with fresh ₹850 crore investment](https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html) | Mint | n28662d23a7 |
 | 2026-12-24 | 0 | [GIFT Nifty down 25 pts; TCS, Carlsberg, BEL, Coforge, NHPC, Eicher among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-25-pts-tcs-carlsberg-bel-coforge-nhpc-eicher-among-top-stocks-in-focus-575415-2026-12-24) | Business Today | na354cc1993 |
 | 2026-12-24 | 0 | [Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html) | Mint | n881a6746f4 |
@@ -115,8 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-08 | 3 | [Infosys, TCS, other IT stocks rise up to 3%, Tech Mahindra pares losses. What's behind the rally?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-rise-up-to-3-tech-mahindra-pares-losses-whats-behind-the-rally/articleshow/136551970.cms) | Economic Times | nd6f0b8264e |
 | 2026-12-08 | 0 | [Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list](https://www.livemint.com/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html) | Mint | n184b9506cc |
 | 2026-12-07 | 0 | [TCS best employer, Wipro nowhere among Top 20](https://economictimes.indiatimes.com/tcs-best-employer-wipro-nowhere-among-top-20/articleshow/2319098.cms) | Economic Times | nd2d883d0ed |
-| 2026-12-07 | 1 | [IT gains amid AI pains! Infosys, TCS, LTM, other stocks jump up to 5% as AI worries grow louder after Nvidia's delayed filing](https://economictimes.indiatimes.com/markets/stocks/news/it-gains-amid-ai-pains-infosys-tcs-ltm-other-stocks-jump-up-to-5-as-ai-worries-grow-louder-after-nvidias-delayed-filing/articleshow/136517755.cms) | Economic Times | n25dc3d1423 |
-| 2026-12-07 | 1 | [IT shares: TCS, Infosys, HCL Tech, Tech Mahindra top gainers, rise up to 5%; here's why](https://www.businesstoday.in/markets/stocks/story/it-shares-tcs-infosys-hcl-tech-tech-mahindra-top-gainers-rise-up-to-5-heres-why-571571-2026-12-07) | Business Today | n3e678b0a0b |
-| 2026-12-05 | 0 | [Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia   Target, stop-loss, Nifty, Bank Nifty outlook](https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html) | Mint | n0f0fea0cb1 |
-| 2026-12-04 | 1 | [India's Top 50 brands grow 10% to cross Rs. 12.67 lakh crore in value; TCS retains No. 1 spot](https://economictimes.indiatimes.com/news/company/corporate-trends/indias-top-50-brands-grow-10-to-cross-rs-12-67-lakh-crore-in-value-tcs-retains-no-1-spot/articleshow/136460019.cms) | Economic Times | n521bed048f |
-| 2026-12-04 | 0 | [TCS–SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as a leading source of AI value](https://www.equitybulls.com/news/380121/tcs-sap-future-ready-skies-study-51-aerospace) | equitybulls.com | nccb020e04f |

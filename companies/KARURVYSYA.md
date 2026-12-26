@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 2 | 2 | 0.00 |
+| 2026-12 | 11 | 3 | 2 | 0.18 |
 | 2026-11 | 3 | 1 | 0 | 0.33 |
 | 2026-10 | 15 | 7 | 1 | 0.67 |
 
@@ -24,6 +24,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Karur Vysya Bank briefly suspends services on mobile banking app; restores later](https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html) | Mint | n4474810cf3 |
+| 2026-12-26 | 2 | [717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened](https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html) | Mint | nbc4afe5c51 |
+| 2026-12-26 | 0 | [Karur Vysya Bank Restores Mobile Banking Services After Suspected Cybersecurity Incident, Says No Material Impact Reported](https://www.freepressjournal.in/business/karur-vysya-bank-restores-mobile-banking-services-after-suspected-cybersecurity-incident-says-no-material-impact-reported) | freepressjournal.in | n48344e998a |
 | 2026-12-23 | 1 | [Karur Vysya Bank Expands Presence with New Branch in Thanjavur](https://www.equitybulls.com/news/381122/karur-vysya-bank-expands-presence-new-branch-thanjavur) | equitybulls.com | nd1e56f1280 |
 | 2026-12-22 | 0 | [Karur Vysya Bank to Inaugurate Two New Branches in Tamil Nadu on December 23](https://www.equitybulls.com/news/381051/karur-vysya-bank-inaugurate-two-new-branches-tamil) | equitybulls.com | n3ce45cb449 |
 | 2026-12-19 | 0 | [Karur Vysya Bank to Revise MCLR from December 22, 2026; Short-Term Rates Fall, Longer Tenors Rise](https://www.equitybulls.com/news/380950/karur-vysya-bank-revise-mclr-december-22-2026) | equitybulls.com | n15bbeeffc8 |

@@ -6,13 +6,14 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 2 | 1 | 0.71 |
+| 2026-12 | 8 | 3 | 1 | 1.00 |
 | 2026-11 | 3 | 0 | 1 | -0.33 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | order | n58ce8b4672 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | order | n3a306ec9d1 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway line project in West Bengal](https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece) | BusinessLine | order | nfd1229d1cb |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway project in West Bengal](https://economictimes.indiatimes.com/industry/indl-goods/svs/construction/hcc-bags-rs-234-crore-ircon-contract-for-sivok-rangpo-railway-project-in-west-bengal/articleshow/137035163.cms) | Economic Times | order | n907255bfe6 |
@@ -26,6 +27,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | n58ce8b4672 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | n3a306ec9d1 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway line project in West Bengal](https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece) | BusinessLine | nfd1229d1cb |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway project in West Bengal](https://economictimes.indiatimes.com/industry/indl-goods/svs/construction/hcc-bags-rs-234-crore-ircon-contract-for-sivok-rangpo-railway-project-in-west-bengal/articleshow/137035163.cms) | Economic Times | n907255bfe6 |

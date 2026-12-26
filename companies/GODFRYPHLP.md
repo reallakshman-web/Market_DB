@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2026-12 | 1 | 0 | 0 | 0.00 |
 | 2026-11 | 9 | 5 | 2 | 0.44 |
 
 ## Company events
@@ -19,6 +20,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Godfrey Phillips Served Ex-Parte Injunction Over 'Chaskaa' Trademark Case](https://www.equitybulls.com/news/381256/godfrey-phillips-served-ex-parte-injunction-over-chaskaa) | equitybulls.com | n69e7dd3deb |
 | 2026-11-30 | 0 | [Buy or sell? Godfrey Phillips India shares rise 7% as Lalit Modi declares thaw in dispute with mother Bina Modi](https://www.livemint.com/market/stock-market-news/buy-or-sell-godfrey-phillips-india-shares-rise-7-as-lalit-modi-declares-thaw-in-dispute-with-mother-bina-modi-11796033278333.html) | Mint | n1f8d46b472 |
 | 2026-11-30 | 2 | [Godfrey Phillips Shares Rally 9% On Modi Family Reconciliation](https://www.businessworld.in/article/godfrey-phillips-shares-rally-9-on-modi-family-reconciliation-635811) | businessworld.in | n75745b50dc |
 | 2026-11-30 | 2 | [Godfrey Phillips shares rally 9% on Lalit Modi-Bina Modi reconciliation](https://www.business-standard.com/markets/news/godfrey-phillips-shares-rally-9-on-lalit-modi-bina-modi-reconciliation-126113000407_1.html) | Business Standard | n4bba4e4a5f |

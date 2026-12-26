@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 55 | 10 | 5 | 0.09 |
+| 2026-12 | 57 | 10 | 5 | 0.09 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-26 | 0 | [8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html) | Mint | capital | nf328b9b021 |
 | 2026-12-15 | 1 | [Axis Bank Targets 26% Stake In Axis Max Life, RBI Approval Could Pave Way For Reverse Merger](https://www.freepressjournal.in/business/axis-bank-targets-26-stake-in-axis-max-life-rbi-approval-could-pave-way-for-reverse-merger) | freepressjournal.in | deal | n4492214b2b |
 | 2026-12-14 | 0 | [From DCB Bank to Axis Bank, CEO tenures at 6 of 21 private banks up for renewal in 2027](https://www.moneycontrol.com/banking/from-dcb-bank-to-axis-bank-ceo-tenures-at-6-of-21-private-banks-up-for-renewal-in-2027-article-14103462.html) | Moneycontrol | management | n7d84ec847a |
 | 2026-12-07 | 0 | [Morgan Stanley raises Axis Bank share price target by 11% with Overweight rating. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-axis-bank-share-price-target-by-11-with-overweight-rating-heres-why/articleshow/136514076.cms) | Economic Times | target | n4814ad9824 |
@@ -54,12 +55,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-17 | 3 | [Axis Bank Q2 Results: Net profit jumps 38% YoY to Rs 7,003 crore, NII rises 12%](https://economictimes.indiatimes.com/markets/stocks/earnings/axis-bank-q2-results-net-profit-jumps-38-yoy-to-rs-7003-crore-nii-rises-12/articleshow/135009892.cms) | Economic Times | results | n049703ca27 |
 | 2026-10-17 | 2 | [Axis Bank Q2 net profit jumps 38% to Rs 7,003 crore, misses estimates; NII beats poll, asset quality improves](https://www.moneycontrol.com/news/business/earnings/axis-bank-q2-results-net-profit-rises-38-to-rs-7-003-crore-misses-estimates-nii-beats-expectations-14054381.html) | Moneycontrol | results | nc0dd3a10a4 |
 | 2026-10-16 | 0 | [Axis Bank Q2 preview: NIM may fall on FCNR(B) flows; PAT could rise 37-43%](https://www.business-standard.com/markets/news/axis-bank-q2-results-preview-nim-may-fall-on-fcnr-b-flows-pat-could-rise-37-43-126101600498_1.html) | Business Standard | results | n9ca73ca0e2 |
-| 2026-10-15 | 0 | [ICICI Bank, HDFC Bank, SBI, Axis Bank: Which banking stock to buy ahead of Q2 results - What experts suggest](https://www.livemint.com/market/stock-market-news/icici-bank-hdfc-bank-sbi-axis-bank-which-banking-stock-to-buy-ahead-of-q2-results-what-experts-suggest-11792056491007.html) | Mint | results | naa401c315c |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
+| 2026-12-26 | 0 | [8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html) | Mint | nf328b9b021 |
 | 2026-12-24 | 0 | [8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost](https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-analysis-axis-bank-estimates-3-8-lakh-crore-payout-motilal-oswal-sees-2-4l-cr-cost-11798087935859.html) | Mint | n49d24f9083 |
 | 2026-12-23 | 0 | [8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report](https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-employees-may-get-arrears-in-two-parts-but-not-on-allowances-says-axis-bank-report-11798002229817.html) | Mint | n541b6d4268 |
 | 2026-12-22 | 0 | [8th Pay Commission salary hike not before this date? Check what Axis Bank says on fitment factor, arrears and more](https://www.moneycontrol.com/news/business/8th-pay-commission-salary-hike-not-before-this-date-check-what-axis-bank-says-on-fitment-factor-arrears-and-more-14109330.html) | Moneycontrol | n01592e5a47 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-30 | -1 | [Salman Khan mortgages Mumbai commercial building to Axis Bank for ₹125 crore: What are the loan terms and risks?](https://www.livemint.com/industry/real-estate/salman-khan-mortgages-mumbai-commercial-building-to-axis-bank-for-125-crore-what-are-the-loan-terms-and-risks-11796039637945.html) | Mint | n48e29d9345 |
 | 2026-11-30 | 0 | [Salman Khan pledges Santacruz building to Axis Bank for ₹125 cr credit line](https://www.business-standard.com/finance/personal-finance/salman-khan-pledges-santacruz-building-to-axis-bank-for-125-cr-credit-line-126113000746_1.html) | Business Standard | n50cff7f209 |
 | 2026-11-30 | 1 | [ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings](https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-axis-bank-lead-bank-nifty-higher-ahead-of-rbi-fed-policy-meetings/article71759768.ece) | BusinessLine | na063a50372 |
-| 2026-11-29 | 0 | [SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income](https://www.livemint.com/money/personal-finance/scss-vs-bank-fd-compare-8-2-returns-with-hdfc-icici-and-axis-bank-senior-citizen-fd-rates-for-retirement-income-11795945585212.html) | Mint | n16c7d98ff8 |
-| 2026-11-29 | 0 | [Axis Bank told to pay ₹15,000 compensation after mistakenly linking another person's credit card to customer's account](https://www.livemint.com/money/personal-finance/axis-bank-told-to-pay-15-000-compensation-after-mistakenly-linking-another-persons-credit-card-to-customers-account-11795936937317.html) | Mint | nc2ab96e8aa |
