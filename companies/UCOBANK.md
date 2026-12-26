@@ -1,0 +1,68 @@
+# UCO Bank (UCOBANK)
+
+Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is counted from the words. [What the columns mean](../README.md)
+
+## Tone by month
+
+| Month | Stories | Good | Bad | Average tone |
+|---|---|---|---|---|
+| 2026-12 | 8 | 2 | 1 | 0.25 |
+| 2026-11 | 7 | 2 | 2 | -0.14 |
+| 2026-10 | 16 | 7 | 2 | 0.75 |
+
+## Company events
+
+| Date | Tone | Headline | Outlet | About | Record |
+|---|---|---|---|---|---|
+| 2026-12-16 | 0 | [FSIB recommends Beena Vaheed as MD & CEO of UCO Bank - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/fsib-recommends-beena-vaheed-as-md-ceo-of-uco-bank/article71823704.ece) | BusinessLine | management | n76d74ce425 |
+| 2026-11-27 | 0 | [IIFCL, UCO Bank eye debut dollar debt before RBI window shuts, say bankers](https://www.business-standard.com/markets/news/iifcl-uco-bank-eye-debut-dollar-debt-before-rbi-window-shuts-say-bankers-126112700586_1.html) | Business Standard | capital | n4ee54cc59d |
+| 2026-11-09 | -1 | [UCO Bank paid widow's pending pension arrears, but why did court still impose a ₹15,000 fine?](https://www.livemint.com/money/uco-bank-paid-widow-s-pending-pension-arrears-but-why-did-court-still-impose-a-rs-15-000-fine-11794208209637.html) | Mint | regulator | nc3f7a2bff5 |
+| 2026-11-07 | -2 | [UCO Bank fined ₹15,000 for delay in revising widow's family pension despite official instructions: Here's what happened](https://www.livemint.com/money/uco-bank-fined-15-000-for-delay-in-revising-widow-s-family-pension-despite-official-instructions-heres-what-happened-11793981648967.html) | Mint | regulator | nc76b79caed |
+| 2026-10-23 | 0 | [After IDBI Bank sale, Centre looks at Central Bank, UCO Bank, 2 other PSU banks for stake cuts](https://www.livemint.com/industry/banking/after-idbi-bank-sale-centre-looks-at-central-bank-uco-bank-2-other-psu-banks-for-stake-cuts-check-terms-here-11792736691027.html) | Mint | deal | nc38e4967c2 |
+| 2026-10-23 | 0 | [Govt eyes stake cuts in 4 PSU banks, including Central Bank, UCO Bank; 2 more in privatisation plan](https://www.moneycontrol.com/banking/govt-eyes-stake-cuts-in-4-psu-banks-including-central-bank-uco-bank-2-more-in-privatisation-plan-article-14058223.html) | Moneycontrol | deal | n2794ba8567 |
+| 2026-10-21 | 0 | [UCO Bank raises $730 million through FCNR deposits, avoids high-cost bulk funds](https://www.livemint.com/industry/banking/uco-bank-730-million-fcnr-deposits-bulk-funds-credit-growth-asset-quality-11792553778517.html) | Mint | capital | necf656c820 |
+| 2026-10-20 | 0 | [Mumbai: Special CBI Court Denies Anticipatory Bail To UCO Bank Manager Accused Of IBPS Exam Impersonation](https://www.freepressjournal.in/mumbai/mumbai-special-cbi-court-denies-anticipatory-bail-to-uco-bank-manager-accused-of-ibps-exam-impersonation) | freepressjournal.in | regulator | na036c271e8 |
+| 2026-10-16 | 2 | [UCO Bank Posts 26.8% Surge in Q2 Net Profit, Total Business Up 18.84%](https://www.sentinelassam.com/north-east-india-news/assam-news/uco-bank-posts-268-surge-in-q2-net-profit-total-business-up-1884) | sentinelassam.com | results | nddcc4c6706 |
+| 2026-10-16 | 2 | [UCO Bank Q2 net jumps 26.76% at ₹785.64 crore, aims at 12-14% credit growth for FY27](https://www.thehindubusinessline.com/money-and-banking/uco-bank-q2-net-jumps-2676-at-78564-crore-aims-at-12-14-credit-growth-for-fy27/article71589484.ece) | BusinessLine | results | nb2aa0ab013 |
+| 2026-10-16 | 2 | [UCO Bank net profit rises 27% to ₹786 crore in July-September quarter](https://www.business-standard.com/companies/news/uco-bank-net-profit-rises-27-to-786-crore-in-july-september-quarter-126101500756_1.html) | Business Standard | results | n6191ce9b0d |
+| 2026-10-15 | -1 | [Indian Bank, UCO Bank lead Q2 profit growth as treasury income slumps](https://economictimes.indiatimes.com/markets/stocks/earnings/indian-bank-uco-bank-lead-q2-profit-growth-as-treasury-income-slumps/articleshow/134969955.cms) | Economic Times | results | n10aeffb1e1 |
+| 2026-10-15 | 1 | [UCO Bank sees 26.7% growth in net profit](https://timesofindia.indiatimes.com/city/kolkata/uco-bank-sees-26-7-growth-in-net-profit/articleshow/134968869.cms) | Times of India | results | nc77502f777 |
+| 2026-10-15 | 3 | [UCO Bank Q2 results: Net profit jumps 27% to ₹786 crore as advances surge](https://www.thehindubusinessline.com/money-and-banking/uco-bank-q2-results-net-profit-jumps-27-to-786-crore-as-advances-surge/article71587476.ece) | BusinessLine | results | n7ce7eabcc0 |
+| 2026-10-15 | 2 | [UCO Bank Net Profit Surges 27% To ₹785.64 Crore In September Quarter](https://www.freepressjournal.in/business/uco-bank-net-profit-surges-27-to-78564-crore-in-september-quarter) | freepressjournal.in | results | ndeac2c8fc2 |
+| 2026-10-02 | 2 | [UCO Bank Reports Strong Financial Growth in Provisional Q2 Update for FY 2026-27](https://www.equitybulls.com/category.php?id=376226) | equitybulls.com | results | n0a150b7914 |
+
+## Newest headlines
+
+| Date | Tone | Headline | Outlet | Record |
+|---|---|---|---|---|
+| 2026-12-23 | 0 | [Canara Bank, Bank Of India & UCO Bank Revise Banking Rules, Key Changes Coming In January 2027](https://www.freepressjournal.in/business/canara-bank-bank-of-india-uco-bank-revise-banking-rules-key-changes-coming-in-january-2027) | freepressjournal.in | n1db02da187 |
+| 2026-12-16 | 0 | [FSIB recommends Beena Vaheed as MD & CEO of UCO Bank - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/fsib-recommends-beena-vaheed-as-md-ceo-of-uco-bank/article71823704.ece) | BusinessLine | n76d74ce425 |
+| 2026-12-12 | 2 | [Suraj Industries Board Approves Higher Corporate Guarantee to UCO Bank for Subsidiary Carya Chemicals](https://www.equitybulls.com/news/380542/suraj-industries-board-approves-higher-corporate-guarantee) | equitybulls.com | nb7aa158fe9 |
+| 2026-12-10 | 0 | [UCO Bank Extends Saboo's Interim Charge, Executive Director to Lead Until May 2027](https://www.freepressjournal.in/business/uco-bank-extends-saboos-interim-charge-executive-director-to-lead-until-may-2027) | freepressjournal.in | nf969a0a115 |
+| 2026-12-10 | -1 | [UCO Bank, Canara Bank revise fixed deposit rates after RBI's repo rate hike](https://www.business-standard.com/industry/banking/uco-bank-canara-bank-revise-fixed-deposit-rates-after-rbi-s-repo-rate-hike-126120901327_1.html) | Business Standard | na9b4035751 |
+| 2026-12-09 | 0 | [Canara Bank, South Indian Bank, UCO Bank revise FD rates: Check which bank is offering 7.70% rate to senior citizens](https://economictimes.indiatimes.com/wealth/invest/canara-bank-south-indian-bank-uco-bank-revise-fd-rates-check-which-bank-is-offering-7-70-rate-to-senior-citizens/articleshow/136592793.cms) | Economic Times | nce51b6f252 |
+| 2026-12-05 | 0 | [UCO Bank Revises Its MCLR and Other Benchmark Rates From December 5 and 7, 2026](https://www.equitybulls.com/news/380155/uco-bank-revises-mclr-other-benchmark-rates-december) | equitybulls.com | n6ca2ff88a0 |
+| 2026-12-04 | 1 | [UCO Bank Raises Repo-Linked Rates By 50 Basis Points, One-Year MCLR Climbs To 9%](https://www.freepressjournal.in/business/uco-bank-raises-repo-linked-rates-by-50-basis-points-one-year-mclr-climbs-to-9) | freepressjournal.in | ndf21a99fd7 |
+| 2026-11-30 | 1 | [SBI Funds Management Ltd and UCO Bank Enter Strategic Distribution Partnership to Expand Access to Mutual Funds Across India](https://www.equitybulls.com/news/379854/sbi-funds-management-ltd-uco-bank-enter-strategic) | equitybulls.com | n3065fb7674 |
+| 2026-11-27 | 0 | [IIFCL, UCO Bank eye debut dollar debt before RBI window shuts, say bankers](https://www.business-standard.com/markets/news/iifcl-uco-bank-eye-debut-dollar-debt-before-rbi-window-shuts-say-bankers-126112700586_1.html) | Business Standard | n4ee54cc59d |
+| 2026-11-27 | 0 | [IIFCL, UCO Bank plan debut dollar bond issues in December ahead of RBI's subsidised swap window closure: Report](https://www.moneycontrol.com/news/business/banks/iifcl-uco-bank-plan-debut-dollar-bond-issues-in-december-ahead-of-rbi-s-subsidised-swap-window-closure-report-14090388.html) | Moneycontrol | neb6ee19308 |
+| 2026-11-18 | 0 | [UCO Bank establishes $1-billion medium-term note programme](https://www.thehindubusinessline.com/money-and-banking/uco-bank-establishes-1-billion-medium-term-note-programme/article71714430.ece) | BusinessLine | naf0aadcb3d |
+| 2026-11-10 | 1 | [Nifty PSU Bank Index Performance: Bank of India, UCO Bank among 7 stocks rebound 15–56% from 1-yr lows - here's why](https://www.livemint.com/market/stock-market-news/nifty-psu-bank-index-performance-bank-of-india-uco-bank-among-7-stocks-rebound-15-56-from-1-yr-lows-here-s-why-11794321816668.html) | Mint | n539795fcf5 |
+| 2026-11-09 | -1 | [UCO Bank paid widow's pending pension arrears, but why did court still impose a ₹15,000 fine?](https://www.livemint.com/money/uco-bank-paid-widow-s-pending-pension-arrears-but-why-did-court-still-impose-a-rs-15-000-fine-11794208209637.html) | Mint | nc3f7a2bff5 |
+| 2026-11-07 | -2 | [UCO Bank fined ₹15,000 for delay in revising widow's family pension despite official instructions: Here's what happened](https://www.livemint.com/money/uco-bank-fined-15-000-for-delay-in-revising-widow-s-family-pension-despite-official-instructions-heres-what-happened-11793981648967.html) | Mint | nc76b79caed |
+| 2026-10-23 | 0 | [After IDBI Bank sale, Centre looks at Central Bank, UCO Bank, 2 other PSU banks for stake cuts](https://www.livemint.com/industry/banking/after-idbi-bank-sale-centre-looks-at-central-bank-uco-bank-2-other-psu-banks-for-stake-cuts-check-terms-here-11792736691027.html) | Mint | nc38e4967c2 |
+| 2026-10-23 | 0 | [Govt eyes stake cuts in 4 PSU banks, including Central Bank, UCO Bank; 2 more in privatisation plan](https://www.moneycontrol.com/banking/govt-eyes-stake-cuts-in-4-psu-banks-including-central-bank-uco-bank-2-more-in-privatisation-plan-article-14058223.html) | Moneycontrol | n2794ba8567 |
+| 2026-10-21 | 0 | [UCO Bank raises $730 million through FCNR deposits, avoids high-cost bulk funds](https://www.livemint.com/industry/banking/uco-bank-730-million-fcnr-deposits-bulk-funds-credit-growth-asset-quality-11792553778517.html) | Mint | necf656c820 |
+| 2026-10-20 | 0 | [Mumbai: Special CBI Court Denies Anticipatory Bail To UCO Bank Manager Accused Of IBPS Exam Impersonation](https://www.freepressjournal.in/mumbai/mumbai-special-cbi-court-denies-anticipatory-bail-to-uco-bank-manager-accused-of-ibps-exam-impersonation) | freepressjournal.in | na036c271e8 |
+| 2026-10-17 | 0 | [Best 3 stocks to buy under ₹100: Equitas SFB, UCO Bank, Suzlon by Mehul Kothari of Anand Rathi — Target, stop-loss](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-equitas-sfb-uco-bank-suzlon-by-mehul-kothari-of-anand-rathi-target-stoploss-11792229200001.html) | Mint | n79a251f3ed |
+| 2026-10-16 | 2 | [UCO Bank Posts 26.8% Surge in Q2 Net Profit, Total Business Up 18.84%](https://www.sentinelassam.com/north-east-india-news/assam-news/uco-bank-posts-268-surge-in-q2-net-profit-total-business-up-1884) | sentinelassam.com | nddcc4c6706 |
+| 2026-10-16 | 2 | [UCO Bank Q2 net jumps 26.76% at ₹785.64 crore, aims at 12-14% credit growth for FY27](https://www.thehindubusinessline.com/money-and-banking/uco-bank-q2-net-jumps-2676-at-78564-crore-aims-at-12-14-credit-growth-for-fy27/article71589484.ece) | BusinessLine | nb2aa0ab013 |
+| 2026-10-16 | 2 | [UCO Bank net profit rises 27% to ₹786 crore in July-September quarter](https://www.business-standard.com/companies/news/uco-bank-net-profit-rises-27-to-786-crore-in-july-september-quarter-126101500756_1.html) | Business Standard | n6191ce9b0d |
+| 2026-10-15 | -1 | [Indian Bank, UCO Bank lead Q2 profit growth as treasury income slumps](https://economictimes.indiatimes.com/markets/stocks/earnings/indian-bank-uco-bank-lead-q2-profit-growth-as-treasury-income-slumps/articleshow/134969955.cms) | Economic Times | n10aeffb1e1 |
+| 2026-10-15 | 1 | [UCO Bank sees 26.7% growth in net profit](https://timesofindia.indiatimes.com/city/kolkata/uco-bank-sees-26-7-growth-in-net-profit/articleshow/134968869.cms) | Times of India | nc77502f777 |
+| 2026-10-15 | 3 | [UCO Bank Q2 results: Net profit jumps 27% to ₹786 crore as advances surge](https://www.thehindubusinessline.com/money-and-banking/uco-bank-q2-results-net-profit-jumps-27-to-786-crore-as-advances-surge/article71587476.ece) | BusinessLine | n7ce7eabcc0 |
+| 2026-10-15 | 2 | [UCO Bank Net Profit Surges 27% To ₹785.64 Crore In September Quarter](https://www.freepressjournal.in/business/uco-bank-net-profit-surges-27-to-78564-crore-in-september-quarter) | freepressjournal.in | ndeac2c8fc2 |
+| 2026-10-08 | -1 | [UCO Bank hikes repo-linked, T-bill linked lending rates - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/uco-bank-hikes-repo-linked-t-bill-linked-lending-rates/article71559418.ece) | BusinessLine | nefcca55959 |
+| 2026-10-08 | 0 | [RBI repo rate hike: PNB, BoB, Indian Bank, UCO Bank raise lending rates; EMIs to rise](https://www.moneycontrol.com/news/business/personal-finance/rbi-repo-rate-hike-pnb-bob-indian-bank-uco-bank-raise-lending-rates-emis-to-rise-14047790.html) | Moneycontrol | n11efda0b80 |
+| 2026-10-08 | 0 | [UCO Bank Announces Revision in Benchmark Interest Rates Effective October 8, 2026](https://www.equitybulls.com/category.php?id=376581) | equitybulls.com | nf72a77e29d |
+| 2026-10-02 | 2 | [UCO Bank Reports Strong Financial Growth in Provisional Q2 Update for FY 2026-27](https://www.equitybulls.com/category.php?id=376226) | equitybulls.com | n0a150b7914 |

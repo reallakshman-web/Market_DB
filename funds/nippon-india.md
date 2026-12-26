@@ -1,0 +1,55 @@
+# Nippon India Mutual Fund
+
+Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is counted from the words. [What the columns mean](../README.md)
+
+## Tone by month
+
+| Month | Stories | Good | Bad | Average tone |
+|---|---|---|---|---|
+| 2026-12 | 10 | 0 | 0 | 0.00 |
+| 2026-11 | 6 | 0 | 0 | 0.00 |
+| 2026-10 | 13 | 2 | 1 | 0.15 |
+
+## Company events
+
+| Date | Tone | Headline | Outlet | About | Record |
+|---|---|---|---|---|---|
+| 2026-11-18 | 0 | [Block Deals: Fairfax India sells Rs 3,488 crore worth of IIFL Finance shares; Rimco India, Nippon India, SBI MF among 40 buyers](https://www.moneycontrol.com/news/business/markets/block-deals-fairfax-india-sells-rs-3-488-crore-worth-of-iifl-finance-shares-rimco-india-nippon-india-sbi-mf-among-40-buyers-14083718.html) | Moneycontrol | owners | n876e1ebede |
+| 2026-10-23 | 0 | [Elara Securities - Non-Lending Financials - Nippon Life India Asset Management - Steady quarter, yield shrinks - Q2FY27 Update - Accumulate - TP: INR 1,165 - Upside: 19%](https://www.equitybulls.com/news/377575/elara-securities-non-lending-financials-nippon-life-india-asset-management-stead) | equitybulls.com | results | n74c6b0a660 |
+| 2026-10-22 | 0 | [Nippon Life India Asset Management Reports Financial and Operational Results for Q2 and H1 FY27](https://www.equitybulls.com/news/377472/nippon-life-india-asset-management-reports-financial-and-operational-results-for) | equitybulls.com | results | nd571a8ff8a |
+| 2026-10-22 | 1 | [Nippon Life India Asset Management Ltd declares interim dividend of Rs. 9.50](https://www.equitybulls.com/news/377471/nippon-life-india-asset-management-ltd-declares-interim-dividend-of-rs-9-50) | equitybulls.com | payout | n8cba88dd35 |
+| 2026-10-22 | 0 | [Nippon Life India AMC gets Sebi nod to settle Yes Bank AT-1 bond case](https://www.business-standard.com/markets/news/nippon-life-india-amc-gets-sebi-nod-to-settle-yes-bank-at-1-bond-case-126102201003_1.html) | Business Standard | regulator | ncee0242d2c |
+
+## Newest headlines
+
+| Date | Tone | Headline | Outlet | Record |
+|---|---|---|---|---|
+| 2026-12-25 | 0 | [Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more](https://www.livemint.com/money/personal-finance/pharma-mutual-funds-performance-sbi-healthcare-hdfc-pharma-nippon-india-pharma-and-more-returns-comparison-11798201658175.html) | Mint | n4faa8a2241 |
+| 2026-12-24 | 0 | [Best mid-cap mutual funds: Quant delivers 23.96% five-year returns, while Nippon India leads benchmark outperformance](https://www.livemint.com/money/personal-finance/best-mid-cap-mutual-funds-quant-delivers-23-96-five-year-returns-while-nippon-india-leads-benchmark-outperformance-11798129547594.html) | Mint | nb321072daa |
+| 2026-12-21 | 0 | [Small-cap mutual funds: Bandhan, Invesco and Nippon India attract ₹2,448 crore in November. How do portfolios compare?](https://www.livemint.com/money/personal-finance/smallcap-mutual-funds-bandhan-invesco-and-nippon-india-attract-2-448-crore-in-november-how-do-portfolios-compare-11797867696687.html) | Mint | n664e37ba3f |
+| 2026-12-21 | 0 | [Bandhan, Invesco and Nippon India lead small-cap inflows: How different are their portfolios?](https://www.moneycontrol.com/news/business/personal-finance/bandhan-invesco-and-nippon-india-lead-small-cap-inflows-how-different-are-their-portfolios-14108061.html) | Moneycontrol | nf0444442f0 |
+| 2026-12-12 | 0 | [Small-cap mutual funds: What Nippon India, SBI, HDFC and Bandhan bought and sold in November](https://www.livemint.com/money/personal-finance/smallcap-mutual-funds-what-nippon-india-sbi-hdfc-and-bandhan-bought-and-sold-in-november-11797081067883.html) | Mint | nfb7bc0cc87 |
+| 2026-12-08 | 0 | [Nippon India MF launches Life Cycle Fund with 10-year and 25-year target-date schemes](https://www.moneycontrol.com/news/business/markets/nippon-india-mf-launches-life-cycle-fund-with-10-year-and-25-year-investment-horizons-14098690.html) | Moneycontrol | nb33794cc0b |
+| 2026-12-07 | 0 | [Top mutual funds to invest in: HDFC, ICICI Prudential and Nippon India schemes stand out for consistent 5-year returns](https://www.livemint.com/money/personal-finance/top-mutual-funds-to-invest-in-hdfc-icici-prudential-and-nippon-india-schemes-stand-out-for-consistent-5-year-returns-11796657142425.html) | Mint | nd9b0e4ea36 |
+| 2026-12-07 | 0 | [NFO Update: Nippon India Mutual Fund launches goal-based life cycle funds with 2036 and 2051 target dates](https://economictimes.indiatimes.com/mf/mf-news/nfo-update-nippon-india-mutual-fund-launches-goal-based-life-cycle-funds-with-2036-and-2051-target-dates/articleshow/136524389.cms) | Economic Times | nd0d8808556 |
+| 2026-12-07 | 0 | [New NFO: Nippon MF launches Nippon India Life Cycle Fund—Check schemes, offer period, minimum investment, other details](https://www.livemint.com/money/new-nfo-nippon-mf-launches-nippon-india-life-cycle-fund-check-schemes-offer-period-minimum-investment-other-details-11796627593507.html) | Mint | ne990c11c85 |
+| 2026-12-02 | 0 | [What's the case for index investing in India? Nippon India MF's Saugata Chatterjee explains](https://www.livemint.com/money/personal-finance/index-investing-etf-growth-nippon-india-mf-saugata-chatterjee-11796189284623.html) | Mint | nf7b815eaf1 |
+| 2026-11-30 | 0 | [Mutual fund update: Franklin Templeton suspends SIPs in 2 overseas funds; Nippon India, Tata file papers for new schemes](https://www.livemint.com/mutual-fund/mutual-fund-update-franklin-templeton-suspends-sips-in-2-overseas-funds-nippon-india-tata-file-papers-for-new-schemes-11795975374887.html) | Mint | n93f665a9ad |
+| 2026-11-18 | 0 | [Block Deals: Fairfax India sells Rs 3,488 crore worth of IIFL Finance shares; Rimco India, Nippon India, SBI MF among 40 buyers](https://www.moneycontrol.com/news/business/markets/block-deals-fairfax-india-sells-rs-3-488-crore-worth-of-iifl-finance-shares-rimco-india-nippon-india-sbi-mf-among-40-buyers-14083718.html) | Moneycontrol | n876e1ebede |
+| 2026-11-18 | 0 | [NFO launch: Nippon India's debt index fund to invest 95% in govt bonds](https://www.business-standard.com/markets/mutual-fund/nfo-launch-nippon-india-s-debt-index-fund-to-invest-95-in-govt-bonds-126111800917_1.html) | Business Standard | n5e0cd1114e |
+| 2026-11-16 | 0 | [Nippon India Silver ETF Share Price Today, SILVERBEES Share Price NSE, BSE](https://www.businesstoday.in/stocks/nippon-india-silver-etf-silverbees-share-price-365202) | Business Today | n8d189c4fc4 |
+| 2026-11-16 | 0 | [Bandhan vs Nippon India vs Invesco: Small-cap mutual fund inflows, returns and portfolio comparison](https://www.moneycontrol.com/news/business/personal-finance/bandhan-nippon-or-invesco-which-small-cap-mutual-fund-attracted-more-money-and-delivered-better-returns-14081100.html) | Moneycontrol | n5a92d2c2a2 |
+| 2026-11-06 | 0 | [Silver ETF Dhanteras 2026: Nippon India Silver ETF SILVERBEES — 145% returns in 3 years! Should you buy? Experts' views](https://www.livemint.com/market/stock-market-news/silver-etf-dhanteras-2026-nippon-india-silver-etf-silverbees-145-returns-in-3-years-should-you-buy-experts-views-11793960706827.html) | Mint | na00b75f7fe |
+| 2026-10-23 | 0 | [Elara Securities - Non-Lending Financials - Nippon Life India Asset Management - Steady quarter, yield shrinks - Q2FY27 Update - Accumulate - TP: INR 1,165 - Upside: 19%](https://www.equitybulls.com/news/377575/elara-securities-non-lending-financials-nippon-life-india-asset-management-stead) | equitybulls.com | n74c6b0a660 |
+| 2026-10-23 | 0 | [Buy Nippon Life India AMC; target of Rs 1200: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-nippon-life-india-amc-target-of-rs-1200-motilal-oswal-2-14058484.html) | Moneycontrol | n0ee6bdc9f4 |
+| 2026-10-22 | 0 | [Nippon Life India AMC debt down 6% on one-time provision - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/nippon-life-india-amc-debt-down-6-on-one-time-provision/article71612228.ece) | BusinessLine | nce621a7d7f |
+| 2026-10-22 | 0 | [Nippon Life India AMC gets regulatory nod to settle Yes Bank bond case](https://www.thehindubusinessline.com/money-and-banking/nippon-life-india-amc-gets-regulatory-nod-to-settle-yes-bank-bond-case/article71611155.ece) | BusinessLine | n383750ceff |
+| 2026-10-22 | -2 | [Nippon Life India AMC Q2 Profit Falls 6 Per Cent To ₹324.4 Crore After ₹96.76 Crore SEBI-Related Charge](https://www.freepressjournal.in/business/nippon-life-india-amc-q2-profit-falls-6-per-cent-to-3244-crore-after-9676-crore-sebi-related-charge) | freepressjournal.in | n0f71a76d52 |
+| 2026-10-22 | 0 | [Nippon Life India Asset Management Reports Financial and Operational Results for Q2 and H1 FY27](https://www.equitybulls.com/news/377472/nippon-life-india-asset-management-reports-financial-and-operational-results-for) | equitybulls.com | nd571a8ff8a |
+| 2026-10-22 | 1 | [Nippon Life India Asset Management Ltd declares interim dividend of Rs. 9.50](https://www.equitybulls.com/news/377471/nippon-life-india-asset-management-ltd-declares-interim-dividend-of-rs-9-50) | equitybulls.com | n8cba88dd35 |
+| 2026-10-22 | 0 | [Nippon Life India AMC gets Sebi nod to settle Yes Bank AT-1 bond case](https://www.business-standard.com/markets/news/nippon-life-india-amc-gets-sebi-nod-to-settle-yes-bank-at-1-bond-case-126102201003_1.html) | Business Standard | ncee0242d2c |
+| 2026-10-21 | 0 | [Kotak vs Axis vs Nippon India: Multi-cap fund inflows, returns and portfolio comparison](https://www.moneycontrol.com/news/business/personal-finance/kotak-leads-multi-cap-inflows-axis-tops-returns-how-three-major-multicap-funds-compare-14056586.html) | Moneycontrol | n2d3767b0a6 |
+| 2026-10-16 | 0 | [HDFC vs Nippon India vs Invesco: Mid-cap fund inflows, returns and portfolio comparison](https://www.moneycontrol.com/news/business/personal-finance/hdfc-nippon-india-or-invesco-which-mid-cap-fund-attracted-more-money-and-delivered-better-returns-14053255.html) | Moneycontrol | nd5e88ff437 |
+| 2026-10-15 | 0 | [Top small-cap funds in September: Bandhan, Invesco and Nippon India compared](https://www.moneycontrol.com/news/business/personal-finance/bandhan-vs-invesco-vs-nippon-india-how-the-top-small-cap-funds-by-september-inflows-performed-14052322.html) | Moneycontrol | nd6feb12ceb |
+| 2026-10-14 | 0 | [Indian insurers invest less than 2% of assets in alternative investments, compared to 20% by foreign insurers: Nippon Life India AIF CEO](https://aninews.in/news/business/indian-insurers-invest-less-than-2-of-assets-in-alternative-investments-compared-to-20-by-foreign-insurers-nippon-life-india-aif-ceo20261014175428/) | aninews.in | n23b396fc69 |
+| 2026-10-05 | 3 | [MF Tracker: Nippon India Taiwan Equity Fund tops 1-year return chart with 118% gains. Can the strong performance continue?](https://economictimes.indiatimes.com/mf/analysis/mf-tracker-nippon-india-taiwan-equity-fund-tops-1-year-return-chart-with-118-gains-can-the-strong-performance-continue/articleshow/134686810.cms) | Economic Times | nbc67dcd731 |

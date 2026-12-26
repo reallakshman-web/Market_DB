@@ -1,0 +1,62 @@
+# KEC International (KEC)
+
+Listed on NSE. Construction. Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is counted from the words. [What the columns mean](../README.md)
+
+## Tone by month
+
+| Month | Stories | Good | Bad | Average tone |
+|---|---|---|---|---|
+| 2026-12 | 4 | 2 | 0 | 1.25 |
+| 2026-11 | 11 | 3 | 4 | 0.00 |
+| 2026-10 | 9 | 7 | 0 | 2.22 |
+
+## Company events
+
+| Date | Tone | Headline | Outlet | About | Record |
+|---|---|---|---|---|---|
+| 2026-12-18 | 2 | [KEC International shares rally 3% after securing orders worth Rs 2,135 crore across multiple segments](https://economictimes.indiatimes.com/markets/stocks/news/kec-international-shares-rally-3-after-securing-orders-worth-rs-2135-crore-across-multiple-segments/articleshow/136840021.cms) | Economic Times | order | nb7ee3cfabe |
+| 2026-12-18 | 3 | [KEC International wins New Orders of Rs. 2,135 crores](https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135) | equitybulls.com | order | n854dc47db0 |
+| 2026-11-30 | 2 | [KEC International shares in focus on Rs 1,407 crore order win](https://www.moneycontrol.com/news/business/markets/kec-international-shares-in-focus-on-rs-1-407-crore-order-win-14090926.html) | Moneycontrol | order | n6f8f24a2cb |
+| 2026-11-28 | 3 | [KEC International wins New Orders of Rs. 1,407 crores](https://www.equitybulls.com/news/379780/kec-international-wins-new-orders-rs-1-407) | equitybulls.com | order | nc1d2aaaab6 |
+| 2026-11-04 | 0 | [KEC International: Order book strong, margins and debt are of concern](https://www.moneycontrol.com/news/business/moneycontrol-research/kec-international-order-book-strong-margins-and-debt-are-of-concern-14068841.html) | Moneycontrol | results, order, capital | n5ec5fea857 |
+| 2026-11-04 | -1 | [KEC International under pressure since Q2 earnings; management outlook and brokerages' views](https://www.businesstoday.in/markets/stocks/story/kec-international-under-pressure-since-q2-earnings-management-outlook-and-brokerages-views-565555-2026-11-04) | Business Today | results, target | n5acf492f08 |
+| 2026-11-03 | -2 | [KEC International Faces A Tough Q2 FY27 As Earnings Take A Heavy Hit, Net Profit Plunges 81% To Just ₹30 Crore While Revenue Shrinks 10%](https://www.freepressjournal.in/business/kec-international-faces-a-tough-q2-fy27-as-earnings-take-a-heavy-hit-net-profit-plunges-81-to-just-30-crore-while-revenue-shrinks-10) | freepressjournal.in | results | nac74665821 |
+| 2026-11-03 | -3 | [KEC International falls 8% as Q2 profit sinks 82%, margins contract sharply](https://www.business-standard.com/markets/news/kec-international-falls-8-as-q2-profit-sinks-82-margins-contract-sharply-126110300434_1.html) | Business Standard | results, order | n472b32b631 |
+| 2026-11-03 | 2 | [Price Action: Jupiter Wagons gains 2% on order win; KEC International slides 7% after weak Q2 earnings](https://www.moneycontrol.com/news/business/markets/price-action-jupiter-wagons-gains-2-on-order-win-kec-international-slides-7-after-weak-q2-earnings-14066855.html) | Moneycontrol | results, order | n2850e6c1d5 |
+| 2026-11-03 | -1 | [KEC International Posts Record Order Book of Rs. 39,946 Crore; Q2 Revenue Declines on Execution Challenges](https://www.equitybulls.com/news/378363/kec-international-posts-record-order-book-of-rs-39-946-crore-q2-revenue-declines) | equitybulls.com | results, order | n94dc96c18c |
+| 2026-10-24 | 3 | [KEC International Ltd wins Substantial Orders of Rs. 2,872 crores from PGCIL](https://www.equitybulls.com/news/377631/kec-international-ltd-wins-substantial-orders-of-rs-2-872-crores-from-pgcil) | equitybulls.com | order | n70bd9c534f |
+| 2026-10-24 | 3 | [KEC International bags orders worth ₹2,872 cr from Power Grid Corporation of India](https://www.thehindubusinessline.com/companies/kec-international-bags-orders-worth-2872-cr-from-power-grid-corporation-of-india/article71619466.ece) | BusinessLine | order | nba8fe6c3ef |
+| 2026-10-24 | 3 | [KEC International bags Rs 2,872 crore PGCIL orders for 765 kV transmission lines](https://economictimes.indiatimes.com/industry/energy/power/kec-international-bags-2872-crore-pgcil-orders-for-765-kv-transmission-lines/articleshow/135165563.cms) | Economic Times | order | n0d351779a6 |
+| 2026-10-23 | 3 | [KEC International bags new orders worth over Rs 1,000 cr](https://economictimes.indiatimes.com/industry/energy/power/kec-international-bags-new-orders-worth-over-rs-1000-cr/articleshow/135143636.cms) | Economic Times | order | n9b7ae3b6b3 |
+| 2026-10-09 | 3 | [NCC, KEC International shares surge up to 6% on fresh order wins](https://www.businesstoday.in/markets/stocks/story/ncc-kec-international-shares-surge-up-to-on-fresh-order-wins-560583-2026-10-09) | Business Today | order | n17a6a162a6 |
+| 2026-10-09 | 2 | [KEC International shares: 51% down in 2026 but jumps 5% today after this order; can stock rise further? Experts view](https://www.livemint.com/market/stock-market-news/kec-international-shares-51-down-in-2026-but-jumps-5-today-after-this-order-can-stock-rise-further-experts-view-11791518043817.html) | Mint | order | n3af38b66e9 |
+| 2026-10-09 | 3 | [KEC International wins New Orders of Rs. 1,030 crores](https://www.equitybulls.com/category.php?id=376646) | equitybulls.com | order | nad968d2716 |
+
+## Newest headlines
+
+| Date | Tone | Headline | Outlet | Record |
+|---|---|---|---|---|
+| 2026-12-18 | 2 | [KEC International shares rally 3% after securing orders worth Rs 2,135 crore across multiple segments](https://economictimes.indiatimes.com/markets/stocks/news/kec-international-shares-rally-3-after-securing-orders-worth-rs-2135-crore-across-multiple-segments/articleshow/136840021.cms) | Economic Times | nb7ee3cfabe |
+| 2026-12-18 | 0 | [Stocks to Watch: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International](https://www.thehindubusinessline.com/markets/stocks-to-watch-bse-e2e-networks-icici-bank-shalimar-paints-kec-international/article71829646.ece) | BusinessLine | n370566ebce |
+| 2026-12-18 | 3 | [KEC International wins New Orders of Rs. 2,135 crores](https://www.equitybulls.com/news/380867/kec-international-wins-new-orders-rs-2-135) | equitybulls.com | n854dc47db0 |
+| 2026-12-06 | 0 | [KEC International: Infra firm's stock at six year low, more downside likely?](https://www.businesstoday.in/markets/stocks/story/kec-international-infra-firms-stock-at-six-year-low-more-downside-likely-571362-2026-12-06) | Business Today | n351afc3678 |
+| 2026-11-30 | 2 | [KEC International shares in focus on Rs 1,407 crore order win](https://www.moneycontrol.com/news/business/markets/kec-international-shares-in-focus-on-rs-1-407-crore-order-win-14090926.html) | Moneycontrol | n6f8f24a2cb |
+| 2026-11-28 | 3 | [KEC International wins New Orders of Rs. 1,407 crores](https://www.equitybulls.com/news/379780/kec-international-wins-new-orders-rs-1-407) | equitybulls.com | nc1d2aaaab6 |
+| 2026-11-22 | 0 | [Broader markets underperform; Kaynes Tech, Inox Wind, CreditAccess, KEC International down 10-15%](https://www.moneycontrol.com/news/business/stocks/broader-markets-underperform-kaynes-tech-inox-wind-creditaccess-kec-international-down-10-15-14086394.html) | Moneycontrol | nd6eec5c834 |
+| 2026-11-04 | 0 | [Buy KEC International; target of Rs 365: Motilal Oswal](https://www.moneycontrol.com/news/business/buy-kec-international-target-of-rs-365-motilal-oswal-14069262.html) | Moneycontrol | n96c261830c |
+| 2026-11-04 | 0 | [KEC International: Order book strong, margins and debt are of concern](https://www.moneycontrol.com/news/business/moneycontrol-research/kec-international-order-book-strong-margins-and-debt-are-of-concern-14068841.html) | Moneycontrol | n5ec5fea857 |
+| 2026-11-04 | -1 | [KEC International under pressure since Q2 earnings; management outlook and brokerages' views](https://www.businesstoday.in/markets/stocks/story/kec-international-under-pressure-since-q2-earnings-management-outlook-and-brokerages-views-565555-2026-11-04) | Business Today | n5acf492f08 |
+| 2026-11-03 | -2 | [KEC International Faces A Tough Q2 FY27 As Earnings Take A Heavy Hit, Net Profit Plunges 81% To Just ₹30 Crore While Revenue Shrinks 10%](https://www.freepressjournal.in/business/kec-international-faces-a-tough-q2-fy27-as-earnings-take-a-heavy-hit-net-profit-plunges-81-to-just-30-crore-while-revenue-shrinks-10) | freepressjournal.in | nac74665821 |
+| 2026-11-03 | -3 | [KEC International falls 8% as Q2 profit sinks 82%, margins contract sharply](https://www.business-standard.com/markets/news/kec-international-falls-8-as-q2-profit-sinks-82-margins-contract-sharply-126110300434_1.html) | Business Standard | n472b32b631 |
+| 2026-11-03 | 2 | [Price Action: Jupiter Wagons gains 2% on order win; KEC International slides 7% after weak Q2 earnings](https://www.moneycontrol.com/news/business/markets/price-action-jupiter-wagons-gains-2-on-order-win-kec-international-slides-7-after-weak-q2-earnings-14066855.html) | Moneycontrol | n2850e6c1d5 |
+| 2026-11-03 | 0 | [Stocks to Watch Today: Lupin, NBCC, ITC, NALCO, KEC International, GSFC, Trident, Marico, Akums Drugs, Granules, SFC Environmental, BLS Polymers in focus on 3 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-lupin-nbcc-itc-nalco-kec-international-gsfc-trident-marico-akums-drugs-granules-sfc-environmental-bls-polymers-in-focus-on-3-november-14066829.html) | Moneycontrol | n1f09ad6990 |
+| 2026-11-03 | -1 | [KEC International Posts Record Order Book of Rs. 39,946 Crore; Q2 Revenue Declines on Execution Challenges](https://www.equitybulls.com/news/378363/kec-international-posts-record-order-book-of-rs-39-946-crore-q2-revenue-declines) | equitybulls.com | n94dc96c18c |
+| 2026-10-24 | 3 | [KEC International Ltd wins Substantial Orders of Rs. 2,872 crores from PGCIL](https://www.equitybulls.com/news/377631/kec-international-ltd-wins-substantial-orders-of-rs-2-872-crores-from-pgcil) | equitybulls.com | n70bd9c534f |
+| 2026-10-24 | 3 | [KEC International bags orders worth ₹2,872 cr from Power Grid Corporation of India](https://www.thehindubusinessline.com/companies/kec-international-bags-orders-worth-2872-cr-from-power-grid-corporation-of-india/article71619466.ece) | BusinessLine | nba8fe6c3ef |
+| 2026-10-24 | 3 | [KEC International bags Rs 2,872 crore PGCIL orders for 765 kV transmission lines](https://economictimes.indiatimes.com/industry/energy/power/kec-international-bags-2872-crore-pgcil-orders-for-765-kv-transmission-lines/articleshow/135165563.cms) | Economic Times | n0d351779a6 |
+| 2026-10-23 | 3 | [KEC International bags new orders worth over Rs 1,000 cr](https://economictimes.indiatimes.com/industry/energy/power/kec-international-bags-new-orders-worth-over-rs-1000-cr/articleshow/135143636.cms) | Economic Times | n9b7ae3b6b3 |
+| 2026-10-12 | 0 | [Stocks to Watch Today: DMart, Canara Robeco AMC, Anand Rathi Wealth, Poonawalla Fincorp, Lenskart, KEC International, Viviana Power, Shilpa Medicare in focus on 12 October](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dmart-canara-robeco-amc-anand-rathi-wealth-poonawalla-fincorp-lenskart-kec-international-viviana-power-shilpa-medicare-in-focus-on-12-october-14049666.html) | Moneycontrol | n5c3b76d4b1 |
+| 2026-10-09 | 3 | [NCC, KEC International shares surge up to 6% on fresh order wins](https://www.businesstoday.in/markets/stocks/story/ncc-kec-international-shares-surge-up-to-on-fresh-order-wins-560583-2026-10-09) | Business Today | n17a6a162a6 |
+| 2026-10-09 | 2 | [KEC International shares: 51% down in 2026 but jumps 5% today after this order; can stock rise further? Experts view](https://www.livemint.com/market/stock-market-news/kec-international-shares-51-down-in-2026-but-jumps-5-today-after-this-order-can-stock-rise-further-experts-view-11791518043817.html) | Mint | n3af38b66e9 |
+| 2026-10-09 | 0 | [Stocks to Watch Today: TCS, ITC, KEC International, NCC, Waaree Renewable, IRB Infra, Pace Digitek, Lupin, Acme India Industries in focus on 09 October](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-tcs-itc-kec-international-ncc-waaree-renewable-irb-infra-pace-digitek-lupin-acme-india-industries-in-focus-on-09-october-14048101.html) | Moneycontrol | n738691fca6 |
+| 2026-10-09 | 3 | [KEC International wins New Orders of Rs. 1,030 crores](https://www.equitybulls.com/category.php?id=376646) | equitybulls.com | nad968d2716 |

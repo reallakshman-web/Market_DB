@@ -1,0 +1,23 @@
+# HSBC Mutual Fund
+
+Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is counted from the words. [What the columns mean](../README.md)
+
+## Tone by month
+
+| Month | Stories | Good | Bad | Average tone |
+|---|---|---|---|---|
+| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-11 | 1 | 0 | 0 | 0.00 |
+| 2026-10 | 1 | 0 | 1 | -1.00 |
+| 2026-09 | 1 | 0 | 0 | 0.00 |
+
+## Newest headlines
+
+| Date | Tone | Headline | Outlet | Record |
+|---|---|---|---|---|
+| 2026-12-17 | 0 | [Peak XV, Sequoia sell Rs 1,636 crore worth of Honasa shares; HSBC MF, Morgan Stanley, Norges Bank among buyers](https://economictimes.indiatimes.com/markets/stocks/news/peak-xv-sequoia-sell-rs-1636-crore-worth-of-honasa-shares-hsbc-mf-morgan-stanley-norges-bank-among-buyers/articleshow/136826940.cms) | Economic Times | ne2b6483b8c |
+| 2026-12-07 | 0 | [HSBC Mutual Fund resumes SIPs in 3 overseas funds with ₹25,000 monthly limit — What investors need to know](https://www.livemint.com/mutual-fund/hsbc-mutual-fund-resumes-sips-in-3-overseas-funds-with-25-000-monthly-limit-what-investors-need-to-know-11796648281717.html) | Mint | nd9f99988f3 |
+| 2026-12-01 | 0 | [HSBC MF resumes global investment subscriptions](https://economictimes.indiatimes.com/markets/stocks/news/hsbc-mf-resumes-global-investment-subscriptions/articleshow/136311238.cms) | Economic Times | n831eca35ec |
+| 2026-11-21 | 0 | [Indian markets may see reasonable upside over next 12 months; FPIs unwinding underweight positions: HSBC MF's Cheenu Gupta](https://aninews.in/news/business/indian-markets-may-see-reasonable-upside-over-next-12-months-fpis-unwinding-underweight-positions-hsbc-mfs-cheenu-gupta20261121124028/) | aninews.in | nc3070d07ad |
+| 2026-10-22 | -1 | [Mkt re-rating unlikely amid global uncertainty: Venugopal Manghat, HSBC MF](https://www.business-standard.com/markets/interviews/mkt-re-rating-unlikely-amid-global-uncertainty-venugopal-manghat-hsbc-mf-126102200119_1.html) | Business Standard | n7545f0b39a |
+| 2026-09-29 | 0 | [Anuj Rathi named next HSBC Mutual Fund CEO](https://www.livemint.com/companies/news/anuj-rathi-named-next-hsbc-mutual-fund-ceo-11790684481398.html) | Mint | n6ef1676fd2 |

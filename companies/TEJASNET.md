@@ -1,0 +1,35 @@
+# Tejas Networks (TEJASNET)
+
+Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is counted from the words. [What the columns mean](../README.md)
+
+## Tone by month
+
+| Month | Stories | Good | Bad | Average tone |
+|---|---|---|---|---|
+| 2026-12 | 7 | 3 | 0 | 0.57 |
+| 2026-11 | 1 | 0 | 0 | 0.00 |
+| 2026-10 | 5 | 1 | 0 | 0.60 |
+
+## Company events
+
+| Date | Tone | Headline | Outlet | About | Record |
+|---|---|---|---|---|---|
+| 2026-10-17 | 3 | [Tejas Networks Reports Q2 FY27 Financial Results; Secures Pan-India BSNL Add-On Site Order from TCS and South American 5G Rollout](https://www.equitybulls.com/category.php?id=377134) | equitybulls.com | results, order | nd93dbd5e00 |
+
+## Newest headlines
+
+| Date | Tone | Headline | Outlet | Record |
+|---|---|---|---|---|
+| 2026-12-22 | 0 | [Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity](https://www.equitybulls.com/news/381003/tejas-networks-successfully-delivers-multi-terabit-long) | equitybulls.com | ncf7de69262 |
+| 2026-12-21 | 0 | [Tejas Networks Deploys 7Tbps Long-Haul Data Center Link for PowerTel, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/tejas-networks-delivers-long-haul-dci-link-to-powertel/136916043) | Economic Times | n9a2700a8fa |
+| 2026-12-21 | 0 | [Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)](https://www.thehindubusinessline.com/brandhub/pr-release/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/article71840510.ece) | BusinessLine | n5db84187bb |
+| 2026-12-21 | 1 | [Tejas Networks shares jump 7.5% after commissioning high-capacity data centre connectivity project](https://www.moneycontrol.com/news/business/markets/tejas-networks-shares-jump-7-5-after-commissioning-high-capacity-data-centre-connectivity-project-14108416.html) | Moneycontrol | n6e5056b18e |
+| 2026-12-01 | 1 | [Tata Sons Capital Infusion: Rs 29,000 Crore Boost for Air India, Agratas, Tejas Networks](https://www.rediff.com/business/report/tata-sons-capital-infusion-rs-29000-crore-boost-for-air-india-agratas-tejas-networks/20261201.htm) | rediff.com | n074eb3cc61 |
+| 2026-12-01 | 0 | [Inside Tata Sons' ₹29,000 cr capital infusion plan: Air India to get ₹23,000 cr, Agratas and Tejas Networks also in line](https://www.livemint.com/companies/news/inside-tata-sons-29-000-cr-capital-infusion-plan-air-india-to-get-23-000-cr-agratas-and-tejas-networks-also-in-line-11796122001906.html) | Mint | nb46a7a5bd1 |
+| 2026-12-01 | 2 | [Tejas Networks shares surge 17% as Tata Sons plans fresh capital infusion; stock down 10% in 2026](https://www.moneycontrol.com/news/business/markets/tejas-networks-shares-rise-3-as-tata-sons-plans-fresh-capital-infusion-stock-down-10-in-2026-14092496.html) | Moneycontrol | n1204d00070 |
+| 2026-11-19 | 0 | [Tejas Networks and Partners to Create 10,000 Jobs in Gwalior's Telecom Manufacturing Zone, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/tejas-networks-vvdn-optiemus-others-to-offer-to-10000-new-jobs-at-gwalior-tmz/135982167) | Economic Times | ncebd6a2179 |
+| 2026-10-17 | 3 | [Tejas Networks Reports Q2 FY27 Financial Results; Secures Pan-India BSNL Add-On Site Order from TCS and South American 5G Rollout](https://www.equitybulls.com/category.php?id=377134) | equitybulls.com | nd93dbd5e00 |
+| 2026-10-13 | 0 | [Tejas Networks and C-DoT Affirm BSNL Equipment Compliance with TRAI Standards Amidst Quality Norms Debate, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/suppliers-tejas-c-dot-claim-bsnl-equipment-meet-trai-standards/134905982) | Economic Times | n587586f6c8 |
+| 2026-10-10 | 0 | [Tejas Networks and Qualcomm jointly demonstrate 6G Integrated Sensing and Communications (ISAC) technology at India Mobile Congress 2026](https://www.business-standard.com/content/press-releases-ani/tejas-networks-and-qualcomm-jointly-demonstrate-6g-integrated-sensing-and-communications-isac-technology-at-india-mobile-congress-2026-126101000028_1.html) | Business Standard | n57909b61c3 |
+| 2026-10-09 | 0 | [Tejas Networks and Qualcomm jointly demonstrate 6G Integrated Sensing and Communications (ISAC) technology at India Mobile Congress 2026](https://aninews.in/news/business/tejas-networks-and-qualcomm-jointly-demonstrate-6g-integrated-sensing-and-communications-isac-technology-at-india-mobile-congress-202620261009154607/) | aninews.in | n651c3b25ca |
+| 2026-10-08 | 0 | [Tejas Networks and Qualcomm jointly demonstrate 6G Integrated Sensing and Communications technology at India Mobile Congress 2026](https://www.equitybulls.com/category.php?id=376601) | equitybulls.com | nefdae8e41c |
