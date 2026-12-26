@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 4 | 1 | 0.46 |
+| 2026-12 | 14 | 4 | 2 | 0.29 |
 | 2026-11 | 14 | 5 | 1 | 0.43 |
 | 2026-10 | 15 | 4 | 5 | -0.27 |
 
@@ -39,6 +39,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | -2 | [Ambuja Cements to Challenge Rs 102 Crore GST Demands Over Alleged ITC Irregularities](https://dailypioneer.com/business/ambuja-cements-faces-over-rs-102-crore-in-gst-demands-plans-appeal) | dailypioneer.com | n665adc21e2 |
 | 2026-12-26 | 0 | [Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal](https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece) | The Hindu | n9c6a92b1fe |
 | 2026-12-26 | -1 | [Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal](https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece) | BusinessLine | n1151164a22 |
 | 2026-12-22 | 0 | [Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows](https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html) | Business Standard | n50c4118c02 |

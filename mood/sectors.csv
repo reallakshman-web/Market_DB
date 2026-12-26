@@ -1941,3 +1941,10 @@ date,sector,stories,good,bad,tone,article_tone
 2026-12-26,Power,1,0,0,0.00,-0.50
 2026-12-26,Retail and leisure,2,0,2,-1.00,-1.70
 2026-12-26,Telecom,1,0,0,0.00,-1.40
+2026-12-27,Autos,2,0,0,0.00,1.10
+2026-12-27,Banks,2,0,0,0.00,-0.95
+2026-12-27,Cement and building,1,0,1,-2.00,-7.70
+2026-12-27,Consumer durables,1,0,0,0.00,0.40
+2026-12-27,Consumer goods,1,0,1,-2.00,-7.70
+2026-12-27,Healthcare,1,1,0,1.00,0.70
+2026-12-27,Machinery and electricals,1,0,0,0.00,-1.30

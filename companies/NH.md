@@ -6,7 +6,7 @@ Listed on NSE. Healthcare. Headlines that name it, newest first. Tone runs from 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 2 | 6 | -0.92 |
+| 2026-12 | 13 | 3 | 6 | -0.77 |
 | 2026-11 | 2 | 1 | 0 | 1.50 |
 | 2026-10 | 5 | 0 | 0 | 0.00 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Healthcare. Headlines that name it, newest first. Tone runs from 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 1 | [Narayana Hrudayalaya: Healthy Benefits From Tight Cost Controls](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/narayana-hrudayalaya-healthy-benefits-from-tight-cost-controls/article71856133.ece) | BusinessLine | n76597a534f |
 | 2026-12-22 | 2 | [Narayana Hrudayalaya shares: Brokerage retains 'Buy', raises target price](https://www.businesstoday.in/markets/stocks/story/narayana-hrudayalaya-shares-brokerage-retains-buy-raises-target-price-574952-2026-12-22) | Business Today | nc9347c5c76 |
 | 2026-12-22 | 0 | [Buy Narayana Hrudayalaya; target of Rs 2270: ICICI Securities](https://www.moneycontrol.com/news/business/stocks/buy-narayana-hrudayalaya-target-of-rs-2270-icici-securities-14109258.html) | Moneycontrol | nc2879769ea |
 | 2026-12-21 | -2 | [Viren Shetty's midlife crisis: Why Narayana Health's heir wants to walk away and make money on his own](https://www.moneycontrol.com/news/business/viren-shetty-s-midlife-crisis-why-narayana-health-s-heir-wants-to-walk-away-and-make-money-on-his-own-14108688.html) | Moneycontrol | nffeafcfe9f |

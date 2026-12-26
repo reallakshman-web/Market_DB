@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 0 | 1 | -0.20 |
+| 2026-12 | 6 | 0 | 1 | -0.17 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 7 | 2 | 0 | 0.71 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [What Should Investors Do After CSB Bank's 50-per cent Slide?](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-after-csb-banks-50-per-cent-slide/article71856271.ece) | BusinessLine | n875e83c4f6 |
 | 2026-12-25 | 0 | [CSB Bank Ltd updates on cyber incident](https://www.equitybulls.com/news/381237/csb-bank-ltd-updates-cyber-incident) | equitybulls.com | n401c5944d2 |
 | 2026-12-24 | 0 | [Banking cyberattacks mount as BoI, CSB Bank report security breaches](https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece) | The Hindu | n66a727ab0d |
 | 2026-12-24 | 0 | [CSB Bank detects unauthorised transactions in suspected cyber incident](https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html) | Business Standard | nd6a9ec7a80 |

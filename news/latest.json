@@ -2,6 +2,199 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "ne9cef8536b",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Investing in US stocks: Which platform works the best for you",
+   "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/investing-in-us-stocks-which-platform-works-the-best-for-you/article71847832.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "ne565892f11",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Olectra Greentech to Supply 700 Electric Buses to BMTC Under ₹800 Crore Order Through Evey Trans",
+   "url": "https://www.equitybulls.com/news/381283/olectra-greentech-supply-700-electric-buses-bmtc-under",
+   "site": "equitybulls.com",
+   "companies": [
+    "OLECTRA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "ne4c1f66ea2",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Karur Vysya Bank Ltd updates on suspected event in KVB DLite",
+   "url": "https://www.equitybulls.com/news/381277/karur-vysya-bank-ltd-updates-suspected-event-kvb",
+   "site": "equitybulls.com",
+   "companies": [
+    "KARURVYSYA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nddf0ac7bb8",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Movers & Shakers: Stocks that will see action this week - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/movers-amp-shakers-stocks-that-will-see-action-this-week/article71856958.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "ncce1ace3f5",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "PG Electroplast Ltd subsidiaries commence manufacturing of Refrigerator and AC Compressors",
+   "url": "https://www.equitybulls.com/news/381281/pg-electroplast-ltd-subsidiaries-commence-manufacturing",
+   "site": "equitybulls.com",
+   "companies": [
+    "PGEL"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nc190007bf8",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "RK, his Nvidia shares and the tax bill he nearly missed - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
+   "site": "BusinessLine",
+   "tone": -1
+  },
+  {
+   "id": "nbfc941bc9c",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Index Outlook: Slip before a rally - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-slip-before-a-rally/article71855964.ece",
+   "site": "BusinessLine",
+   "tone": 1
+  },
+  {
+   "id": "nbd7f56e598",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "US Market Outlook: Set for a Santa Claus rally - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-set-for-a-santa-claus-rally/article71858596.ece",
+   "site": "BusinessLine",
+   "tone": 2
+  },
+  {
+   "id": "na84c997c3e",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "F&O Strategy: Short Cummins India - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/fampo-strategy-short-cummins-india/article71858664.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "CUMMINSIND"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n9f177e5a29",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "F&O Tracker: Correction gathers pace - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/fampo-trackercorrection-gathers-pace/article71856001.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n98882fe090",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Indian stock market 2026: Best and worst stocks, sectors and Nifty returns",
+   "url": "https://www.thehindubusinessline.com/portfolio/big-story/indian-stock-market-2026-nifty-50-returns-best-worst-performing-stocks-sectors-multibaggers/article71852120.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n94822c4f81",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Mastering Derivatives: Futures position: Using trailing stop loss triggers",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/mastering-derivatives-futures-position-using-trailing-stop-loss-triggers/article71852057.ece",
+   "site": "BusinessLine",
+   "tone": -1
+  },
+  {
+   "id": "n8f1e16f5f3",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Crude Check: Bears thwart recovery - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece",
+   "site": "BusinessLine",
+   "tone": 1
+  },
+  {
+   "id": "n875e83c4f6",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "What Should Investors Do After CSB Bank's 50-per cent Slide?",
+   "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-after-csb-banks-50-per-cent-slide/article71856271.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "CSBBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n76597a534f",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Narayana Hrudayalaya: Healthy Benefits From Tight Cost Controls",
+   "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/narayana-hrudayalaya-healthy-benefits-from-tight-cost-controls/article71856133.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "NH"
+   ],
+   "tone": 1
+  },
+  {
+   "id": "n74d889da33",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Nitin Fire protection Industries Ltd receives order from major recognised stock exchange",
+   "url": "https://www.equitybulls.com/news/381278/nitin-fire-protection-industries-ltd-receives-order-major",
+   "site": "equitybulls.com",
+   "tone": 0
+  },
+  {
+   "id": "n146365b68d",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Bullion Cues: Bears retain the edge - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-bears-retain-the-edge/article71858590.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n05241945da",
+   "at": "2026-12-27T01:45+05:30",
+   "title": "Santa and Stock Markets: What's The Nexus? - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/santa-and-stock-markets-whats-the-nexus/article71857138.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n280a1fdbb8",
+   "at": "2026-12-27T00:45+05:30",
+   "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
+   "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
+   "site": "Mint",
+   "companies": [
+    "BHARATFORG"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n665adc21e2",
+   "at": "2026-12-27T00:30+05:30",
+   "title": "Ambuja Cements to Challenge Rs 102 Crore GST Demands Over Alleged ITC Irregularities",
+   "url": "https://dailypioneer.com/business/ambuja-cements-faces-over-rs-102-crore-in-gst-demands-plans-appeal",
+   "site": "dailypioneer.com",
+   "companies": [
+    "AMBUJACEM",
+    "ITC"
+   ],
+   "tone": -2
+  },
+  {
+   "id": "n5d54c39ce7",
+   "at": "2026-12-27T00:30+05:30",
+   "title": "India Expands Oil Imports to 41 Countries, Strengthens Energy Security Measures",
+   "url": "https://dailypioneer.com/business/india-expands-oil-sourcing-to-41-countries-steps-up-push-for-energy-security",
+   "site": "dailypioneer.com",
+   "tone": 1
+  },
+  {
    "id": "n59b7b580ff",
    "at": "2026-12-26T23:45+05:30",
    "title": "Pimpri Chinchwad mayor seeks property tax amnesty scheme from Jan 2027 to bridge revenue gap",
@@ -1583,189 +1776,6 @@
    "companies": [
     "INFY"
    ],
-   "tone": 0
-  },
-  {
-   "id": "nf6dd6f2f13",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
-   "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
-   "site": "Mint",
-   "tone": -3
-  },
-  {
-   "id": "ne4610d6905",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
-   "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n50a2a40a5d",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "All that glitter is still gold: Gold lost lustre in 2026, but China's betting big on its enduring value to challenge the dollar",
-   "url": "https://economictimes.indiatimes.com/opinion/et-commentary/all-that-glitter-is-still-gold-gold-lost-lustre-in-2026-but-chinas-betting-big-on-its-enduring-value-to-challenge-the-dollar/articleshow/137046216.cms",
-   "site": "Economic Times",
-   "tone": -1
-  },
-  {
-   "id": "n43a8f67255",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-   "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
-   "site": "Mint",
-   "companies": [
-    "IOC",
-    "IRCON",
-    "RVNL",
-    "IRCTC"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n3e2327be9a",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "IRS details new education tax credit of up to $3,400 for 2027: Who qualifies and how does it work?",
-   "url": "https://economictimes.indiatimes.com/world/money/irs-details-new-education-tax-credit-of-up-to-3400-for-2027-who-qualifies-and-how-does-it-work/articleshow/137045973.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n2e1fc554b8",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
-   "url": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-   "site": "The Hindu",
-   "tone": 1
-  },
-  {
-   "id": "n29435edabb",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
-   "url": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n24218f270b",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-   "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
-   "site": "Mint",
-   "companies": [
-    "RRKABEL"
-   ],
-   "tone": -1
-  },
-  {
-   "id": "n0d09882b74",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "Quality rules, cheaper weight-loss drugs, AI-driven therapies to shape India's pharma market",
-   "url": "https://www.livemint.com/industry/manufacturing/indian-pharma-sector-2027-outlook-quality-rules-glp-1-ai-therapies-11796400468857.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n0247c2d388",
-   "at": "2026-12-25T23:15+05:30",
-   "title": "Viksit Bharat by 2047: Sitharaman outlines five pillars, stresses self-reliance, inclusive growth and skilling",
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/viksit-bharat-by-2047-sitharaman-outlines-five-pillars-stresses-self-reliance-inclusive-growth-and-skilling/articleshow/137045791.cms",
-   "site": "Economic Times",
-   "tone": 1
-  },
-  {
-   "id": "n47f77a2102",
-   "at": "2026-12-25T23:00+05:30",
-   "title": "Gold loan relief: Borrowers may get up to two extra years to repay loans as lenders approach RBI",
-   "url": "https://www.businesstoday.in/latest/economy/story/gold-loan-relief-borrowers-may-get-up-to-two-extra-years-to-repay-loans-as-lenders-approach-rbi-575706-2026-12-25",
-   "site": "Business Today",
-   "tone": 1
-  },
-  {
-   "id": "n66f8722dbc",
-   "at": "2026-12-25T22:30+05:30",
-   "title": "US Chip Laws: How Could They Impact China and Global Trade?",
-   "url": "https://www.deccanchronicle.com/business/economics/us-chip-laws-how-could-they-impact-china-and-global-trade-2017429",
-   "site": "deccanchronicle.com",
-   "tone": 0
-  },
-  {
-   "id": "n3db1a189dd",
-   "at": "2026-12-25T22:30+05:30",
-   "title": "CEA pitches outcome-based scheme assessment, AI safeguards in governance",
-   "url": "https://www.business-standard.com/economy/news/cea-pitches-outcome-based-scheme-assessment-ai-safeguards-in-governance-126122500713_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n78b2d64d13",
-   "at": "2026-12-25T22:15+05:30",
-   "title": "Failed UPI Transaction? RBI Mandates ₹100 Per Day Compensation For Delayed Refunds Under New Digital Payment Rules",
-   "url": "https://www.freepressjournal.in/business/failed-upi-transaction-rbi-mandates-100-per-day-compensation-for-delayed-refunds-under-new-digital-payment-rules",
-   "site": "freepressjournal.in",
-   "tone": -1
-  },
-  {
-   "id": "ne64b06bf26",
-   "at": "2026-12-25T22:00+05:30",
-   "title": "Oil Companies Face Rs 88,153 Crore Loss on Petrol, Diesel Sales Amid West Asia Crisis",
-   "url": "https://dailypioneer.com/business/oil-companies-lose-rs-88153-crore-on-petrol-diesel-sales-amid-west-asia-crisis",
-   "site": "dailypioneer.com",
-   "tone": -3
-  },
-  {
-   "id": "n8c1c0fc50d",
-   "at": "2026-12-25T22:00+05:30",
-   "title": "Japan's SMFG Plans Rs 40,000 Crore Infusion to Boost Stake in Yes Bank Beyond 51%",
-   "url": "https://dailypioneer.com/business/japans-smfg-eyes-over-51-stake-in-yes-bank-plans-rs-40000-crore-infusion",
-   "site": "dailypioneer.com",
-   "companies": [
-    "YESBANK"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n308d2f8d05",
-   "at": "2026-12-25T22:00+05:30",
-   "title": "IBJA seeks GST clarity on electronic gold receipts",
-   "url": "https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion",
-   "site": "dailypioneer.com",
-   "tone": 0
-  },
-  {
-   "id": "ned614f1471",
-   "at": "2026-12-25T21:45+05:30",
-   "title": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "ncaca67bc68",
-   "at": "2026-12-25T21:45+05:30",
-   "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "BHARATFORG"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nbbe37ec1eb",
-   "at": "2026-12-25T21:45+05:30",
-   "title": "SEBI's SME IPO overhaul to ease fundraising, but liquidity concerns remain",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece",
-   "site": "BusinessLine",
-   "tone": -2
-  },
-  {
-   "id": "nb983e2c1f0",
-   "at": "2026-12-25T21:45+05:30",
-   "title": "India could rank among the top five global gin markets: William Grant & Sons' Kartik Mohindra",
-   "url": "https://www.thehindubusinessline.com/news/national/india-could-rank-among-the-top-five-global-gin-markets-william-grant-sons-kartik-mohindra/article71856714.ece",
-   "site": "BusinessLine",
    "tone": 0
   }
  ]

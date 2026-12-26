@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2026-12-26.
+Stories and average tone cover the 90 days up to 2026-12-27.
 
 | Fund house | Stories | Tone |
 |---|---|---|
@@ -18,10 +18,10 @@ Stories and average tone cover the 90 days up to 2026-12-26.
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |
 | [Franklin Templeton Mutual Fund](franklin-templeton.md) | 17 | 0.18 |
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
-| [HDFC Mutual Fund](hdfc.md) | 62 | 0.16 |
+| [HDFC Mutual Fund](hdfc.md) | 61 | 0.16 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
 | [HSBC Mutual Fund](hsbc.md) | 6 | -0.17 |
-| [ICICI Prudential Mutual Fund](icici-prudential.md) | 42 | 0.40 |
+| [ICICI Prudential Mutual Fund](icici-prudential.md) | 41 | 0.41 |
 | [Invesco Mutual Fund](invesco.md) | 11 | 0.09 |
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |
 | [Jio BlackRock Mutual Fund](jio-blackrock.md) | 23 | 0.00 |
@@ -29,7 +29,7 @@ Stories and average tone cover the 90 days up to 2026-12-26.
 | [Kotak Mutual Fund](kotak.md) | 31 | 0.16 |
 | [LIC Mutual Fund](lic.md) | 1 | 0.00 |
 | [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 8 | 0.00 |
-| [Mirae Asset Mutual Fund](mirae-asset.md) | 40 | -0.05 |
+| [Mirae Asset Mutual Fund](mirae-asset.md) | 38 | -0.05 |
 | [Motilal Oswal Mutual Fund](motilal-oswal.md) | 9 | 0.22 |
 | Navi Mutual Fund | 0 | - |
 | [Nippon India Mutual Fund](nippon-india.md) | 29 | 0.07 |
@@ -40,10 +40,10 @@ Stories and average tone cover the 90 days up to 2026-12-26.
 | [quant Mutual Fund](quant.md) | 10 | 0.00 |
 | Quantum Mutual Fund | 0 | - |
 | [Samco Mutual Fund](samco.md) | 2 | 0.00 |
-| [SBI Mutual Fund](sbi.md) | 47 | 0.34 |
+| [SBI Mutual Fund](sbi.md) | 46 | 0.35 |
 | Shriram Mutual Fund | 0 | - |
 | [Sundaram Mutual Fund](sundaram.md) | 4 | -0.25 |
-| [Tata Mutual Fund](tata.md) | 13 | -0.08 |
+| [Tata Mutual Fund](tata.md) | 12 | -0.08 |
 | Taurus Mutual Fund | 0 | - |
 | [Trust Mutual Fund](trust.md) | 7 | 0.43 |
 | Unifi Mutual Fund | 0 | - |

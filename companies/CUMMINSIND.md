@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 1 | -0.33 |
+| 2026-12 | 4 | 0 | 1 | -0.25 |
 | 2026-11 | 8 | 0 | 5 | -1.13 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -26,6 +26,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [F&O Strategy: Short Cummins India - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/commodity-analysis/fampo-strategy-short-cummins-india/article71858664.ece) | BusinessLine | na84c997c3e |
 | 2026-12-23 | 0 | [Cummins India: KYC and KYB – Cummins India: From AI data centres to the balance sheet, how much cushion does Cummins have? Part 2 of 3](https://economictimes.indiatimes.com/prime/kyc-and-kyb-cummins-india-from-ai-data-centres-to-the-balance-sheet-how-much-cushion-does-cummins-have-part-2-of-3/primearticleshow/136966192.cms) | Economic Times | n3883e14169 |
 | 2026-12-21 | -1 | [Cummins India: KYC and KYB – Cummins India: Is this an AI stock? If data-centre building slows, how much of Cummins is exposed? Part 1 of 3](https://economictimes.indiatimes.com/prime/kyc-and-kyb-cummins-india-is-this-an-ai-stock-if-data-centre-building-slows-how-much-of-cummins-is-exposed-part-1-of-3/primearticleshow/136916297.cms) | Economic Times | n9928fb03e0 |
 | 2026-12-04 | 0 | [Buy Cummins India; target of Rs 5236: Prabhudas Lilladher](https://www.moneycontrol.com/news/business/stocks/buy-cummins-india-target-of-rs-5236-prabhudas-lilladher-2-14095727.html) | Moneycontrol | ndb02876e94 |
