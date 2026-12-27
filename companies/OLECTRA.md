@@ -6,13 +6,14 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 3 | 0 | 1.20 |
+| 2026-12 | 6 | 4 | 0 | 1.50 |
 | 2026-11 | 4 | 3 | 0 | 1.00 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 3 | [Olectra Greentech Bags ₹800 Crore Order, 700 Electric Buses To Power Bengaluru's Green Mobility](https://www.freepressjournal.in/business/olectra-greentech-bags-800-crore-order-700-electric-buses-to-power-bengalurus-green-mobility) | freepressjournal.in | order | n417b3d5778 |
 | 2026-12-27 | 0 | [Olectra Greentech to Supply 700 Electric Buses to BMTC Under ₹800 Crore Order Through Evey Trans](https://www.equitybulls.com/news/381283/olectra-greentech-supply-700-electric-buses-bmtc-under) | equitybulls.com | order | ne565892f11 |
 | 2026-11-23 | 1 | [Olectra targets fivefold revenue growth, plans ₹1,000-crore investment](https://www.thehindubusinessline.com/companies/olectra-eyes-5-fold-revenue-growth-unveils-rs-1000-crore-expansion-plan/article71733758.ece) | BusinessLine | results | nb25128e574 |
 | 2026-11-10 | 1 | [Olectra Posts 18% EBITDA Growth in Q2 FY27, Crosses 4,750 Electric Vehicle Deliveries](https://news.webindia123.com/news/Articles/Business/20261110/4518011.html) | webindia123.com | results | n361b92d286 |
@@ -22,6 +23,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 3 | [Olectra Greentech Bags ₹800 Crore Order, 700 Electric Buses To Power Bengaluru's Green Mobility](https://www.freepressjournal.in/business/olectra-greentech-bags-800-crore-order-700-electric-buses-to-power-bengalurus-green-mobility) | freepressjournal.in | n417b3d5778 |
 | 2026-12-27 | 0 | [Olectra Greentech to Supply 700 Electric Buses to BMTC Under ₹800 Crore Order Through Evey Trans](https://www.equitybulls.com/news/381283/olectra-greentech-supply-700-electric-buses-bmtc-under) | equitybulls.com | ne565892f11 |
 | 2026-12-23 | 1 | [JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes](https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html) | Business Standard | nb3037f5325 |
 | 2026-12-23 | 3 | [Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units](https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html) | Moneycontrol | nac6e4882fe |

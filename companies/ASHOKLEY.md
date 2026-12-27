@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 6 | 0 | 0.63 |
+| 2026-12 | 17 | 6 | 0 | 0.59 |
 | 2026-11 | 29 | 14 | 1 | 0.86 |
 | 2026-10 | 7 | 2 | 1 | 0.14 |
 
@@ -34,6 +34,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html) | Mint | n6b255f7bef |
 | 2026-12-22 | 1 | [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece) | BusinessLine | ndf34167c01 |
 | 2026-12-20 | 1 | [Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia](https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html) | Mint | n2bfe0c72a0 |
 | 2026-12-18 | 0 | [Ashok Leyland incorporates wholly owned subsidiary in Indonesia](https://www.thehindubusinessline.com/companies/ashok-leyland-incorporates-wholly-owned-subsidiary-in-indonesia/article71831152.ece) | BusinessLine | ncc65d3b7cb |

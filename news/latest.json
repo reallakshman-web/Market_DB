@@ -2,6 +2,252 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "na762393c18",
+   "at": "2026-12-27T14:30+05:30",
+   "title": "Idle shares, thin markets: Why India's stock lending needs a rethink",
+   "url": "https://www.moneycontrol.com/news/business/markets/idle-shares-thin-markets-why-india-s-stock-lending-needs-a-rethink-14111833.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n62dbaf70f3",
+   "at": "2026-12-27T14:30+05:30",
+   "title": "Realme super agents flag uncertainty over 17K jobs, investments: AIMRA",
+   "url": "https://www.business-standard.com/companies/news/realme-super-agents-flag-uncertainty-over-17k-jobs-investments-aimra-126122700213_1.html",
+   "site": "Business Standard",
+   "tone": -1
+  },
+  {
+   "id": "n3b329aec59",
+   "at": "2026-12-27T14:30+05:30",
+   "title": "Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027",
+   "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-this-ceo-sees-rare-opportunity-in-banking-stocks-names-top-bets-for-2027-14111864.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n12b4508452",
+   "at": "2026-12-27T14:30+05:30",
+   "title": "Delhi-NCR top market for Godrej Properties, sells homes worth Rs 40K cr since Apr 2020",
+   "url": "https://www.moneycontrol.com/news/business/companies/delhi-ncr-top-market-for-godrej-properties-sells-homes-worth-rs-40k-cr-since-apr-2020-14111863.html",
+   "site": "Moneycontrol",
+   "companies": [
+    "GODREJPROP"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nbcb7d7c703",
+   "at": "2026-12-27T14:15+05:30",
+   "title": "FPIs Pull Out ₹1.06 Lakh Crore In 2026: Will Earnings Recovery Bring Foreign Investors Back In 2027?",
+   "url": "https://www.freepressjournal.in/business/fpis-pull-out-106-lakh-crore-in-2026-will-earnings-recovery-bring-foreign-investors-back-in-2027",
+   "site": "freepressjournal.in",
+   "tone": 1
+  },
+  {
+   "id": "n417b3d5778",
+   "at": "2026-12-27T14:15+05:30",
+   "title": "Olectra Greentech Bags ₹800 Crore Order, 700 Electric Buses To Power Bengaluru's Green Mobility",
+   "url": "https://www.freepressjournal.in/business/olectra-greentech-bags-800-crore-order-700-electric-buses-to-power-bengalurus-green-mobility",
+   "site": "freepressjournal.in",
+   "companies": [
+    "OLECTRA"
+   ],
+   "tone": 3
+  },
+  {
+   "id": "nf971722d15",
+   "at": "2026-12-27T14:00+05:30",
+   "title": "From crisis management to energy security: India's oil sector outlook 2027",
+   "url": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html",
+   "site": "Business Standard",
+   "tone": -2
+  },
+  {
+   "id": "naf7d7a17ca",
+   "at": "2026-12-27T14:00+05:30",
+   "title": "Tax reforms gather pace, investors look to Budget 2027 for LTCG, STT relief",
+   "url": "https://www.business-standard.com/budget/news/tax-reforms-gather-pace-investors-look-to-budget-2027-for-ltcg-stt-relief-126122700184_1.html",
+   "site": "Business Standard",
+   "tone": 1
+  },
+  {
+   "id": "nfd7b6924a5",
+   "at": "2026-12-27T13:45+05:30",
+   "title": "Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms",
+   "site": "Economic Times",
+   "companies": [
+    "IOC",
+    "VAML"
+   ],
+   "tone": 2
+  },
+  {
+   "id": "na1c726fe95",
+   "at": "2026-12-27T13:45+05:30",
+   "title": "Oil Prices, Foreign Investment And IIP Data To Drive Stock Markets This Week",
+   "url": "https://www.rediff.com/business/report/oil-prices-foreign-investment-and-iip-data-to-drive-stock-markets-this-week/20261227.htm",
+   "site": "rediff.com",
+   "tone": 0
+  },
+  {
+   "id": "ne97c33790c",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "Gold rate today (December 27, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq",
+   "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-27-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137076659.cms",
+   "site": "Economic Times",
+   "companies": [
+    "KALYANKJIL"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "ne3fa9b74ac",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "What is the Powassan virus? Illinois man dies from rare tick-borne virus after fighting for life for 18 months, his father shares heartfelt message",
+   "url": "https://economictimes.indiatimes.com/world/us/what-is-the-powassan-virus-illinois-man-dies-from-rare-tick-borne-virus-after-fighting-for-life-for-18-months-his-father-shares-heartfelt-message/articleshow/137076775.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n83a77f4b4a",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "Defence stocks remain Dalal Street's winning trade for 4 years. Will 2027 be any different?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/defence-stocks-remain-dalal-streets-winning-trade-for-4-years-will-2027-be-any-different/articleshow/137076926.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n672b7561f1",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on",
+   "url": "https://economictimes.indiatimes.com/markets/expert-view/niftys-january-curse-anand-james-on-why-bulls-should-be-cautious-and-2-stocks-to-bet-on/articleshow/137077094.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n54acfe84df",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "2026's tax reset puts Budget 2027 focus on LTCG, STT relief",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/budget-2027-investors-seek-ltcg-and-stt-relief-after-2026-tax-reforms/articleshow/137077013.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
+   "id": "n470c48c675",
+   "at": "2026-12-27T13:30+05:30",
+   "title": "Radisson sharpens India focus on weddings, MICE; sees India among top global feeder markets: Executive",
+   "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/radisson-sharpens-india-focus-on-weddings-mice-sees-india-among-top-global-feeder-mkts-executive/articleshow/137076301.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "nc3ccc9197c",
+   "at": "2026-12-27T13:15+05:30",
+   "title": "Oil prices, foreign investors' trading activity may drive markets this week",
+   "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n99832e66a5",
+   "at": "2026-12-27T13:15+05:30",
+   "title": "CII seeks time-bound disposal of tax appeals, 2 TDS rates in FY28 budget",
+   "url": "https://www.business-standard.com/budget/news/cii-seeks-time-bound-disposal-of-tax-appeals-2-tds-rates-in-fy28-budget-126122700182_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n8e3d6dce27",
+   "at": "2026-12-27T13:15+05:30",
+   "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+   "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n16f1eb08d1",
+   "at": "2026-12-27T13:15+05:30",
+   "title": "Radisson bets on weddings, MICE as India emerges as global travel market",
+   "url": "https://www.business-standard.com/companies/news/radisson-bets-on-weddings-mice-as-india-emerges-as-global-travel-market-126122700183_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "ne6f7436a91",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "nc3a3d4cbc1",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "Why can't WhatsApp users share Mappls locations directly? MapmyIndia seeks Centre's intervention",
+   "url": "https://www.livemint.com/news/india/why-cant-whatsapp-users-share-mappls-locations-directly-mapmyindia-seeks-centres-intervention-11798349836662.html",
+   "site": "Mint",
+   "companies": [
+    "MAPMYINDIA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n6b255f7bef",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares",
+   "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html",
+   "site": "Mint",
+   "companies": [
+    "PNB",
+    "ASHOKLEY"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n688d4c8f3f",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "RBI study flags 5 major banking service failures as customers face problems even after loan repayment",
+   "url": "https://www.livemint.com/money/personal-finance/rbi-study-flags-5-major-banking-service-failures-as-customers-face-problems-even-after-loan-repayment-11798353112583.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n37bdbe0ee6",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n0dfa6b0e59",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
+   "site": "Mint",
+   "companies": [
+    "PAISALO",
+    "INOXWIND",
+    "UJJIVANSFB"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n078d3fcc40",
+   "at": "2026-12-27T12:45+05:30",
+   "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch",
+   "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
+   "site": "Mint",
+   "companies": [
+    "COALINDIA",
+    "RECLTD",
+    "IOC"
+   ],
+   "tone": 1
+  },
+  {
    "id": "nea81fa0a69",
    "at": "2026-12-27T12:30+05:30",
    "title": "Budget 2027-28: CII Seeks Just Two TDS Rates & Faster Settlement Of Tax Disputes",
@@ -1545,244 +1791,6 @@
     "KIRLOSBROS"
    ],
    "tone": 0
-  },
-  {
-   "id": "nda36b144bd",
-   "at": "2026-12-26T11:00+05:30",
-   "title": "India's Tryst With 2047, FM Sitharaman Reveals Five Keys To Economic Transformation",
-   "url": "https://www.freepressjournal.in/business/indias-tryst-with-2047-fm-sitharaman-reveals-five-keys-to-economic-transformation",
-   "site": "freepressjournal.in",
-   "tone": 0
-  },
-  {
-   "id": "nc49d2e17e6",
-   "at": "2026-12-26T11:00+05:30",
-   "title": "India Eyes Lower Fiscal Deficit Of 4-4.1% In FY28, EY Warns Of Eighth Pay Commission Spending Pressure",
-   "url": "https://www.freepressjournal.in/business/india-eyes-lower-fiscal-deficit-of-4-41-in-fy28-ey-warns-of-eighth-pay-commission-spending-pressure",
-   "site": "freepressjournal.in",
-   "tone": -3
-  },
-  {
-   "id": "n8b64096279",
-   "at": "2026-12-26T11:00+05:30",
-   "title": "Loans Repaid But Recovery Continues, RBI Study Exposes Glaring Gaps In Banking Services",
-   "url": "https://www.freepressjournal.in/business/loans-repaid-but-recovery-continues-rbi-study-exposes-glaring-gaps-in-banking-services",
-   "site": "freepressjournal.in",
-   "tone": 1
-  },
-  {
-   "id": "nef3f048b48",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Quote of the Day by Steve Jobs: 'I believe life is an intelligent thing: that things aren't random'",
-   "url": "https://www.businesstoday.in/latest/world/story/quote-of-the-day-by-steve-jobs-i-believe-life-is-an-intelligent-thing-that-things-arent-random-575709-2026-12-25",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "neb8d4515d6",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Chartist Talk: Will Nifty's 25,000 support come under pressure? Sudeep Shah bets on 2 smallcaps, cautions on Sai Life",
-   "url": "https://www.moneycontrol.com/news/business/markets/chartist-talk-will-nifty-s-25-000-support-come-under-pressure-next-week-sudeep-shah-bets-on-2-smallcaps-flags-profit-booking-risk-in-sai-life-sciences-14111499.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "SAILIFE"
-   ],
-   "tone": -1
-  },
-  {
-   "id": "nea517a4577",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Moneycontrol Pro Weekender",
-   "url": "https://www.moneycontrol.com/news/business/markets/moneycontrol-pro-weekender-the-silly-season-14111308.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "nd51222b5fe",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books",
-   "url": "https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26",
-   "site": "Business Today",
-   "companies": [
-    "CANBK",
-    "HDFCBANK",
-    "AXISBANK",
-    "BANKINDIA"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc6a76a0c91",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-   "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "na21e8314ac",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n90ae7dcad3",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "India's FTAs Need Tariff, Labour and Land Reforms to Unlock Manufacturing Growth, ETRetail",
-   "url": "https://retail.economictimes.indiatimes.com/news/industry/xmaximise-wishes-to-unlock-ftas-india-must-rationalise-liberalise-its-tariff-regime-reform-its-labour-land-markets/137053354",
-   "site": "Economic Times",
-   "tone": 1
-  },
-  {
-   "id": "n8f638c8b12",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "India Banking Credit Growth FY27: India Banking Credit Growth May Moderate in H2 FY27 as Liquidity Tightens and Inflation Rises, ETRetail",
-   "url": "https://retail.economictimes.indiatimes.com/news/industry/tight-liquidity-inflation-concerns-likely-to-moderate-banking-credit-growth-in-second-half-of-fy27/137052687",
-   "site": "Economic Times",
-   "tone": 1
-  },
-  {
-   "id": "n706ba33f9a",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Suvendu writes to Rajnath Singh seeking NCC programmes in all Bengal schools, colleges",
-   "url": "https://www.moneycontrol.com/news/business/suvendu-writes-to-rajnath-singh-seeking-ncc-programmes-in-all-bengal-schools-colleges-14111535.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "NCC"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n2d41f33555",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n07f7421bc7",
-   "at": "2026-12-26T10:45+05:30",
-   "title": "Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
-   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
-   "site": "Mint",
-   "companies": [
-    "PNB",
-    "MOTHERSON"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc15cac37f0",
-   "at": "2026-12-26T10:30+05:30",
-   "title": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?",
-   "url": "https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html",
-   "site": "Mint",
-   "companies": [
-    "MEESHO"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n58d98f1fa5",
-   "at": "2026-12-26T10:15+05:30",
-   "title": "US, EU, Canada deals open up 37% of India's export mkts",
-   "url": "https://www.newindianexpress.com/business/2026/Dec/26/us-eu-canada-deals-open-up-37-of-indias-export-mkts",
-   "site": "newindianexpress.com",
-   "tone": 0
-  },
-  {
-   "id": "n0339340b42",
-   "at": "2026-12-26T10:15+05:30",
-   "title": "Prospects of Nifty year-end rally look uncertain this time",
-   "url": "https://www.newindianexpress.com/business/2026/Dec/26/prospects-of-nifty-year-end-rally-look-uncertain-this-time",
-   "site": "newindianexpress.com",
-   "tone": 2
-  },
-  {
-   "id": "nf328b9b021",
-   "at": "2026-12-26T10:00+05:30",
-   "title": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
-   "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html",
-   "site": "Mint",
-   "companies": [
-    "AXISBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "ne158dddd8e",
-   "at": "2026-12-26T10:00+05:30",
-   "title": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-26-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944523257.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "nf25ffd914e",
-   "at": "2026-12-26T09:15+05:30",
-   "title": "Auto companies riding high, set to cross new milestones in 2026",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/auto-companies-riding-high-set-to-cross-new-milestones-in-2026/articleshow/137052522.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "ne28b1d0e94",
-   "at": "2026-12-26T09:15+05:30",
-   "title": "RBI opens door for foreign litigation funders in banks' overseas debt recovery",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-opens-door-for-foreign-litigation-funders-in-banks-overseas-debt-recovery/articleshow/137052495.cms",
-   "site": "Economic Times",
-   "tone": 1
-  },
-  {
-   "id": "nce2f8a2082",
-   "at": "2026-12-26T09:15+05:30",
-   "title": "Neogen Chemicals eyes strong earnings growth on battery chemicals push",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/neogen-bets-on-battery-chemical-business-for-growth-but-valuation-runs-hot/articleshow/137052089.cms",
-   "site": "Economic Times",
-   "tone": 2
-  },
-  {
-   "id": "nbc66965556",
-   "at": "2026-12-26T09:15+05:30",
-   "title": "Budget 2027: CEA V Anantha Nageswaran calls for reforms based on outcome, simpler digital services",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-cea-v-anantha-nageswaran-calls-for-reforms-based-on-outcome-simpler-digital-services/articleshow/137052529.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n990b9e39b3",
-   "at": "2026-12-26T09:00+05:30",
-   "title": "Trump plans to sign bill restricting China's access to AI chips, risking fresh trade tensions",
-   "url": "https://www.moneycontrol.com/news/business/trump-plans-to-sign-bill-restricting-china-s-access-to-ai-chips-risking-fresh-trade-tensions-14111488.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "n1eea1d0fac",
-   "at": "2026-12-26T09:00+05:30",
-   "title": "Daily Voice: Earnings quality to trump market momentum in 2027; IPO activity set to remain strong, says Nexedge CIO",
-   "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html",
-   "site": "Moneycontrol",
-   "tone": 1
-  },
-  {
-   "id": "nc261b0f040",
-   "at": "2026-12-26T08:30+05:30",
-   "title": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day",
-   "url": "https://economictimes.indiatimes.com/news/defence/iran-claims-four-oil-tankers-hit-naval-mines-in-strait-of-hormuz-in-a-single-day/articleshow/137051206.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "na82acde493",
-   "at": "2026-12-26T08:30+05:30",
-   "title": "Retail cash participation slips, equity derivatives trading scales 9-month high",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-cash-participation-slips-equity-derivatives-trading-scales-9-month-high/articleshow/137051990.cms",
-   "site": "Economic Times",
-   "tone": -1
   }
  ]
 }

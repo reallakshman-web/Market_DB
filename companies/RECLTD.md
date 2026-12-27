@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 3 | 0 | 0.55 |
+| 2026-12 | 12 | 4 | 0 | 0.58 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 13 | 6 | 0 | 0.62 |
 | 2026-09 | 4 | 2 | 1 | 0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
 | 2026-12-13 | 2 | [REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?](https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html) | Mint | payout | n2f303fca70 |
 | 2026-12-10 | 0 | [REC withdraws three-year bond issue after bids exceed market expectations](https://www.business-standard.com/finance/news/rec-withdraws-three-year-bond-issue-after-bids-exceed-market-expectations-126120901176_1.html) | Business Standard | capital | na07ab82454 |
 | 2026-12-04 | 1 | [Dividend yield stocks: ONGC, Coal India, PFC, REC, TCS, HCLTech among top 10 names](https://www.businesstoday.in/markets/stocks/story/dividend-yield-stocks-ongc-coal-india-pfc-rec-tcs-hcltech-among-top-10-names-571330-2026-12-04) | Business Today | payout | n8a55615e35 |
@@ -35,6 +36,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
 | 2026-12-22 | 0 | [H G Infra Engineering Ltd receives LOI from REC Power Development and Consultancy Ltd](https://www.equitybulls.com/news/381067/h-g-infra-engineering-ltd-receives-loi-rec) | equitybulls.com | n31c85d5a38 |
 | 2026-12-22 | 3 | [Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns](https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html) | Mint | n73c09d49ea |
 | 2026-12-16 | 0 | [REC Limited's Irfan Rashid honoured with PRCI's MR Ashok Kumar Memorial Award for public relations](https://dailypioneer.com/business/rec-limiteds-irfan-rashid-honoured-with-prcis-mr-ashok-kumar-memorial-award-for-public-relations) | dailypioneer.com | n79f0d5e918 |

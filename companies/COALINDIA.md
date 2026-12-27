@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 44 | 19 | 2 | 0.68 |
+| 2026-12 | 45 | 20 | 2 | 0.69 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | payout | n571f24fd5a |
 | 2026-12-24 | 0 | [Coal India permanent workforce falls 9.4%, contract employment rises 10.9%](https://www.business-standard.com/india-news/coal-india-permanent-workforce-falls-9-4-contract-employment-rises-10-9-126122400763_1.html) | Business Standard | order | n460c5848dc |
 | 2026-12-15 | 3 | [Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana](https://www.equitybulls.com/news/380690/pace-digitek-secures-rs-1-074-crore-order) | equitybulls.com | order | n5f82f75896 |
@@ -54,12 +55,12 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-14 | 1 | [Beyond Coal India, ONGC: 10 lesser-known dividend stocks with up to 19% yield - Premco, GOCL, Accelya to D-Link](https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html) | Mint | payout | nd3c00d5fd9 |
 | 2026-11-14 | 0 | [Coal India arm Mahanadi Coalfields IPO to hit Dalal Street on November 19](https://www.moneycontrol.com/news/business/ipo/coal-india-arm-mahanadi-coalfields-ipo-to-hit-dalal-street-on-november-19-14080256.html) | Moneycontrol | capital | n3ab83f31d4 |
 | 2026-11-14 | 0 | [Mahanadi Coalfields IPO: Coal India subsidiary files RHP - Latest GMP at ₹12.5; check key dates, size, valuation, more](https://www.livemint.com/market/ipo/mahanadi-coalfields-ipo-coal-india-subsidiary-files-rhp-latest-gmp-at-rs-12-5-check-key-dates-size-valuation-more-11794640652111.html) | Mint | capital | n30eab74ebc |
-| 2026-11-12 | 0 | [India's Next Billion-Dollar IPO? Coal India subsidiary Mahanadi Coalfields in line after Jio, NSE - key things to know](https://www.livemint.com/market/ipo/indias-next-billion-dollar-ipo-coal-india-subsidiary-mahanadi-coalfields-in-line-after-jio-nse-key-things-to-know-11794470804131.html) | Mint | capital | nd7ccedb334 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |
 | 2026-12-24 | 0 | [Coal India permanent workforce falls 9.4%, contract employment rises 10.9%](https://www.business-standard.com/india-news/coal-india-permanent-workforce-falls-9-4-contract-employment-rises-10-9-126122400763_1.html) | Business Standard | n460c5848dc |
 | 2026-12-22 | 0 | [Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped](https://www.newindianexpress.com/states/west-bengal/2026/Dec/21/chinakuri-mine-tragedy-six-families-reject-bodies-over-coal-india-jobs-row-20-feared-trapped) | newindianexpress.com | n8702eb7e0e |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-23 | -1 | [Mahanadi Coalfields IPO: GMP hints at muted debut. Which mutual fund schemes bought the Coal India subsidiary's shares during anchor allocation?](https://economictimes.indiatimes.com/markets/ipos/fpos/mahanadi-coalfields-ipo-gmp-hints-at-muted-debut-which-mutual-fund-schemes-bought-the-coal-india-subsidiarys-shares-during-anchor-allocation/articleshow/136088230.cms) | Economic Times | nd56b7b468d |
 | 2026-11-20 | 0 | [Top stocks to watch today: Coal India, Paytm, Ashoka Buildcon, Hexaware Tech, JK Cement, ACME Solar & 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-paytm-ashoka-buildcon-hexaware-tech-jk-cement-acme-solar-5-others-in-fo-11795140323116.html) | Mint | na5dd481a51 |
 | 2026-11-20 | 0 | [Stocks to Watch Today: Coal India, Ashoka Buildcon, Signature Global, Voltas, Paytm, Dilip Buildcon, Atul, IIFL Capital Services in focus on 20 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-coal-india-ashoka-buildcon-signature-global-voltas-paytm-dilip-buildcon-atul-iifl-capital-services-in-focus-on-20-november-14085227.html) | Moneycontrol | na600800a35 |
-| 2026-11-20 | 0 | [Stocks in news: Coal India, Paytm, ACME Solar, Jindal Steel, Hexaware Tech and Highway Infra](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-coal-india-paytm-acme-solar-jindal-steel-hexaware-tech-and-highway-infra/articleshow/135978874.cms) | Economic Times | n0c6a89c825 |

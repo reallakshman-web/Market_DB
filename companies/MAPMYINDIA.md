@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 1 | 0 | 0.33 |
+| 2026-12 | 4 | 1 | 0 | 0.25 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 3 | 0 | 0 | 0.00 |
 
@@ -20,6 +20,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Why can't WhatsApp users share Mappls locations directly? MapmyIndia seeks Centre's intervention](https://www.livemint.com/news/india/why-cant-whatsapp-users-share-mappls-locations-directly-mapmyindia-seeks-centres-intervention-11798349836662.html) | Mint | nc3a3d4cbc1 |
 | 2026-12-17 | 0 | [Mappls World beta goes live: How to access MapmyIndia's new 3D maps and navigation platform](https://www.livemint.com/technology/apps/mappls-world-beta-goes-live-how-to-access-mapmyindias-new-3d-maps-and-navigation-platform-11797495698787.html) | Mint | n0b67105c11 |
 | 2026-12-16 | 0 | [Mappls World is MapmyIndia's ambitious bet on AI-powered 3D maps](https://www.hindustantimes.com/business/mappls-world-is-mapmyindia-s-ambitious-bet-on-ai-powered-3d-maps-101797429621850.html) | Hindustan Times | nc6597e99fe |
 | 2026-12-16 | 1 | [Rohan Verma Takes On MapmyIndia CEO Role From January 18, AI & Geospatial Innovation To Drive Growth](https://www.freepressjournal.in/business/rohan-verma-takes-on-mapmyindia-ceo-role-from-january-18-ai-geospatial-innovation-to-drive-growth) | freepressjournal.in | n9d886ed4cd |

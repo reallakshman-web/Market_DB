@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 5 | 0 | 0.67 |
+| 2026-12 | 16 | 5 | 0 | 0.63 |
 | 2026-11 | 16 | 4 | 0 | 0.38 |
 | 2026-10 | 21 | 4 | 7 | -0.38 |
 | 2026-09 | 16 | 0 | 0 | 0.00 |
@@ -42,6 +42,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Delhi-NCR top market for Godrej Properties, sells homes worth Rs 40K cr since Apr 2020](https://www.moneycontrol.com/news/business/companies/delhi-ncr-top-market-for-godrej-properties-sells-homes-worth-rs-40k-cr-since-apr-2020-14111863.html) | Moneycontrol | n12b4508452 |
 | 2026-12-15 | 2 | [Improved cash flow, attractive valuations bode well for Godrej Properties](https://www.business-standard.com/companies/news/improved-cash-flow-attractive-valuations-bode-well-for-godrej-properties-126121501024_1.html) | Business Standard | nb2dad24900 |
 | 2026-12-15 | 3 | [Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html) | Mint | nafa2e72981 |
 | 2026-12-15 | 0 | [Buy Godrej Properties; target of Rs 2508: ICICI Securities](https://www.moneycontrol.com/news/business/stocks/buy-godrej-properties-target-of-rs-2508-icici-securities-14104222.html) | Moneycontrol | nef544852bd |
@@ -101,4 +102,3 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 | 2026-09-28 | 0 | [Godrej Properties partners with MICL to build luxury housing project in Mumbai; expects revenue potential of ₹6,000 cr](https://www.livemint.com/industry/real-estate/godrej-properties-partners-with-micl-to-build-luxury-housing-project-in-mumbai-expects-revenue-potential-of-rs-6-000-cr-11790587094200.html) | Mint | na23f6b5479 |
 | 2026-09-28 | 0 | [Godrej Properties to develop ₹6,000 crore luxury housing project in Mumbai](https://www.business-standard.com/companies/news/godrej-properties-to-develop-rs-6000-crore-luxury-project-in-mumbai-126092800628_1.html) | Business Standard | n07311e29fc |
 | 2026-09-28 | 0 | [Godrej Properties adds ~INR 6,000 crore luxury project in Marine Lines, South Mumbai](https://www.equitybulls.com/category.php?id=375866) | equitybulls.com | nd50f21133c |
-| 2026-09-28 | 0 | [MICL partners with Godrej Properties for development of Marines Line project](https://www.equitybulls.com/category.php?id=375867) | equitybulls.com | n0e6bff26a9 |
