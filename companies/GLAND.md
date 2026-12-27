@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 1 | 0 | 0.14 |
+| 2026-12 | 8 | 2 | 0 | 0.50 |
 | 2026-11 | 13 | 5 | 0 | 0.85 |
 | 2026-10 | 4 | 1 | 0 | 0.75 |
 | 2026-09 | 5 | 0 | 1 | -0.20 |
@@ -31,6 +31,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 3 | [Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what's next in 2027?](https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html) | Mint | n09b8e09679 |
 | 2026-12-19 | 0 | [Gland Pharma Ltd receives EIR from USFDA for Dundigal Formulation Facility](https://www.equitybulls.com/news/380933/gland-pharma-ltd-receives-eir-usfda-dundigal-formulation) | equitybulls.com | n1daff50c0d |
 | 2026-12-13 | 0 | [Divi's Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight](https://www.thehindubusinessline.com/portfolio/big-story/divis-labs-laurus-labs-anthem-biosciences-gland-pharma-and-sai-life-sciences-cdmo-sector-in-spotlight/article71805237.ece) | BusinessLine | nd60cf50fd8 |
 | 2026-12-11 | 0 | [Gland Pharma gets PAS nod from U.S. FDA for additional formulation site](https://www.thehindu.com/business/Industry/gland-pharma-gets-pas-nod-from-us-fda-for-additional-formulation-site/article71804054.ece) | The Hindu | n3a479ec9e7 |

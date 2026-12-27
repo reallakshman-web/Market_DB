@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 3 | 0 | 0.86 |
+| 2026-12 | 8 | 3 | 0 | 0.75 |
 | 2026-11 | 36 | 3 | 5 | -0.14 |
 | 2026-10 | 33 | 10 | 12 | -0.18 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Urban Company told to refund ₹26,000 with 12% interest after customer complains of shoddy job](https://www.livemint.com/news/india/urban-company-told-to-refund-26-000-with-12-interest-after-customer-complains-of-shoddy-job-heres-what-happened-11798358016029.html) | Mint | n0bd7b7a09c |
 | 2026-12-24 | 0 | [Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html) | Moneycontrol | na100796c22 |
 | 2026-12-18 | 3 | [Urban Company shares jump 8% to record high, remain above listing peak; what's behind rally? Stock up 54% in 2026](https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html) | Mint | n961de3e617 |
 | 2026-12-18 | 0 | [Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs](https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html) | Business Standard | nc8999977fb |
@@ -118,4 +119,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-10-17 | -2 | [Urban Company Q2 net loss widens to ₹182.48 crore; revenue up 41.4%](https://www.business-standard.com/companies/quarterly-results/urban-company-q2-net-loss-widens-to-182-48-crore-revenue-up-41-4-126101600949_1.html) | Business Standard | n87f3d195d2 |
 | 2026-10-17 | 1 | [Urban Company Q2 FY27: Revenue up 41%, Board approves fund raise of up to ₹2,500 Cr.](https://www.equitybulls.com/category.php?id=377120) | equitybulls.com | n8f6a9af6f0 |
 | 2026-10-16 | -2 | [Urban Company net loss widens in Q2, revenue up 41.4% - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/urban-company-net-loss-widens-in-q2-revenue-up-414/article71592903.ece) | BusinessLine | n12b1377a1d |
-| 2026-10-16 | 1 | [Urban Company's Q2 loss triples on InstaHelp burn; CEO Bhal says ready to 'respond in full' to rivals](https://economictimes.indiatimes.com/tech/startups/urban-companys-q2-loss-triples-on-instahelp-burn-ceo-bhal-says-ready-to-respond-in-full-to-rivals/articleshow/134997842.cms) | Economic Times | n542fab5670 |

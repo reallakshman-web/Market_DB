@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 8 | 0 | 2.00 |
+| 2026-12 | 12 | 9 | 0 | 2.08 |
 | 2026-11 | 8 | 2 | 2 | 0.25 |
 | 2026-10 | 24 | 19 | 0 | 1.71 |
 
@@ -42,6 +42,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 3 | [Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what's next in 2027?](https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html) | Mint | n09b8e09679 |
 | 2026-12-24 | 1 | [Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD](https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html) | Business Standard | n230e329795 |
 | 2026-12-22 | 0 | [Broker's call: Laurus Labs (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-laurus-labs-buy/article71845713.ece) | BusinessLine | n214aa87bcc |
 | 2026-12-22 | 3 | [Growing CDMO business may drive healthy earnings growth for Laurus Labs](https://www.business-standard.com/markets/news/growing-cdmo-business-may-drive-healthy-earnings-growth-for-laurus-labs-126122201094_1.html) | Business Standard | nb6a89c823b |

@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 49 | 8 | 3 | 0.29 |
+| 2026-12 | 50 | 9 | 3 | 0.32 |
 | 2026-11 | 36 | 12 | 1 | 0.58 |
 | 2026-10 | 44 | 8 | 4 | 0.11 |
 | 2026-09 | 2 | 0 | 1 | -0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [Bharat Electronics eyes growth from strong order pipeline, new products](https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html) | Business Standard | order | n6a661afeb7 |
 | 2026-12-24 | 3 | [500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price](https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html) | Mint | target, order | nb337e427c8 |
 | 2026-12-24 | 3 | [BEL bags fresh orders worth ₹1,035 crore since December 10 disclosure](https://www.business-standard.com/companies/news/bel-bags-fresh-orders-worth-1-035-crore-since-december-10-disclosure-126122400859_1.html) | Business Standard | order | n1097cddecd |
 | 2026-12-24 | 0 | [BEL bags ₹440 crore Indian Navy contract to supply two indigenous Shakti electronic warfare systems for warships](https://www.livemint.com/news/india/bel-bags-440-crore-indian-navy-contract-to-supply-two-indigenous-shakti-electronic-warfare-systems-for-warships-11798045089978.html) | Mint | order | n28f0fcdc27 |
@@ -54,12 +55,12 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-17 | 0 | [BEL Q2 results 2026 date out   Market sees up to 16% YoY revenue growth, defence order may drop — share outlook in focus](https://www.livemint.com/market/stock-market-news/bel-q2-results-2026-date-out-market-sees-up-to-16-yoy-revenue-growth-defence-order-may-drop-share-outlook-in-focus-11792223944924.html) | Mint | results, order | n5da6114ccd |
 | 2026-10-15 | 0 | [HDFC Defence Fund increase stake in HAL, Mazagon Dock, Bharat Electronics and 7 others in September](https://economictimes.indiatimes.com/mf/analysis/hdfc-defence-fund-increase-stake-in-hal-mazagon-dock-bharat-electronics-and-7-others-in-september/articleshow/134959691.cms) | Economic Times | deal | n46c996baa3 |
 | 2026-10-14 | 0 | [BEL shares: Macquarie maintains 'Outperform', sees 44% upside; check target price, Q2 preview](https://www.businesstoday.in/markets/stocks/story/bel-shares-macquarie-maintains-outperform-sees-44-upside-check-target-price-q2-preview-561451-2026-10-14) | Business Today | results, target | n60b78312ab |
-| 2026-10-14 | 0 | [BEL receives orders worth Rs.533 Crore](https://www.equitybulls.com/category.php?id=376875) | equitybulls.com | order | n0c66c7240b |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [Bharat Electronics eyes growth from strong order pipeline, new products](https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html) | Business Standard | n6a661afeb7 |
 | 2026-12-24 | 3 | [500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price](https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html) | Mint | nb337e427c8 |
 | 2026-12-24 | 3 | [BEL bags fresh orders worth ₹1,035 crore since December 10 disclosure](https://www.business-standard.com/companies/news/bel-bags-fresh-orders-worth-1-035-crore-since-december-10-disclosure-126122400859_1.html) | Business Standard | n1097cddecd |
 | 2026-12-24 | -1 | [BT Opening Bell: Sensex falls 200 pts, Nifty below 25,450; IndiGo, PowerGrid, Shriram Finance, BEL top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25450-indigo-powergrid-shriram-finance-bel-top-losers-575430-2026-12-24) | Business Today | n6ade1f3c63 |
@@ -119,4 +120,3 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-24 | 0 | [Top defence stocks to buy: Apollo Micro Systems, BEL, Data Patterns, GRSE, Zen Technologies - check Choice's top picks](https://www.livemint.com/market/stock-market-news/top-defence-stocks-to-buy-apollo-micro-systems-bel-data-patterns-grse-zen-technologies-check-choices-top-picks-11795507257890.html) | Mint | n0fc820b1c1 |
 | 2026-11-19 | 1 | [Beyond BEL and HAL: L&T, Bharat Forge, BEML among 5 defence stocks that could benefit from proposed 20% capex boost](https://www.livemint.com/market/stock-market-news/beyond-bel-and-hal-l-t-bharat-forge-beml-bel-among-6-defence-stocks-to-benefit-from-centres-proposed-20-capex-11795089244463.html) | Mint | n560a38d82b |
 | 2026-11-16 | 0 | [Stocks to watch: Ashok Leyland, BEL, Hero Moto, Coal India, Tata Motors PV](https://www.business-standard.com/markets/news/stocks-to-watch-ashok-leyland-bel-hero-moto-coal-india-jupiter-wagons-126111600057_1.html) | Business Standard | n19ef59b14c |
-| 2026-11-16 | 2 | [BEL share price: Defence PSU stock in focus on Rs 619 crore order win; key details](https://www.businesstoday.in/markets/stocks/story/bel-share-price-defence-psu-stock-in-focus-on-rs-619-crore-order-win-key-details-567539-2026-11-16) | Business Today | n0f22d6e3a8 |

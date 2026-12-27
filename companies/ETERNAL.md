@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 58 | 19 | 2 | 0.67 |
+| 2026-12 | 59 | 19 | 2 | 0.66 |
 | 2026-11 | 92 | 11 | 1 | 0.23 |
 | 2026-10 | 143 | 38 | 13 | 0.31 |
 | 2026-09 | 7 | 1 | 1 | 0.14 |
@@ -15,6 +15,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms](https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece) | BusinessLine | order | nbe79c83d74 |
 | 2026-12-25 | 0 | [Zomato parent Eternal faces Rs 98.51 crore GST demand](https://ianslive.in/zomato-parent-eternal-faces-rs-9851-crore-gst-demand--20261225170558) | ianslive.in | regulator | ndfce145548 |
 | 2026-12-25 | 0 | [Zomato Parent Eternal Faces ₹98.51 Crore GST Demand From Maharashtra Tax Authorities Over Alleged Short Payment; Company To File Appeal](https://www.freepressjournal.in/business/zomato-parent-eternal-faces-9851-crore-gst-demand-from-maharashtra-tax-authorities-over-alleged-short-payment-company-to-file-appeal) | freepressjournal.in | regulator | n9ea343f931 |
 | 2026-12-24 | 0 | [Blinkit Ceo Albinder Dhindsa: 'Placed my first order 12 years ago': Blinkit CEO Albinder Dhindsa's nostalgic post takes internet back to Grofers days](https://timesofindia.indiatimes.com/etimes/trending/placed-my-first-order-12-years-ago-blinkit-ceo-albinder-dhindsas-nostalgic-post-takes-internet-back-to-grofers-days/articleshow/137003101.cms) | Times of India | order, management | n47f64b8b29 |
@@ -54,12 +55,12 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-04 | 1 | [Sharma Ji Ki Chai sees seven-fold rise in annual orders after onboarding on Zomato](https://dailypioneer.com/india/sharma-ji-ki-chai-sees-seven-fold-rise-in-annual-orders-after-onboarding-on-zomato) | dailypioneer.com | order | n07d9371e19 |
 | 2026-11-03 | 0 | [Dhanteras 2026: Buying gold and silver coins on Blinkit, Zepto or Instamart? 5 things to check before placing an order](https://www.livemint.com/money/personal-finance/dhanteras-2026-buying-gold-and-silver-coins-on-blinkit-zepto-or-instamart-5-things-to-check-before-placing-an-order-11793705064434.html) | Mint | order | n45defba453 |
 | 2026-11-03 | 0 | [Adani Ports, Eternal, Titan, Unimech Aerospace shares among brokerage's top Diwali 2026 picks](https://www.businesstoday.in/markets/stocks/story/adani-ports-eternal-titan-unimech-aerospace-shares-among-brokerages-top-diwali-2026-picks-565420-2026-11-03) | Business Today | target | n0ee00725c9 |
-| 2026-11-03 | 0 | [Hunting for Diwali winners? 8 brokerages name 58 stocks with big upside potential; Eternal, L&T among top picks](https://economictimes.indiatimes.com/markets/stocks/news/hunting-for-diwali-winners-8-brokerages-name-58-stocks-with-big-upside-potential-eternal-lt-among-top-picks/articleshow/135482521.cms) | Economic Times | target | n6c2b88081a |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms](https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece) | BusinessLine | nbe79c83d74 |
 | 2026-12-25 | 0 | [Zomato parent Eternal faces Rs 98.51 crore GST demand](https://ianslive.in/zomato-parent-eternal-faces-rs-9851-crore-gst-demand--20261225170558) | ianslive.in | ndfce145548 |
 | 2026-12-25 | 0 | [Zomato Parent Eternal Faces ₹98.51 Crore GST Demand From Maharashtra Tax Authorities Over Alleged Short Payment; Company To File Appeal](https://www.freepressjournal.in/business/zomato-parent-eternal-faces-9851-crore-gst-demand-from-maharashtra-tax-authorities-over-alleged-short-payment-company-to-file-appeal) | freepressjournal.in | n9ea343f931 |
 | 2026-12-24 | 1 | ['Ad spend zero, sales zero': Raghav Chadha flags Zomato, Swiggy fees in Rajya Sabha as quick-commerce bills climb](https://www.livemint.com/news/india/ad-spend-zero-sales-zero-raghav-chadha-flags-zomato-swiggy-fees-in-rajya-sabha-as-quick-commerce-bills-climb-11798111557996.html) | Mint | n55abed1e37 |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-02 | 1 | [Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for bluechip companies?](https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms) | Economic Times | n988ef7de5f |
 | 2026-12-01 | 1 | [Rising costs, commissions squeeze restaurant margins; Sita Ram Diwan Chand exits Zomato](https://www.livemint.com/companies/news/rising-costs-commissions-squeeze-restaurant-margins-sita-ram-diwan-chand-exits-zomato-11796106419571.html) | Mint | nf7416ba972 |
 | 2026-11-30 | 0 | [Ownly starts charging delivery fee as Swiggy, Zomato lean on loyalty perks](https://www.thehindubusinessline.com/companies/ownly-starts-charging-delivery-fee-as-swiggy-zomato-lean-on-loyalty-perks/article71762158.ece) | BusinessLine | nd6a54ba940 |
-| 2026-11-30 | 0 | [Market wrap: ICICI Bank, Eternal, Tata Consumer, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Monday](https://economictimes.indiatimes.com/markets/stocks/news/market-wrap-icici-bank-eternal-tata-consumer-adani-ports-sez-top-gainers-and-losers-on-nifty-and-sensex-on-monday/articleshow/136296850.cms) | Economic Times | n6d0f4aed50 |

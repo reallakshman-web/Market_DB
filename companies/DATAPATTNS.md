@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 12 | 4 | 0.87 |
+| 2026-12 | 24 | 12 | 4 | 0.83 |
 | 2026-11 | 15 | 4 | 3 | 0.40 |
 | 2026-10 | 7 | 2 | 1 | 0.57 |
 
@@ -32,6 +32,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus](https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html) | Mint | n974545ea7a |
 | 2026-12-25 | 0 | [Bharat Forge, BEML And Data Patterns Selected As L1 Bidder For India's Indigenous 5th-Generation AMCA Fighter Jet Programme](https://www.freepressjournal.in/business/bharat-forge-beml-and-data-patterns-selected-as-l1-bidder-for-indias-indigenous-5th-generation-amca-fighter-jet-programme) | freepressjournal.in | n147699d257 |
 | 2026-12-23 | 2 | [Strong order pipeline, better execution to drive gains for Data Patterns](https://www.business-standard.com/markets/news/strong-order-pipeline-better-execution-to-drive-gains-for-data-patterns-126122301070_1.html) | Business Standard | n4af4a343a2 |
 | 2026-12-23 | 1 | [Divi's Labs, Acutaas, Data Patterns: Chadan Taparia is bullish on 3 stocks](https://www.business-standard.com/markets/news/divi-s-labs-acutaas-data-patterns-chadan-taparia-is-bullish-on-3-stocks-126122300095_1.html) | Business Standard | nbc55a1bd86 |

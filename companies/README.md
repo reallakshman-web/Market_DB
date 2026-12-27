@@ -17,7 +17,7 @@
 | [Indian Bank (INDIANB)](INDIANB.md) | 80 | 0.23 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 77 | 0.10 |
 | [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 81 | -0.88 |
-| [Yes Bank (YESBANK)](YESBANK.md) | 156 | -0.17 |
+| [Yes Bank (YESBANK)](YESBANK.md) | 157 | -0.17 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 42 | -0.12 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 68 | 0.22 |
@@ -159,7 +159,7 @@
 | [Sonata Software (SONATSOFTW)](SONATSOFTW.md) | 7 | 0.00 |
 | [Tanla Platforms (TANLA)](TANLA.md) | 10 | -0.20 |
 | [Zensar Technologies (ZENSARTECH)](ZENSARTECH.md) | 12 | 0.75 |
-| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 299 | 0.35 |
+| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 300 | 0.35 |
 | [Swiggy (SWIGGY)](SWIGGY.md) | 205 | 0.07 |
 | [FSN E-Commerce (NYKAA)](NYKAA.md) | 94 | 0.63 |
 | [Info Edge (NAUKRI)](NAUKRI.md) | 51 | 0.47 |
@@ -176,7 +176,7 @@
 | [PhysicsWallah (PWL)](PWL.md) | 33 | 0.88 |
 | [RentoMojo (RENTOMOJO)](RENTOMOJO.md) | 1 | 0.00 |
 | [TBO Tek (TBOTEK)](TBOTEK.md) | 2 | 1.00 |
-| [Urban Company (URBANCO)](URBANCO.md) | 76 | -0.07 |
+| [Urban Company (URBANCO)](URBANCO.md) | 77 | -0.06 |
 | [Bharti Airtel (BHARTIARTL)](BHARTIARTL.md) | 291 | 0.37 |
 | [Vodafone Idea (IDEA)](IDEA.md) | 108 | 0.16 |
 | [Indus Towers (INDUSTOWER)](INDUSTOWER.md) | 24 | 0.08 |
@@ -184,7 +184,7 @@
 | [HFCL (HFCL)](HFCL.md) | 72 | 1.03 |
 | [Bharti Hexacom (BHARTIHEXA)](BHARTIHEXA.md) | 5 | 0.00 |
 | [ITI Ltd (ITI)](ITI.md) | 2 | 1.50 |
-| [RailTel Corporation (RAILTEL)](RAILTEL.md) | 56 | 0.39 |
+| [RailTel Corporation (RAILTEL)](RAILTEL.md) | 57 | 0.39 |
 | [Sterlite Technologies (STLTECH)](STLTECH.md) | 16 | 0.50 |
 | [Tejas Networks (TEJASNET)](TEJASNET.md) | 13 | 0.54 |
 | [Tata Teleservices Maharashtra (TTML)](TTML.md) | 2 | 1.50 |
@@ -292,7 +292,7 @@
 | [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 236 | 0.22 |
 | [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 220 | 0.22 |
 | [Ola Electric (OLAELEC)](OLAELEC.md) | 112 | -0.07 |
-| [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 188 | 0.15 |
+| [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 189 | 0.15 |
 | [Ather Energy (ATHERENERG)](ATHERENERG.md) | 44 | 1.02 |
 | [Belrise Industries (BELRISE)](BELRISE.md) | 12 | 0.92 |
 | [CEAT (CEATLTD)](CEATLTD.md) | 12 | 0.25 |
@@ -307,7 +307,7 @@
 | [JK Tyre (JKTYRE)](JKTYRE.md) | 25 | 0.64 |
 | [Minda Corporation (MINDACORP)](MINDACORP.md) | 9 | 0.00 |
 | [Motherson Sumi Wiring (MSUMI)](MSUMI.md) | 7 | 0.71 |
-| [Olectra Greentech (OLECTRA)](OLECTRA.md) | 10 | 1.30 |
+| [Olectra Greentech (OLECTRA)](OLECTRA.md) | 11 | 1.45 |
 | [Ramkrishna Forgings (RKFORGE)](RKFORGE.md) | 8 | 0.75 |
 | [Sansera Engineering (SANSERA)](SANSERA.md) | 8 | 0.50 |
 | [Schaeffler India (SCHAEFFLER)](SCHAEFFLER.md) | 15 | 0.20 |
@@ -330,7 +330,7 @@
 | [Alkem Laboratories (ALKEM)](ALKEM.md) | 22 | -0.36 |
 | [Biocon (BIOCON)](BIOCON.md) | 38 | 0.00 |
 | [Glenmark Pharmaceuticals (GLENMARK)](GLENMARK.md) | 33 | -0.09 |
-| [Laurus Labs (LAURUSLABS)](LAURUSLABS.md) | 43 | 1.51 |
+| [Laurus Labs (LAURUSLABS)](LAURUSLABS.md) | 44 | 1.55 |
 | [Syngene International (SYNGENE)](SYNGENE.md) | 5 | 2.00 |
 | [Abbott India (ABBOTINDIA)](ABBOTINDIA.md) | 1 | 0.00 |
 | [Acutaas Chemicals (ACUTAAS)](ACUTAAS.md) | 12 | 0.50 |
@@ -345,7 +345,7 @@
 | [Concord Biotech (CONCORDBIO)](CONCORDBIO.md) | 4 | 0.25 |
 | [Emcure Pharmaceuticals (EMCURE)](EMCURE.md) | 24 | 0.75 |
 | [Eris Lifesciences (ERIS)](ERIS.md) | 5 | 0.40 |
-| [Gland Pharma (GLAND)](GLAND.md) | 29 | 0.48 |
+| [Gland Pharma (GLAND)](GLAND.md) | 30 | 0.57 |
 | [GlaxoSmithKline Pharmaceuticals (GLAXO)](GLAXO.md) | 3 | -0.33 |
 | [Granules India (GRANULES)](GRANULES.md) | 10 | 0.50 |
 | [Ipca Laboratories (IPCALAB)](IPCALAB.md) | 2 | 0.00 |
@@ -528,7 +528,7 @@
 | [Time Technoplast (TIMETECHNO)](TIMETECHNO.md) | 5 | 0.60 |
 | [Vinati Organics (VINATIORGA)](VINATIORGA.md) | 3 | 0.33 |
 | [DLF (DLF)](DLF.md) | 91 | 0.31 |
-| [Godrej Properties (GODREJPROP)](GODREJPROP.md) | 55 | 0.15 |
+| [Godrej Properties (GODREJPROP)](GODREJPROP.md) | 56 | 0.14 |
 | [Oberoi Realty (OBEROIRLTY)](OBEROIRLTY.md) | 18 | 0.50 |
 | [Prestige Estates (PRESTIGE)](PRESTIGE.md) | 42 | 0.19 |
 | [Lodha Developers (LODHA)](LODHA.md) | 54 | 0.17 |
@@ -600,7 +600,7 @@
 | [Triveni Turbine (TRITURBINE)](TRITURBINE.md) | 2 | 1.00 |
 | [Zetwerk (ZETWERK)](ZETWERK.md) | 87 | 0.13 |
 | [Hindustan Aeronautics (HAL)](HAL.md) | 133 | 0.53 |
-| [Bharat Electronics (BEL)](BEL.md) | 129 | 0.31 |
+| [Bharat Electronics (BEL)](BEL.md) | 130 | 0.32 |
 | [Bharat Dynamics (BDL)](BDL.md) | 12 | 0.25 |
 | [Mazagon Dock Shipbuilders (MAZDOCK)](MAZDOCK.md) | 30 | -0.10 |
 | [Cochin Shipyard (COCHINSHIP)](COCHINSHIP.md) | 56 | -0.09 |
@@ -609,7 +609,7 @@
 | [Astra Microwave (ASTRAMICRO)](ASTRAMICRO.md) | 10 | 0.70 |
 | [Azad Engineering (AZAD)](AZAD.md) | 26 | 0.81 |
 | [BEML (BEML)](BEML.md) | 57 | 1.04 |
-| [Data Patterns (DATAPATTNS)](DATAPATTNS.md) | 45 | 0.67 |
+| [Data Patterns (DATAPATTNS)](DATAPATTNS.md) | 46 | 0.65 |
 | [Garden Reach Shipbuilders (GRSE)](GRSE.md) | 56 | 0.79 |
 | [ideaForge (IDEAFORGE)](IDEAFORGE.md) | 11 | 1.27 |
 | [Mishra Dhatu Nigam (MIDHANI)](MIDHANI.md) | 9 | 0.89 |
