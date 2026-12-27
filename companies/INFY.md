@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 82 | 12 | 25 | -0.32 |
+| 2026-12 | 83 | 12 | 26 | -0.33 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | -1 | [IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals](https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html) | Mint | n0fa70c6f18 |
 | 2026-12-26 | -1 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%](https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece) | BusinessLine | ned293f63a3 |
 | 2026-12-26 | -1 | [Infosys, TCS H-1B Visa Registrations Plunge Over 90% After US Imposes $100,000 Fee, Despite Sharp Rise In FY26 Approvals](https://www.freepressjournal.in/business/infosys-tcs-h-1b-visa-registrations-plunge-over-90-after-us-imposes-100000-fee-despite-sharp-rise-in-fy26-approvals) | freepressjournal.in | nc89dc4a980 |
 | 2026-12-26 | 0 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%](https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html) | Business Standard | nb36c0f8017 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-11 | 0 | [H-1B wage shock hits IT stocks, Infosys in focus - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/h-1b-wage-shock-hits-it-stocks-infosys-in-focus/article71802976.ece) | BusinessLine | n64eb359ebe |
 | 2026-12-11 | 0 | [Infosys, TCS, other IT stocks in focus afterUSraises minimum salaries for H-1B workers. What to expect?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-in-focus-afterusraises-minimum-salaries-for-h-1b-workers-what-to-expect/articleshow/136642192.cms) | Economic Times | n333aebd60b |
 | 2026-12-10 | 0 | [Infosys selected to implement Sri Lanka's digital identity project](https://www.thehindubusinessline.com/info-tech/infosys-selected-to-implement-sri-lankas-digital-identity-project/article71799937.ece) | BusinessLine | n9cc298d0d1 |
-| 2026-12-10 | -1 | [Infosys, TCS, HCL Tech, other IT stocks fall up to 3%, snap four-day winning streak. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-hcl-tech-other-it-stocks-fall-up-to-3-snap-four-day-winning-streak-heres-why/articleshow/136611240.cms) | Economic Times | n1c63d3fba3 |

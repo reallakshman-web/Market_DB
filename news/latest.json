@@ -2,6 +2,95 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "ne8379d66c0",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+   "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "n9604ca294a",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+   "site": "Mint",
+   "companies": [
+    "GOKEX",
+    "NATCOPHARM",
+    "ENGINERSIN",
+    "ADANIPOWER"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n940aaeb1c9",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+   "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
+   "site": "Mint",
+   "tone": 2
+  },
+  {
+   "id": "n8831da64b6",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+   "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n5a0569db80",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n3f464a3a4f",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January",
+   "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html",
+   "site": "Mint",
+   "companies": [
+    "SBIN",
+    "HDFCBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n154f84cf72",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+   "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-27-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944516503.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n0fa70c6f18",
+   "at": "2026-12-27T09:00+05:30",
+   "title": "IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals",
+   "url": "https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html",
+   "site": "Mint",
+   "companies": [
+    "INFY",
+    "TCS"
+   ],
+   "tone": -1
+  },
+  {
+   "id": "n7e137388ee",
+   "at": "2026-12-27T07:30+05:30",
+   "title": "YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Is",
+   "url": "https://theshillongtimes.com/2026/12/27/yearenders-2026-left-to-right-salman-khan-and-varun-dhawan-during-a-press-conference-for-the-iifa-awards-in-mumbai-on-october-22-singer-and-fenty-beauty-ceo-and-co-founder-rihanna-along-with-relia/",
+   "site": "theshillongtimes.com",
+   "companies": [
+    "RELIANCE"
+   ],
+   "tone": 0
+  },
+  {
    "id": "nbe8aa02ff4",
    "at": "2026-12-27T04:00+05:30",
    "title": "Homestead exemption deadline December 31: Homestead exemption 2027: Who must apply by December 31 in Florida, Minnesota and Alabama to save thousands in property taxes?",
@@ -1698,81 +1787,6 @@
    "title": "The case against listing of Tata Sons in the interest of India's future",
    "url": "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html",
    "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n9cf6cd87a0",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "GTRI says India should stay out of US debate on offshoring of jobs",
-   "url": "https://www.business-standard.com/economy/news/gtri-says-india-should-stay-out-of-us-debate-on-offshoring-of-jobs-126122500509_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n642da2d323",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "Japan automakers log record China investment deficit as sales drop",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-   "site": "asia.nikkei.com",
-   "tone": -1
-  },
-  {
-   "id": "n2718e65d33",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "EPFO members flag job record anomalies after shift to centralised database",
-   "url": "https://www.business-standard.com/economy/news/epfo-members-flag-job-record-anomalies-after-shift-to-centralised-database-126121700928_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n10b9d5f774",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "From laboratories to markets: The hard road ahead for Indian deeptech",
-   "url": "https://www.business-standard.com/technology/tech-news/from-laboratories-to-markets-the-hard-road-ahead-for-indian-deeptech-126122500795_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n0b5a635d56",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "Finance minister outlines five markers for India's 2047 development goal",
-   "url": "https://www.business-standard.com/economy/news/finance-minister-outlines-five-markers-for-india-s-2047-development-goal-126122500827_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n058bb615be",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "India's premium over emerging-market peers widens despite valuation dip",
-   "url": "https://www.business-standard.com/markets/news/india-s-premium-over-emerging-market-peers-widens-despite-valuation-dip-126122500601_1.html",
-   "site": "Business Standard",
-   "tone": -1
-  },
-  {
-   "id": "n6ba048cab7",
-   "at": "2026-12-26T01:00+05:30",
-   "title": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
-   "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n1f67c073b6",
-   "at": "2026-12-26T00:45+05:30",
-   "title": "Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup's collapse?",
-   "url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html",
-   "site": "Mint",
-   "tone": -3
-  },
-  {
-   "id": "n01ba35fee5",
-   "at": "2026-12-26T00:15+05:30",
-   "title": "Canara Bank e-Passbook app to discontinue from this date; What it means for customers and & how to check your statements",
-   "url": "https://www.livemint.com/money/canara-bank-e-passbook-app-to-discontinue-from-this-date-what-it-means-for-customers-and-how-to-check-your-state-11798215494991.html",
-   "site": "Mint",
-   "companies": [
-    "CANBK"
-   ],
    "tone": 0
   }
  ]

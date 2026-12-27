@@ -6,7 +6,7 @@ Listed on NSE. Textiles. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 5 | 0 | 1.57 |
+| 2026-12 | 8 | 5 | 0 | 1.38 |
 | 2026-11 | 15 | 9 | 1 | 0.87 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 
@@ -25,6 +25,7 @@ Listed on NSE. Textiles. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
 | 2026-12-17 | 0 | [How India-EU trade deal will impact Gokaldas Exports, SRF, Bharat Forge stocks and others - Explained; check list here](https://www.livemint.com/market/stock-market-news/how-india-eu-trade-deal-will-impact-gokaldas-exports-srf-bharat-forge-stocks-and-others-explained-check-list-here-11797480795237.html) | Mint | n6806033cbb |
 | 2026-12-15 | 0 | [Trade deals could lift India's apparel exports 12-15% annually: Gokaldas Exports MD](https://economictimes.indiatimes.com/news/economy/foreign-trade/trade-deals-could-lift-indias-apparel-exports-12-15-annually-gokaldas-exports-md/articleshow/136762225.cms) | Economic Times | n75bf039cc7 |
 | 2026-12-15 | 2 | [India-US trade deal: Avanti Feeds, Apex Frozen Foods, Gokaldas Exports, Pearl Global rally up to 14% - how will textiles, seafood exporters benefit](https://www.moneycontrol.com/news/business/markets/india-us-trade-deal-avanti-feeds-apex-frozen-foods-gokaldas-exports-pearl-global-rally-up-to-14-how-will-textiles-seafood-exporters-benefit-14104120.html) | Moneycontrol | ncec13473d4 |

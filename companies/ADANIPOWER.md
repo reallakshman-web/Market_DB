@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 33 | 8 | 6 | 0.15 |
+| 2026-12 | 34 | 8 | 6 | 0.15 |
 | 2026-11 | 37 | 13 | 2 | 0.70 |
 | 2026-10 | 41 | 15 | 5 | 0.49 |
 | 2026-09 | 7 | 2 | 1 | 0.29 |
@@ -60,6 +60,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
 | 2026-12-24 | 0 | [Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts](https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html) | Mint | n98af67dbbf |
 | 2026-12-24 | -2 | [Adani Power: Up 50% from 52 week low, Nuvama initiates coverage; says this](https://www.businesstoday.in/markets/stocks/story/adani-power-up-from-52-week-low-nuvama-initiates-coverage-says-this-575436-2026-12-24) | Business Today | ne7a3aab234 |
 | 2026-12-23 | 1 | [Ion Exchange shares gain 5% after securing ₹199 crore order from Adani Power](https://www.businesstoday.in/markets/stocks/story/ion-exchange-shares-gain-5-after-securing-rs199-crore-adani-power-order-575249-2026-12-23) | Business Today | nb284d7006b |
@@ -119,4 +120,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-05 | 0 | [Stocks to Watch Today: Adani Power, Cupid, Aurobindo Pharma, BSE, Apollo Hospitals, Lenskart, Nykaa, Dabur, Entero Healthcare, Shipping Corporation in focus on 5 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-adani-power-cupid-aurobindo-pharma-bse-apollo-hospitals-lenskart-nykaa-dabur-entero-healthcare-shipping-corporation-in-focus-on-5-november-14070409.html) | Moneycontrol | n4cfc0b18d6 |
 | 2026-11-04 | 0 | [BHEL bags projects worth up to ₹28,000 cr from Adani Power](https://www.thehindubusinessline.com/companies/bhel-bags-projects-worth-up-to-28000-cr-from-adani-power/article71664671.ece) | BusinessLine | n3ddbea976a |
 | 2026-11-04 | 1 | [BHEL Share Price Jumps 5% on securing ₹28,000 crore Orders from Adani Power](https://www.indiainfoline.com/news/companies/bhel-share-price-jumps-5-on-securing-28000-crore-orders-from-adani-power) | indiainfoline.com | n02b3304f2a |
-| 2026-11-04 | 0 | [BHEL Secures Rs 28,000 Crore Projects from Adani Power for Thermal Power Plants](https://dailypioneer.com/business/bhel-bags-projects-worth-up-to-rs-28000-cr-from-adani-power) | dailypioneer.com | ncd5753487f |

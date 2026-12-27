@@ -4,9 +4,9 @@
 
 | Company | Stories | Tone |
 |---|---|---|
-| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 482 | 0.14 |
+| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 483 | 0.14 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 202 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 551 | 0.04 |
+| [State Bank of India (SBIN)](SBIN.md) | 552 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 140 | 0.51 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 170 | 0.26 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 78 | 0.14 |
@@ -123,8 +123,8 @@
 | [Tata Capital (TATACAP)](TATACAP.md) | 41 | 0.59 |
 | [UTI Asset Management (UTIAMC)](UTIAMC.md) | 11 | 0.18 |
 | [Zaggle Prepaid (ZAGGLE)](ZAGGLE.md) | 19 | 0.11 |
-| [Tata Consultancy Services (TCS)](TCS.md) | 401 | 0.38 |
-| [Infosys (INFY)](INFY.md) | 336 | 0.07 |
+| [Tata Consultancy Services (TCS)](TCS.md) | 402 | 0.38 |
+| [Infosys (INFY)](INFY.md) | 337 | 0.07 |
 | [HCL Technologies (HCLTECH)](HCLTECH.md) | 116 | 0.41 |
 | [Wipro (WIPRO)](WIPRO.md) | 194 | 0.26 |
 | [Tech Mahindra (TECHM)](TECHM.md) | 134 | 0.75 |
@@ -194,7 +194,7 @@
 | [Network18 (NETWORK18)](NETWORK18.md) | 9 | 0.44 |
 | [Prime Focus (PFOCUS)](PFOCUS.md) | 13 | 0.69 |
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
-| [Reliance Industries (RELIANCE)](RELIANCE.md) | 346 | 0.39 |
+| [Reliance Industries (RELIANCE)](RELIANCE.md) | 347 | 0.39 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 162 | 0.43 |
 | [Coal India (COALINDIA)](COALINDIA.md) | 177 | 0.53 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 59 | 0.44 |
@@ -214,7 +214,7 @@
 | [NTPC (NTPC)](NTPC.md) | 106 | 0.44 |
 | [Power Grid Corporation (POWERGRID)](POWERGRID.md) | 54 | 1.07 |
 | [Adani Green Energy (ADANIGREEN)](ADANIGREEN.md) | 74 | 0.26 |
-| [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 114 | 0.44 |
+| [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 115 | 0.43 |
 | [Adani Energy Solutions (ADANIENSOL)](ADANIENSOL.md) | 33 | 0.82 |
 | [Adani Total Gas (ATGL)](ATGL.md) | 15 | 1.13 |
 | [Tata Power (TATAPOWER)](TATAPOWER.md) | 132 | 0.30 |
@@ -351,7 +351,7 @@
 | [Ipca Laboratories (IPCALAB)](IPCALAB.md) | 2 | 0.00 |
 | [Jubilant Pharmova (JUBLPHARMA)](JUBLPHARMA.md) | 8 | 0.25 |
 | [Marksans Pharma (MARKSANS)](MARKSANS.md) | 7 | -0.86 |
-| [Natco Pharma (NATCOPHARM)](NATCOPHARM.md) | 16 | -0.25 |
+| [Natco Pharma (NATCOPHARM)](NATCOPHARM.md) | 17 | -0.24 |
 | [Neuland Laboratories (NEULANDLAB)](NEULANDLAB.md) | 3 | -0.33 |
 | [OneSource Specialty Pharma (ONESOURCE)](ONESOURCE.md) | 4 | 2.75 |
 | Pfizer India (PFIZER) | 0 | - |
@@ -468,7 +468,7 @@
 | [Vishal Mega Mart (VMM)](VMM.md) | 12 | 0.00 |
 | [Westlife Foodworld (WESTLIFE)](WESTLIFE.md) | 7 | 0.57 |
 | [Alok Industries (ALOKINDS)](ALOKINDS.md) | 1 | 0.00 |
-| [Gokaldas Exports (GOKEX)](GOKEX.md) | 23 | 1.04 |
+| [Gokaldas Exports (GOKEX)](GOKEX.md) | 24 | 1.00 |
 | [KPR Mill (KPRMILL)](KPRMILL.md) | 2 | 0.00 |
 | Trident Ltd (TRIDENT) | 0 | - |
 | [Vardhman Textiles (VTL)](VTL.md) | 1 | 0.00 |
@@ -548,7 +548,7 @@
 | [NBCC India (NBCC)](NBCC.md) | 57 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |
 | [Ashoka Buildcon (ASHOKA)](ASHOKA.md) | 38 | 0.63 |
-| [Engineers India (ENGINERSIN)](ENGINERSIN.md) | 11 | 0.82 |
+| [Engineers India (ENGINERSIN)](ENGINERSIN.md) | 12 | 0.75 |
 | [G R Infraprojects (GRINFRA)](GRINFRA.md) | 2 | 1.50 |
 | [Hindustan Construction Company (HCC)](HCC.md) | 11 | 0.64 |
 | [IRB Infrastructure (IRB)](IRB.md) | 11 | 0.55 |

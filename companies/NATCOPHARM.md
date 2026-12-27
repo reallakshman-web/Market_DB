@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 1 | 0 | 0.33 |
+| 2026-12 | 4 | 1 | 0 | 0.25 |
 | 2026-11 | 10 | 0 | 2 | -0.50 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -25,6 +25,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
 | 2026-12-22 | 0 | [Stock to buy today: Natco Pharma (₹853.60) - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-natco-pharma85360/article71841156.ece) | BusinessLine | n3b648bad98 |
 | 2026-12-20 | 1 | [Midcap, smallcap indices outperform; BLS International, Aster DM, Natco Pharma gain up to 22%](https://www.moneycontrol.com/news/business/stocks/midcap-smallcap-indices-outperform-bls-international-aster-dm-natco-pharma-gain-up-to-22-14107729.html) | Moneycontrol | n9b79948d6b |
 | 2026-12-14 | 0 | [Natco Pharma shares jump 5% after 3% fall in 2026; market experts see more returns in future](https://www.livemint.com/market/stock-market-news/natco-pharma-shares-jump-5-after-3-fall-in-2026-market-experts-see-more-returns-in-future-check-target-stoploss-11797224607139.html) | Mint | nea026027d2 |
