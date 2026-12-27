@@ -2,6 +2,22 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nbe8aa02ff4",
+   "at": "2026-12-27T04:00+05:30",
+   "title": "Homestead exemption deadline December 31: Homestead exemption 2027: Who must apply by December 31 in Florida, Minnesota and Alabama to save thousands in property taxes?",
+   "url": "https://economictimes.indiatimes.com/world/money/homestead-exemption-2027-who-must-apply-by-december-31-in-florida-minnesota-and-alabama-to-save-thousands-in-property-taxes/articleshow/137066074.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n423148dae4",
+   "at": "2026-12-27T04:00+05:30",
+   "title": "Senior tax deduction eligibility rules 2026: Seniors can deduct up to $6,000 extra on 2026 taxes. Here's who qualifies and what to do before Dec. 31",
+   "url": "https://economictimes.indiatimes.com/world/money/seniors-can-deduct-up-to-6000-extra-on-2026-taxes-heres-who-qualifies-and-what-to-do-before-dec-31/articleshow/137064491.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
    "id": "ne9cef8536b",
    "at": "2026-12-27T01:45+05:30",
    "title": "Investing in US stocks: Which platform works the best for you",
@@ -1756,25 +1772,6 @@
    "site": "Mint",
    "companies": [
     "CANBK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n3a6688960e",
-   "at": "2026-12-26T00:00+05:30",
-   "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-   "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-   "site": "The Hindu",
-   "tone": 0
-  },
-  {
-   "id": "nb576023230",
-   "at": "2026-12-25T23:30+05:30",
-   "title": "Infosys Banking: AI agents to reshape bank customer relationships by 2027",
-   "url": "https://www.deccanherald.com/business/ai-agents-may-have-an-upper-hand-over-traditional-banking-channels-in-2027-infosys-global-banking-head-dennis-gada-4267627",
-   "site": "deccanherald.com",
-   "companies": [
-    "INFY"
    ],
    "tone": 0
   }
