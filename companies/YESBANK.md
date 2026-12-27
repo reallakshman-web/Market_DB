@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 5 | 2 | 0.20 |
+| 2026-12 | 16 | 5 | 2 | 0.19 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Japan's SMBC eyes driver's seat at Yes Bank with 51% holding](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms) | Economic Times | nb5d7917b48 |
 | 2026-12-25 | 1 | [Japan's SMFG Plans Rs 40,000 Crore Infusion to Boost Stake in Yes Bank Beyond 51%](https://dailypioneer.com/business/japans-smfg-eyes-over-51-stake-in-yes-bank-plans-rs-40000-crore-infusion) | dailypioneer.com | n8c1c0fc50d |
 | 2026-12-25 | 1 | [Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027](https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html) | Mint | n1c67c3758a |
 | 2026-12-25 | 0 | [Japan's SMFG wants to double stake in Yes Bank to over 51%, infuse up to ₹40,000 crore: Report](https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25) | Business Today | nb15481b099 |
@@ -118,4 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-29 | -1 | [Yes Bank shares extend decline to 26% in October, hit a multi-year low. Why are investors turning cautious?](https://www.livemint.com/market/stock-market-news/yes-bank-shares-extend-decline-to-26-in-october-hit-a-multi-year-low-why-are-investors-turning-cautious-11793273761294.html) | Mint | n3767695e29 |
 | 2026-10-29 | 0 | [Individual investors in Yes Bank's AT-1 bonds request RBI to ensure implementation of SC judgment](https://www.thehindubusinessline.com/money-and-banking/individual-investors-in-yes-banks-at-1-bonds-request-rbi-to-ensure-implementation-of-sc-judgment/article71636503.ece) | BusinessLine | n768251dd58 |
 | 2026-10-27 | 0 | [Yes Bank AT1 bondholders seek regulatory, govt intervention to enforce SC order](https://www.livemint.com/companies/yes-bank-at-1-bondholders-investors-rbi-sebi-supreme-court-11793103014785.html) | Mint | nbacb33ea68 |
-| 2026-10-26 | 0 | [Yes Bank AT-1 bonds: Who will examine administrator's role?](https://economictimes.indiatimes.com/opinion/et-commentary/yes-bank-at-1-bonds-who-will-examine-administrators-role/articleshow/135216667.cms) | Economic Times | na108120c37 |

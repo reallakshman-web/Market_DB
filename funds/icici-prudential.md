@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 1 | 0 | 0.11 |
+| 2026-12 | 10 | 1 | 0 | 0.10 |
 | 2026-11 | 6 | 2 | 0 | 0.33 |
 | 2026-10 | 26 | 10 | 5 | 0.54 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | capital | nbf6a19007e |
 | 2026-12-12 | 0 | [IRDAI clears ICICI Prudential Mutual Fund to acquire up to 9.95% stake in ICICI Lombard](https://www.moneycontrol.com/news/business/markets/irdai-clears-icici-prudential-mutual-fund-to-acquire-up-to-9-95-stake-in-icici-lombard-14102432.html) | Moneycontrol | deal | n37f7e0fd2f |
 | 2026-12-08 | 0 | [Tata Realty: ICICI Prudential AMC Acquires Mumbai's Intellion Square IT Park for ₹1,370 Crore, ETRealty](https://realty.economictimes.indiatimes.com/news/commercial/icici-prudential-amc-acquires-intellion-square-it-park-in-mumbai-for-1370-crore/136553363) | Economic Times | deal | n381fdfc33a |
 | 2026-11-23 | 0 | [ICICI Prudential AMC Appoints Prof. Sadhu Trilochan Sastry as Independent Director, Reappoints Preeti Reddy](https://www.equitybulls.com/news/379452/icici-prudential-amc-appoints-prof-sadhu-trilochan-sastry) | equitybulls.com | management | n006a04cd97 |
@@ -41,6 +42,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | nbf6a19007e |
 | 2026-12-24 | 0 | [Stock to buy today: ICICI Pru AMC (₹2,957.85) - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-icici-pru-amc295785/article71848801.ece) | BusinessLine | n9a3d5c9161 |
 | 2026-12-22 | 0 | [Where to invest in 2027: Manish Banthia CIO at ICICI Prudential AMC on corporate bonds, SIPs, gold and arbitrage funds](https://www.moneycontrol.com/news/business/personal-finance/where-to-invest-in-2027-manish-banthia-cio-at-icici-prudential-amc-on-corporate-bonds-sips-gold-and-arbitrage-funds-14107019.html) | Moneycontrol | n244168ea15 |
 | 2026-12-13 | 1 | [ICICI Prudential Mutual Fund receives IRDAI approval for acquiring upto 9.95% in HDFC Life Insurance Company Ltd](https://www.equitybulls.com/news/380551/icici-prudential-mutual-fund-receives-irdai-approval) | equitybulls.com | ndef0607501 |

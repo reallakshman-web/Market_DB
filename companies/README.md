@@ -6,7 +6,7 @@
 |---|---|---|
 | [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 483 | 0.14 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 202 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 552 | 0.04 |
+| [State Bank of India (SBIN)](SBIN.md) | 553 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 140 | 0.51 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 170 | 0.26 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 78 | 0.14 |
@@ -15,9 +15,9 @@
 | [Canara Bank (CANBK)](CANBK.md) | 89 | -0.03 |
 | [Union Bank of India (UNIONBANK)](UNIONBANK.md) | 55 | 0.42 |
 | [Indian Bank (INDIANB)](INDIANB.md) | 80 | 0.23 |
-| [Bank of India (BANKINDIA)](BANKINDIA.md) | 76 | 0.11 |
+| [Bank of India (BANKINDIA)](BANKINDIA.md) | 77 | 0.10 |
 | [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 81 | -0.88 |
-| [Yes Bank (YESBANK)](YESBANK.md) | 155 | -0.17 |
+| [Yes Bank (YESBANK)](YESBANK.md) | 156 | -0.17 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 42 | -0.12 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 68 | 0.22 |
@@ -53,7 +53,7 @@
 | [Indian Renewable Energy Development Agency (IREDA)](IREDA.md) | 37 | 0.22 |
 | [Power Finance Corporation (PFC)](PFC.md) | 18 | 0.78 |
 | [REC (RECLTD)](RECLTD.md) | 30 | 0.53 |
-| [Cholamandalam Investment (CHOLAFIN)](CHOLAFIN.md) | 13 | 0.38 |
+| [Cholamandalam Investment (CHOLAFIN)](CHOLAFIN.md) | 14 | 0.36 |
 | [Shriram Finance (SHRIRAMFIN)](SHRIRAMFIN.md) | 71 | 0.10 |
 | [Muthoot Finance (MUTHOOTFIN)](MUTHOOTFIN.md) | 33 | 0.30 |
 | [Manappuram Finance (MANAPPURAM)](MANAPPURAM.md) | 14 | -0.14 |
@@ -124,7 +124,7 @@
 | [UTI Asset Management (UTIAMC)](UTIAMC.md) | 11 | 0.18 |
 | [Zaggle Prepaid (ZAGGLE)](ZAGGLE.md) | 19 | 0.11 |
 | [Tata Consultancy Services (TCS)](TCS.md) | 402 | 0.38 |
-| [Infosys (INFY)](INFY.md) | 337 | 0.07 |
+| [Infosys (INFY)](INFY.md) | 338 | 0.07 |
 | [HCL Technologies (HCLTECH)](HCLTECH.md) | 116 | 0.41 |
 | [Wipro (WIPRO)](WIPRO.md) | 194 | 0.26 |
 | [Tech Mahindra (TECHM)](TECHM.md) | 134 | 0.75 |
@@ -242,7 +242,7 @@
 | [Vedanta Power (VEDPOWER)](VEDPOWER.md) | 21 | 0.57 |
 | [Vikram Solar (VIKRAMSOLR)](VIKRAMSOLR.md) | 11 | -0.18 |
 | [Waaree Renewable (WAAREERTL)](WAAREERTL.md) | 23 | 0.39 |
-| [Tata Steel (TATASTEEL)](TATASTEEL.md) | 375 | -0.05 |
+| [Tata Steel (TATASTEEL)](TATASTEEL.md) | 376 | -0.05 |
 | [JSW Steel (JSWSTEEL)](JSWSTEEL.md) | 64 | 0.67 |
 | [Hindalco Industries (HINDALCO)](HINDALCO.md) | 74 | 0.31 |
 | [Vedanta (VEDL)](VEDL.md) | 208 | 0.40 |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 138 | 25 | 15 | 0.07 |
+| 2026-12 | 139 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | capital | nbf6a19007e |
 | 2026-12-25 | 0 | [SBI Raises ₹10,000 Crore Through 10-Year Infra Bonds At 7.86% Coupon Rate](https://www.freepressjournal.in/business/sbi-raises-10000-crore-through-10-year-infra-bonds-at-786-coupon-rate) | freepressjournal.in | capital | nfa2d4d3584 |
 | 2026-12-24 | 0 | [SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon](https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html) | Business Standard | capital | n2c8a50bb2e |
 | 2026-12-22 | 0 | [SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology](https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html) | Moneycontrol | deal | nbe38e5ae39 |
@@ -54,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-25 | 1 | [RBI approves SBI Mutual Fund to acquire up to 9.99% stake in South Indian Bank](https://dailypioneer.com/india/rbi-approves-sbi-mutual-fund-to-acquire-up-to-999-stake-in-south-indian-bank) | dailypioneer.com | deal | n4e094b890d |
 | 2026-11-24 | 0 | [Chandigarh apple trader's Rs 14.64 lakh claim rejected after truck accident over 3.31pm loading time, consumer commission orders SBI General Insurance to pay with 9% interest](https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-apple-traders-rs-14-64-lakh-claim-rejected-after-truck-accident-over-3-31pm-loading-time-consumer-commission-orders-sbi-general-insurance-to-pay-with-9-interest/articleshow/136135097.cms) | Times of India | order | n257f6b2b5b |
 | 2026-11-24 | 1 | [South Indian Bank shares in focus as RBI approves SBI Mutual Fund to acquire up to 9.99% stake; stock up 612% in 5 years](https://www.livemint.com/market/stock-market-news/south-indian-bank-shares-in-focus-as-rbi-approves-sbi-mutual-fund-to-acquire-up-to-9-99-stake-stock-up-612-in-5-years-11795526894476.html) | Mint | deal | n757e12f694 |
-| 2026-11-24 | 1 | [RBI approves SBI Mutual Fund to acquire up to 9.99% stake in South Indian Bank](https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-approves-sbi-mutual-fund-to-acquire-up-to-9-99-pc-stake-in-south-indian-bank/articleshow/136124361.cms) | Economic Times | deal | n8bfad706c1 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | nbf6a19007e |
 | 2026-12-27 | 0 | [Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html) | Mint | n3f464a3a4f |
 | 2026-12-26 | 0 | [Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe](https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html) | Mint | n909da96f6c |
 | 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | 0 | [SBI, HDFC Bank hike FD rate on select maturities up to 35 basis points](https://www.thehindubusinessline.com/money-and-banking/sbi-hdfc-bank-hike-fd-rate-on-select-maturities-up-to-35-basis-points/article71823170.ece) | BusinessLine | n77b5fc8fe8 |
 | 2026-12-16 | 0 | [HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI](https://www.business-standard.com/finance/news/hdfc-bank-raises-deposit-rates-by-up-to-45-bps-follows-sbi-icici-126121601223_1.html) | Business Standard | n0aea153988 |
 | 2026-12-16 | 0 | [Nexus Select Trust: Nexus Select Trust secures Rs 1,080 crore long-term financing from SBI in first major deal under new RBI rules](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/nexus-select-trust-secures-rs-1080-crore-long-term-financing-from-sbi-in-first-major-deal-under-new-rbi-rules/articleshow/136791661.cms) | Economic Times | n4c5d305421 |
-| 2026-12-16 | 0 | [HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag](https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html) | Mint | nfbd2666c0f |

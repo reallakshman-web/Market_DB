@@ -2,6 +2,246 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nea81fa0a69",
+   "at": "2026-12-27T12:30+05:30",
+   "title": "Budget 2027-28: CII Seeks Just Two TDS Rates & Faster Settlement Of Tax Disputes",
+   "url": "https://www.freepressjournal.in/business/budget-2027-28-cii-seeks-just-two-tds-rates-faster-settlement-of-tax-disputes",
+   "site": "freepressjournal.in",
+   "tone": 0
+  },
+  {
+   "id": "ne078c7db4a",
+   "at": "2026-12-27T12:30+05:30",
+   "title": "SpaceX share transfer: Elon Musk to send stock to US children",
+   "url": "https://www.deccanherald.com/business/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-4268801",
+   "site": "deccanherald.com",
+   "tone": 0
+  },
+  {
+   "id": "nb10effbff5",
+   "at": "2026-12-27T12:30+05:30",
+   "title": "BSE Revises Price Bands Of 38 Stocks From December 28, Check Which Shares Face New Circuit Limits",
+   "url": "https://www.freepressjournal.in/business/bse-revises-price-bands-of-38-stocks-from-december-28-check-which-shares-face-new-circuit-limits",
+   "site": "freepressjournal.in",
+   "tone": 0
+  },
+  {
+   "id": "n5dc115c1be",
+   "at": "2026-12-27T12:30+05:30",
+   "title": "Stock Market Outlook, Crude Oil Prices, FII Flows & IIP Data To Drive Final Trading Week Of 2026",
+   "url": "https://www.freepressjournal.in/business/stock-market-outlook-crude-oil-prices-fii-flows-iip-data-to-drive-final-trading-week-of-2026",
+   "site": "freepressjournal.in",
+   "tone": 0
+  },
+  {
+   "id": "nb03e9a5ad9",
+   "at": "2026-12-27T12:15+05:30",
+   "title": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch",
+   "url": "https://www.moneycontrol.com/news/business/markets/sensex-nifty-enter-final-trading-week-of-2026-after-sharp-losses-7-key-triggers-to-watch-14111829.html",
+   "site": "Moneycontrol",
+   "tone": -1
+  },
+  {
+   "id": "n7d9d2f739a",
+   "at": "2026-12-27T12:15+05:30",
+   "title": "Tata Trusts seeks to bring Tata Sons IPO decision under legal challenge in Bombay High Court: Report",
+   "url": "https://www.moneycontrol.com/news/business/tata-trusts-seeks-to-bring-tata-sons-ipo-decision-under-legal-challenge-in-bombay-high-court-report-14111814.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "nedb321c263",
+   "at": "2026-12-27T11:30+05:30",
+   "title": "Taiwan's night markets blend food, shopping and everyday social life",
+   "url": "https://www.business-standard.com/world-news/taiwan-s-night-markets-blend-food-shopping-and-everyday-social-life-126122700137_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n14c3fc479d",
+   "at": "2026-12-27T11:30+05:30",
+   "title": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
+   "url": "https://www.thehindubusinessline.com/economy/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins/article71861341.ece",
+   "site": "BusinessLine",
+   "tone": 1
+  },
+  {
+   "id": "nd92bab89f1",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "CII seeks time-bound disposal of tax appeals, rule-based refunds, two TDS rates in budget",
+   "url": "https://www.thehindubusinessline.com/economy/cii-seeks-time-bound-disposal-of-tax-appeals-rule-based-refunds-two-tds-rates-in-budget/article71861223.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nd7e1cc0b6e",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "Credit for farmers with no credit history: How verified crop & land data are helping lenders say yes to small farmers who have long been left out",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/credit-for-farmers-with-no-credit-history-how-verified-crop-land-data-are-helping-lenders-say-yes-to-small-farmers-who-have-long-been-left-out/article71857304.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nd36a30ae64",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: NFAP",
+   "url": "https://www.thehindubusinessline.com/info-tech/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-nfap/article71861298.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "INFY"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nca4d2152dc",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "Can regenerative agriculture make your wardrobe more sustainable?",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/can-regenerative-agriculture-make-your-wardrobe-more-sustainable/article71857337.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nb8a7194382",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "How gold and silver performed in 2026 and what will shape demand in 2027",
+   "url": "https://www.thehindubusinessline.com/markets/gold/how-gold-and-silver-performed-in-2026-and-what-will-shape-demand-in-2027/article71857345.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n2d3879c82a",
+   "at": "2026-12-27T11:15+05:30",
+   "title": "SASCI may see higher allocation sans relaxed conditions in FY 28 budget",
+   "url": "https://www.thehindubusinessline.com/economy/sasci-may-see-higher-allocation-sans-relaxed-conditions-in-fy-28-budget/article71861231.ece",
+   "site": "BusinessLine",
+   "tone": 1
+  },
+  {
+   "id": "nfbc93b50c2",
+   "at": "2026-12-27T10:15+05:30",
+   "title": "Failed UPI payment: Why some refunds take one day and others five days under RBI rules",
+   "url": "https://www.businesstoday.in/personal-finance/story/failed-upi-payment-why-some-refunds-take-one-day-and-others-five-days-under-rbi-rules-575762-2026-12-27",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "n20143e029c",
+   "at": "2026-12-27T10:15+05:30",
+   "title": "Nifty's Roller-Coaster Ride In 2026: From March Meltdown To November's Stunning Comeback",
+   "url": "https://www.freepressjournal.in/business/niftys-roller-coaster-ride-in-2026-from-march-meltdown-to-novembers-stunning-comeback",
+   "site": "freepressjournal.in",
+   "tone": 0
+  },
+  {
+   "id": "n1037b45cf4",
+   "at": "2026-12-27T10:15+05:30",
+   "title": "Forgot to disclose foreign assets? Four days left to correct past tax mistakes under FAST DS",
+   "url": "https://www.businesstoday.in/personal-finance/story/forgot-to-disclose-foreign-assets-four-days-left-to-correct-past-tax-mistakes-under-fast-ds-575764-2026-12-27",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "nb5d7917b48",
+   "at": "2026-12-27T10:00+05:30",
+   "title": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms",
+   "site": "Economic Times",
+   "companies": [
+    "YESBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n6b6922291b",
+   "at": "2026-12-27T10:00+05:30",
+   "title": "Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself",
+   "url": "https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html",
+   "site": "Mint",
+   "companies": [
+    "TATASTEEL"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n4a6be239e5",
+   "at": "2026-12-27T10:00+05:30",
+   "title": "Banks' cash squeeze tighter than ever; liquidity deficit in system hit record Rs 3.8 lakh cr",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-cash-squeeze-tighter-than-ever-liquidity-deficit-in-system-hit-record-rs-3-8-lakh-cr/articleshow/137026278.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n377a6e6589",
+   "at": "2026-12-27T10:00+05:30",
+   "title": "RBI opens door for foreign litigation funders in banks' overseas debt recovery",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-opens-door-for-foreign-litigation-funders-in-banks-overseas-debt-recovery/articleshow/137048248.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
+   "id": "n1293aa7007",
+   "at": "2026-12-27T10:00+05:30",
+   "title": "Bank of India detects cyber incident, suspends online fund transfers and beneficiary additions",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms",
+   "site": "Economic Times",
+   "companies": [
+    "BANKINDIA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nd26ae688e2",
+   "at": "2026-12-27T09:45+05:30",
+   "title": "China's industrial profit growth slows to 3-month low in November",
+   "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+   "site": "asia.nikkei.com",
+   "tone": 0
+  },
+  {
+   "id": "nc6f4629b18",
+   "at": "2026-12-27T09:30+05:30",
+   "title": "Market math driving the banking reforms bill",
+   "url": "https://www.newindianexpress.com/business/2026/Dec/27/market-math-driving-the-banking-reforms-bill",
+   "site": "newindianexpress.com",
+   "tone": 0
+  },
+  {
+   "id": "nbf6a19007e",
+   "at": "2026-12-27T09:30+05:30",
+   "title": "SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP",
+   "url": "https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip",
+   "site": "newindianexpress.com",
+   "companies": [
+    "SBIN",
+    "CHOLAFIN"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "na8a66d6bdb",
+   "at": "2026-12-27T09:30+05:30",
+   "title": "Can siblings claim a share of family jewellery? Know your legal rights and tax rules",
+   "url": "https://www.moneycontrol.com/news/business/personal-finance/can-siblings-claim-a-share-of-family-jewellery-know-your-legal-rights-and-tax-rules-14109484.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n5032332b0d",
+   "at": "2026-12-27T09:30+05:30",
+   "title": "Sitharaman calls for cutting imports of finished goods to salvage forex",
+   "url": "https://www.newindianexpress.com/business/2026/Dec/27/sitharaman-calls-for-cutting-imports-of-finished-goods-to-salvage-forex",
+   "site": "newindianexpress.com",
+   "tone": 0
+  },
+  {
+   "id": "n3c7939a16c",
+   "at": "2026-12-27T09:30+05:30",
+   "title": "Nifty may see more profit booking, Rahul Ghose picks two stocks for 2026's final trading week",
+   "url": "https://www.moneycontrol.com/news/business/markets/nifty-may-see-more-profit-booking-rahul-ghose-picks-two-stocks-for-2026-s-final-trading-week-14111764.html",
+   "site": "Moneycontrol",
+   "tone": -1
+  },
+  {
    "id": "ne8379d66c0",
    "at": "2026-12-27T09:00+05:30",
    "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
@@ -1543,251 +1783,6 @@
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-cash-participation-slips-equity-derivatives-trading-scales-9-month-high/articleshow/137051990.cms",
    "site": "Economic Times",
    "tone": -1
-  },
-  {
-   "id": "n99c07bed2e",
-   "at": "2026-12-26T08:30+05:30",
-   "title": "Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?",
-   "url": "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms",
-   "site": "Economic Times",
-   "companies": [
-    "SBIN",
-    "HDFCBANK",
-    "ICICIBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n78267661a9",
-   "at": "2026-12-26T08:30+05:30",
-   "title": "Mid, smallcap IT firms gain revenue share as AI services drive growth",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/mid-and-smallcap-it-firms-outpace-top-tier-peers-as-ai-services-fuel-growth/articleshow/137051481.cms",
-   "site": "Economic Times",
-   "tone": 2
-  },
-  {
-   "id": "ne90d61428c",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "Mint Explainer | Rhenium in gold and why it's a purity risk for buyers",
-   "url": "https://www.livemint.com/industry/india-gold-adulteration-rhenium-in-gold-purity-testing-indian-jewellery-trade-11798172503420.html",
-   "site": "Mint",
-   "tone": -1
-  },
-  {
-   "id": "ne0474801a5",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "The near 94,000-crore cushion to India's FPI sell-off",
-   "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
-   "site": "Mint",
-   "tone": -2
-  },
-  {
-   "id": "nb48066b3d9",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "Amazon leads H-1B approval for new employment with 6,000 petitions among 25 companies: Check full list",
-   "url": "https://www.livemint.com/news/india/amazon-leads-h-1b-approval-for-new-employment-with-6-000-petitions-among-25-companies-check-full-list-11798248589231.html",
-   "site": "Mint",
-   "tone": 1
-  },
-  {
-   "id": "n74b07ed8e4",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
-   "site": "Mint",
-   "tone": 2
-  },
-  {
-   "id": "n6073d74229",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
-   "url": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n45e2b95433",
-   "at": "2026-12-26T07:30+05:30",
-   "title": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
-   "url": "https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html",
-   "site": "Mint",
-   "companies": [
-    "SBIN"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc14cd6a047",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
-   "url": "https://dailypioneer.com/business/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo",
-   "site": "dailypioneer.com",
-   "tone": 0
-  },
-  {
-   "id": "n9609cc1ec9",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "Closed your loan but your credit report still shows outstanding debt? What an RBI study reveals",
-   "url": "https://www.businesstoday.in/personal-finance/story/closed-your-loan-but-your-credit-report-still-shows-outstanding-debt-what-an-rbi-study-reveals-575622-2026-12-26",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n72d8fb2daf",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "Straive files draft papers for Rs 3,000 crore IPO",
-   "url": "https://dailypioneer.com/business/straive-files-draft-papers-for-rs-3000-crore-ipo",
-   "site": "dailypioneer.com",
-   "tone": 0
-  },
-  {
-   "id": "n665737dae5",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "Govt extends full-capacity mandate for Tata Power plant till May 2027",
-   "url": "https://dailypioneer.com/business/govt-extends-full-capacity-mandate-for-tata-power-plant-till-may-2027",
-   "site": "dailypioneer.com",
-   "companies": [
-    "TATAPOWER"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n595b9ece4d",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027",
-   "url": "https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027",
-   "site": "dailypioneer.com",
-   "companies": [
-    "DRREDDY"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n4fb32694c7",
-   "at": "2026-12-26T06:00+05:30",
-   "title": "FY27 fiscal deficit target of 4.3% achievable: EY Economy Watch",
-   "url": "https://dailypioneer.com/business/fy27-fiscal-deficit-target-of-43-achievable-ey-economy-watch",
-   "site": "dailypioneer.com",
-   "tone": 0
-  },
-  {
-   "id": "nc2d8bf286a",
-   "at": "2026-12-26T03:45+05:30",
-   "title": "Year-end blues: Family gifts and loans face closer tax scrutiny",
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/year-end-blues-family-gifts-and-loans-face-closer-tax-scrutiny/articleshow/137048552.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n7cb103699c",
-   "at": "2026-12-26T03:45+05:30",
-   "title": "Bitcoin BTC USD price today Christmas 2026: Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short liquidations surge to $105 million - will its Christmas rally hit $55,000 next?",
-   "url": "https://economictimes.indiatimes.com/world/business/bitcoin-price-today-btc-usd-reclaims-50000-as-blackrock-fidelity-etf-inflows-hit-281-million-and-short-liquidations-surge-to-105-million-will-its-christmas-rally-hit-55000-next/articleshow/137048833.cms",
-   "site": "Economic Times",
-   "tone": 3
-  },
-  {
-   "id": "nc5f20099ab",
-   "at": "2026-12-26T01:45+05:30",
-   "title": "McCain heiress takes family firm to court over share buyout dispute",
-   "url": "https://www.business-standard.com/world-news/mccain-heiress-takes-family-firm-to-court-over-share-buyout-dispute-126122500809_1.html",
-   "site": "Business Standard",
-   "tone": -1
-  },
-  {
-   "id": "na18cbf77fb",
-   "at": "2026-12-26T01:45+05:30",
-   "title": "Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know",
-   "url": "https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html",
-   "site": "Mint",
-   "companies": [
-    "TMPV",
-    "TMCV"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n9a6f28051c",
-   "at": "2026-12-26T01:45+05:30",
-   "title": "China warns of 'chaos' if Trump signs AI chip export control Bill",
-   "url": "https://www.business-standard.com/world-news/china-warns-of-chaos-if-trump-signs-ai-chip-export-control-bill-126122500814_1.html",
-   "site": "Business Standard",
-   "tone": -1
-  },
-  {
-   "id": "n175e7f1c48",
-   "at": "2026-12-26T01:45+05:30",
-   "title": "Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers",
-   "url": "https://www.livemint.com/auto-news/maruti-e-vitara-toyota-urban-cruiser-ebella-get-discounts-of-up-to-7-lakh-check-prices-and-year-end-offers-11798212777944.html",
-   "site": "Mint",
-   "companies": [
-    "MARUTI"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n09d4d7a938",
-   "at": "2026-12-26T01:45+05:30",
-   "title": "Can Donald Trump's offshoring review impact India's IT jobs and GCC boom? What workers and companies need to know",
-   "url": "https://www.livemint.com/news/india/can-donald-trump-s-offshoring-review-impact-india-s-it-jobs-and-gcc-boom-what-workers-and-companies-need-to-know-11798214626224.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n988f46fe9d",
-   "at": "2026-12-26T01:30+05:30",
-   "title": "Telecom: Amit Shah lays foundation stone for Asia's first TMZ in Gwalior, project expected to create up to 19,000 jobs",
-   "url": "https://www.livemint.com/industry/telecom/telecom-amit-shah-lays-foundation-stone-for-asia-s-first-tmz-in-gwalior-project-expected-to-create-up-to-19-000-jobs-11798221743856.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n8c3c351ecc",
-   "at": "2026-12-26T01:30+05:30",
-   "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
-   "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
-   "site": "Business Standard",
-   "tone": 2
-  },
-  {
-   "id": "n82832face9",
-   "at": "2026-12-26T01:30+05:30",
-   "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
-   "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "ne5b3e5e45c",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "Guj rolls out policy to provide ₹6K to households switching from LPG to PNG",
-   "url": "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "ndf944f9df3",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "Top Stocks for 2027: Ten value picks to consider in the new year",
-   "url": "https://www.business-standard.com/markets/news/top-stocks-for-2027-ten-value-picks-to-consider-in-the-new-year-126122500605_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "nb5ae7ae509",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "China puts economic stability ahead of much-needed structural reforms",
-   "url": "https://www.business-standard.com/opinion/columns/china-puts-economic-stability-ahead-of-much-needed-structural-reforms-126122500850_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "nb2bb1c44e8",
-   "at": "2026-12-26T01:15+05:30",
-   "title": "The case against listing of Tata Sons in the interest of India's future",
-   "url": "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html",
-   "site": "Business Standard",
-   "tone": 0
   }
  ]
 }

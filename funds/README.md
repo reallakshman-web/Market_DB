@@ -21,7 +21,7 @@ Stories and average tone cover the 90 days up to 2026-12-27.
 | [HDFC Mutual Fund](hdfc.md) | 61 | 0.16 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
 | [HSBC Mutual Fund](hsbc.md) | 6 | -0.17 |
-| [ICICI Prudential Mutual Fund](icici-prudential.md) | 41 | 0.41 |
+| [ICICI Prudential Mutual Fund](icici-prudential.md) | 42 | 0.40 |
 | [Invesco Mutual Fund](invesco.md) | 11 | 0.09 |
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |
 | [Jio BlackRock Mutual Fund](jio-blackrock.md) | 23 | 0.00 |

@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 92 | 14 | 10 | 0.12 |
+| 2026-12 | 93 | 14 | 10 | 0.12 |
 | 2026-11 | 248 | 43 | 58 | -0.15 |
 | 2026-10 | 30 | 8 | 2 | 0.23 |
 | 2026-09 | 8 | 1 | 1 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself](https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html) | Mint | deal, regulator | n6b6922291b |
 | 2026-12-25 | 0 | [Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake](https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html) | Mint | deal | n870f23e592 |
 | 2026-12-18 | 3 | [Devson Catalyst Secures Repeat Orders from Tata Steel Limited and Maiden Pilot Order from JSW Steel](https://www.equitybulls.com/news/380878/devson-catalyst-secures-repeat-orders-tata-steel-limited) | equitybulls.com | order | n40f305b064 |
 | 2026-12-16 | 0 | [NCLT clears NINL merger with Tata Steel, says amalgamation will not erase tax liabilities](https://www.moneycontrol.com/news/business/nclt-clears-ninl-merger-with-tata-steel-says-amalgamation-will-not-erase-tax-liabilities-14105620.html) | Moneycontrol | deal, regulator | nf34a54162d |
@@ -54,12 +55,12 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-01 | -1 | [Tata Steel, APL Apollo may restructure deal amid debt, RPT concerns](https://www.business-standard.com/companies/news/tata-steel-apl-apollo-may-restructure-deal-amid-debt-rpt-concerns-126113001196_1.html) | Business Standard | capital | n7f4e203f97 |
 | 2026-11-30 | -2 | ['APL Apollo deal is earnings dilutive': HSBC downgrades Tata Steel to 'Hold', slashes target price by 29%](https://www.moneycontrol.com/news/business/markets/apl-apollo-deal-is-earnings-dilutive-hsbc-downgrades-tata-steel-to-hold-target-price-slashed-by-29-14091740.html) | Moneycontrol | results, target | n13c8f4c3d7 |
 | 2026-11-30 | -1 | [Tata Steel, APL Apollo explain deal to SEBI; transaction likely to be restructured to address concerns](https://www.moneycontrol.com/news/business/markets/tata-steel-apl-apollo-explain-deal-to-sebi-transaction-likely-to-be-restructured-to-address-concerns-14091729.html) | Moneycontrol | regulator | n2f5be85c68 |
-| 2026-11-30 | 1 | [Should you buy Tata Steel, APL Apollo Tubes shares? Stocks jump ahead of important board meeting amid SEBI review news](https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html) | Mint | regulator | n2d5f1c5e7a |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself](https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html) | Mint | n6b6922291b |
 | 2026-12-25 | 0 | [Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake](https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html) | Mint | n870f23e592 |
 | 2026-12-24 | 0 | [Bisleri International Partners with Procam International for Tata Steel World 25K Kolkata 2026](https://news.webindia123.com/news/Articles/Business/20261224/4537237.html) | webindia123.com | n59a36c4e90 |
 | 2026-12-21 | 0 | [Powering Every Mile: Amaron Partnered with the Tata Steel World 25K Kolkata](https://www.business-standard.com/content/press-releases-ani/powering-every-mile-amaron-partnered-with-the-tata-steel-world-25k-kolkata-126122100596_1.html) | Business Standard | ne0abab3302 |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-02 | 2 | [APL Apollo Share Price: APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock?](https://www.business-standard.com/markets/news/apl-apollo-share-price-zooms-5-as-tata-steel-revises-deal-what-s-driving-the-stock-126120200197_1.html) | Business Standard | nd48eea83a5 |
 | 2026-12-02 | 0 | [Tata Steel scraps Rs 28,000-crore Colors, Tubes sale to APL Apollo; cuts proposed stake buy to 16.47%](https://aninews.in/news/business/tata-steel-scraps-rs-28000-crore-colors-tubes-sale-to-apl-apollo-cuts-proposed-stake-buy-to-164720261202102410/) | aninews.in | na3b2946253 |
 | 2026-12-02 | 0 | [APL Apollo share price targets raised after revised Tata Steel deal; Citi suspends rating](https://www.businesstoday.in/markets/stocks/story/apl-apollo-share-price-targets-raised-after-revised-tata-steel-deal-citi-suspends-its-rating-570630-2026-12-02) | Business Today | nf5680f69c2 |
-| 2026-12-02 | 0 | [Tata Steel shares: What Macquarie, Goldman, Jefferies, Morgan Stanley say on APL Apollo deal](https://www.businesstoday.in/markets/stocks/story/tata-steel-shares-what-macquarie-goldman-jefferies-morgan-stanley-say-on-apl-apollo-deal-570646-2026-12-02) | Business Today | nbfcdb3a65b |

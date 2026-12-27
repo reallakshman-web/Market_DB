@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 36 | 5 | 2 | 0.08 |
+| 2026-12 | 37 | 5 | 2 | 0.08 |
 | 2026-11 | 18 | 2 | 2 | 0.06 |
 | 2026-10 | 18 | 6 | 4 | 0.17 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -29,6 +29,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Bank of India detects cyber incident, suspends online fund transfers and beneficiary additions](https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms) | Economic Times | n1293aa7007 |
 | 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
 | 2026-12-25 | 0 | [Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html) | Mint | n67c90d5fd9 |
 | 2026-12-25 | 0 | [Bank of India updates on cyber incident](https://www.equitybulls.com/news/381246/bank-india-updates-cyber-incident) | equitybulls.com | nc767fec9c2 |
@@ -88,4 +89,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-24 | 0 | [Bank of India expects NIM to rise to 2.55% in H2 FY27 after RBI rate hike](https://www.livemint.com/industry/banking/bank-of-india-expects-nim-to-rise-to-2-55-in-h2-fy27-after-rbi-rate-hike-11792763396749.html) | Mint | nc5330b7eaf |
 | 2026-10-24 | 3 | [Bank of India Q2 profit rises 25% to ₹3,202 cr on strong NII, recoveries](https://www.business-standard.com/industry/banking/bank-of-india-q2-profit-rises-25-to-3-202-cr-on-strong-nii-recoveries-126102301621_1.html) | Business Standard | n7d759eb7db |
 | 2026-10-23 | 2 | [Bank of India's Q2FY27 net profit up 25% at ₹3,202 crore - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/bank-of-indias-q2fy27-net-profit-up-25-at-3202-crore/article71616947.ece) | BusinessLine | n07968a4ed1 |
-| 2026-10-23 | -1 | [Bank of India sees NIM improving to 2.55% in H2 FY27 after RBI rate hike](https://www.moneycontrol.com/news/business/banks/bank-of-india-sees-nim-improving-to-2-55-in-h2-fy27-after-rbi-rate-hike-14058844.html) | Moneycontrol | nb8755bb6d2 |

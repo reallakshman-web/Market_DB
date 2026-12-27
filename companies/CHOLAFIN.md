@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 0 | 2 | -0.29 |
+| 2026-12 | 8 | 0 | 2 | -0.25 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 5 | 3 | 0 | 1.20 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | capital | nbf6a19007e |
 | 2026-12-22 | 0 | [Cholamandalam Finance launches Rs 5,000 crore QIP](https://economictimes.indiatimes.com/markets/stocks/news/cholamandalam-finance-launches-rs-5000-crore-qip/articleshow/136936499.cms) | Economic Times | capital | ne868746c87 |
 | 2026-12-22 | 0 | [Cholamandalam Investment and Finance launches QIP to raise ₹5,000 crore](https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html) | Business Standard | capital | n5830d98f51 |
 | 2026-12-21 | 0 | [Cholamandalam Investment & Finance launches QIP upto $541 mn in equity and CCD tranches](https://www.moneycontrol.com/news/business/companies/cholamandalam-investment-finance-launches-qip-upto-541-mn-in-equity-and-ccd-tranches-14108727.html) | Moneycontrol | capital | n9e60b93d18 |
@@ -28,6 +29,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | nbf6a19007e |
 | 2026-12-24 | 0 | [Buy Cholamandalam Investment and Fin Co; target of Rs 2050: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-cholamandalam-investment-and-fin-co-target-of-rs-2050-motilal-oswal-14110694.html) | Moneycontrol | n4747b1907d |
 | 2026-12-22 | 0 | [Cholamandalam Finance launches Rs 5,000 crore QIP](https://economictimes.indiatimes.com/markets/stocks/news/cholamandalam-finance-launches-rs-5000-crore-qip/articleshow/136936499.cms) | Economic Times | ne868746c87 |
 | 2026-12-22 | 0 | [Cholamandalam Investment and Finance launches QIP to raise ₹5,000 crore](https://www.business-standard.com/companies/news/cholamandalam-investment-and-finance-launches-qip-to-raise-5-000-crore-126122101394_1.html) | Business Standard | n5830d98f51 |
