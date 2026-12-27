@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 5 | 3 | 0.10 |
+| 2026-12 | 22 | 5 | 3 | 0.09 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [SMBC eyes majority stake in Yes Bank - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/smbc-eyes-majority-stake-in-yes-bank/article71862615.ece) | BusinessLine | deal | n2ffb510047 |
+| 2026-12-28 | 0 | [Yes Bank to consider fundraising amid reports of SMFG plans to up stake](https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html) | Mint | deal, capital | nec68444ec2 |
 | 2026-12-27 | -1 | [Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike](https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html) | Business Standard | deal, capital | n4d262b8257 |
 | 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank](https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank) | asia.nikkei.com | deal | nf34deffa5b |
 | 2026-12-27 | 0 | [Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report](https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html) | Business Standard | deal | ncc8edf538e |
@@ -52,13 +54,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-20 | 0 | ['SC order won't impact growth': Yes Bank](https://timesofindia.indiatimes.com/business/india-business/sc-order-wont-impact-growth-yes-bank/articleshow/135059533.cms) | Times of India | order | n01ba8bf7f9 |
 | 2026-10-19 | 0 | [Yes Bank Sees No Immediate Capital Raise After Supreme Court's ₹8,415 Crore AT1 Bond Ruling](https://www.freepressjournal.in/business/yes-bank-sees-no-immediate-capital-raise-after-supreme-courts-8415-crore-at1-bond-ruling) | freepressjournal.in | regulator | nba17da4379 |
 | 2026-10-19 | 0 | [Yes Bank's AT1 bond revival won't trigger cash outflow, says CEO Tonse](https://www.livemint.com/industry/banking/yes-bank-at1-bond-cash-outflow-ceo-tonse-11792387324124.html) | Mint | management | ne1a4886cb9 |
-| 2026-10-19 | -1 | [Yes Bank stock pares gains, slips further after 17.5% crash; Q2 profit jumps 65% but AT-1 bond ruling weighs](https://www.moneycontrol.com/news/business/markets/yes-bank-stock-rebounds-after-17-5-crash-in-two-sessions-q2-profit-jumps-65-but-at-1-bond-ruling-weighs-14054370.html) | Moneycontrol | results | n2b5fafc563 |
-| 2026-10-19 | 0 | [Sumitomo-Backed Yes Bank Pegs Bond Order Hit at $549 Million](https://www.moneycontrol.com/banking/sumitomo-backed-yes-bank-pegs-bond-order-hit-at-549-million-article-14054924.html) | Moneycontrol | order | nd05b5f8e10 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [SMBC eyes majority stake in Yes Bank - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/smbc-eyes-majority-stake-in-yes-bank/article71862615.ece) | BusinessLine | n2ffb510047 |
+| 2026-12-28 | 0 | [Yes Bank to consider fundraising amid reports of SMFG plans to up stake](https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html) | Mint | nec68444ec2 |
 | 2026-12-27 | -1 | [Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike](https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html) | Business Standard | n4d262b8257 |
 | 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank](https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank) | asia.nikkei.com | nf34deffa5b |
 | 2026-12-27 | 0 | [Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report](https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html) | Business Standard | ncc8edf538e |
@@ -117,5 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-01 | -1 | [Yes Bank rejects wilful disobedience charge as AT-1 bond trustee warns contempt action](https://www.moneycontrol.com/banking/yes-bank-rejects-wilful-disobedience-charge-as-at-1-bond-trustee-warns-contempt-action-article-14065498.html) | Moneycontrol | n8aaa77476c |
 | 2026-10-31 | -1 | [Axis Trustee Demands Restoration Of ₹8,415 Crore Yes Bank AT1 Bonds Within 3 Days, Warns Of Contempt Proceedings](https://www.freepressjournal.in/business/axis-trustee-demands-restoration-of-8415-crore-yes-bank-at1-bonds-within-3-days-warns-of-contempt-proceedings) | freepressjournal.in | ncdc36c6cf5 |
 | 2026-10-31 | 0 | [ATSL's notice on re-instatement of written-down AT-1 Bonds: Yes Bank says fully committed to acting in accordance with SC Judgment](https://www.thehindubusinessline.com/money-and-banking/atsls-notice-on-re-instatement-of-written-down-at-1-bonds-yes-bank-says-fully-committed-to-acting-in-accordance-with-sc-judgment/article71648730.ece) | BusinessLine | n3b004e2e95 |
-| 2026-10-31 | 0 | [Axis Trustee threatens contempt action against Yes Bank over AT1 bonds](https://www.business-standard.com/industry/banking/axis-trustee-yes-bank-at1-bonds-supreme-court-contempt-126103100223_1.html) | Business Standard | n19ead16ecf |
-| 2026-10-30 | 0 | [Axis Trustee gives Yes Bank three working days to restore ₹8,415 crore AT1 bonds](https://www.livemint.com/industry/banking/axis-trustee-gives-yes-bank-three-working-days-to-restore-8-415-crore-at1-bonds-11793286668493.html) | Mint | nf48547f486 |

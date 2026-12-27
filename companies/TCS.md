@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 80 | 19 | 13 | 0.05 |
+| 2026-12 | 81 | 19 | 13 | 0.05 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
 | 2026-09 | 13 | 3 | 3 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know](https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html) | Mint | n5e23a4398c |
 | 2026-12-27 | -1 | [IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals](https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html) | Mint | n0fa70c6f18 |
 | 2026-12-26 | -1 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%](https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece) | BusinessLine | ned293f63a3 |
 | 2026-12-26 | -1 | [Infosys, TCS H-1B Visa Registrations Plunge Over 90% After US Imposes $100,000 Fee, Despite Sharp Rise In FY26 Approvals](https://www.freepressjournal.in/business/infosys-tcs-h-1b-visa-registrations-plunge-over-90-after-us-imposes-100000-fee-despite-sharp-rise-in-fy26-approvals) | freepressjournal.in | nc89dc4a980 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-08 | -3 | [TCS selected as the first systems integrator to bring Mistral's Crash Dynamics model to global auto-makers](https://www.equitybulls.com/news/380304/tcs-selected-first-systems-integrator-bring-mistral-s) | equitybulls.com | nf691055755 |
 | 2026-12-08 | 2 | [TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up](https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-rise-over-1-as-company-expands-ai-capabilities-through-mistral-tie-up/article71790372.ece) | BusinessLine | n3901f4ebeb |
 | 2026-12-08 | 3 | [Infosys, TCS, other IT stocks rise up to 3%, Tech Mahindra pares losses. What's behind the rally?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-rise-up-to-3-tech-mahindra-pares-losses-whats-behind-the-rally/articleshow/136551970.cms) | Economic Times | nd6f0b8264e |
-| 2026-12-08 | 0 | [Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list](https://www.livemint.com/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html) | Mint | n184b9506cc |

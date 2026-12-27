@@ -2,6 +2,102 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n56c9d133aa",
+   "at": "2026-12-28T02:15+05:30",
+   "title": "From diversifying fuel imports to offshore exploration",
+   "url": "https://www.livemint.com/news/world/from-diversifying-fuel-imports-to-offshore-exploration-how-west-asia-crisis-reshaped-india-s-energy-security-in-2026-11798392451191.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n1ee40e80e8",
+   "at": "2026-12-28T02:15+05:30",
+   "title": "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+   "url": "https://www.livemint.com/news/world/how-chinas-lab-grown-gems-boom-is-putting-pressure-on-surat-what-lies-ahead-for-indias-natural-diamond-trade-11798393526814.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "nf135eae7c1",
+   "at": "2026-12-28T01:30+05:30",
+   "title": "BLS International Services eyes France-based TLScontact - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/companies/bls-international-services-eyes-france-based-tlscontact/article71861599.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "BLS"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n2ffb510047",
+   "at": "2026-12-28T01:30+05:30",
+   "title": "SMBC eyes majority stake in Yes Bank - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/smbc-eyes-majority-stake-in-yes-bank/article71862615.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "YESBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n090217b6bf",
+   "at": "2026-12-28T01:30+05:30",
+   "title": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nb48ee9af45",
+   "at": "2026-12-28T01:15+05:30",
+   "title": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
+   "url": "https://www.livemint.com/money/personal-finance/equity-debt-gold-how-should-you-divide-your-investment-portfolio-in-2027-a-guide-to-asset-allocation-for-invest-11798040443472.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nec68444ec2",
+   "at": "2026-12-28T00:30+05:30",
+   "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
+   "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
+   "site": "Mint",
+   "companies": [
+    "YESBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n97433b1985",
+   "at": "2026-12-28T00:30+05:30",
+   "title": "Boost exports, review outdated laws: PM Modi outlines three priorities for states, calls for FTA push",
+   "url": "https://www.businesstoday.in/latest/economy/story/1-trillion-in-exports-this-fiscal-pm-modi-outlines-three-priorities-for-states-calls-for-fta-push-575810-2026-12-27",
+   "site": "Business Today",
+   "tone": 1
+  },
+  {
+   "id": "n5e23a4398c",
+   "at": "2026-12-28T00:30+05:30",
+   "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+   "url": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
+   "site": "Mint",
+   "companies": [
+    "INFY",
+    "TCS"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nf6395215f0",
+   "at": "2026-12-28T00:15+05:30",
+   "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+   "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+   "site": "Business Standard",
+   "companies": [
+    "AXISBANK"
+   ],
+   "tone": 0
+  },
+  {
    "id": "nf81e7b1338",
    "at": "2026-12-27T23:30+05:30",
    "title": "US equities in 2027: Can earnings growth sustain the market rally?",
@@ -1671,96 +1767,6 @@
    "companies": [
     "NH"
    ],
-   "tone": 1
-  },
-  {
-   "id": "n74d889da33",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Nitin Fire protection Industries Ltd receives order from major recognised stock exchange",
-   "url": "https://www.equitybulls.com/news/381278/nitin-fire-protection-industries-ltd-receives-order-major",
-   "site": "equitybulls.com",
-   "tone": 0
-  },
-  {
-   "id": "n146365b68d",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Bullion Cues: Bears retain the edge - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-bears-retain-the-edge/article71858590.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n05241945da",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Santa and Stock Markets: What's The Nexus? - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/santa-and-stock-markets-whats-the-nexus/article71857138.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n280a1fdbb8",
-   "at": "2026-12-27T00:45+05:30",
-   "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
-   "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
-   "site": "Mint",
-   "companies": [
-    "BHARATFORG"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n665adc21e2",
-   "at": "2026-12-27T00:30+05:30",
-   "title": "Ambuja Cements to Challenge Rs 102 Crore GST Demands Over Alleged ITC Irregularities",
-   "url": "https://dailypioneer.com/business/ambuja-cements-faces-over-rs-102-crore-in-gst-demands-plans-appeal",
-   "site": "dailypioneer.com",
-   "companies": [
-    "AMBUJACEM",
-    "ITC"
-   ],
-   "tone": -2
-  },
-  {
-   "id": "n5d54c39ce7",
-   "at": "2026-12-27T00:30+05:30",
-   "title": "India Expands Oil Imports to 41 Countries, Strengthens Energy Security Measures",
-   "url": "https://dailypioneer.com/business/india-expands-oil-sourcing-to-41-countries-steps-up-push-for-energy-security",
-   "site": "dailypioneer.com",
-   "tone": 1
-  },
-  {
-   "id": "n59b7b580ff",
-   "at": "2026-12-26T23:45+05:30",
-   "title": "Pimpri Chinchwad mayor seeks property tax amnesty scheme from Jan 2027 to bridge revenue gap",
-   "url": "https://realty.economictimes.indiatimes.com/news/regulatory/pimpri-chinchwad-mayor-seeks-property-tax-amnesty-scheme-from-jan-2027-to-bridge-revenue-gap/137059895",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n9c6a92b1fe",
-   "at": "2026-12-26T23:30+05:30",
-   "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-   "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
-   "site": "The Hindu",
-   "companies": [
-    "AMBUJACEM"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nfd71a4571e",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Bangladesh suspends trade at Benapole Port amid tensions over Sheikh Hasina's planned return",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-suspends-trade-at-benapole-port-amid-tensions-over-sheikh-hasinas-planned-return/articleshow/137067245.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "ndfaed8b289",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Tradomate gets Sebi stockbroker licence to expand AI-based trading platform",
-   "url": "https://www.moneycontrol.com/news/business/markets/tradomate-gets-sebi-stockbroker-licence-to-expand-ai-based-trading-platform-14111742.html",
-   "site": "Moneycontrol",
    "tone": 1
   }
  ]

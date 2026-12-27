@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 85 | 12 | 26 | -0.32 |
+| 2026-12 | 86 | 12 | 26 | -0.31 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know](https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html) | Mint | n5e23a4398c |
 | 2026-12-27 | 0 | [New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details](https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html) | Mint | n006c12fb62 |
 | 2026-12-27 | 0 | [Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: NFAP](https://www.thehindubusinessline.com/info-tech/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-nfap/article71861298.ece) | BusinessLine | nd36a30ae64 |
 | 2026-12-27 | -1 | [IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals](https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html) | Mint | n0fa70c6f18 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-14 | 1 | ['India's quality of life better than many higher income countries': Infosys co founder reacts to American's praise](https://www.businesstoday.in/india/story/quality-of-life-in-india-better-than-many-higher-income-countries-infosys-co-founder-reacts-to-americans-praise-573228-2026-12-14) | Business Today | n9e89fd7397 |
 | 2026-12-14 | 0 | [BT Closing Bell: Sensex, Nifty close on a flat note; Trent, ITC, Infosys among top losers](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14) | Business Today | n22606e2085 |
 | 2026-12-11 | -2 | [Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed weigh](https://www.moneycontrol.com/news/business/markets/infosys-hcl-tech-tcs-among-top-nifty-losers-it-stocks-fall-despite-market-rebound-h-1b-rules-us-fed-weigh-14101787.html) | Moneycontrol | n82d5bbf4d3 |
-| 2026-12-11 | 0 | [H-1B wage shock hits IT stocks, Infosys in focus - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/h-1b-wage-shock-hits-it-stocks-infosys-in-focus/article71802976.ece) | BusinessLine | n64eb359ebe |

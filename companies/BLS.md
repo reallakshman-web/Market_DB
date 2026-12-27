@@ -6,7 +6,7 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 7 | 0 | 0.64 |
+| 2026-12 | 12 | 7 | 0 | 0.58 |
 | 2026-11 | 4 | 4 | 0 | 2.00 |
 | 2026-10 | 1 | 0 | 1 | -3.00 |
 
@@ -28,6 +28,7 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [BLS International Services eyes France-based TLScontact - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/bls-international-services-eyes-france-based-tlscontact/article71861599.ece) | BusinessLine | nf135eae7c1 |
 | 2026-12-23 | 1 | [BLS International Board approves Rs 975-crore fundraising](https://www.moneycontrol.com/news/india/bls-international-board-approves-rs-975-crore-fundraising-14110378.html) | Moneycontrol | nde77a4c115 |
 | 2026-12-23 | 0 | [BLS International plans fresh fundraise to fuel global acquisition push](https://www.thehindubusinessline.com/companies/bls-international-plans-fresh-fundraise-to-fuel-global-acquisition-push/article71848318.ece) | BusinessLine | n4e095b4985 |
 | 2026-12-23 | 0 | [Stocks to watch: NBCC, L&T, BLS International, Vedanta Aluminium, Cupid](https://www.business-standard.com/markets/news/stocks-to-watch-nbcc-l-t-bls-international-vedanta-aluminium-cupid-126122300091_1.html) | Business Standard | nb15d5b3cd1 |
