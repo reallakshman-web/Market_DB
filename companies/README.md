@@ -17,7 +17,7 @@
 | [Indian Bank (INDIANB)](INDIANB.md) | 80 | 0.23 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 77 | 0.10 |
 | [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 81 | -0.88 |
-| [Yes Bank (YESBANK)](YESBANK.md) | 159 | -0.16 |
+| [Yes Bank (YESBANK)](YESBANK.md) | 160 | -0.17 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 42 | -0.12 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 68 | 0.22 |
@@ -151,7 +151,7 @@
 | [CE Info Systems (MAPMYINDIA)](MAPMYINDIA.md) | 9 | 0.11 |
 | [Mastek (MASTEK)](MASTEK.md) | 9 | 0.22 |
 | [Netweb Technologies (NETWEB)](NETWEB.md) | 27 | 0.26 |
-| [Newgen Software (NEWGEN)](NEWGEN.md) | 5 | 1.20 |
+| [Newgen Software (NEWGEN)](NEWGEN.md) | 6 | 1.00 |
 | [RateGain (RATEGAIN)](RATEGAIN.md) | 5 | 0.60 |
 | [Redington (REDINGTON)](REDINGTON.md) | 16 | 0.63 |
 | [Route Mobile (ROUTE)](ROUTE.md) | 4 | 0.00 |

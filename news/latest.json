@@ -2,6 +2,252 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nf81e7b1338",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "US equities in 2027: Can earnings growth sustain the market rally?",
+   "url": "https://www.business-standard.com/finance/personal-finance/us-equities-in-2027-can-earnings-growth-sustain-the-market-rally-126122700746_1.html",
+   "site": "Business Standard",
+   "tone": 3
+  },
+  {
+   "id": "nf7a9ff1b67",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "How RBI's regulations and policies reshaped the banking landscape in 2026",
+   "url": "https://www.business-standard.com/finance/news/how-rbi-s-regulations-and-policies-reshaped-the-banking-landscape-in-2026-126122700752_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "nf31fda32cc",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
+   "url": "https://www.livemint.com/money/personal-finance/gold-vs-copper-in-2027-how-should-investors-navigate-commodities-as-us-interest-rates-threaten-precious-metal-prices-11798383033769.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nf02df7d264",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+   "url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nee8bce6f4e",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Newgen Software Technologies founder and CMD Diwakar Nigam dies",
+   "url": "https://www.moneycontrol.com/news/business/companies/newgen-software-technologies-founder-and-cmd-diwakar-nigam-dies-14112026.html",
+   "site": "Moneycontrol",
+   "companies": [
+    "NEWGEN"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nee0950c230",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "FPI Outflows 2026: Foreign Investors Pull Out Over Rs 1 Lakh Crore",
+   "url": "https://www.rediff.com/business/report/fpi-outflows-2026-foreign-investors-pull-out-over-rs-1-lakh-crore/20261227.htm",
+   "site": "rediff.com",
+   "tone": 0
+  },
+  {
+   "id": "ne3d2240b98",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Parliamentary panel flags DGMS staff shortage after Chinakuri mine blast",
+   "url": "https://www.business-standard.com/economy/news/parliamentary-panel-flags-dgms-staff-shortage-after-chinakuri-mine-blast-126122700773_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n9689c11083",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "What changed for Indian traders in 2026 amid global trade turmoil?",
+   "url": "https://www.business-standard.com/opinion/columns/what-changed-for-indian-traders-in-2026-amid-global-trade-turmoil-126122700776_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n7c4b7d7e08",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+   "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
+   "site": "Mint",
+   "tone": 2
+  },
+  {
+   "id": "n69f50b68c7",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Street Signs: Govt tops 2026 IPOs, gold rush fades, Nifty set for 1st loss",
+   "url": "https://www.business-standard.com/markets/news/street-signs-govt-tops-2026-ipos-gold-rush-fades-nifty-set-for-1st-loss-126122700777_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n6660587c35",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "RBI draft rules: Should a founder's Will be subject to its approval?",
+   "url": "https://www.business-standard.com/opinion/columns/rbi-draft-rules-should-a-founder-s-will-be-subject-to-its-approval-126122700731_1.html",
+   "site": "Business Standard",
+   "tone": 1
+  },
+  {
+   "id": "n644f73bdfd",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n53ae388438",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "StatsGuru: EU deal may reverse India's widening trade deficit trend",
+   "url": "https://www.business-standard.com/economy/news/statsguru-eu-deal-may-reverse-india-s-widening-trade-deficit-trend-126122700402_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n507b2ef490",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
+   "url": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n4d262b8257",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike",
+   "url": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html",
+   "site": "Business Standard",
+   "companies": [
+    "YESBANK"
+   ],
+   "tone": -1
+  },
+  {
+   "id": "n3a3c32d887",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "PM asks states to address exporter concerns, facilitate global mkt access",
+   "url": "https://www.business-standard.com/economy/news/pm-asks-states-to-address-exporter-concerns-facilitate-global-mkt-access-126122700720_1.html",
+   "site": "Business Standard",
+   "tone": -1
+  },
+  {
+   "id": "n259239adcd",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "RBI 2026: Rewriting the rule book amid economic and global pressures",
+   "url": "https://www.business-standard.com/opinion/columns/rbi-2026-rewriting-the-rule-book-amid-economic-and-global-pressures-126122700750_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n2076ed7873",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "UK-based Xpertnest plans offering worth up to $15 million in GIFT City",
+   "url": "https://www.business-standard.com/markets/ipo/markets-ipo-xpertnest-plans-15-million-ipo-gift-city-draft-papers-ifs-ca-126122700208_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n14c9e464c5",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
+   "url": "https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html",
+   "site": "Mint",
+   "tone": -2
+  },
+  {
+   "id": "n0ef84f3ff3",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "PM Modi calls on states to turn FTAs into export gains",
+   "url": "https://www.livemint.com/news/india/prime-minister-narendra-modi-calls-states-turn-ftas-to-export-gains-11798391044898.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "n00701aa92c",
+   "at": "2026-12-27T23:30+05:30",
+   "title": "Studying abroad? Hidden forex fees, ATM charges and rupee billing are draining Indian students' budgets—how to beat them",
+   "url": "https://www.livemint.com/money/studying-abroad-hidden-forex-fees-atm-charges-and-rupee-billing-are-draining-indian-students-budgets-how-to-beat-them-11798389017205.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "neae55710d1",
+   "at": "2026-12-27T23:15+05:30",
+   "title": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, check Wall Street outlook for January, 2027",
+   "url": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "naff930eca2",
+   "at": "2026-12-27T23:15+05:30",
+   "title": "Centre Plans Month-long FTA Outreach Programme From Jan. 5 To Boost Export Benefits",
+   "url": "https://www.deccanchronicle.com/business/economics/centre-plans-month-long-fta-outreach-programme-from-jan-5-to-boost-export-benefits-2017886",
+   "site": "deccanchronicle.com",
+   "tone": 1
+  },
+  {
+   "id": "nab693f46b0",
+   "at": "2026-12-27T23:15+05:30",
+   "title": "Trade Deficit Triples In A Decade: Will New FTAs Widen The Gap?",
+   "url": "https://www.deccanchronicle.com/business/economics/trade-deficit-triples-in-a-decade-will-new-ftas-widen-the-gap-2017870",
+   "site": "deccanchronicle.com",
+   "tone": 2
+  },
+  {
+   "id": "nf1b1d0bd67",
+   "at": "2026-12-27T22:45+05:30",
+   "title": "'First sign FTAs with all 8 high income countries': Ex CEA Arvind Virmani on Amitabh Kant's CPTPP pitch",
+   "url": "https://www.businesstoday.in/latest/economy/story/first-sign-ftas-with-all-8-high-income-countries-ex-cea-arvind-virmani-on-amitabh-kants-cptpp-pitch-575809-2026-12-27",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "n5ae0f4a1de",
+   "at": "2026-12-27T22:45+05:30",
+   "title": "'Bihar is to India what India is to the world': Fund manager says state will not lag behind for too long",
+   "url": "https://www.businesstoday.in/latest/economy/story/bihar-is-to-india-what-india-is-to-the-world-fund-manager-says-state-will-not-lag-behind-for-too-long-575807-2026-12-27",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "ne4b46a9860",
+   "at": "2026-12-27T22:30+05:30",
+   "title": "Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharchi', says CM Saini",
+   "url": "https://economictimes.indiatimes.com/news/politics-and-nation/haryana-over-2-lakh-jobs-given-in-past-12-years-without-parchi-kharchi-says-cm-saini/articleshow/137084621.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n92b14b484b",
+   "at": "2026-12-27T21:30+05:30",
+   "title": "Single-speciality healthcare acquisitions set to continue in 2027, Tier-II, III cities in focus",
+   "url": "https://www.thehindubusinessline.com/economy/single-speciality-healthcare-acquisitions-set-to-continue-in-2027-tier-ii-iii-cities-in-focus/article71861821.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n70ca981138",
+   "at": "2026-12-27T21:30+05:30",
+   "title": "Inflation, forex reserve pressures to test RBI in 2027, say experts",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/inflation-forex-reserve-pressures-to-test-rbi-in-2027-say-experts/article71862159.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n3fdf139be0",
+   "at": "2026-12-27T21:30+05:30",
+   "title": "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
    "id": "ne2494345e1",
    "at": "2026-12-27T21:00+05:30",
    "title": "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more",
@@ -1515,258 +1761,6 @@
    "title": "Tradomate gets Sebi stockbroker licence to expand AI-based trading platform",
    "url": "https://www.moneycontrol.com/news/business/markets/tradomate-gets-sebi-stockbroker-licence-to-expand-ai-based-trading-platform-14111742.html",
    "site": "Moneycontrol",
-   "tone": 1
-  },
-  {
-   "id": "nc9c60337c0",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Chennai breakfast place runs on trust-based system. Man shares how cashier asked young couple to eat to their heart's content first, then return to tell him what they had & pay",
-   "url": "https://economictimes.indiatimes.com/news/new-updates/chennai-breakfast-place-runs-on-trust-based-system-man-shares-how-cashier-asked-young-couple-to-eat-to-their-hearts-content-first-then-return-to-tell-him-what-they-had-pay/articleshow/137066715.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "nc35dae0704",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-   "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
-   "site": "Mint",
-   "tone": -2
-  },
-  {
-   "id": "na50f7dbb01",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Extra time to repay gold loans? Lenders approach RBI for 2-year extension as falling prices trigger margin calls",
-   "url": "https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html",
-   "site": "Mint",
-   "tone": -1
-  },
-  {
-   "id": "n934b9c5baf",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant",
-   "url": "https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html",
-   "site": "Mint",
-   "companies": [
-    "SWIGGY"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n4224236aa7",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
-   "url": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
-   "site": "Mint",
-   "tone": 1
-  },
-  {
-   "id": "n384a5c3904",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "IRS school scholarship tax credit: IRS $1,700 school tax credit starts January 1: Who qualifies, which education expenses count and how can families benefit in 2027?",
-   "url": "https://economictimes.indiatimes.com/world/money/irs-1700-school-tax-credit-starts-january-1-who-qualifies-which-education-expenses-count-and-how-can-families-benefit-in-2027/articleshow/137062319.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n15f9c0a01c",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "China markets Pakistan's J-10C performance against India in Op Sindoor as Bangladesh agrees to buy 20 jets: Report",
-   "url": "https://www.livemint.com/news/world/china-markets-pakistan-s-j-10c-performance-against-india-in-op-sindoor-as-bangladesh-agrees-to-buy-20-jets-report-11798302444740.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n12dd67a869",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can't find enough takers — Here's why",
-   "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n0fd14c53f0",
-   "at": "2026-12-26T23:15+05:30",
-   "title": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
-   "url": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n77190fb7fd",
-   "at": "2026-12-26T21:30+05:30",
-   "title": "Samsonite sharpens India's export push as American Tourister demand rises",
-   "url": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
-   "site": "The Hindu",
-   "tone": 1
-  },
-  {
-   "id": "n27bc1afbd0",
-   "at": "2026-12-26T21:00+05:30",
-   "title": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "nebcc7f647f",
-   "at": "2026-12-26T20:45+05:30",
-   "title": "Housing sales fall 8% across 9 cities in Q4 as fresh supply declines",
-   "url": "https://dailypioneer.com/business/housing-sales-fall-8-across-9-cities-in-q4-as-fresh-supply-declines",
-   "site": "dailypioneer.com",
-   "tone": -2
-  },
-  {
-   "id": "n6077a4c556",
-   "at": "2026-12-26T20:45+05:30",
-   "title": "Women's reservation will reshape legislatures, economy: Sitharaman",
-   "url": "https://www.business-standard.com/economy/news/women-s-reservation-will-reshape-legislatures-economy-sitharaman-126122600648_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "nc9a26bf05a",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
-   "site": "Mint",
-   "tone": 2
-  },
-  {
-   "id": "nb75d830638",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html",
-   "site": "Mint",
-   "tone": 3
-  },
-  {
-   "id": "n909da96f6c",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
-   "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html",
-   "site": "Mint",
-   "companies": [
-    "SBIN"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n7056b5d734",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son's $500 billion AI dream runs into a funding hurdle",
-   "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n6f8e9efce1",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n6c50a7a7e8",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Gold prices slide, lenders feel the heat: Why RBI is weighing relief for gold loan NBFCs, borrowers",
-   "url": "https://www.livemint.com/industry/banking/gold-prices-slide-lenders-feel-the-heat-why-rbi-is-weighing-relief-for-gold-loan-nbfcs-borrowers-11798285244218.html",
-   "site": "Mint",
-   "tone": 1
-  },
-  {
-   "id": "n623755c1aa",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
-   "url": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html",
-   "site": "Mint",
-   "companies": [
-    "JMFINANCIL"
-   ],
-   "tone": 2
-  },
-  {
-   "id": "n3fe6c65fcd",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
-   "url": "https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n2610c31b8b",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Europe's natural gas-buffer depletion slows with stocks back at 2021 levels",
-   "url": "https://www.moneycontrol.com/news/business/europe-s-natural-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels-14111707.html",
-   "site": "Moneycontrol",
-   "tone": -1
-  },
-  {
-   "id": "n0c8b54dac2",
-   "at": "2026-12-26T20:30+05:30",
-   "title": "Stock to buy under ₹100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-under-rs-100-up-65-in-6-months-highway-infra-share-retraces-14-from-52-week-high-opportunity-to-buy-11798286120442.html",
-   "site": "Mint",
-   "tone": 2
-  },
-  {
-   "id": "nd486673b4e",
-   "at": "2026-12-26T19:30+05:30",
-   "title": "Housing sales across top 9 cities fall 8% to 1.03 lakh units in Q4 2026, new supply falls 16%: PropEquity",
-   "url": "https://www.moneycontrol.com/news/business/real-estate/housing-sales-across-top-9-cities-fall-8-to-1-03-lakh-units-in-q4-2026-new-supply-falls-16-propequity-14111669.html",
-   "site": "Moneycontrol",
-   "tone": -2
-  },
-  {
-   "id": "n8ca023bec1",
-   "at": "2026-12-26T19:30+05:30",
-   "title": "Woman sold property for ₹2.25 cr, kept gains in savings account instead of CGAS deposit: Why ITAT allowed tax relief",
-   "url": "https://www.livemint.com/money/woman-sold-property-for-rs-2-25-cr-kept-gains-in-savings-account-instead-of-cgas-deposit-why-itat-allowed-tax-relief-11798288301749.html",
-   "site": "Mint",
-   "tone": 2
-  },
-  {
-   "id": "n76228767e8",
-   "at": "2026-12-26T19:30+05:30",
-   "title": "Mahindra Holidays faces ₹59.95 crore income tax demand, plans to challenge order",
-   "url": "https://www.businesstoday.in/latest/corporate/story/mahindra-holidays-faces-rs59-95-crore-income-tax-demand-plans-to-challenge-order-575743-2026-12-26",
-   "site": "Business Today",
-   "companies": [
-    "MHRIL"
-   ],
-   "tone": -1
-  },
-  {
-   "id": "n74aaffa458",
-   "at": "2026-12-26T19:30+05:30",
-   "title": "MBA Wallah Students Make Their Mark in CAT 2026 Results",
-   "url": "https://www.business-standard.com/content/press-releases-ani/mba-wallah-students-make-their-mark-in-cat-2026-results-126122600387_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "n9ca834b6da",
-   "at": "2026-12-26T19:15+05:30",
-   "title": "India's Female Labour Force Participation Rose To 41.7% From 22.3% In Six Years: Sitharaman Highlights Women-Led Economic Growth",
-   "url": "https://www.freepressjournal.in/business/indias-female-labour-force-participation-rose-to-417-from-223-in-six-years-sitharaman-highlights-women-led-economic-growth",
-   "site": "freepressjournal.in",
-   "tone": 2
-  },
-  {
-   "id": "n49491eb338",
-   "at": "2026-12-26T19:15+05:30",
-   "title": "China's Central Bank Flags Bond Market Risks As 10-Year Govt Bond Yield Hits Record Low, Signals Further Monetary Easing",
-   "url": "https://www.freepressjournal.in/business/chinas-central-bank-flags-bond-market-risks-as-10-year-govt-bond-yield-hits-record-low-signals-further-monetary-easing",
-   "site": "freepressjournal.in",
-   "tone": -3
-  },
-  {
-   "id": "ncdec6aea74",
-   "at": "2026-12-26T19:00+05:30",
-   "title": "Accenture Q1 FY27 Results: Gradual Recovery And Steady Demand For Indian IT",
-   "url": "https://www.rediff.com/business/report/tech-accenture-q1-fy27-results-gradual-recovery-and-steady-demand-for-indian-it/20261226.htm",
-   "site": "rediff.com",
    "tone": 1
   }
  ]

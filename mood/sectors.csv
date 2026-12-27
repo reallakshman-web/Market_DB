@@ -1942,7 +1942,7 @@ date,sector,stories,good,bad,tone,article_tone
 2026-12-26,Retail and leisure,2,0,2,-1.00,-1.70
 2026-12-26,Telecom,1,0,0,0.00,-1.40
 2026-12-27,Autos,6,2,0,1.00,1.03
-2026-12-27,Banks,12,1,0,0.17,1.92
+2026-12-27,Banks,13,1,1,0.08,2.12
 2026-12-27,Cement and building,1,0,1,-2.00,-7.70
 2026-12-27,Construction,1,0,0,0.00,0.90
 2026-12-27,Consumer durables,2,0,0,0.00,3.65
@@ -1951,7 +1951,7 @@ date,sector,stories,good,bad,tone,article_tone
 2026-12-27,Energy,5,4,0,1.20,-2.76
 2026-12-27,Finance,4,2,0,0.75,-0.58
 2026-12-27,Healthcare,1,1,0,1.00,0.70
-2026-12-27,IT,6,0,1,-0.17,-0.12
+2026-12-27,IT,7,0,1,-0.14,-0.30
 2026-12-27,Internet,3,0,0,0.00,0.50
 2026-12-27,Machinery and electricals,1,0,0,0.00,-1.30
 2026-12-27,Metals,4,3,0,1.50,0.80

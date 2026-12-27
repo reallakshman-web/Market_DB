@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 0 | 0.00 |
 | 2026-11 | 1 | 1 | 0 | 3.00 |
 | 2026-09 | 2 | 1 | 0 | 1.50 |
 
@@ -23,6 +23,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Newgen Software Technologies founder and CMD Diwakar Nigam dies](https://www.moneycontrol.com/news/business/companies/newgen-software-technologies-founder-and-cmd-diwakar-nigam-dies-14112026.html) | Moneycontrol | nee8bce6f4e |
 | 2026-12-27 | 0 | [Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member](https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html) | Mint | n0e9873c5d7 |
 | 2026-12-27 | 0 | [Newgen Software founder, chairman and MD Diwakar Nigam passes away](https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html) | Business Standard | n80a1223f89 |
 | 2026-11-17 | 3 | [Newgen Software Wins ₹21.94 Crore Ghana Order for Automated Credit Management Solutions](https://www.equitybulls.com/news/379120/newgen-software-wins-21-94-crore-ghana-order) | equitybulls.com | n2137b2ca90 |
