@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 5 | 2 | 0.18 |
+| 2026-12 | 19 | 5 | 2 | 0.16 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank](https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank) | asia.nikkei.com | deal | nf34deffa5b |
+| 2026-12-27 | 0 | [Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report](https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html) | Business Standard | deal | ncc8edf538e |
 | 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank in Rs 74,000 crore deal](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms) | Economic Times | deal | n93994d3cdf |
 | 2026-12-25 | 1 | [Japan's SMFG Plans Rs 40,000 Crore Infusion to Boost Stake in Yes Bank Beyond 51%](https://dailypioneer.com/business/japans-smfg-eyes-over-51-stake-in-yes-bank-plans-rs-40000-crore-infusion) | dailypioneer.com | deal | n8c1c0fc50d |
 | 2026-12-25 | 0 | [Japan's SMFG wants to double stake in Yes Bank to over 51%, infuse up to ₹40,000 crore: Report](https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25) | Business Today | deal | nb15481b099 |
@@ -52,13 +54,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-19 | -1 | [Yes Bank stock pares gains, slips further after 17.5% crash; Q2 profit jumps 65% but AT-1 bond ruling weighs](https://www.moneycontrol.com/news/business/markets/yes-bank-stock-rebounds-after-17-5-crash-in-two-sessions-q2-profit-jumps-65-but-at-1-bond-ruling-weighs-14054370.html) | Moneycontrol | results | n2b5fafc563 |
 | 2026-10-19 | 0 | [Sumitomo-Backed Yes Bank Pegs Bond Order Hit at $549 Million](https://www.moneycontrol.com/banking/sumitomo-backed-yes-bank-pegs-bond-order-hit-at-549-million-article-14054924.html) | Moneycontrol | order | nd05b5f8e10 |
 | 2026-10-18 | 0 | [Sumitomo-backed Yes Bank faces up to ₹5,200 crore earnings hit as SC upholds squashing of its AT-1 bonds write-off](https://www.livemint.com/companies/news/sumitomobacked-yes-bank-faces-up-to-5-200-crore-earnings-hit-as-sc-upholds-squashing-of-its-at-1-bonds-writeoff-11792316431134.html) | Mint | results | n402a864772 |
-| 2026-10-18 | 1 | [Yes Bank Q2 Profit Jumps 63% To ₹1,084 Crore, AT1 Bond Ruling Could Turn Earnings Into ₹5,217 Crore Loss](https://www.freepressjournal.in/business/yes-bank-q2-profit-jumps-63-to-1084-crore-at1-bond-ruling-could-turn-earnings-into-5217-crore-loss) | freepressjournal.in | results | n0994cb1f2d |
-| 2026-10-17 | 0 | [Yes Bank examining in detail Supreme Court verdict on AT1 bonds: CEO](https://www.businesstoday.in/latest/corporate/story/yes-bank-examining-in-detail-supreme-court-verdict-on-at1-bonds-ceo-562273-2026-10-17) | Business Today | management, regulator | nb7616e2f6e |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank](https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank) | asia.nikkei.com | nf34deffa5b |
+| 2026-12-27 | 0 | [Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report](https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html) | Business Standard | ncc8edf538e |
 | 2026-12-27 | 0 | [Japan's SMFG set to acquire India's Yes Bank in Rs 74,000 crore deal](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms) | Economic Times | n93994d3cdf |
 | 2026-12-27 | 0 | [Japan's SMBC eyes driver's seat at Yes Bank with 51% holding](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms) | Economic Times | nb5d7917b48 |
 | 2026-12-25 | 1 | [Japan's SMFG Plans Rs 40,000 Crore Infusion to Boost Stake in Yes Bank Beyond 51%](https://dailypioneer.com/business/japans-smfg-eyes-over-51-stake-in-yes-bank-plans-rs-40000-crore-infusion) | dailypioneer.com | n8c1c0fc50d |
@@ -117,5 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-31 | 0 | [Axis Trustee threatens contempt action against Yes Bank over AT1 bonds](https://www.business-standard.com/industry/banking/axis-trustee-yes-bank-at1-bonds-supreme-court-contempt-126103100223_1.html) | Business Standard | n19ead16ecf |
 | 2026-10-30 | 0 | [Axis Trustee gives Yes Bank three working days to restore ₹8,415 crore AT1 bonds](https://www.livemint.com/industry/banking/axis-trustee-gives-yes-bank-three-working-days-to-restore-8-415-crore-at1-bonds-11793286668493.html) | Mint | nf48547f486 |
 | 2026-10-30 | 0 | [Axis Trusteeship issues notice to Yes Bank to restore/ reactivate AT-1 bonds](https://www.thehindubusinessline.com/money-and-banking/axis-trusteeship-issues-notice-to-yes-bank-to-restore-reactivate-at-1-bonds/article71641437.ece) | BusinessLine | nc9fdf288c3 |
-| 2026-10-29 | -1 | [Yes Bank shares extend decline to 26% in October, hit a multi-year low. Why are investors turning cautious?](https://www.livemint.com/market/stock-market-news/yes-bank-shares-extend-decline-to-26-in-october-hit-a-multi-year-low-why-are-investors-turning-cautious-11793273761294.html) | Mint | n3767695e29 |
-| 2026-10-29 | 0 | [Individual investors in Yes Bank's AT-1 bonds request RBI to ensure implementation of SC judgment](https://www.thehindubusinessline.com/money-and-banking/individual-investors-in-yes-banks-at-1-bonds-request-rbi-to-ensure-implementation-of-sc-judgment/article71636503.ece) | BusinessLine | n768251dd58 |

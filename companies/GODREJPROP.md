@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 5 | 0 | 0.59 |
+| 2026-12 | 18 | 5 | 0 | 0.56 |
 | 2026-11 | 16 | 4 | 0 | 0.38 |
 | 2026-10 | 21 | 4 | 7 | -0.38 |
 | 2026-09 | 16 | 0 | 0 | 0.00 |
@@ -42,6 +42,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 0 | [Godrej Properties' Delhi-NCR sales top ₹40,000 cr since 2020, surpassing Mumbai's ₹34,887 cr: Check FY26 profit, income](https://www.livemint.com/industry/real-estate/godrej-properties-delhi-ncr-sales-top-40-000-cr-since-2020-surpassing-mumbais-34-887-cr-check-fy26-profit-income-11798375231529.html) | Mint | nd9949e530f |
 | 2026-12-27 | 0 | [Delhi-NCR top market for Godrej Properties, sells homes worth ₹40K cr 2020](https://www.business-standard.com/industry/news/delhi-ncr-top-market-for-godrej-properties-sells-homes-worth-40k-cr-2020-126122700237_1.html) | Business Standard | nd7c49e25d5 |
 | 2026-12-27 | 0 | [Delhi-NCR top market for Godrej Properties, sells homes worth Rs 40K cr since Apr 2020](https://www.moneycontrol.com/news/business/companies/delhi-ncr-top-market-for-godrej-properties-sells-homes-worth-rs-40k-cr-since-apr-2020-14111863.html) | Moneycontrol | n12b4508452 |
 | 2026-12-15 | 2 | [Improved cash flow, attractive valuations bode well for Godrej Properties](https://www.business-standard.com/companies/news/improved-cash-flow-attractive-valuations-bode-well-for-godrej-properties-126121501024_1.html) | Business Standard | nb2dad24900 |
@@ -101,4 +102,3 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 | 2026-09-28 | 0 | [Godrej Properties eyes ₹6,000 crore revenue from luxury housing project in Mumbai's Marine Lines](https://www.businesstoday.in/real-estate/story/godrej-properties-eyes-rs6000-crore-revenue-from-luxury-housing-project-in-mumbais-marine-lines-558356-2026-09-28) | Business Today | nb37a931ecd |
 | 2026-09-28 | 0 | [Godrej Properties inks JV to build Rs 6,000 cr luxury housing project at Marine Lines, Mumbai](https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/godrej-properties-inks-jv-to-build-rs-6000-cr-luxury-housing-project-at-marine-lines-mumbai/articleshow/134542978.cms) | Economic Times | n2c9d835d53 |
 | 2026-09-28 | 0 | [Godrej Properties partners with MICL to build luxury housing project in Mumbai; expects revenue potential of ₹6,000 cr](https://www.livemint.com/industry/real-estate/godrej-properties-partners-with-micl-to-build-luxury-housing-project-in-mumbai-expects-revenue-potential-of-rs-6-000-cr-11790587094200.html) | Mint | na23f6b5479 |
-| 2026-09-28 | 0 | [Godrej Properties to develop ₹6,000 crore luxury housing project in Mumbai](https://www.business-standard.com/companies/news/godrej-properties-to-develop-rs-6000-crore-luxury-project-in-mumbai-126092800628_1.html) | Business Standard | n07311e29fc |

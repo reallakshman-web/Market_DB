@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 4 | 0 | 1.20 |
+| 2026-12 | 6 | 5 | 0 | 1.33 |
 | 2026-11 | 9 | 4 | 1 | 0.78 |
 | 2026-10 | 4 | 1 | 0 | 0.25 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-13 | 2 | [REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?](https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html) | Mint | payout | n2f303fca70 |
 | 2026-12-12 | 2 | [Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech](https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html) | Mint | payout | n6709e2c3ba |
 | 2026-12-04 | 1 | [Dividend yield stocks: ONGC, Coal India, PFC, REC, TCS, HCLTech among top 10 names](https://www.businesstoday.in/markets/stocks/story/dividend-yield-stocks-ongc-coal-india-pfc-rec-tcs-hcltech-among-top-10-names-571330-2026-12-04) | Business Today | payout | n8a55615e35 |
@@ -31,6 +32,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-15 | 0 | [NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants](https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html) | Mint | n4936d19965 |
 | 2026-12-13 | 2 | [REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?](https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html) | Mint | n2f303fca70 |
 | 2026-12-12 | 2 | [Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech](https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html) | Mint | n6709e2c3ba |

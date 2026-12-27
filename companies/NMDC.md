@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 4 | 4 | 0.00 |
+| 2026-12 | 12 | 5 | 4 | 0.17 |
 | 2026-11 | 18 | 2 | 0 | 0.11 |
 | 2026-10 | 15 | 5 | 1 | 0.47 |
 | 2026-09 | 8 | 1 | 0 | 0.13 |
@@ -15,6 +15,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | payout | n571f24fd5a |
 | 2026-12-13 | 2 | [REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?](https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html) | Mint | payout | n2f303fca70 |
 | 2026-12-12 | 2 | [Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech](https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html) | Mint | payout | n6709e2c3ba |
@@ -31,6 +32,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |
 | 2026-12-18 | 0 | [NMDC yields to youth protests, announces 408 Posts for Bastar](https://www.newindianexpress.com/india/2026/Dec/17/nmdc-yields-to-youth-protests-announces-408-posts-for-bastar) | newindianexpress.com | nf64468dc49 |
 | 2026-12-17 | 0 | [Chhattisgarh CM Sais push for local jobs: NMDC announces 408 vacancies in Bastar after letter to Union Steel Minister](https://news.webindia123.com/news/Articles/India/20261217/4534266.html) | webindia123.com | n2a349a7cc2 |

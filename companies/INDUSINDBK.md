@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 26 | 7 | 2 | 0.19 |
+| 2026-12 | 27 | 8 | 2 | 0.26 |
 | 2026-11 | 30 | 7 | 1 | 0.27 |
 | 2026-10 | 19 | 4 | 8 | -0.11 |
 | 2026-09 | 14 | 1 | 0 | 0.07 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?](https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html) | Mint | n67bd81c3c4 |
 | 2026-12-24 | 0 | [IndusInd Bank stock gains 4% in weak market, hits four-month high](https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html) | Business Standard | n29dc657650 |
 | 2026-12-21 | 0 | [Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy's Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece) | BusinessLine | n08fd341a9b |
 | 2026-12-21 | 0 | [Stocks to Watch Today: Alembic Pharma, Aurobindo, IndusInd Bank, RailTel, LCC Projects, Diamond Power, Titagarh Rail, Belrise Industries in focus on 21 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-alembic-pharma-aurobindo-indusind-bank-railtel-lcc-projects-diamond-power-titagarh-rail-belrise-industries-in-focus-on-21-december-14108007.html) | Moneycontrol | n8f1c504bed |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-27 | -1 | [Elara Securities: Banking & Financials - IndusInd Bank - Navigating well despite risks - Q2FY27 Update - Buy - TP: INR 1,020 - Upside: 22%](https://www.equitybulls.com/news/377792/elara-securities-banking-financials-indusind-bank-navigating-well-despite-risks) | equitybulls.com | nff95962c13 |
 | 2026-10-26 | 0 | [IndusInd Bank shares jump over 2% after Q2 results. Should you buy, sell or hold? Brokerages weigh in; target price](https://www.livemint.com/market/stock-market-news/indusind-bank-shares-rise-over-2-after-q2-results-should-you-buy-sell-or-hold-brokerages-weigh-in-check-target-price-11792997282785.html) | Mint | n9ccfbaab0b |
 | 2026-10-26 | 0 | [GIFT Nifty up 33 points; Infosys, Kotak Bank, TMCV, IndusInd Bank, Vedanta among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-33-points-infosys-kotak-bank-tmcv-indusind-bank-vedanta-among-top-stocks-in-focus-563529-2026-10-26) | Business Today | ndbe7d39eba |
-| 2026-10-26 | -1 | [IndusInd Bank shares rise 2% after Q2 results. Why Jefferies cut target price despite lender swinging to profit](https://economictimes.indiatimes.com/markets/stocks/news/indusind-bank-shares-in-focus-after-q2-results-why-jefferies-cut-target-despite-lender-swinging-to-profit/articleshow/135202240.cms) | Economic Times | n7aa1bf9657 |

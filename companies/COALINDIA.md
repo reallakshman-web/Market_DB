@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 45 | 20 | 2 | 0.69 |
+| 2026-12 | 46 | 21 | 2 | 0.72 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | payout | n571f24fd5a |
 | 2026-12-24 | 0 | [Coal India permanent workforce falls 9.4%, contract employment rises 10.9%](https://www.business-standard.com/india-news/coal-india-permanent-workforce-falls-9-4-contract-employment-rises-10-9-126122400763_1.html) | Business Standard | order | n460c5848dc |
@@ -54,12 +55,12 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-15 | 0 | [Mahanadi Coalfields IPO, Coal India Plans ₹9,500 Crore Share Sale Through 10% Stake Dilution](https://www.freepressjournal.in/business/mahanadi-coalfields-ipo-coal-india-plans-9500-crore-share-sale-through-10-stake-dilution) | freepressjournal.in | deal, capital | nb48a271c5b |
 | 2026-11-14 | 1 | [Beyond Coal India, ONGC: 10 lesser-known dividend stocks with up to 19% yield - Premco, GOCL, Accelya to D-Link](https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html) | Mint | payout | nd3c00d5fd9 |
 | 2026-11-14 | 0 | [Coal India arm Mahanadi Coalfields IPO to hit Dalal Street on November 19](https://www.moneycontrol.com/news/business/ipo/coal-india-arm-mahanadi-coalfields-ipo-to-hit-dalal-street-on-november-19-14080256.html) | Moneycontrol | capital | n3ab83f31d4 |
-| 2026-11-14 | 0 | [Mahanadi Coalfields IPO: Coal India subsidiary files RHP - Latest GMP at ₹12.5; check key dates, size, valuation, more](https://www.livemint.com/market/ipo/mahanadi-coalfields-ipo-coal-india-subsidiary-files-rhp-latest-gmp-at-rs-12-5-check-key-dates-size-valuation-more-11794640652111.html) | Mint | capital | n30eab74ebc |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |
 | 2026-12-24 | 0 | [Coal India permanent workforce falls 9.4%, contract employment rises 10.9%](https://www.business-standard.com/india-news/coal-india-permanent-workforce-falls-9-4-contract-employment-rises-10-9-126122400763_1.html) | Business Standard | n460c5848dc |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-23 | 0 | [Coal India unit Mahanadi's IPO fully subscribed on final day, led by institutional investors](https://www.vccircle.com/coalindia-unit-mahanadi-s-ipo-fully-subscribed-on-final-day-led-by-institutional-investors) | vccircle.com | na935a5da85 |
 | 2026-11-23 | -1 | [Mahanadi Coalfields IPO: GMP hints at muted debut. Which mutual fund schemes bought the Coal India subsidiary's shares during anchor allocation?](https://economictimes.indiatimes.com/markets/ipos/fpos/mahanadi-coalfields-ipo-gmp-hints-at-muted-debut-which-mutual-fund-schemes-bought-the-coal-india-subsidiarys-shares-during-anchor-allocation/articleshow/136088230.cms) | Economic Times | nd56b7b468d |
 | 2026-11-20 | 0 | [Top stocks to watch today: Coal India, Paytm, Ashoka Buildcon, Hexaware Tech, JK Cement, ACME Solar & 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-paytm-ashoka-buildcon-hexaware-tech-jk-cement-acme-solar-5-others-in-fo-11795140323116.html) | Mint | na5dd481a51 |
-| 2026-11-20 | 0 | [Stocks to Watch Today: Coal India, Ashoka Buildcon, Signature Global, Voltas, Paytm, Dilip Buildcon, Atul, IIFL Capital Services in focus on 20 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-coal-india-ashoka-buildcon-signature-global-voltas-paytm-dilip-buildcon-atul-iifl-capital-services-in-focus-on-20-november-14085227.html) | Moneycontrol | na600800a35 |

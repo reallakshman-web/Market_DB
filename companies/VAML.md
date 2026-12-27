@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 29 | 14 | 1 | 1.03 |
+| 2026-12 | 30 | 15 | 1 | 1.07 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 20 | 9 | 5 | 0.35 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html) | Mint | payout | n44829eb66f |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | payout | nfd7b6924a5 |
 | 2026-12-25 | 3 | [Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch](https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html) | Mint | payout | n8442f67c61 |
 | 2026-12-23 | 1 | [Vedanta Aluminium ₹3,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html) | Mint | payout | necb75466e5 |
@@ -46,6 +47,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html) | Mint | n44829eb66f |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | nfd7b6924a5 |
 | 2026-12-25 | 3 | [Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch](https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html) | Mint | n8442f67c61 |
 | 2026-12-23 | 1 | [Vedanta Aluminium ₹3,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html) | Mint | necb75466e5 |

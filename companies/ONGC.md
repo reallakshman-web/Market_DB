@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 61 | 11 | 3 | 0.25 |
+| 2026-12 | 62 | 12 | 3 | 0.27 |
 | 2026-11 | 76 | 28 | 6 | 0.66 |
 | 2026-10 | 23 | 4 | 3 | 0.17 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-23 | 0 | [ONGC to appeal against ₹7.60 crore GST demand from Tamil Nadu for FY23](https://www.business-standard.com/india-news/ongc-to-appeal-against-7-60-crore-gst-demand-from-tamil-nadu-for-fy23-126122300338_1.html) | Business Standard | regulator | n090e0f0b11 |
 | 2026-12-22 | 0 | [From Rs 4.5 crore to Rs 1,753 crore! ONGC's bet delivers eye-popping 386x return in Sagar Defence IPO](https://economictimes.indiatimes.com/markets/ipos/fpos/from-rs-4-5-crore-to-rs-1753-crore-ongcs-bet-delivers-eye-popping-386x-return-in-sagar-defence-ipo/articleshow/136945091.cms) | Economic Times | capital | n23d8dbec5a |
 | 2026-12-22 | 0 | [ONGC Kankpul-1 gas discovery: Commercial production targeted by Q4 FY28 in West Bengal](https://www.thehindubusinessline.com/markets/commodities/ongc-targets-fy28-commercial-gas-production-from-kankpul-1-discovery-in-bengal/article71841213.ece) | BusinessLine | results | nc64ad27b72 |
@@ -54,12 +55,12 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-07 | 0 | [ONGC shares: Venezuela oil project hopes lift focus after Q2 results](https://www.livemint.com/market/stock-market-news/ongc-shares-venezuela-oil-project-hopes-lift-focus-after-q2-results-should-you-buy-key-levels-to-watch-11794051814943.html) | Mint | results | nd55922acde |
 | 2026-11-07 | 1 | [ONGC Videsh's eyes on two Venezuela oil projects; know what finance head Anupam Agarwal said on $500 mn dividend](https://www.livemint.com/companies/ongc-videsh-s-eyes-on-two-venezuela-oil-projects-know-what-finance-head-anupam-agarwal-said-on-500-mn-dividend-11794039002471.html) | Mint | payout | nc20c47fad8 |
 | 2026-11-07 | 1 | [Upcoming dividend, bonus, rights record date next week, 9-13 Nov: Dabur, RITES, CONCOR, HUL, ONGC, Emami among others](https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-rights-record-date-next-week-9-13-nov-dabur-rites-concor-hul-ongc-emami-among-others-11794037826095.html) | Mint | payout | n74cefa697c |
-| 2026-11-06 | 0 | [ONGC expects to acquire operatorship rights in Venezuelan oil projects in 3-6 months' time](https://www.thehindu.com/business/Industry/ongc-expects-to-acquire-operatorship-rights-in-venezuelan-oil-projects-in-3-6-months-time/article71675482.ece) | The Hindu | deal | na239c046a2 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-24 | 0 | [ONGC Finds Commercial Oil in Assam, Gas in Tripura Basin](https://www.sentinelassam.com/breakingnews/ongc-discovers-commercial-oil-in-assam-natural-gas-in-tripura) | sentinelassam.com | n8bdc3eb1d4 |
 | 2026-12-24 | 0 | [ONGC Unveils Major Oil and Gas Discoveries in Assam and Tripura](https://www.sentinelassam.com/topheadlines/ongc-unveils-major-oil-and-gas-discoveries-in-assam-and-tripura) | sentinelassam.com | nc4b132f20e |
 | 2026-12-23 | 0 | [ONGC announces two new oil, gas discoveries in Assam and Tripura](https://www.thehindu.com/business/ongc-announces-two-new-oil-gas-discoveries-in-assam-and-tripura/article71850157.ece) | The Hindu | nec96a07f16 |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-07 | 0 | [ONGC names veteran Sunil Kumar chairman for three-year term](https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-names-insider-sunil-kumar-as-chairman-for-three-year-term/articleshow/136515360.cms) | Economic Times | n12629b3957 |
 | 2026-12-06 | 2 | [Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend](https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html) | Mint | n3462ff80a3 |
 | 2026-12-05 | 1 | [ONGC aims to unlock ₹250 cr annual gains by pooling petrochem marketing ops](https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-aims-to-unlock-250-cr-annual-gains-by-pooling-petrochem-marketing-ops/articleshow/136464417.cms) | Economic Times | n31b1971968 |
-| 2026-12-04 | 2 | [Earn while you hold? 10 stocks with attractive dividend yields of 4-7%, led by ONGC, Coal India and Vedanta](https://www.livemint.com/market/stock-market-news/earn-while-you-hold-10-stocks-with-attractive-dividend-yields-of-4-7-led-by-ongc-coal-india-and-vedanta-11796393050510.html) | Mint | n05c2b005fc |
