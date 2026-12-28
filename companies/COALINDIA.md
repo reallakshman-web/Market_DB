@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 46 | 21 | 2 | 0.72 |
+| 2026-12 | 47 | 21 | 2 | 0.70 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -60,6 +60,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [At five of seven Coal India arms, 80% of output is from private miners](https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html) | Business Standard | n4877248031 |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-26 | 0 | [Mahanadi Coalfields to list on Nov 27: How Coal India's subsidiaries BCCL, CMPDI fared on D-Street](https://economictimes.indiatimes.com/markets/stocks/news/mahanadi-coalfields-to-list-on-nov-27-how-coal-indias-subsidiaries-bccl-cmpdi-fared-on-d-street/articleshow/136179117.cms) | Economic Times | nf8973e948c |
 | 2026-11-23 | 0 | [Coal India unit Mahanadi's IPO fully subscribed on final day, led by institutional investors](https://www.vccircle.com/coalindia-unit-mahanadi-s-ipo-fully-subscribed-on-final-day-led-by-institutional-investors) | vccircle.com | na935a5da85 |
 | 2026-11-23 | -1 | [Mahanadi Coalfields IPO: GMP hints at muted debut. Which mutual fund schemes bought the Coal India subsidiary's shares during anchor allocation?](https://economictimes.indiatimes.com/markets/ipos/fpos/mahanadi-coalfields-ipo-gmp-hints-at-muted-debut-which-mutual-fund-schemes-bought-the-coal-india-subsidiarys-shares-during-anchor-allocation/articleshow/136088230.cms) | Economic Times | nd56b7b468d |
-| 2026-11-20 | 0 | [Top stocks to watch today: Coal India, Paytm, Ashoka Buildcon, Hexaware Tech, JK Cement, ACME Solar & 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-paytm-ashoka-buildcon-hexaware-tech-jk-cement-acme-solar-5-others-in-fo-11795140323116.html) | Mint | na5dd481a51 |

@@ -2,6 +2,119 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n3c1fff68db",
+   "at": "2026-12-28T05:00+05:30",
+   "title": "Stock market today: Live updates",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "site": "cnbc.com",
+   "tone": 0
+  },
+  {
+   "id": "nd8e494e65c",
+   "at": "2026-12-28T04:45+05:30",
+   "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
+   "site": "asia.nikkei.com",
+   "tone": 1
+  },
+  {
+   "id": "n7eaecfb3d8",
+   "at": "2026-12-28T04:30+05:30",
+   "title": "India's Oil and Gas Sector 2027 Outlook Focuses on Energy Security",
+   "url": "https://www.rediff.com/business/report/indias-oil-and-gas-sector-2027-outlook-focuses-on-energy-security/20261227.htm",
+   "site": "rediff.com",
+   "tone": 0
+  },
+  {
+   "id": "n475bb7adf3",
+   "at": "2026-12-28T04:30+05:30",
+   "title": "Tax reforms 2026: Budget 2027 expectations for LTCG, STT relief and GST overhaul",
+   "url": "https://www.rediff.com/business/report/tax-reforms-2026-budget-2027-expectations-for-ltcg-stt-relief-and-gst-overhaul/20261227.htm",
+   "site": "rediff.com",
+   "tone": 1
+  },
+  {
+   "id": "n9a3b0f11f6",
+   "at": "2026-12-28T04:00+05:30",
+   "title": "Happy New Year 2027 Images: 50 wishes, quotes, messages, WhatsApp statuses and Facebook & Instagram captions to share with loved ones",
+   "url": "https://economictimes.indiatimes.com/news/new-updates/happy-new-year-2027-images-50-wishes-quotes-messages-whatsapp-statuses-and-facebook-instagram-captions-to-share-with-loved-ones/articleshow/137090378.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n90c267298b",
+   "at": "2026-12-28T04:00+05:30",
+   "title": "Dr Reddy's Labs may have a new chief in six months; innovation path clear: GV Prasad",
+   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/drreddys-labs-may-have-a-new-chief-in-six-months-innovation-path-clear-gv-prasad/articleshow/137090668.cms",
+   "site": "Economic Times",
+   "companies": [
+    "DRREDDY"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n2126351f98",
+   "at": "2026-12-28T04:00+05:30",
+   "title": "Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts",
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-silver-to-remain-volatile-amid-thin-holiday-trade-investors-eye-fed-minutes-analysts/articleshow/137090795.cms",
+   "site": "Economic Times",
+   "tone": -1
+  },
+  {
+   "id": "n170220377f",
+   "at": "2026-12-28T04:00+05:30",
+   "title": "high-paying jobs with low workload: She earns $130,000 a year, works just 10 days a month and watches TV between inspections: Reddit users reveal the surprising world of high-paying jobs",
+   "url": "https://economictimes.indiatimes.com/world/money/she-earns-130000-a-year-works-just-10-days-a-month-and-watches-tv-between-inspections-reddit-users-reveal-the-surprising-world-of-high-paying-jobs/articleshow/137087457.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n59406937ca",
+   "at": "2026-12-28T03:45+05:30",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "site": "The Hindu",
+   "companies": [
+    "AXISBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n85edb93a63",
+   "at": "2026-12-28T03:15+05:30",
+   "title": "India's manufacturing dream needs more than just free-trade agreements",
+   "url": "https://www.business-standard.com/opinion/columns/india-s-manufacturing-dream-needs-more-than-just-free-trade-agreements-126122700744_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n5281a59954",
+   "at": "2026-12-28T03:15+05:30",
+   "title": "Invest long term in equities; let specialists do the job: Anand Rathi",
+   "url": "https://www.business-standard.com/markets/interviews/invest-long-term-in-equities-let-specialists-do-the-job-anand-rathi-126122700295_1.html",
+   "site": "Business Standard",
+   "tone": 0
+  },
+  {
+   "id": "n4877248031",
+   "at": "2026-12-28T03:15+05:30",
+   "title": "At five of seven Coal India arms, 80% of output is from private miners",
+   "url": "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html",
+   "site": "Business Standard",
+   "companies": [
+    "COALINDIA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n1c4ca57446",
+   "at": "2026-12-28T03:15+05:30",
+   "title": "Manufacturing wages vis-a-vis production in FY26 lower than FY19",
+   "url": "https://www.business-standard.com/economy/news/manufacturing-wages-vis-a-vis-production-in-fy26-lower-than-fy19-126122700791_1.html",
+   "site": "Business Standard",
+   "tone": -1
+  },
+  {
    "id": "n56c9d133aa",
    "at": "2026-12-28T02:15+05:30",
    "title": "From diversifying fuel imports to offshore exploration",
@@ -1649,125 +1762,6 @@
     "OLECTRA"
    ],
    "tone": 0
-  },
-  {
-   "id": "ne4c1f66ea2",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Karur Vysya Bank Ltd updates on suspected event in KVB DLite",
-   "url": "https://www.equitybulls.com/news/381277/karur-vysya-bank-ltd-updates-suspected-event-kvb",
-   "site": "equitybulls.com",
-   "companies": [
-    "KARURVYSYA"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nddf0ac7bb8",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Movers & Shakers: Stocks that will see action this week - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/movers-amp-shakers-stocks-that-will-see-action-this-week/article71856958.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "ncce1ace3f5",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "PG Electroplast Ltd subsidiaries commence manufacturing of Refrigerator and AC Compressors",
-   "url": "https://www.equitybulls.com/news/381281/pg-electroplast-ltd-subsidiaries-commence-manufacturing",
-   "site": "equitybulls.com",
-   "companies": [
-    "PGEL"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc190007bf8",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "RK, his Nvidia shares and the tax bill he nearly missed - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
-   "site": "BusinessLine",
-   "tone": -1
-  },
-  {
-   "id": "nbfc941bc9c",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Index Outlook: Slip before a rally - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-slip-before-a-rally/article71855964.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "nbd7f56e598",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "US Market Outlook: Set for a Santa Claus rally - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-set-for-a-santa-claus-rally/article71858596.ece",
-   "site": "BusinessLine",
-   "tone": 2
-  },
-  {
-   "id": "na84c997c3e",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "F&O Strategy: Short Cummins India - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/fampo-strategy-short-cummins-india/article71858664.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "CUMMINSIND"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n9f177e5a29",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "F&O Tracker: Correction gathers pace - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/fampo-trackercorrection-gathers-pace/article71856001.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n98882fe090",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Indian stock market 2026: Best and worst stocks, sectors and Nifty returns",
-   "url": "https://www.thehindubusinessline.com/portfolio/big-story/indian-stock-market-2026-nifty-50-returns-best-worst-performing-stocks-sectors-multibaggers/article71852120.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n94822c4f81",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Mastering Derivatives: Futures position: Using trailing stop loss triggers",
-   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/mastering-derivatives-futures-position-using-trailing-stop-loss-triggers/article71852057.ece",
-   "site": "BusinessLine",
-   "tone": -1
-  },
-  {
-   "id": "n8f1e16f5f3",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Crude Check: Bears thwart recovery - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "n875e83c4f6",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "What Should Investors Do After CSB Bank's 50-per cent Slide?",
-   "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-after-csb-banks-50-per-cent-slide/article71856271.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "CSBBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n76597a534f",
-   "at": "2026-12-27T01:45+05:30",
-   "title": "Narayana Hrudayalaya: Healthy Benefits From Tight Cost Controls",
-   "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/narayana-hrudayalaya-healthy-benefits-from-tight-cost-controls/article71856133.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "NH"
-   ],
-   "tone": 1
   }
  ]
 }

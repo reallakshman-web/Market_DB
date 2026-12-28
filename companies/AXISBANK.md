@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 58 | 10 | 5 | 0.09 |
+| 2026-12 | 59 | 10 | 5 | 0.08 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Axis Bank says it detected cybersecurity incident but no impact on operations](https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece) | The Hindu | n59406937ca |
 | 2026-12-28 | 0 | [Axis Bank reports cyber incident amid spate of attacks on Indian lenders](https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html) | Business Standard | nf6395215f0 |
 | 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
 | 2026-12-26 | 0 | [8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html) | Mint | nf328b9b021 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-01 | 0 | [Axis Bank shares: Highest, lowest targets after analyst meet; key re rating trigger](https://www.businesstoday.in/markets/stocks/story/axis-bank-shares-highest-and-lowest-targets-after-analyst-meet-key-rerating-trigger-570449-2026-12-01) | Business Today | n99f5842d1c |
 | 2026-12-01 | 2 | [Axis Bank stock outlook: Brokerages see up to 29% upside as lender targets stronger growth, profitability](https://www.moneycontrol.com/news/business/markets/axis-bank-stock-outlook-brokerages-see-up-to-29-upside-as-lender-targets-stronger-growth-profitability-14092323.html) | Moneycontrol | n2a9e515638 |
 | 2026-11-30 | -1 | [Salman Khan mortgages Mumbai commercial building to Axis Bank for ₹125 crore: What are the loan terms and risks?](https://www.livemint.com/industry/real-estate/salman-khan-mortgages-mumbai-commercial-building-to-axis-bank-for-125-crore-what-are-the-loan-terms-and-risks-11796039637945.html) | Mint | n48e29d9345 |
-| 2026-11-30 | 0 | [Salman Khan pledges Santacruz building to Axis Bank for ₹125 cr credit line](https://www.business-standard.com/finance/personal-finance/salman-khan-pledges-santacruz-building-to-axis-bank-for-125-cr-credit-line-126113000746_1.html) | Business Standard | n50cff7f209 |

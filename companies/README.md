@@ -8,7 +8,7 @@
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 201 | 0.14 |
 | [State Bank of India (SBIN)](SBIN.md) | 549 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 139 | 0.52 |
-| [Axis Bank (AXISBANK)](AXISBANK.md) | 171 | 0.26 |
+| [Axis Bank (AXISBANK)](AXISBANK.md) | 172 | 0.26 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 77 | 0.17 |
 | [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 97 | 0.07 |
 | [Punjab National Bank (PNB)](PNB.md) | 192 | -0.39 |
@@ -196,7 +196,7 @@
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 346 | 0.39 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 161 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 175 | 0.55 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 176 | 0.55 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 58 | 0.48 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 141 | -0.11 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 67 | -0.03 |
@@ -319,7 +319,7 @@
 | [Uno Minda (UNOMINDA)](UNOMINDA.md) | 9 | 0.78 |
 | ZF Commercial Vehicle (ZFCVINDIA) | 0 | - |
 | [Sun Pharmaceutical (SUNPHARMA)](SUNPHARMA.md) | 82 | -0.07 |
-| [Dr Reddy's Laboratories (DRREDDY)](DRREDDY.md) | 73 | -0.08 |
+| [Dr Reddy's Laboratories (DRREDDY)](DRREDDY.md) | 74 | -0.08 |
 | [Cipla (CIPLA)](CIPLA.md) | 44 | -0.30 |
 | [Divi's Laboratories (DIVISLAB)](DIVISLAB.md) | 17 | 1.18 |
 | [Lupin (LUPIN)](LUPIN.md) | 77 | 0.17 |
