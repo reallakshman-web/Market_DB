@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 2 | -0.67 |
+| 2026-12 | 4 | 0 | 2 | -0.50 |
 | 2026-11 | 11 | 3 | 0 | 0.27 |
 | 2026-10 | 8 | 2 | 2 | -0.25 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [Equitas Small Finance Bank raises $80 million, with $50 million from IFC](https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html) | Business Standard | capital | n56570d92cf |
 | 2026-12-02 | -1 | [Equitas Small Finance Bank's branch banking head Murali Vaidyanathan resigns](https://www.thehindubusinessline.com/money-and-banking/equitas-small-finance-banks-branch-banking-head-murali-vaidyanathan-resigns/article71768565.ece) | BusinessLine | management | n1352a12e2b |
 | 2026-12-02 | -1 | [Equitas Small Finance Bank's Branch Banking Head Murali Vaidyanathan Resigns After Seven Years](https://www.freepressjournal.in/business/equitas-small-finance-banks-branch-banking-head-murali-vaidyanathan-resigns-after-seven-years) | freepressjournal.in | management | ndb0eeb0a07 |
 | 2026-11-20 | 0 | [Equitas Small Finance Bank gets Rs 3.8-crore GST demand notice for FY25](https://www.moneycontrol.com/news/business/banks/equitas-small-finance-bank-gets-rs-3-8-crore-gst-demand-notice-for-fy25-14085773.html) | Moneycontrol | regulator | n1f8ebb887b |
@@ -33,6 +34,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Equitas Small Finance Bank raises $80 million, with $50 million from IFC](https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html) | Business Standard | n56570d92cf |
 | 2026-12-23 | 0 | [Equitas Small Finance Bank Revises Fixed Deposit Rates, Peak Rate at 8.25% for General Citizens](https://www.equitybulls.com/news/381091/equitas-small-finance-bank-revises-fixed-deposit-rates) | equitybulls.com | n50ce5c45b5 |
 | 2026-12-02 | -1 | [Equitas Small Finance Bank's branch banking head Murali Vaidyanathan resigns](https://www.thehindubusinessline.com/money-and-banking/equitas-small-finance-banks-branch-banking-head-murali-vaidyanathan-resigns/article71768565.ece) | BusinessLine | n1352a12e2b |
 | 2026-12-02 | -1 | [Equitas Small Finance Bank's Branch Banking Head Murali Vaidyanathan Resigns After Seven Years](https://www.freepressjournal.in/business/equitas-small-finance-banks-branch-banking-head-murali-vaidyanathan-resigns-after-seven-years) | freepressjournal.in | ndb0eeb0a07 |

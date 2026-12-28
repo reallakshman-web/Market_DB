@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 1 | 0 | 0.67 |
+| 2026-12 | 4 | 1 | 0 | 0.50 |
 | 2026-11 | 3 | 1 | 0 | 0.33 |
 | 2026-10 | 11 | 3 | 0 | 0.27 |
 | 2026-09 | 7 | 2 | 2 | 0.00 |
@@ -36,6 +36,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Aegis Logistics' 120% dream run faces a cooldown test as LPG windfalls fade](https://www.livemint.com/market/mark-to-market/aegis-logistics-share-price-valuation-lpg-demand-tristar-acquisition-11798435111838.html) | Mint | n253580b4a6 |
 | 2026-12-24 | 0 | [Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html) | Moneycontrol | na100796c22 |
 | 2026-12-21 | 0 | [Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html) | Moneycontrol | n4200663633 |
 | 2026-12-01 | 2 | [Aegis Logistics Board Approves USD 600 Million Investment in Singapore Subsidiary for Global Expansion](https://www.equitybulls.com/news/379917/aegis-logistics-board-approves-usd-600-million-investment) | equitybulls.com | n6b9f3d3835 |

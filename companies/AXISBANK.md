@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 69 | 11 | 8 | 0.04 |
+| 2026-12 | 71 | 11 | 8 | 0.04 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Cyberattacks hit SBI, Axis Bank and other lenders: 7 precautions to protect your money](https://www.moneycontrol.com/news/business/personal-finance/cyberattacks-hit-sbi-axis-bank-and-other-lenders-is-your-bank-account-safe-7-precautions-to-protect-your-money-14112357.html) | Moneycontrol | naf14cacf44 |
+| 2026-12-28 | 0 | [Axis Bank Cyber Attack: 11th Financial Institution Affected, Operations Normal](https://www.rediff.com/business/report/axis-bank-cyber-attack-11th-financial-institution-affected-operations-normal/20261228.htm) | rediff.com | neea2818775 |
 | 2026-12-28 | -1 | [Axis Bank shares decline after lender reports cyber security incident](https://www.business-standard.com/markets/news/axis-bank-shares-decline-after-lender-reports-cyber-security-incident-126122800232_1.html) | Business Standard | n304ce21085 |
 | 2026-12-28 | -1 | [Axis Bank shares under pressure after cybersecurity incident disclosure; lender says 'no impact on operations, business continuity'](https://www.moneycontrol.com/news/business/markets/axis-bank-shares-under-pressure-after-cybersecurity-incident-disclosure-lender-says-no-impact-on-operations-business-continuity-14112323.html) | Moneycontrol | nb62826e9bb |
 | 2026-12-28 | 0 | [Cyberattacks on Indian banks: What's behind the string of cyberattacks at Axis Bank, Kotak and others?](https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html) | Moneycontrol | n65106bcabb |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | 0 | [Axis Bank targets 1,200 deep-tech startups in three years](https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece) | The Hindu | n410b532ff7 |
 | 2026-12-02 | 0 | [Axis Bank sharpens focus on deeptech lending as startup credit book touches ₹3,000 crore](https://www.thehindubusinessline.com/money-and-banking/axis-bank-sharpens-focus-on-deeptech-lending-as-startup-credit-book-touches-3000-crore/article71770163.ece) | BusinessLine | n4261d39023 |
 | 2026-12-02 | 0 | [Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium cards](https://www.moneycontrol.com/news/business/personal-finance/axis-bank-credit-card-devaluation-miles-conversion-cut-by-up-to-75-annual-fees-hiked-for-three-premium-cards-14093575.html) | Moneycontrol | nc75785c7fe |
-| 2026-12-02 | 0 | [HSBC India brings Apple Pay to credit card customers after Axis Bank](https://economictimes.indiatimes.com/industry/banking/finance/banking/hsbc-india-brings-apple-pay-to-credit-card-customers-after-axis-bank/articleshow/136361672.cms) | Economic Times | n0c7cd4671b |
-| 2026-12-02 | 0 | [Axis Bank needs to outshine rivals to meet its high goals](https://www.livemint.com/market/mark-to-market/axis-bank-medium-term-growth-targets-roe-nim-loan-growth-11796180504004.html) | Mint | n18a47269ce |

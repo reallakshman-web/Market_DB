@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 112 | 15 | 16 | 0.05 |
+| 2026-12 | 113 | 15 | 16 | 0.05 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [HDFC Bank Merchant App & Soundbox Services Hit By Technical Glitch, Core Banking Remains Unaffected](https://www.freepressjournal.in/business/hdfc-bank-merchant-app-soundbox-services-hit-by-technical-glitch-core-banking-remains-unaffected) | freepressjournal.in | n82de6d855d |
 | 2026-12-27 | 0 | [Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html) | Mint | n3f464a3a4f |
 | 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
 | 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-12 | 0 | [HDFC Bank sends duplicate transaction alerts: Blocked your debit or credit card? Here's what to do](https://www.businesstoday.in/personal-finance/story/hdfc-bank-sends-duplicate-transaction-alerts-blocked-your-debit-or-credit-card-heres-what-to-do-572795-2026-12-12) | Business Today | n1618f63bbc |
 | 2026-12-12 | 0 | [HDFC Bank glitch caused duplicate SMS alerts](https://timesofindia.indiatimes.com/business/india-business/hdfc-bank-glitch-caused-duplicate-sms-alerts/articleshow/136677431.cms) | Times of India | n71db97f623 |
 | 2026-12-12 | 0 | [HDFC Bank customers receive duplicate debit alerts for November transactions; bank clarifies it was technical error](https://www.livemint.com/money/personal-finance/hdfc-bank-customers-receive-duplicate-debit-alerts-for-november-transactions-bank-clarifies-it-was-technical-error-11797059011903.html) | Mint | naf598f8eae |
-| 2026-12-12 | 0 | [Many HDFC Bank customers in panic mode after receiving transaction alerts dated November; bank clarifies](https://economictimes.indiatimes.com/wealth/invest/many-hdfc-bank-customers-in-panic-mode-after-receiving-transaction-alerts-dated-november-bank-clarifies/articleshow/136674338.cms) | Economic Times | neff747d6e6 |

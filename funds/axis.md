@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 2 | 1 | 0.14 |
+| 2026-12 | 8 | 3 | 1 | 0.38 |
 | 2026-11 | 10 | 2 | 5 | -0.20 |
 | 2026-10 | 12 | 0 | 2 | -0.25 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -21,6 +21,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 2 | [Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors](https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html) | Mint | nc22f6d53ed |
 | 2026-12-24 | 1 | [RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios](https://www.livemint.com/money/personal-finance/rbi-repo-rate-to-rise-to-6-5-in-2027-axis-mf-shares-how-mutual-fund-investors-should-position-their-debt-portfolios-11798105714672.html) | Mint | n5cfe3b1978 |
 | 2026-12-23 | 1 | [How to invest in gold in 2027: Axis Mutual Fund shares strategy and key drivers behind its bullish call](https://www.moneycontrol.com/news/business/personal-finance/how-to-invest-in-gold-in-2027-axis-mutual-fund-shares-strategy-and-key-drivers-behind-its-bullish-call-14110272.html) | Moneycontrol | n4a6498591f |
 | 2026-12-16 | 0 | [Want 400 mid and small cap stocks in one fund? Axis Mutual Fund launches new ₹100 option for investors](https://www.businesstoday.in/mutual-funds/story/want-400-mid-and-small-cap-stocks-in-one-fund-axis-mutual-fund-launches-new-rs100-option-for-investors-573691-2026-12-16) | Business Today | n7d2d41ae84 |

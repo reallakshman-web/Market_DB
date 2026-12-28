@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 66 | 9 | 1 | 0.14 |
+| 2026-12 | 67 | 10 | 1 | 0.18 |
 | 2026-11 | 4 | 0 | 0 | 0.00 |
 | 2026-10 | 21 | 4 | 3 | 0.05 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 3 | [Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027?](https://economictimes.indiatimes.com/markets/stocks/news/carlsberg-india-shares-jump-3-extends-rally-above-ipo-price-will-the-stock-say-cheers-to-2027/articleshow/137099667.cms) | Economic Times | capital | n1e62aeed47 |
 | 2026-12-24 | 0 | [Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls](https://www.thehindubusinessline.com/markets/carlsberg-india-shares-close-1854-higher-brokerages-initiate-coverage-with-buy-calls/article71852416.ece) | BusinessLine | target | n45f8d19bdf |
 | 2026-12-24 | 0 | [Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-shares-anand-rathi-elara-6-others-initiate-coverage-check-price-targets-575536-2026-12-24) | Business Today | target | n72d17f7bad |
 | 2026-12-24 | 1 | [Carlsberg India shares extend gain after listing at a bumper 20% premium against IPO price](https://www.livemint.com/market/carlsberg-india-shares-extend-gain-after-listing-at-a-bumper-20-premium-against-ipo-price-buy-sell-or-hold-11798092740919.html) | Mint | capital | ndd60ede1b9 |
@@ -53,12 +54,12 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-12-15 | 0 | [Carlsberg India Rs 3,672 Crore IPO From December 17](https://www.deccanchronicle.com/business/market/carlsberg-india-rs-3672-crore-ipo-from-december-17-2014118) | deccanchronicle.com | capital | n4e8a561829 |
 | 2026-12-14 | 0 | [Carlsberg India's Rs 3,673-cr IPO to help parent pare debt](https://timesofindia.indiatimes.com/business/india-business/carlsberg-indias-rs-3673-cr-ipo-to-help-parent-pare-debt/articleshow/136734294.cms) | Times of India | capital | n28f7bf0bd2 |
 | 2026-12-14 | 0 | [Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO](https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html) | Business Standard | capital | n4120ac8816 |
-| 2026-12-14 | 1 | [Carlsberg India defends Rs 628 crore pre-IPO dividend, says cash reserves exceed business needs](https://www.moneycontrol.com/news/business/carlsberg-india-defends-rs-628-crore-pre-ipo-dividend-says-cash-reserves-exceed-business-needs-14103755.html) | Moneycontrol | payout, capital | nfb8afa3507 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 3 | [Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027?](https://economictimes.indiatimes.com/markets/stocks/news/carlsberg-india-shares-jump-3-extends-rally-above-ipo-price-will-the-stock-say-cheers-to-2027/articleshow/137099667.cms) | Economic Times | n1e62aeed47 |
 | 2026-12-24 | 1 | [Carlsberg India shares debut at 19.8% premium, close 18.5% higher](https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html) | Business Standard | n3c39143ee3 |
 | 2026-12-24 | 0 | [Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls](https://www.thehindubusinessline.com/markets/carlsberg-india-shares-close-1854-higher-brokerages-initiate-coverage-with-buy-calls/article71852416.ece) | BusinessLine | n45f8d19bdf |
 | 2026-12-24 | 0 | [Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-shares-anand-rathi-elara-6-others-initiate-coverage-check-price-targets-575536-2026-12-24) | Business Today | n72d17f7bad |
@@ -118,4 +119,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-12-13 | 0 | [IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues](https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html) | Mint | na1dee4c4f4 |
 | 2026-12-13 | 0 | [8 IPOs to hit primary market next week; Carlsberg India, SvatantraMicrofin among key issues](https://www.thehindubusinessline.com/markets/8-ipos-to-hit-primary-market-next-week-carlsberg-india-svatantramicrofin-among-key-issues/article71810397.ece) | BusinessLine | n47397deb1b |
 | 2026-12-13 | 0 | [Eight IPOs Set To Hit Primary Market Next Week, Carlsberg India & Svatantra Microfin Lead The Rush](https://www.freepressjournal.in/business/eight-ipos-set-to-hit-primary-market-next-week-carlsberg-india-svatantra-microfin-lead-the-rush) | freepressjournal.in | n0746237123 |
-| 2026-12-13 | 0 | [Carlsberg India IPO To Open On 17 Dec; Promoter To Sell 8.64 Cr Shares Through OFS](https://www.businessworld.in/article/carlsberg-india-ipo-to-open-on-17-dec-promoter-to-sell-8-64-cr-shares-through-ofs-638051) | businessworld.in | ncb0d8c6223 |

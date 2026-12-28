@@ -6,13 +6,14 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 9 | 0 | 1.92 |
+| 2026-12 | 13 | 10 | 0 | 2.00 |
 | 2026-11 | 4 | 3 | 0 | 1.00 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 3 | [Olectra Greentech Shares Rally Over 8% After Subsidiary Bags Order For 700 Electric Buses From Bengaluru's BMTC](https://www.freepressjournal.in/business/olectra-greentech-shares-rally-over-8-after-subsidiary-bags-order-for-700-electric-buses-from-bengalurus-bmtc) | freepressjournal.in | order | naa832a9bd1 |
 | 2026-12-28 | 3 | [Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order](https://www.business-standard.com/markets/news/olectra-greentech-shares-jump-over-8-after-subsidiary-wins-700-e-bus-order-126122800154_1.html) | Business Standard | order | n24fe46e609 |
 | 2026-12-28 | 2 | [Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to Bengaluru](https://www.moneycontrol.com/news/business/markets/olectra-greentech-shares-rally-8-5-after-bagging-rs-800-crore-order-to-supply-700-electric-buses-to-bengaluru-14112275.html) | Moneycontrol | order | n675b3d50b2 |
 | 2026-12-28 | 3 | [Olectra Greentech shares soar 8% after firm secures Rs 800 crore order to supply 700 e-buses to BMTC](https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-shares-in-focus-after-firm-secures-order-worth-rs-800-crore-to-supply-700-e-buses-to-bmtc/articleshow/137096039.cms) | Economic Times | order | nb3dd0e95e8 |
@@ -28,6 +29,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 3 | [Olectra Greentech Shares Rally Over 8% After Subsidiary Bags Order For 700 Electric Buses From Bengaluru's BMTC](https://www.freepressjournal.in/business/olectra-greentech-shares-rally-over-8-after-subsidiary-bags-order-for-700-electric-buses-from-bengalurus-bmtc) | freepressjournal.in | naa832a9bd1 |
 | 2026-12-28 | 3 | [Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order](https://www.business-standard.com/markets/news/olectra-greentech-shares-jump-over-8-after-subsidiary-wins-700-e-bus-order-126122800154_1.html) | Business Standard | n24fe46e609 |
 | 2026-12-28 | 2 | [Olectra Greentech shares rally 8.5% after bagging Rs 800 crore order to supply 700 electric buses to Bengaluru](https://www.moneycontrol.com/news/business/markets/olectra-greentech-shares-rally-8-5-after-bagging-rs-800-crore-order-to-supply-700-electric-buses-to-bengaluru-14112275.html) | Moneycontrol | n675b3d50b2 |
 | 2026-12-28 | 3 | [Olectra Greentech shares soar 8% after firm secures Rs 800 crore order to supply 700 e-buses to BMTC](https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-shares-in-focus-after-firm-secures-order-worth-rs-800-crore-to-supply-700-e-buses-to-bmtc/articleshow/137096039.cms) | Economic Times | nb3dd0e95e8 |

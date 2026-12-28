@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 2 | 0 | 0.10 |
+| 2026-12 | 21 | 3 | 0 | 0.14 |
 | 2026-11 | 21 | 1 | 10 | -0.62 |
 | 2026-10 | 16 | 2 | 5 | -0.81 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [IRCTC declares 300% interim dividend for FY27; check amount, record date and other announcement](https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28) | Business Today | payout | n6d7a111f43 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | payout | n43a8f67255 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | payout | na1b61674ac |
 | 2026-12-21 | 0 | [Delhi court frames money laundering charges against Rabri Devi, Tejashwi Yadav in IRCTC case](https://www.newindianexpress.com/cities/delhi/2026/Dec/21/delhi-court-frames-money-laundering-charges-against-rabri-devi-tejashwi-yadav-in-irctc-case) | newindianexpress.com | regulator | n19a3379ad3 |
@@ -48,6 +49,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [IRCTC declares 300% interim dividend for FY27; check amount, record date and other announcement](https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28) | Business Today | n6d7a111f43 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | na1b61674ac |
 | 2026-12-21 | 0 | [Delhi court frames money laundering charges against Rabri Devi, Tejashwi Yadav in IRCTC case](https://www.newindianexpress.com/cities/delhi/2026/Dec/21/delhi-court-frames-money-laundering-charges-against-rabri-devi-tejashwi-yadav-in-irctc-case) | newindianexpress.com | n19a3379ad3 |

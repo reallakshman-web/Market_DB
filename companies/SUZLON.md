@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 0 | 5 | -0.86 |
+| 2026-12 | 15 | 1 | 5 | -0.73 |
 | 2026-11 | 30 | 6 | 8 | -0.10 |
 | 2026-10 | 51 | 7 | 21 | -0.51 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -53,6 +53,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027](https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html) | Mint | n894577a778 |
 | 2026-12-28 | 0 | [Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28) | Business Today | nb913b1216c |
 | 2026-12-23 | 0 | [Suzlon Energy shares rebound from 52-week low, but down 40% in 2026   Should you buy the dip or wait for turnaround?](https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html) | Mint | n41f795a308 |
 | 2026-12-22 | -3 | [Market sell off wipes out Rs 9.24 lakh crore as IIFL Finance, Capri Global, Suzlon fall up to 11%](https://www.businesstoday.in/markets/trending-stocks/story/market-sell-off-wipes-out-rs-9-24-lakh-crore-as-iifl-finance-capri-global-suzlon-fall-up-to-11-574972-2026-12-22) | Business Today | nd4e823ce52 |
@@ -112,4 +113,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | 3 | [Suzlon Energy Q2 profit up 1.3%, revenue rises 26%](https://economictimes.indiatimes.com/markets/stocks/earnings/suzlon-energy-q2-profit-up-1-3-revenue-rises-26/articleshow/135338430.cms) | Economic Times | n8e38d55394 |
 | 2026-10-30 | 0 | [Stocks in news: RIL, Jio, Trent, Suzlon Energy, IndiGo, Vedanta Power and RVNL](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-ril-jio-trent-suzlon-energy-indigo-vedanta-power-and-rvnl/articleshow/135324704.cms) | Economic Times | nd12f3ec99f |
 | 2026-10-29 | 0 | [Suzlon faces Adani, JSW challenge as wind energy market heats up; Q2 margins take a hit](https://economictimes.indiatimes.com/industry/renewables/suzlon-faces-adani-jsw-challenge-as-wind-energy-market-heats-up-q2-margins-take-a-hit/articleshow/135324194.cms) | Economic Times | n52920e8fc5 |
-| 2026-10-29 | -2 | [Suzlon Q2 profit falls 69% to ₹394 crore on deferred tax base effect](https://www.thehindubusinessline.com/companies/suzlon-q2-profit-falls-69-to-394-crore-on-deferred-tax-base-effect/article71640320.ece) | BusinessLine | nd8d2510339 |

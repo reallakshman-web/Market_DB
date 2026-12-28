@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 40 | 5 | 3 | 0.05 |
+| 2026-12 | 42 | 5 | 5 | -0.05 |
 | 2026-11 | 18 | 2 | 2 | 0.06 |
 | 2026-10 | 18 | 6 | 4 | 0.17 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -29,6 +29,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?](https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html) | Mint | n877c660e37 |
+| 2026-12-28 | -3 | [Bank of India stock tumble 5% after cyber incident; halts online transfers, beneficiary additions](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-stock-tumble-5-after-cyber-incident-halts-online-transfers-beneficiary-additions/articleshow/137098695.cms) | Economic Times | nfdc6978de4 |
 | 2026-12-28 | 0 | [From Bank of India to NHG Health: Tracking recent cyberattacks, outages](https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html) | Business Standard | n9d876fc268 |
 | 2026-12-28 | 0 | [Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents](https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html) | Mint | n739bf734f7 |
 | 2026-12-28 | -1 | [Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28) | Business Today | n7a044acd0a |
@@ -87,5 +89,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-02 | -1 | [Bank of India hikes Rates on its Medium & Long Term Fixed Deposit](https://www.equitybulls.com/news/378296/bank-of-india-hikes-rates-on-its-medium-long-term-fixed-deposit) | equitybulls.com | nae025f057c |
 | 2026-11-02 | 0 | [Bank of India waives processing fees on home, car loans till March 2027; check eligibility](https://www.businesstoday.in/industry/banks/story/bank-of-india-waives-processing-fees-on-home-car-loans-till-march-2027-check-eligibility-565124-2026-11-02) | Business Today | n15e0147112 |
 | 2026-11-02 | 0 | [Bank of India, Suryoday SFB raise interest rates on fixed deposits](https://www.business-standard.com/industry/banking/bank-of-india-suryoday-sfb-raise-fixed-deposit-rates-126110200443_1.html) | Business Standard | n1ea37a4786 |
-| 2026-10-27 | 0 | [Broker's Call: Bank of India (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-bank-of-india-buy/article71630787.ece) | BusinessLine | n53314b03b4 |
-| 2026-10-24 | 0 | [Bank of India reports Q2 FY27, H1 FY27 results](https://www.equitybulls.com/news/377604/bank-of-india-reports-q2-fy27-h1-fy27-results) | equitybulls.com | n95598eb826 |

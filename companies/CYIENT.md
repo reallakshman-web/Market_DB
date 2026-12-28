@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 7 | 3 | 0.60 |
+| 2026-12 | 22 | 7 | 5 | 0.32 |
 | 2026-11 | 12 | 1 | 0 | 0.08 |
 | 2026-10 | 29 | 10 | 4 | 0.24 |
 | 2026-09 | 3 | 1 | 1 | 0.00 |
@@ -45,6 +45,8 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -2 | [Cyient DLM shares hit 20 pc lower circuit after FY27 guidance cut](https://ianslive.in/cyient-dlm-shares-hit-20-pc-lower-circuit-after-fy27-guidance-cut--20261228121659) | ianslive.in | n2aec165556 |
+| 2026-12-28 | -3 | [Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?](https://www.livemint.com/market/stock-market-news/cyient-dlm-share-price-falls-for-2nd-day-hits-20-lower-circuit-why-is-defence-companys-stock-falling-today-11798439501421.html) | Mint | n433a637a02 |
 | 2026-12-28 | -1 | [Cyient DLM investors in a fix: JPMorgan's five concerns post management's revised guidance](https://www.businesstoday.in/markets/stocks/story/cyient-dlm-investors-in-a-fix-jpmorgans-five-concerns-post-managements-revised-guidance-575855-2026-12-28) | Business Today | n457c0553c1 |
 | 2026-12-28 | -2 | [Cyient DLM stock price tanks 20% on FY27 guidance cut](https://www.business-standard.com/markets/news/cyient-dlm-stock-price-tanks-20-on-fy27-guidance-cut-126122800157_1.html) | Business Standard | n5b8d9b7d06 |
 | 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
@@ -103,5 +105,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-07 | 0 | [Stock Market Today Live: Stock to buy today: Cyient (₹1,119.20)](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7th-october-2026/article71552907.ece) | BusinessLine | n95a65fa97f |
 | 2026-10-06 | 0 | [Cyient Establishes Intelligent Engineering Solutions to Accelerate Technology-led Growth; Launches CYiNGINE](https://www.equitybulls.com/category.php?id=376454) | equitybulls.com | ndcef1993dd |
 | 2026-10-06 | 0 | [Cyient Unveils Intelligent Engineering Solutions Business Unit and CYiNGINE AI Platform, ETTelecom](https://telecom.economictimes.indiatimes.com/news/enterprise-services/cyient-launches-ies-business-unit-cyingine-intelligence-platform-to-drive-enterprise-ai-growth/134727092) | Economic Times | ncecf6139b5 |
-| 2026-10-05 | 0 | [Trade Spotlight: How should you trade Capillary Technologies, Cyient, JSW Infrastructure, Infosys, Schneider Electric, and others on October 5?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-capillary-technologies-cyient-jsw-infrastructure-infosys-schneider-electric-and-others-on-october-5-14044409.html) | Moneycontrol | n6a0fb636fc |
-| 2026-10-04 | 0 | [LTM, Cyient, Zen, Birlasoft share price target, stop-loss - IT stocks to buy for over 32% returns ahead of Q2 results](https://www.livemint.com/market/stock-market-news/ltm-cyient-zen-birlasoft-share-price-target-stop-loss-it-stocks-to-buy-for-over-32-returns-ahead-of-q2-results-11791111110434.html) | Mint | n583ef82596 |
