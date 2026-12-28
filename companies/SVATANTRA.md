@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 56 | 4 | 6 | -0.07 |
+| 2026-12 | 57 | 4 | 6 | -0.07 |
 | 2026-11 | 6 | 1 | 0 | 0.17 |
 
 ## Company events
@@ -58,6 +58,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Svatantra Microfin becomes first NBFC-MFI to secure AA+ rating from Icra](https://www.business-standard.com/companies/news/svatantra-microfin-becomes-first-nbfc-mfi-to-secure-aa-rating-from-icra-126122801249_1.html) | Business Standard | na1c97abe31 |
 | 2026-12-28 | -3 | [Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?](https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html) | Mint | nfde4387ad1 |
 | 2026-12-23 | -1 | [Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE](https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html) | Business Standard | ncfdca27696 |
 | 2026-12-23 | -1 | [Advent-backed Svatantra Microfin makes subdued market debut](https://www.vccircle.com/adventbacked-svatantra-microfin-makes-subdued-market-debut) | vccircle.com | nb3393219ef |
@@ -117,4 +118,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-28 | 0 | [Sebi Nod For 8 IPOs Including Svatantra Microfin & Sterlite Electric](https://www.deccanchronicle.com/business/market/sebi-nod-for-8-ipos-including-svatantra-microfin-sterlite-electric-2008782) | deccanchronicle.com | n05be38416d |
 | 2026-11-28 | 0 | [Svatantra Microfin, 7 other cos get Sebi nod to launch IPO](https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-7-other-cos-get-sebi-nod-to-launch-ipo/articleshow/136238273.cms) | Economic Times | n05c9aeced4 |
 | 2026-11-28 | 1 | [SEBI approves 8 IPO: Svatantra Microfin, Sterlite Electric, Nobel Hygiene, MP Steel & 4 others get nod](https://www.businesstoday.in/markets/ipo-corner/story/sebi-approves-8-ipo-svatantra-microfin-sterlite-electric-nobel-hygiene-mp-steel-4-others-get-nod-570048-2026-11-28) | Business Today | n789262b624 |
-| 2026-11-27 | 0 | [Svatantra Microfin gets SEBI nod to proceed with ₹3,000 crore IPO](https://www.thehindubusinessline.com/markets/svatantra-microfin-gets-sebi-nod-to-proceed-with-3000-crore-ipo/article71750593.ece) | BusinessLine | nd5bee36d23 |

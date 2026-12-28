@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 17 | 0 | 1.04 |
+| 2026-12 | 24 | 18 | 0 | 1.04 |
 | 2026-11 | 18 | 3 | 4 | 0.00 |
 | 2026-10 | 15 | 2 | 0 | 0.20 |
 | 2026-09 | 6 | 3 | 0 | 0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility](https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html) | Mint | payout | n8717bc51bd |
 | 2026-12-27 | 1 | [Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details](https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html) | Mint | payout | n6342388413 |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | payout | nfd7b6924a5 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
@@ -40,6 +41,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility](https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html) | Mint | n8717bc51bd |
 | 2026-12-27 | 1 | [Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details](https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html) | Mint | n6342388413 |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | nfd7b6924a5 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
@@ -99,4 +101,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-09-30 | 1 | [Dividend income at risk? 8 stocks with inconsistent dividend payout: Indian Oil, Sanofi India, UTI AMC, and more](https://www.livemint.com/market/stock-market-news/dividend-income-at-risk-8-stocks-with-inconsistent-dividend-payout-indian-oil-sanofi-india-uti-amc-and-more-11790768058400.html) | Mint | nb3624108cf |
 | 2026-09-30 | 0 | [Indian Oil Gujarat refinery to start operating at expanded capacity by end of FY27, executive says](https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-gujarat-refinery-to-start-operating-at-expanded-capacity-by-end-of-fy27-executive-says/articleshow/134589095.cms) | Economic Times | ncb1a24fc8e |
 | 2026-09-29 | 0 | [Indian Oil plans to launch packaged drinking water under own brand across 43,000 fuel outlets](https://www.thehindu.com/news/cities/Hyderabad/indian-oil-plans-to-launch-packaged-drinking-water-under-own-brand-across-43000-fuel-outlets/article71523220.ece) | The Hindu | nefa3790541 |
-| 2026-09-29 | 0 | [Indian Oil employee reveals ₹45,000 monthly expenses despite living in Tier-2 city: 'Got reality check'](https://www.hindustantimes.com/trending/indian-oil-employee-reveals-45-000-monthly-expenses-despite-living-in-tier-2-city-101790668820558.html) | Hindustan Times | nd5d0bb64c5 |

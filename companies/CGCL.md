@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 1 | 8 | -0.75 |
+| 2026-12 | 21 | 1 | 8 | -0.71 |
 | 2026-11 | 7 | 2 | 0 | 0.43 |
 | 2026-10 | 5 | 4 | 0 | 1.20 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [How GNG Group, Capri Global AIF unit, others value SFC India in acquisition deal](https://www.vccircle.com/gnggroup-capri-global-aif-unit-others-strike-deal-to-acquire-sfc-india) | vccircle.com | deal | n8155efa1a6 |
 | 2026-12-22 | -2 | [Capri Global Capital shares plunge 15% in 2 sessions: Gold loan jitters overshadow ₹3,500 crore QIP fundraising](https://www.livemint.com/market/stock-market-news/capri-global-capital-shares-plunge-15-in-2-sessions-gold-loan-jitters-overshadow-3-500-crore-qip-fundraising-buy-11797920874124.html) | Mint | capital | ndbc3a947a9 |
 | 2026-12-22 | -2 | [Capri Global shares fall 8.5%, extend two-day fall to 16%, after NBFC raises Rs 3,500 crore through QIP](https://www.moneycontrol.com/news/business/markets/capri-global-shares-fall-8-5-extend-two-day-fall-to-16-after-nbfc-raises-rs-3-500-crore-through-qip-14109122.html) | Moneycontrol | capital | nd197250f0c |
 | 2026-12-21 | 0 | [Capri Global Capital Raises Rs. 3,500 crore through its second Qualified Institutional Placement](https://www.equitybulls.com/news/380992/capri-global-capital-raises-rs-3-500-crore) | equitybulls.com | capital | ne94e63b399 |
@@ -34,6 +35,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [How GNG Group, Capri Global AIF unit, others value SFC India in acquisition deal](https://www.vccircle.com/gnggroup-capri-global-aif-unit-others-strike-deal-to-acquire-sfc-india) | vccircle.com | n8155efa1a6 |
 | 2026-12-23 | 1 | [Capri Global banks on gold loan growth, plans more branches](https://www.vccircle.com/capriglobal-banks-on-gold-loan-growth-plans-more-branches) | vccircle.com | n5f276fa5b0 |
 | 2026-12-23 | -1 | [Capri Global shares rebound 13% after 23% plunge in just two trading sessions. What's happening?](https://economictimes.indiatimes.com/markets/stocks/news/capri-global-shares-rebound-13-after-23-plunge-in-just-two-trading-sessions-whats-happening/articleshow/136970317.cms) | Economic Times | n3718c0cf18 |
 | 2026-12-23 | 0 | [Capri Global shares rebound after 23% fall in two days; here's what is supporting the sentiment](https://www.businesstoday.in/markets/stocks/story/capri-global-shares-rebound-fall-in-two-days-heres-what-is-weighing-on-the-sentiment-575245-2026-12-23) | Business Today | n2fe7e951fe |

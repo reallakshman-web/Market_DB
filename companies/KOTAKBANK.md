@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 37 | 6 | 2 | 0.14 |
+| 2026-12 | 38 | 6 | 2 | 0.13 |
 | 2026-11 | 18 | 5 | 0 | 0.28 |
 | 2026-10 | 83 | 40 | 4 | 0.75 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [Kotak Mahindra Bank gets RBI nod to appoint Jaideep Hansraj, Paritosh Kashyap as joint MDs from January 1](https://www.moneycontrol.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-appoint-jaideep-hansraj-paritosh-kashyap-as-joint-mds-from-january-1-article-14112663.html) | Moneycontrol | management | nf29d78a994 |
 | 2026-12-19 | 0 | [Kotak Mahindra Bank plans ₹50,000 crore debt raise in FY28](https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-plans-to-raise-up-to-50000-crore-in-fy28/article71835622.ece) | BusinessLine | capital | nb5b0d6c7e9 |
 | 2026-12-19 | 1 | [RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal](https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html) | Mint | deal | n801c384bbc |
 | 2026-12-19 | 0 | [Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition](https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece) | BusinessLine | deal | ne272a2b20b |
@@ -54,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-24 | 2 | [Kotak Mahindra Bank Q2 Consolidated Net Profit Rises To ₹5,645.38 Crore, Total Income Up 18.17%](https://www.freepressjournal.in/business/kotak-mahindra-bank-q2-consolidated-net-profit-rises-to-564538-crore-total-income-up-1817) | freepressjournal.in | results | n667dcd406f |
 | 2026-10-24 | 2 | [Kotak Mahindra Bank's Q2 net profit jumps 26% to Rs 5,645 crore](https://www.moneycontrol.com/news/business/earnings/kotak-mahindra-bank-s-q2-net-profit-jumps-26-to-rs-5-645-crore-14058928.html) | Moneycontrol | results | n491ce51a76 |
 | 2026-10-24 | 2 | [Kotak Mahindra Bank's Q2 net profit jumps 27% to Rs 5,634 crore](https://www.moneycontrol.com/news/business/earnings/kotak-mahindra-bank-s-q2-net-profit-jumps-27-to-rs-5-634-crore-14058928.html) | Moneycontrol | results | nd1b56748f8 |
-| 2026-10-23 | 2 | [Kotak Mahindra Bank Q2 results preview: PAT may rise up to 32% YoY; margins, loan growth in focus](https://economictimes.indiatimes.com/markets/stocks/earnings/kotak-mahindra-bank-q2-results-preview-pat-may-rise-up-to-32-yoy-margins-loan-growth-in-focus/articleshow/135134211.cms) | Economic Times | results | n9414081d4e |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Kotak Mahindra Bank gets RBI nod to appoint Jaideep Hansraj, Paritosh Kashyap as joint MDs from January 1](https://www.moneycontrol.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-appoint-jaideep-hansraj-paritosh-kashyap-as-joint-mds-from-january-1-article-14112663.html) | Moneycontrol | nf29d78a994 |
 | 2026-12-21 | 0 | [Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy's Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece) | BusinessLine | n08fd341a9b |
 | 2026-12-19 | 0 | [Kotak Mahindra Bank plans ₹50,000 crore debt raise in FY28](https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-plans-to-raise-up-to-50000-crore-in-fy28/article71835622.ece) | BusinessLine | nb5b0d6c7e9 |
 | 2026-12-19 | 1 | [RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal](https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html) | Mint | n801c384bbc |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | 1 | [Kotak Bank shares gain 30% since April as earnings outlook brightens](https://economictimes.indiatimes.com/markets/stocks/news/kotak-mahindra-bank-shares-soar-to-record-high-amid-improving-growth-prospects-earnings-expectations/articleshow/135336078.cms) | Economic Times | ncc16b6af8f |
 | 2026-10-29 | 0 | [Top 3 stocks to buy tomorrow: Kotak Mahindra Bank, Nykaa, Eternal by market expert; check stop-loss, target price](https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-tomorrow-kotak-mahindra-bank-nykaa-eternal-by-market-expert-check-stop-loss-target-price-11793275019681.html) | Mint | n50451924ad |
 | 2026-10-29 | 3 | [Kotak Mahindra Bank shares hit 52 week high; what's behind the rise?](https://www.businesstoday.in/markets/stocks/story/kotak-mahindra-bank-shares-hit-52-week-high-whats-behind-the-rise-564546-2026-10-29) | Business Today | necc5e71c5f |
-| 2026-10-29 | 1 | [Stock Market Highlights, Oct 29: Sensex settles 905 pts higher, Nifty ends above 22,900; Adani Ports, Kotak Bank top gainers](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-29th-october-2026/article71635535.ece) | BusinessLine | nc78a2d2545 |

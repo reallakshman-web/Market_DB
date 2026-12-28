@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2026-12-28.
+Stories and average tone cover the 90 days up to 2026-12-29.
 
 | Fund house | Stories | Tone |
 |---|---|---|
@@ -18,7 +18,7 @@ Stories and average tone cover the 90 days up to 2026-12-28.
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |
 | [Franklin Templeton Mutual Fund](franklin-templeton.md) | 17 | 0.18 |
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
-| [HDFC Mutual Fund](hdfc.md) | 59 | 0.15 |
+| [HDFC Mutual Fund](hdfc.md) | 58 | 0.16 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
 | [HSBC Mutual Fund](hsbc.md) | 5 | -0.20 |
 | [ICICI Prudential Mutual Fund](icici-prudential.md) | 42 | 0.40 |
@@ -26,9 +26,9 @@ Stories and average tone cover the 90 days up to 2026-12-28.
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |
 | [Jio BlackRock Mutual Fund](jio-blackrock.md) | 23 | 0.00 |
 | JM Financial Mutual Fund | 0 | - |
-| [Kotak Mutual Fund](kotak.md) | 31 | 0.16 |
+| [Kotak Mutual Fund](kotak.md) | 28 | 0.14 |
 | [LIC Mutual Fund](lic.md) | 0 | - |
-| [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 7 | 0.00 |
+| [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 6 | 0.00 |
 | [Mirae Asset Mutual Fund](mirae-asset.md) | 40 | -0.03 |
 | [Motilal Oswal Mutual Fund](motilal-oswal.md) | 9 | 0.22 |
 | Navi Mutual Fund | 0 | - |
@@ -36,10 +36,10 @@ Stories and average tone cover the 90 days up to 2026-12-28.
 | NJ Mutual Fund | 0 | - |
 | [Old Bridge Mutual Fund](old-bridge.md) | 1 | 0.00 |
 | [PPFAS Mutual Fund](parag-parikh.md) | 30 | -0.23 |
-| [PGIM India Mutual Fund](pgim-india.md) | 4 | -0.25 |
+| [PGIM India Mutual Fund](pgim-india.md) | 3 | -0.33 |
 | [quant Mutual Fund](quant.md) | 10 | 0.00 |
 | Quantum Mutual Fund | 0 | - |
-| [Samco Mutual Fund](samco.md) | 2 | 0.00 |
+| [Samco Mutual Fund](samco.md) | 1 | 0.00 |
 | [SBI Mutual Fund](sbi.md) | 46 | 0.35 |
 | Shriram Mutual Fund | 0 | - |
 | [Sundaram Mutual Fund](sundaram.md) | 4 | -0.25 |
@@ -48,7 +48,7 @@ Stories and average tone cover the 90 days up to 2026-12-28.
 | [Trust Mutual Fund](trust.md) | 7 | 0.43 |
 | Unifi Mutual Fund | 0 | - |
 | [Union Mutual Fund](union.md) | 2 | 0.00 |
-| [UTI Mutual Fund](uti.md) | 11 | 0.27 |
+| [UTI Mutual Fund](uti.md) | 10 | 0.20 |
 | The Wealth Company Mutual Fund | 0 | - |
 | [WhiteOak Capital Mutual Fund](whiteoak.md) | 6 | 0.67 |
 | [Zerodha Mutual Fund](zerodha.md) | 1 | 0.00 |

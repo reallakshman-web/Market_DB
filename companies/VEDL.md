@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 46 | 12 | 5 | 0.22 |
+| 2026-12 | 47 | 12 | 5 | 0.21 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -60,6 +60,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26](https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece) | BusinessLine | n2ad543ee28 |
 | 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | n16e5078517 |
 | 2026-12-24 | 0 | [Top M&A Deals, Demergers of 2026: Sun Pharma-Organon, Vedanta, NSE & Jio](https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece) | BusinessLine | n0c4115a674 |
 | 2026-12-22 | 0 | [Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop](https://www.business-standard.com/markets/news/stocks-to-watch-beml-hcltech-vedanta-allcargo-global-crystal-crop-126122200089_1.html) | Business Standard | n58f1c8b636 |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-24 | 0 | [Vedanta seeks premium over LNG price for 1.8 mmscmd gas from Rajasthan block- Moneycontrol.com](https://www.moneycontrol.com/news/business/companies/vedanta-seeks-premium-over-lng-price-for-1-8-mmscmd-gas-from-rajasthan-block-14087880.html) | Moneycontrol | n1c61ba0fe1 |
 | 2026-11-23 | -3 | [Vedanta, HindZinc, Bajaj Auto, Eicher Motors, Maruti, Voltas: Impact of global metal price crash](https://www.businesstoday.in/markets/stocks/story/vedanta-hindzinc-bajaj-auto-eicher-motors-voltas-impact-of-global-metal-price-crash-569044-2026-11-23) | Business Today | n16a465eca3 |
 | 2026-11-22 | -1 | [Hindustan Zinc, Vedanta among 3 stocks at risk amid falling metal prices; Systematix remains bullish on 9 stocks](https://economictimes.indiatimes.com/markets/stocks/news/hindustan-zinc-vedanta-among-3-stocks-at-risk-amid-falling-metal-prices-systematix-bullish-on-9-auto-consumer-durable-stocks/articleshow/136071971.cms) | Economic Times | n99c0f911ee |
-| 2026-11-22 | 1 | [Vedanta's Anil Agarwal pitches PSU privatisation, 3-fold employment growth and self-certification](https://www.livemint.com/economy/vedantas-anil-agarwal-pitches-psu-privatisation-3-fold-employment-growth-and-self-certification-11795279320677.html) | Mint | n6669bdc948 |
