@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 0 | 1 | -0.13 |
+| 2026-12 | 9 | 0 | 1 | -0.11 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 10 | 0 | 0.82 |
 
@@ -14,6 +14,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [Tata Elxsi gets ₹4.79 crore contract to build life-size Tejas Mk2 model for Aero India 2027 show](https://www.livemint.com/news/india/tata-elxsi-gets-rs-4-79-crore-contract-to-build-life-size-tejas-mk2-model-for-aero-india-2027-show-11798481293167.html) | Mint | order | nb931ef92a4 |
 | 2026-12-17 | -1 | [Tata Elxsi, KPIT Tech shares rise up to 4.5% as US Senate passes Chinese car ban Bill: Here's why](https://www.moneycontrol.com/news/business/markets/tata-elxsi-kpit-tech-shares-rise-up-to-4-5-as-us-senate-passes-chinese-car-ban-bill-here-s-why-14106094.html) | Moneycontrol | regulator | n4436d62580 |
 | 2026-10-14 | 1 | [Growth outlook for H2 FY27, margins keep D-Street cautious on Tata Elxsi](https://www.business-standard.com/companies/news/tata-elxsi-q2-fy27-results-revenue-margin-outlook-brokerages-126101400539_1.html) | Business Standard | results | n87c2554a35 |
 | 2026-10-14 | 3 | [Tata Elxsi stock rebounds as growth improves in Q2. Can it continue?](https://www.livemint.com/market/mark-to-market/tata-elxsi-q2-results-stock-recovery-ai-growth-outlook-11791957021978.html) | Mint | results | naad9ca12c1 |
@@ -33,6 +34,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Tata Elxsi gets ₹4.79 crore contract to build life-size Tejas Mk2 model for Aero India 2027 show](https://www.livemint.com/news/india/tata-elxsi-gets-rs-4-79-crore-contract-to-build-life-size-tejas-mk2-model-for-aero-india-2027-show-11798481293167.html) | Mint | nb931ef92a4 |
 | 2026-12-22 | 0 | [Tata Elxsi's MOBIUS+ to Power Collaboration with ACKO on Next-Generation EV Ownership Experiences](https://www.equitybulls.com/news/381045/tata-elxsi-s-mobius-power-collaboration-acko-next) | equitybulls.com | n5ef4cc692f |
 | 2026-12-17 | -1 | [Tata Elxsi, KPIT Tech shares rise up to 4.5% as US Senate passes Chinese car ban Bill: Here's why](https://www.moneycontrol.com/news/business/markets/tata-elxsi-kpit-tech-shares-rise-up-to-4-5-as-us-senate-passes-chinese-car-ban-bill-here-s-why-14106094.html) | Moneycontrol | n4436d62580 |
 | 2026-12-15 | 0 | [Philips, Tata Elxsi, and Tata AutoComp sign MoU to explore local manufacturing of diagnostic imaging systems in India](https://www.equitybulls.com/news/380675/philips-tata-elxsi-tata-autocomp-sign-mou-explore) | equitybulls.com | n31659d2860 |

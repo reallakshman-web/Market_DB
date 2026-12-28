@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 2 | 0 | 0.67 |
+| 2026-12 | 4 | 2 | 0 | 0.50 |
 | 2026-11 | 3 | 1 | 0 | 1.00 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Behind every meal, a farmer's promise: Godrej Agrovet pays tribute to India's farmers](https://www.thehindubusinessline.com/brandhub/pr-release/behind-every-meal-a-farmers-promise-godrej-agrovet-pays-tribute-to-indias-farmers/article71866459.ece) | BusinessLine | nb92de4dceb |
 | 2026-12-20 | 1 | [70% cost rise passed on to consumers, margin impact will not hurt capex plans: Godrej Agrovet](https://www.thehindubusinessline.com/economy/agri-business/70-cost-rise-passed-on-to-consumers-margin-impact-will-not-hurt-capex-plans-godrej-agrovet/article71837904.ece) | BusinessLine | nf7c9da63eb |
 | 2026-12-20 | 1 | [Godrej Agrovet passes 70% of cost rise to consumers, keeps capex plans: CEO](https://www.business-standard.com/companies/news/godrej-agrovet-passes-70-of-cost-rise-to-consumers-keeps-capex-plans-ceo-126122000397_1.html) | Business Standard | na9e00bceeb |
 | 2026-12-13 | 0 | [Tech Query: Godrej Agrovet, Kansai Nerolac Paints, R R Kabel, Persistent Systems - What is the outlook? Where are these stocks headed?](https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-godrej-agrovet-kansai-nerolac-paints-r-r-kabel-persistent-systems-what-is-the-outlook-where-are-these-stocks-headed/article71804282.ece) | BusinessLine | n82dd9baa97 |

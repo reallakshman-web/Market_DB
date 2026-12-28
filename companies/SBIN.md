@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 147 | 25 | 15 | 0.07 |
+| 2026-12 | 150 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI Data Exposure On Dark Web Affects 4,280 Customers: Full Details](https://www.rediff.com/business/report/sbi-data-exposure-on-dark-web-affects-4280-customers/20261228.htm) | rediff.com | nd8f905449c |
+| 2026-12-29 | 0 | [SBI Funds International to manage $200 million Social Impact Fund](https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece) | BusinessLine | nc42fd0be54 |
+| 2026-12-29 | 0 | [Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt](https://www.livemint.com/industry/banking/worried-about-your-sbi-account-3-75-lakh-records-reportedly-on-dark-web-only-4-280-customers-affected-says-govt-11798478391022.html) | Mint | n1c8b74b4b0 |
 | 2026-12-28 | 0 | [SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe](https://www.livemint.com/money/sbi-axis-bank-among-banks-hit-by-cyberattacks-6-ways-customers-can-keep-their-money-safe-11798456987690.html) | Mint | nb5f47348a6 |
 | 2026-12-28 | 0 | [SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies](https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28) | Business Today | n85fc113b97 |
 | 2026-12-28 | 0 | [From Axis Bank to SBI, several Indian banks face cyber-attack in December](https://www.deccanherald.com/business/companies/from-axis-bank-to-sbi-several-indian-banks-face-cyber-attack-in-december-4269610) | deccanherald.com | nce312bfe1f |
@@ -117,6 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-17 | 0 | [Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank](https://www.livemint.com/money/personal-finance/planning-to-open-a-fixed-deposit-compare-revised-rates-for-general-and-senior-citizensat-sbi-hdfc-bank-indian-ba-11797512484757.html) | Mint | n31ba42408d |
 | 2026-12-17 | 0 | [SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due](https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html) | Business Standard | n0aa62259a4 |
 | 2026-12-17 | -1 | [Vijay Mallya's ₹2,700-crore shares: SC stays Diageo-SBI dispute order, questions bank's ₹8,751-crore claim](https://www.livemint.com/news/india/vijay-mallyas-2-700-crore-shares-sc-stays-diageo-sbi-dispute-order-questions-banks-8-751-crore-claim-11797502959440.html) | Mint | n653e2305e8 |
-| 2026-12-17 | 0 | [Supreme Court stays HC order on possible closure of cases against Vijay Mallya, SBI says Rs 8,751 crore still due](https://www.moneycontrol.com/news/business/supreme-court-stays-hc-order-on-possible-closure-of-cases-against-vijay-mallya-sbi-says-rs-8-751-crore-still-due-14106069.html) | Moneycontrol | n2cf88d4ba0 |
-| 2026-12-17 | 2 | [SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say](https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html) | Business Standard | n5a179bbaba |
-| 2026-12-17 | 0 | [Vijay Mallya case: SC stays Karnataka HC order on SBI-led consortium closing proceedings against fugitive businessman](https://economictimes.indiatimes.com/industry/cons-products/liquor/vijay-mallya-case-sc-stays-karnataka-hc-order-on-sbi-led-consortium-closing-proceedings-against-united-breweries/articleshow/136813142.cms) | Economic Times | ncf9b5b2a2f |

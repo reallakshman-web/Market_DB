@@ -4,13 +4,13 @@
 
 | Company | Stories | Tone |
 |---|---|---|
-| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 477 | 0.15 |
+| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 478 | 0.15 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 199 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 547 | 0.04 |
-| [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 139 | 0.52 |
-| [Axis Bank (AXISBANK)](AXISBANK.md) | 180 | 0.23 |
+| [State Bank of India (SBIN)](SBIN.md) | 550 | 0.04 |
+| [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 140 | 0.51 |
+| [Axis Bank (AXISBANK)](AXISBANK.md) | 181 | 0.23 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 76 | 0.17 |
-| [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 97 | 0.07 |
+| [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 98 | 0.07 |
 | [Punjab National Bank (PNB)](PNB.md) | 193 | -0.39 |
 | [Canara Bank (CANBK)](CANBK.md) | 89 | -0.03 |
 | [Union Bank of India (UNIONBANK)](UNIONBANK.md) | 55 | 0.42 |
@@ -133,7 +133,7 @@
 | [Coforge (COFORGE)](COFORGE.md) | 108 | 0.45 |
 | [Mphasis (MPHASIS)](MPHASIS.md) | 60 | 0.20 |
 | [Oracle Financial Services (OFSS)](OFSS.md) | 2 | 1.00 |
-| [Tata Elxsi (TATAELXSI)](TATAELXSI.md) | 31 | 0.55 |
+| [Tata Elxsi (TATAELXSI)](TATAELXSI.md) | 32 | 0.53 |
 | [KPIT Technologies (KPITTECH)](KPITTECH.md) | 13 | -0.46 |
 | [L&T Technology Services (LTTS)](LTTS.md) | 20 | 0.50 |
 | [Cyient (CYIENT)](CYIENT.md) | 65 | 0.15 |
@@ -151,7 +151,7 @@
 | [CE Info Systems (MAPMYINDIA)](MAPMYINDIA.md) | 9 | 0.11 |
 | [Mastek (MASTEK)](MASTEK.md) | 9 | 0.22 |
 | [Netweb Technologies (NETWEB)](NETWEB.md) | 25 | 0.24 |
-| [Newgen Software (NEWGEN)](NEWGEN.md) | 4 | 0.75 |
+| [Newgen Software (NEWGEN)](NEWGEN.md) | 5 | 0.60 |
 | [RateGain (RATEGAIN)](RATEGAIN.md) | 5 | 0.60 |
 | [Redington (REDINGTON)](REDINGTON.md) | 16 | 0.63 |
 | [Route Mobile (ROUTE)](ROUTE.md) | 4 | 0.00 |
@@ -402,7 +402,7 @@
 | [Emami (EMAMILTD)](EMAMILTD.md) | 21 | 0.76 |
 | [Gillette India (GILLETTE)](GILLETTE.md) | 3 | 0.67 |
 | [Godfrey Phillips (GODFRYPHLP)](GODFRYPHLP.md) | 10 | 0.40 |
-| [Godrej Agrovet (GODREJAGRO)](GODREJAGRO.md) | 7 | 0.71 |
+| [Godrej Agrovet (GODREJAGRO)](GODREJAGRO.md) | 8 | 0.63 |
 | [Jyothy Labs (JYOTHYLAB)](JYOTHYLAB.md) | 5 | 0.20 |
 | [KRBL (KRBL)](KRBL.md) | 14 | -0.21 |
 | [Procter & Gamble Hygiene (PGHH)](PGHH.md) | 1 | 0.00 |
@@ -542,7 +542,7 @@
 | [Signature Global (SIGNATURE)](SIGNATURE.md) | 44 | 0.34 |
 | [Sobha (SOBHA)](SOBHA.md) | 18 | -0.06 |
 | [Sunteck Realty (SUNTECK)](SUNTECK.md) | 8 | 0.63 |
-| [Larsen & Toubro (LT)](LT.md) | 228 | 0.83 |
+| [Larsen & Toubro (LT)](LT.md) | 229 | 0.83 |
 | [Rail Vikas Nigam (RVNL)](RVNL.md) | 46 | 0.63 |
 | [Ircon International (IRCON)](IRCON.md) | 26 | 0.85 |
 | [NBCC India (NBCC)](NBCC.md) | 57 | 0.39 |

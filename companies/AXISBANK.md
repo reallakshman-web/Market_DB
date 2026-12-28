@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 77 | 11 | 8 | 0.04 |
+| 2026-12 | 78 | 11 | 8 | 0.04 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [HDFC Bank Glitches, Axis Bank Cyber Attack Impact Financial Services](https://www.rediff.com/business/report/hdfc-bank-glitch-axis-bank-cyber-attack-core-services-safe/20261228.htm) | rediff.com | n4919cb565e |
 | 2026-12-29 | 0 | [Axis Bank Hit By Cyber Incident, So Far 11 Lenders Affected](https://www.deccanchronicle.com/business/axis-bank-hit-by-cyber-incident-so-far-11-lenders-affected-2018167) | deccanchronicle.com | n424a0de0df |
 | 2026-12-28 | 0 | [Axis Bank, Saraswat Co-operative report new AI cyberattacks](https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/) | medianama.com | n1a92357327 |
 | 2026-12-28 | 0 | [Axis Bank detects cyber security incident; banking services remain unaffected](https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-bank-detects-cyber-security-incident-banking-services-remain-unaffected/articleshow/137089791.cms) | Economic Times | nbb639e0a38 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-05 | 0 | [8th Pay Commission: Axis Bank, JPMorgan & MOFSL estimate salary hikes; What fitment factor could central employees get?](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-jpmorgan-mofsl-estimate-salary-hikes-what-fitment-factor-could-central-employees-g-11796433348133.html) | Mint | n8f92b03a6c |
 | 2026-12-04 | 0 | [8th Pay Commission may cost Centre ₹3.8 lakh crore in FY28-FY29, says Axis Bank report](https://www.livemint.com/news/india/8th-pay-commission-may-cost-centre-3-8-lakh-crore-in-fy28-fy29-says-axis-bank-report-11796386015095.html) | Mint | n41689da35e |
 | 2026-12-04 | 0 | [Market wrap: HCL Tech, Axis Bank, UltraTech Cement, Bajaj Finance top gainers and losers on Nifty and Sensex on Friday](https://economictimes.indiatimes.com/markets/stocks/news/market-wrap-hcl-tech-axis-bank-ultratech-cement-bajaj-finance-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/136454569.cms) | Economic Times | n829eb1a09e |
-| 2026-12-04 | 0 | [8th Pay Commission: A 2.2 fitment factor may push Centre's salary, pension payouts to Rs 9.7 trillion, says Axis Bank](https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-a-2-2-fitment-factor-may-push-centre-s-salary-pension-payouts-to-rs-9-7-trillion-says-axis-bank-14096343.html) | Moneycontrol | n6108862e81 |
