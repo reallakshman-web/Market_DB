@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 4 | 0 | 0.27 |
+| 2026-12 | 23 | 5 | 0 | 0.30 |
 | 2026-11 | 21 | 1 | 10 | -0.62 |
 | 2026-10 | 16 | 2 | 5 | -0.81 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [IRCTC dividend 2026: Railway PSU declares highest-ever payout of ₹6 since stock split; record date, payment date fixed](https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html) | Mint | payout | n5225fbf465 |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | payout | ne3498e94ed |
 | 2026-12-28 | 1 | [IRCTC declares 300% interim dividend for FY27; check amount, record date and other announcement](https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28) | Business Today | payout | n6d7a111f43 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | payout | n43a8f67255 |
@@ -50,6 +51,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [IRCTC dividend 2026: Railway PSU declares highest-ever payout of ₹6 since stock split; record date, payment date fixed](https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html) | Mint | n5225fbf465 |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | ne3498e94ed |
 | 2026-12-28 | 1 | [IRCTC declares 300% interim dividend for FY27; check amount, record date and other announcement](https://www.businesstoday.in/markets/stocks/story/irctc-declares-300-interim-dividend-for-fy27-check-amount-record-date-and-other-announcement-575920-2026-12-28) | Business Today | n6d7a111f43 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
@@ -109,4 +111,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-10-03 | -3 | [IRCTC scam: Court defers framing of charges against Lalu Yadav, 8 others](https://www.business-standard.com/politics/irctc-scam-court-defers-framing-of-charges-against-lalu-yadav-8-others-126100300512_1.html) | Business Standard | n64e0499082 |
 | 2026-10-03 | -3 | [IRCTC hotel scam: Delhi court defers formal framing of charges against Lalu Yadav, eight others](https://www.thehindu.com/news/national/irctc-hotel-scam-delhi-court-defers-formal-framing-of-charges-against-lalu-yadav-eight-others/article71540401.ece) | The Hindu | n69b73cb9f0 |
 | 2026-10-03 | -3 | [IRCTC hotel scam: Delhi court defers formal framing of charges against Lalu Yadav, 8 others](https://www.hindustantimes.com/cities/delhi-news/irctc-hotel-scam-delhi-court-defers-formal-framing-of-charges-against-lalu-yadav-8-others-101791022748919.html) | Hindustan Times | n9af6df6fdc |
-| 2026-09-30 | 1 | [Ircon, RVNL, IRCTC, other railway PSU shares rise up to 14% amid heavy volumes](https://www.moneycontrol.com/news/business/markets/ircon-rvnl-irctc-other-railway-psu-shares-rise-up-to-14-amid-heavy-volumes-14041873.html) | Moneycontrol | neee3c141d3 |

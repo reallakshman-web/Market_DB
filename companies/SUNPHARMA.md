@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 28 | 8 | 2 | 0.43 |
+| 2026-12 | 29 | 9 | 2 | 0.45 |
 | 2026-11 | 13 | 3 | 5 | -0.46 |
 | 2026-10 | 41 | 9 | 18 | -0.29 |
 | 2026-09 | 13 | 2 | 0 | 0.15 |
@@ -15,6 +15,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [Sun Pharma Organon Acquisition Boosts Global Scale and Revenue Synergies](https://www.rediff.com/business/report/sun-pharma-organon-acquisition-boosts-global-scale-and-revenue-synergies/20261228.htm) | rediff.com | results, deal | n529f2ceef8 |
 | 2026-12-20 | 1 | [Sun Pharma eyes revenue growth, cost synergies after Organon acquisition](https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html) | Business Standard | results, deal | ndd58e4ebe4 |
 | 2026-12-15 | -1 | [Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/sun-pharma-eicher-motors-hdfc-life-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11797333618902.html) | Mint | target | ne532054588 |
 | 2026-12-14 | 0 | [Sun Pharma Completes $11.75 Billion Organon Acquisition Ahead of Schedule](https://www.rediff.com/business/report/sun-pharma-completes-1175-billion-organon-acquisition-ahead-of-schedule/20261212.htm) | rediff.com | deal | na820fee951 |
@@ -54,12 +55,12 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-08 | 0 | [Sun Pharma to consider ₹15,000 crore NCD issue; board meeting on 12 October](https://www.livemint.com/market/stock-market-news/sun-pharma-to-consider-rs-15-000-crore-ncd-issue-board-meeting-on-12-october-11791390670328.html) | Mint | capital | nb8c9140011 |
 | 2026-09-29 | 0 | [Sun Pharma plans ₹10,000 crore bond sale to refinance Organon acquisition loan: Report](https://www.livemint.com/companies/news/sun-pharma-plans-rs-10-000-crore-bond-sale-to-refinance-organon-acquisition-loan-report-11790695336859.html) | Mint | deal | n7eaffe3251 |
 | 2026-09-29 | 0 | [Sun Pharma plans $1 bn local debt sale for loan takeout](https://www.vccircle.com/sunpharma-plans-1-bn-local-debt-sale-for-loan-takeout) | vccircle.com | capital | ndcc9b16b9f |
-| 2026-09-29 | 0 | [India's Sun Pharma plans $1 billion local debt sale for loan takeout](https://www.business-standard.com/companies/news/india-s-sun-pharma-plans-1-billion-local-debt-sale-for-loan-takeout-126092900692_1.html) | Business Standard | capital | na34cb3cd8a |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Sun Pharma Organon Acquisition Boosts Global Scale and Revenue Synergies](https://www.rediff.com/business/report/sun-pharma-organon-acquisition-boosts-global-scale-and-revenue-synergies/20261228.htm) | rediff.com | n529f2ceef8 |
 | 2026-12-24 | 0 | [Top M&A Deals, Demergers of 2026: Sun Pharma-Organon, Vedanta, NSE & Jio](https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece) | BusinessLine | n0c4115a674 |
 | 2026-12-20 | 1 | [Sun Pharma eyes revenue growth, cost synergies after Organon acquisition](https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html) | Business Standard | ndd58e4ebe4 |
 | 2026-12-18 | 0 | [Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns](https://www.moneycontrol.com/news/business/markets/sun-pharma-cipla-shares-jump-over-4-as-pharma-stocks-rally-india-us-trade-deal-eases-tariff-concerns-14106997.html) | Moneycontrol | n2a5259d063 |
@@ -119,4 +120,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-30 | -2 | [Sun Pharma books Rs 346 crore Organon deal costs in Q2; profit falls 36%](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharma-books-rs-346-crore-organon-deal-costs-in-q2-profit-falls-36/articleshow/135353571.cms) | Economic Times | n9a8042f6b7 |
 | 2026-10-30 | -1 | [Sun Pharma Q2 results: Net profit falls 36% to Rs 1,989 cr on one-time hit, revenue up 12%; stock jumps](https://www.moneycontrol.com/news/business/earnings/sun-pharma-q2-results-net-profit-falls-36-to-rs-1-989-crore-hit-by-one-time-loss-revenue-at-rs-16-199-crore-14064433.html) | Moneycontrol | n0d9220c1e6 |
 | 2026-10-30 | -2 | [Sun Pharma Q2 Results: Profit falls 36% YoY to Rs 1,989 crore on exceptional charges](https://economictimes.indiatimes.com/markets/stocks/earnings/sun-pharma-q2-results-profit-falls-36-yoy-to-rs-1989-crore-on-exceptional-charges/articleshow/135352681.cms) | Economic Times | nbb05ddc05b |
-| 2026-10-30 | 0 | [Q2 results LIVE: Reliance Industries, Jio Platforms, Sun Pharma, BEL among key firms to announce September quarter earnings today](https://www.moneycontrol.com/news/business/earnings/q2-results-2026-live-updates-sun-pharma-bel-iocl-varun-beverages-bank-of-baroda-gail-q2-earnings-oct-30-liveblog-14064311.html) | Moneycontrol | n6b602a6d4a |

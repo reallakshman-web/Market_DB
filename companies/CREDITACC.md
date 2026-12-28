@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 1 | -0.33 |
+| 2026-12 | 4 | 0 | 2 | -0.50 |
 | 2026-10 | 8 | 2 | 0 | 0.25 |
 
 ## Company events
@@ -24,6 +24,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [CreditAccess Grameen reports cyber incident as cybersecurity concerns mount across India's financial sector](https://news.webindia123.com/news/Articles/Business/20261228/4537736.html) | webindia123.com | nd6355d949b |
 | 2026-12-16 | -1 | [CreditAccess Grameen shares drop 4% after interim Q3 business update. What went wrong in its Maharashtra market?](https://economictimes.indiatimes.com/markets/stocks/news/creditaccess-grameen-shares-drop-4-after-interim-q3-business-update-what-went-wrong-in-its-maharashtra-market/articleshow/136777575.cms) | Economic Times | nfc827d68aa |
 | 2026-12-15 | 0 | [CreditAccess Grameen: CreditAccess Grameen reports spurt in early delinquency in drought-hit Maharashtra](https://economictimes.indiatimes.com/industry/banking/finance/banking/creditaccess-grameen-reports-spurt-in-early-delinquency-in-drought-hit-maharashtra/articleshow/136765152.cms) | Economic Times | n6050032212 |
 | 2026-12-15 | 0 | [CreditAccess Grameen Reports Stable Business Outside Maharashtra and Launches Drought Restructuring](https://www.equitybulls.com/news/380704/creditaccess-grameen-reports-stable-business-outside) | equitybulls.com | nd622668ddf |

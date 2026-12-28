@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 29 | 1 | 20 | -1.24 |
+| 2026-12 | 30 | 1 | 21 | -1.23 |
 | 2026-11 | 65 | 13 | 6 | 0.09 |
 | 2026-10 | 10 | 3 | 0 | 0.50 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [IIFL Finance says Rs 9,292 crore tax notice based on aggregation of gold loan repayments](https://www.moneycontrol.com/news/business/banks/iifl-finance-says-rs-9-292-crore-tax-notice-based-on-aggregation-of-gold-loan-repayments-14112617.html) | Moneycontrol | n5a8bb03dd5 |
 | 2026-12-24 | -1 | [IIFL Finance says court stays proceedings over $1 bn penalty](https://www.vccircle.com/iiflfinance-says-court-stays-proceedings-over-1-bn-penalty) | vccircle.com | nfbc3450d1b |
 | 2026-12-24 | 0 | [Extremely confident that no penalty is leviable: IIFL Finance MD Jain](https://www.business-standard.com/companies/news/extremely-confident-that-no-penalty-is-leviable-iifl-finance-md-jain-126122301198_1.html) | Business Standard | na4729cc0e2 |
 | 2026-12-23 | -1 | [IIFL Finance ₹9,292-crore penalty case: Bombay High Court stays proceedings over gold loan repayments](https://www.thehindubusinessline.com/money-and-banking/iifl-finance-gets-bombay-high-court-stay-on-9292-crore-penalty-proceedings/article71849912.ece) | BusinessLine | nae39136d66 |
@@ -118,4 +119,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-18 | 0 | [Block deal: Rs 3,454 crore IIFL Finance shares may change hands at 4% discount; seller details](https://www.businesstoday.in/markets/stocks/story/block-deal-rs-3454-crore-iifl-finance-shares-may-change-hands-at-4-discount-seller-details-568042-2026-11-18) | Business Today | nd38b28c0b6 |
 | 2026-11-18 | 0 | [Fairfax to sell 13% via 3.4k cr block deal, exit IIFL Finance](https://timesofindia.indiatimes.com/business/india-business/fairfax-to-sell-13-via-3-4k-cr-block-deal-exit-iifl-finance/articleshow/135944596.cms) | Times of India | n6757b7a80b |
 | 2026-11-18 | 0 | [Stocks in News: Tata Group companies, Bharti Airtel, HCL Tech, Groww, IIFL Finance, ACME Solar](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-companies-bharti-airtel-hcl-tech-groww-iifl-finance-acme-solar/articleshow/135932745.cms) | Economic Times | n15ab6d595a |
-| 2026-11-17 | 0 | [Fairfax to exit IIFL Finance via ₹3,454-crore block deal at ₹611 a share](https://www.business-standard.com/industry/news/fairfax-to-exit-iifl-finance-via-3-454-crore-block-deal-at-611-a-share-126111701181_1.html) | Business Standard | n82489921cb |

@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 2 | 0 | 0.80 |
+| 2026-12 | 6 | 3 | 0 | 0.83 |
 | 2026-11 | 4 | 2 | 0 | 1.00 |
 | 2026-10 | 18 | 9 | 0 | 1.06 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [Piramal Finance growth targets well in hand, says MD & CEO Jairam Sridharan](https://economictimes.indiatimes.com/industry/banking/finance/banking/piramal-finance-growth-targets-well-in-hand-says-ceo-jairam-sridharan/articleshow/137089875.cms) | Economic Times | management | nd2d5d76f0c |
 | 2026-11-23 | 0 | [Piramal Finance share price: Brokerages see over 42% upside after AI day; here's why](https://www.businesstoday.in/markets/trending-stocks/story/piramal-finance-share-price-brokerages-see-over-42-upside-after-ai-day-heres-why-569094-2026-11-23) | Business Today | target | nd18d9c9c81 |
 | 2026-10-22 | 0 | [Piramal Finance Strengthens its Board with the Appointment of Former SBI Chairman Dinesh Kumar Khara as Independent Director](https://aninews.in/news/business/piramal-finance-strengthens-its-board-with-the-appointment-of-former-sbi-chairman-dinesh-kumar-khara-as-independent-director20261022101935/) | aninews.in | management | n8fbdd4d4bb |
 | 2026-10-21 | 3 | [Piramal Finance shares jump 4% as Q2 profit rises 67% YoY to Rs 545 crore, NII jumps 35% YoY](https://economictimes.indiatimes.com/markets/stocks/news/piramal-finance-shares-jump-4-as-q2-profit-rises-67-yoy-to-rs-545-crore-nii-jumps-35-yoy/articleshow/135084284.cms) | Economic Times | results | nbbf00e5a24 |
@@ -31,6 +32,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Piramal Finance growth targets well in hand, says MD & CEO Jairam Sridharan](https://economictimes.indiatimes.com/industry/banking/finance/banking/piramal-finance-growth-targets-well-in-hand-says-ceo-jairam-sridharan/articleshow/137089875.cms) | Economic Times | nd2d5d76f0c |
 | 2026-12-21 | 0 | [BII to Provide $100 Million Loan to Piramal Finance for Women's Housing, ETRealty](https://realty.economictimes.indiatimes.com/news/housing-finance/british-international-investment-to-provide-100-million-loan-to-piramal-finance/136915792) | Economic Times | nd558802c0f |
 | 2026-12-21 | 0 | [British FI invests $100 m in Piramal Finance](https://economictimes.indiatimes.com/industry/banking/finance/british-fi-invests-100-m-in-piramal-finance/articleshow/136902710.cms) | Economic Times | ne15be51cd0 |
 | 2026-12-18 | 3 | [Piramal Finance shares zoom 8% after clarification on micro-loan exposure to drought-hit Maharashtra; retail AUM rises 30% YoY](https://www.moneycontrol.com/news/business/markets/piramal-finance-shares-zoom-8-after-clarification-on-micro-loan-exposure-to-drought-hit-maharashtra-retail-aum-rises-30-yoy-14107015.html) | Moneycontrol | n1c5f99d6a9 |

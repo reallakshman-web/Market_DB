@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 108 | 20 | 2 | 0.39 |
+| 2026-12 | 109 | 20 | 2 | 0.39 |
 | 2026-11 | 43 | 23 | 2 | 1.14 |
 | 2026-10 | 76 | 43 | 1 | 1.29 |
 | 2026-09 | 8 | 4 | 0 | 1.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [L&T, NVIDIA join hands to build gigawatt-scale AI factory in India](https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece) | The Hindu | na7102ece6e |
 | 2026-12-28 | 0 | [L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India](https://www.business-standard.com/companies/news/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-scale-ai-factory-india-126122800204_1.html) | Business Standard | n47bfdb6d92 |
 | 2026-12-26 | 1 | [Bharat Forge beats Tata and L&T to build India's fifth-generation fighter; Baba Kalyani calls it 'defining moment'](https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html) | Mint | n9c14d909a5 |
 | 2026-12-24 | 0 | [L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for ₹661.5 crore](https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html) | Mint | n493250cad1 |
@@ -119,4 +120,3 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 | 2026-12-16 | 0 | [Telangana govt completes Rs 1,461-crore takeover of Hyderabad Metro from L&T](https://www.moneycontrol.com/news/india/telangana-govt-completes-rs-1-461-crore-takeover-of-hyderabad-metro-from-l-t-14105246.html) | Moneycontrol | n5b8befa1f5 |
 | 2026-12-16 | 0 | [Hyderabad Metro Rail: HMRL Acquires Entire Equity Held by L&T](https://www.deccanchronicle.com/southern-states/telangana/hyderabad-metro-rail-hmrl-acquires-entire-equity-held-by-lt-2014426) | deccanchronicle.com | n67dc90cdc5 |
 | 2026-12-16 | 0 | [Govt acquires entire equity held by L&T in Hyderabad Metro](https://www.siasat.com/govt-acquires-entire-equity-held-by-lt-in-hyderabad-metro-3602341/) | siasat.com | n3050be51ab |
-| 2026-12-16 | 0 | [Hyderabad Metro Rail takeover: Telangana government acquires L&T's entire stake](https://www.thehindubusinessline.com/economy/logistics/lt-exits-hyderabad-metro-rail-as-telangana-government-acquires-entire-stake/article71821462.ece) | BusinessLine | nffdeccbbed |

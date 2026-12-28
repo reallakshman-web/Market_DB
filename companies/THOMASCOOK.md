@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 1 | 0 | 0.20 |
+| 2026-12 | 6 | 1 | 0 | 0.17 |
 | 2026-11 | 10 | 1 | 2 | -0.40 |
 | 2026-10 | 4 | 0 | 0 | 0.00 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Thomas Cook India's Ultimate Guide to Exploring the Andaman Islands](https://www.business-standard.com/content/press-releases-ani/thomas-cook-india-s-ultimate-guide-to-exploring-the-andaman-islands-126122800949_1.html) | Business Standard | n56e033d908 |
 | 2026-12-24 | 0 | [Thomas Cook India, SOTC Travel and FLY91 Kick Off their First Lakshadweep Charter Series from Bengaluru](https://www.equitybulls.com/news/381160/thomas-cook-india-sotc-travel-fly91-kick-off) | equitybulls.com | n2db54ab656 |
 | 2026-12-23 | 0 | [Thomas Cook India strengthens Tamil Nadu footprint Opens outlet in Perambur, Chennai](https://www.equitybulls.com/news/381148/thomas-cook-india-strengthens-tamil-nadu-footprint-opens) | equitybulls.com | nf0031debac |
 | 2026-12-22 | 1 | [Thomas Cook India's Nature Trails Expands to Eight Resorts, Bringing Together Goa's Coast and Countryside](https://www.equitybulls.com/news/381077/thomas-cook-india-s-nature-trails-expands-eight) | equitybulls.com | n25f4c7b82f |

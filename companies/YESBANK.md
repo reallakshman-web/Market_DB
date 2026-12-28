@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 35 | 8 | 3 | 0.14 |
+| 2026-12 | 39 | 10 | 4 | 0.15 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,10 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-jump-6-5-as-japan-s-smbc-eyes-60-62-stake-in-private-lender-14112208.html) | Moneycontrol | deal | n7d0b1d983a |
+| 2026-12-28 | -1 | [Yes Bank board to weigh fundraise options on December 30](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-board-to-weigh-fundraise-options-on-december-30/articleshow/137090168.cms) | Economic Times | capital | n697cf9ab2a |
+| 2026-12-28 | 1 | [Japan's SMFG confirms it is considering raising its stake in Yes Bank; shares jump 7%](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-confirms-it-is-considering-raising-its-stake-in-yes-bank/articleshow/137095717.cms) | Economic Times | deal | n01b69f8ec9 |
+| 2026-12-28 | 0 | [Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December](https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html) | Mint | deal | n994c4fbc83 |
 | 2026-12-28 | 0 | [Yes Bank Can Be Acquired By Japanese Company For Rs 75,000 Crore](https://trak.in/stories/japan-smfg-eyes-majority-control-yes-bank-75000-crore-deal/) | trak.in | deal | neacf69f925 |
 | 2026-12-28 | 0 | [Japan's SMFG confirms considering additional stake in Yes Bank](https://ianslive.in/japans-smfg-mulls-raising-majority-stake-in-yes-bank--20261228122214) | ianslive.in | deal | n29fadc604d |
 | 2026-12-28 | 0 | [Japan's SMFG confirms it is considering raising Yes Bank stake amid takeover reports](https://www.moneycontrol.com/news/business/banks/japan-s-smfg-confirms-it-is-considering-raising-yes-bank-stake-amid-takeover-reports-14112264.html) | Moneycontrol | deal | n71b9d9036f |
@@ -50,15 +54,15 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-14 | 0 | [Yes Bank seeks Supreme Court review of ₹8,415-crore AT-1 bond write-off ruling](https://www.thehindubusinessline.com/money-and-banking/yes-bank-moves-supreme-court-to-review-ruling-on-8415-crore-at-1-bond-write-off/article71699349.ece) | BusinessLine | regulator | nc49f494cf4 |
 | 2026-11-13 | 0 | [Yes Bank files Supreme Court petition seeking review of AT-1 bond order](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-files-supreme-court-petition-seeking-review-of-at-1-bond-order/articleshow/135810272.cms) | Economic Times | order, regulator | n9051b92482 |
 | 2026-11-13 | 0 | [Yes Bank files review petition in Supreme Court on AT-1 bonds case](https://www.moneycontrol.com/news/business/banks/yes-bank-files-review-petition-in-supreme-court-on-at-1-bonds-case-14079829.html) | Moneycontrol | regulator | nc9264cfc29 |
-| 2026-11-12 | 0 | [Yes Bank bondholders press for compliance with Supreme Court's AT-1 order](https://www.thehindubusinessline.com/money-and-banking/yes-bank-bondholders-press-for-compliance-with-supreme-courts-at-1-order/article71692295.ece) | BusinessLine | order, regulator | n65ff60aeee |
-| 2026-11-11 | 0 | [Yes Bank bondholders press for compliance with Supreme Court's AT-1 order](https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-bondholders-press-for-compliance-with-supreme-courts-at-1-order/articleshow/135744450.cms) | Economic Times | order, regulator | n99c66dada9 |
-| 2026-10-27 | 0 | [Yes Bank AT1 bondholders seek regulatory, govt intervention to enforce SC order](https://www.livemint.com/companies/yes-bank-at-1-bondholders-investors-rbi-sebi-supreme-court-11793103014785.html) | Mint | order | nbacb33ea68 |
-| 2026-10-23 | 0 | [Yes Bank unlikely to pay AT 1 Bond coupons this year despite Supreme Court ruling: Report](https://www.businesstoday.in/latest/corporate/story/yes-bank-unlikely-to-pay-at-1-bond-coupons-this-year-despite-supreme-court-ruling-report-563388-2026-10-23) | Business Today | regulator | na1a4f2b33c |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-jump-6-5-as-japan-s-smbc-eyes-60-62-stake-in-private-lender-14112208.html) | Moneycontrol | n7d0b1d983a |
+| 2026-12-28 | -1 | [Yes Bank board to weigh fundraise options on December 30](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-board-to-weigh-fundraise-options-on-december-30/articleshow/137090168.cms) | Economic Times | n697cf9ab2a |
+| 2026-12-28 | 1 | [Japan's SMFG confirms it is considering raising its stake in Yes Bank; shares jump 7%](https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-confirms-it-is-considering-raising-its-stake-in-yes-bank/articleshow/137095717.cms) | Economic Times | n01b69f8ec9 |
+| 2026-12-28 | 0 | [Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December](https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html) | Mint | n994c4fbc83 |
 | 2026-12-28 | 0 | [Yes Bank Can Be Acquired By Japanese Company For Rs 75,000 Crore](https://trak.in/stories/japan-smfg-eyes-majority-control-yes-bank-75000-crore-deal/) | trak.in | neacf69f925 |
 | 2026-12-28 | 0 | [Japan's SMFG confirms considering additional stake in Yes Bank](https://ianslive.in/japans-smfg-mulls-raising-majority-stake-in-yes-bank--20261228122214) | ianslive.in | n29fadc604d |
 | 2026-12-28 | 0 | [Yes Bank shares rocket 14% in two sessions. Here's what technical charts are suggesting](https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-shares-rocket-14-in-two-sessions-heres-what-technical-charts-are-suggesting/articleshow/137099725.cms) | Economic Times | naeacb1d1d1 |
@@ -115,7 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-16 | 0 | [RBI seeks review of Supreme Court's Yes Bank AT-1 bonds order](https://www.moneycontrol.com/banking/rbi-seeks-review-of-supreme-court-s-yes-bank-at-1-bonds-order-article-14081460.html) | Moneycontrol | n2b6b378bf7 |
 | 2026-11-14 | 0 | [Yes Bank moves SC seeking review of order quashing Rs 8,415 crore AT-1 bond write-off](https://www.newindianexpress.com/business/2026/Nov/14/yes-bank-moves-sc-seeking-review-of-order-quashing-rs-8415-crore-at-1-bond-write-off) | newindianexpress.com | n10649c01d2 |
 | 2026-11-14 | 0 | [Yes Bank moves SC seeking review of order on writing off of Rs 8,415 cr AT-1 bonds](https://economictimes.indiatimes.com/markets/bonds/yes-bank-moves-sc-seeking-review-of-order-on-writing-off-of-rs-8415-cr-at-1-bonds/articleshow/135830873.cms) | Economic Times | n7ee2e501ab |
-| 2026-11-14 | -3 | [Yes Bank denies $3.4 million cyber fraud loss, calls report factually incorrect](https://www.moneycontrol.com/news/business/companies/yes-bank-denies-3-4-million-cyber-fraud-loss-calls-report-factually-incorrect-14079859.html) | Moneycontrol | n9fc13d9f24 |
-| 2026-11-14 | 0 | [Yes Bank seeks Supreme Court review of ₹8,415-crore AT-1 bond write-off ruling](https://www.thehindubusinessline.com/money-and-banking/yes-bank-moves-supreme-court-to-review-ruling-on-8415-crore-at-1-bond-write-off/article71699349.ece) | BusinessLine | nc49f494cf4 |
-| 2026-11-13 | 0 | [Yes Bank files Supreme Court petition seeking review of AT-1 bond order](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-files-supreme-court-petition-seeking-review-of-at-1-bond-order/articleshow/135810272.cms) | Economic Times | n9051b92482 |
-| 2026-11-13 | 0 | [Yes Bank files review petition in SC over ₹8,415 crore AT-1 bonds](https://www.business-standard.com/companies/news/yes-bank-seeks-sc-review-of-ruling-on-8-415-crore-at-1-bond-write-down-126111301764_1.html) | Business Standard | n30618e81b8 |

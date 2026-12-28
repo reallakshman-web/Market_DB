@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 30 | 1 | 2 | -0.07 |
+| 2026-12 | 31 | 1 | 2 | -0.06 |
 | 2026-11 | 49 | 7 | 2 | 0.12 |
 | 2026-10 | 45 | 23 | 5 | 0.76 |
 | 2026-09 | 4 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | order | n589a63e680 |
 | 2026-12-11 | 0 | [UBS hikes Meesho target price by 31% as EBITDA breakeven approaches. Time to buy the stock?](https://economictimes.indiatimes.com/markets/stocks/news/ubs-hikes-meesho-target-price-by-31-as-ebitda-breakeven-approaches-time-to-buy-the-stock/articleshow/136648858.cms) | Economic Times | results, target | na550ec465c |
 | 2026-12-11 | 0 | [Goldman Sachs, others lap up Meesho shares worth ₹1,865 cr via block deals](https://www.thehindubusinessline.com/markets/goldman-sachs-others-lap-up-meesho-shares-worth-1865-cr-via-block-deals/article71802903.ece) | BusinessLine | owners | nb4f84f29dc |
 | 2026-12-10 | -1 | [Meesho block deal sees Rs 1,866 crore worth of shares change hands; stock falls 3%](https://economictimes.indiatimes.com/markets/stocks/news/meesho-block-deal-sees-rs-1866-crore-worth-of-shares-change-hands-stock-falls-3/articleshow/136612829.cms) | Economic Times | owners | n1b3766f161 |
@@ -54,12 +55,12 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-10 | 0 | [Lenskart, Meesho add $394 million to SoftBank's portfolio value in September quarter](https://www.moneycontrol.com/news/business/lenskart-meesho-add-394-million-to-softbank-s-portfolio-value-in-september-quarter-14076405.html) | Moneycontrol | results | n9b50fa32e1 |
 | 2026-11-03 | 1 | [Meesho Invests ₹400 Crore In Payments Subsidiary Through Rights Issue To Expand Lending Business](https://www.freepressjournal.in/business/meesho-invests-400-crore-in-payments-subsidiary-through-rights-issue-to-expand-lending-business) | freepressjournal.in | payout | n2e7da2a078 |
 | 2026-10-29 | 0 | [Meesho: Meesho sees near-term margin pressure as it reinvests in growth](https://economictimes.indiatimes.com/tech/startups/meesho-sees-near-term-margin-pressure-as-it-reinvests-in-growth/articleshow/135306084.cms) | Economic Times | results | n774e4f1ad3 |
-| 2026-10-29 | -1 | [Meesho shares slip 0.5% post-results; analysts split on valuation](https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-slip-05-post-results-analysts-split-on-valuation/article71639458.ece) | BusinessLine | results | nd13e842830 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
 | 2026-12-26 | 0 | [Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?](https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html) | Mint | nc15cac37f0 |
 | 2026-12-11 | 0 | [Broker's call: Meesho (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-meesho-buy/article71804038.ece) | BusinessLine | nad4b55c41e |
 | 2026-12-11 | 1 | [Meesho Expands Employee Stock Options, Granting 1.03 Lakh Shares, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/meesho-grants-1-03-lakh-stock-options-to-employees-covering-50-43-lakh-shares/136648272) | Economic Times | n3d0c71946f |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-13 | 0 | [Breaktout stocks: LIC, Meesho, Coforge stocks on radar amid MSCI Nov rejig; what charts say?](https://www.business-standard.com/markets/news/lic-meesho-coforge-stocks-amid-msci-nov-rejig-what-charts-say-technical-analysis-126111300450_1.html) | Business Standard | n798ee1e7e1 |
 | 2026-11-13 | 0 | [Buzzing stocks: Meesho, Clean Max, Lupin, IOC, NBCC, NCL Ind, Zee, Edelweiss, Jujhar Logistics, Ola](https://www.thehindubusinessline.com/markets/buzzing-stocks-meesho-clean-max-lupin-ioc-nbcc-ncl-ind-zee-edelweiss-jujhar-logistics-ola/article71696388.ece) | BusinessLine | n853a18a69e |
 | 2026-11-13 | 0 | [Meesho block deal: Rs 1,175 crore worth shares to change hands today; key details](https://www.businesstoday.in/markets/stocks/story/meesho-block-deal-rs-1175-crore-worth-shares-to-change-hands-today-key-details-567222-2026-11-13) | Business Today | ncf42360cb9 |
-| 2026-11-13 | 1 | [Meesho shares gain post Rs 1,885 crore block deal, check details](https://www.businesstoday.in/markets/stocks/story/meesho-shares-gain-post-rs-1885-crore-block-deal-check-details-567230-2026-11-13) | Business Today | n86865d8edd |

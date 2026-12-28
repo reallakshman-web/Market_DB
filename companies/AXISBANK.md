@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 73 | 11 | 8 | 0.04 |
+| 2026-12 | 75 | 11 | 8 | 0.04 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Axis Bank detects cyber security incident; banking services remain unaffected](https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-bank-detects-cyber-security-incident-banking-services-remain-unaffected/articleshow/137089791.cms) | Economic Times | nbb639e0a38 |
+| 2026-12-28 | 0 | [SBI, Axis Bank among banks hit by cyberattacks: 6 ways customers can keep their money safe](https://www.livemint.com/money/sbi-axis-bank-among-banks-hit-by-cyberattacks-6-ways-customers-can-keep-their-money-safe-11798456987690.html) | Mint | nb5f47348a6 |
 | 2026-12-28 | 0 | [From Axis Bank to SBI, several Indian banks face cyber-attack in December](https://www.deccanherald.com/business/companies/from-axis-bank-to-sbi-several-indian-banks-face-cyber-attack-in-december-4269610) | deccanherald.com | nce312bfe1f |
 | 2026-12-28 | 0 | [Axis Bank reports cybersecurity incident; says operations, customer services unaffected](https://www.tribuneindia.com/news/business/axis-bank-reports-cybersecurity-incident-says-operations-customer-services-unaffected/) | tribuneindia.com | n3d393c3580 |
 | 2026-12-28 | 0 | [Cyberattacks hit SBI, Axis Bank and other lenders: 7 precautions to protect your money](https://www.moneycontrol.com/news/business/personal-finance/cyberattacks-hit-sbi-axis-bank-and-other-lenders-is-your-bank-account-safe-7-precautions-to-protect-your-money-14112357.html) | Moneycontrol | naf14cacf44 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-04 | 0 | [8th Pay Commission: A 2.2 fitment factor may push Centre's salary, pension payouts to Rs 9.7 trillion, says Axis Bank](https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-a-2-2-fitment-factor-may-push-centre-s-salary-pension-payouts-to-rs-9-7-trillion-says-axis-bank-14096343.html) | Moneycontrol | n6108862e81 |
 | 2026-12-04 | -1 | [Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses](https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html) | Mint | n5b8a2f0902 |
 | 2026-12-04 | 1 | [8th Pay Commission salary hike estimates: What Axis Bank, JP Morgan, MOFSL reports say about 8th CPC fitment factor and pay rise](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-salary-fitment-factor-calculator-what-axis-bank-jp-morgan-mofsl-reports-say-about-fitment-factor-and-pay-rise/articleshow/136447105.cms) | Economic Times | n4a9e17f467 |
-| 2026-12-04 | 1 | [MAHE and Axis Bank Partner to Advance Palliative Care in India through Multi-year CSR Grant](https://aninews.in/news/business/mahe-and-axis-bank-partner-to-advance-palliative-care-in-india-through-multi-year-csr-grant20261204110714/) | aninews.in | n533e1a5bbe |
-| 2026-12-02 | 0 | [Axis Bank targets 1,200 deep-tech startups in three years](https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece) | The Hindu | n410b532ff7 |

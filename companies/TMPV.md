@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 53 | 17 | 2 | 0.42 |
+| 2026-12 | 54 | 17 | 2 | 0.41 |
 | 2026-11 | 95 | 27 | 17 | 0.05 |
 | 2026-10 | 82 | 21 | 3 | 0.33 |
 | 2026-09 | 14 | 0 | 4 | -0.29 |
@@ -15,6 +15,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | order | n589a63e680 |
 | 2026-12-17 | -2 | [Tata Motors PV shares fall as Gujarat expansion plans and proposed US ban on Chinese cars draw focus](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-shares-fall-as-gujarat-expansion-plans-and-proposed-us-ban-on-chinese-cars-draw-focus/articleshow/136809334.cms) | Economic Times | regulator | ncc191fb5e9 |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
 | 2026-12-10 | -1 | [From losses to profits: 14 stocks stage earnings turnaround; Ather, Tata Motors among them](https://www.moneycontrol.com/news/business/markets/from-losses-to-profits-14-stocks-stage-earnings-turnaround-ather-tata-motors-among-them-14100053.html) | Moneycontrol | results | n3fc5944c36 |
@@ -54,12 +55,12 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | 0 | [Tata Motors completes Iveco takeover with 89.42% stake, buyout continues](https://www.business-standard.com/companies/news/tata-motors-completes-iveco-takeover-with-89-42-stake-buyout-continues-126103001773_1.html) | Business Standard | deal | na7e639c794 |
 | 2026-10-27 | 0 | [Tata Motors' takeover bid for Iveco clears 80% acceptance threshold](https://www.vccircle.com/tatamotors-takeover-bid-for-iveco-clears-80-acceptance-threshold) | vccircle.com | deal | n65907a1cc7 |
 | 2026-10-27 | 0 | [Tata Motors' Iveco Takeover Offer Clears Key 80% Threshold](https://www.deccanchronicle.com/business/autos/tata-motors-iveco-takeover-offer-clears-key-80-threshold-1999220) | deccanchronicle.com | deal | n18ad180ae4 |
-| 2026-10-27 | 0 | [Tata Motors shares in focus as firm's takeover bid in Italy's Iveco crosses 80% threshold](https://www.businesstoday.in/markets/stocks/story/tata-motors-shares-in-focus-as-firms-takeover-bid-in-italys-iveco-crosses-threshold-563833-2026-10-27) | Business Today | deal | n7136176556 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
 | 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
 | 2026-12-22 | 0 | [JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout](https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html) | Business Standard | na6f426e336 |
 | 2026-12-22 | 1 | [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece) | BusinessLine | ndf34167c01 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | 0 | [S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on cash burn](https://www.thehindubusinessline.com/companies/sp-cuts-tata-motors-pv-rating-to-bbb-jlr-to-bb-on-cash-burn/article71751339.ece) | BusinessLine | n2088accc57 |
 | 2026-11-27 | -3 | [S&P downgrades Tata Motors PV on JLRs weak performance - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sp-downgrades-tata-motors-pv-on-jlrs-weak-performance/article71750380.ece) | BusinessLine | n87d8414e11 |
 | 2026-11-27 | 0 | [Tata Power, Tata Steel, Tata Motors, Tata Chemicals: Tata stocks in focus as Tata Trusts sues Tata Sons](https://www.businesstoday.in/markets/stocks/story/tata-power-tata-steel-tata-motors-tata-chemicals-tata-stocks-in-focus-as-tata-trusts-sue-tata-sons-569795-2026-11-27) | Business Today | ndaa17fc74b |
-| 2026-11-27 | 0 | [Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-nse-tata-group-texmaco-rail-tata-motors-shares-in-focus-on-friday-27-november-full-list-11795742921342.html) | Mint | ncfca814638 |
