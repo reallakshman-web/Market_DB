@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 3 | 0 | 0.67 |
+| 2026-12 | 7 | 3 | 0 | 0.57 |
 | 2026-11 | 8 | 2 | 2 | 0.13 |
 | 2026-10 | 14 | 9 | 1 | 0.86 |
 | 2026-09 | 6 | 0 | 1 | -0.17 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [IRFC taps Japanese yen to refinance rupee debt, secures $100 million loan from DBS Bank](https://www.moneycontrol.com/news/business/irfc-taps-japanese-yen-to-refinance-rupee-debt-secures-100-million-loan-from-dbs-bank-14112563.html) | Moneycontrol | capital | n8c0b849f34 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | payout | na1b61674ac |
 | 2026-12-20 | 1 | [Nirmala Sitharaman receives ₹1,245 crore dividend cheque from IRFC; PSU get Maharatna status](https://www.livemint.com/companies/news/nirmala-sitharaman-receives-1-245-crore-dividend-cheque-from-irfc-psu-get-maharatna-status-11797748680366.html) | Mint | payout | n44dcb9e80d |
 | 2026-10-22 | 1 | [Dividend, bonus, split: Last chance to buy today ahead of record date - TechM, IRFC, LTM ; Payout, ratio, other details](https://www.livemint.com/market/stock-market-news/dividend-bonus-split-last-chance-to-buy-today-ahead-of-record-date-techm-irfc-ltm-payout-ratio-other-details-11792604841012.html) | Mint | payout | n120d744f01 |
@@ -32,6 +33,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [IRFC taps Japanese yen to refinance rupee debt, secures $100 million loan from DBS Bank](https://www.moneycontrol.com/news/business/irfc-taps-japanese-yen-to-refinance-rupee-debt-secures-100-million-loan-from-dbs-bank-14112563.html) | Moneycontrol | n8c0b849f34 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | na1b61674ac |
 | 2026-12-20 | 1 | [Nirmala Sitharaman receives ₹1,245 crore dividend cheque from IRFC; PSU get Maharatna status](https://www.livemint.com/companies/news/nirmala-sitharaman-receives-1-245-crore-dividend-cheque-from-irfc-psu-get-maharatna-status-11797748680366.html) | Mint | n44dcb9e80d |
 | 2026-12-15 | 2 | [IRFC share price down 65% from record high; can Maharatna status change the fortunes for railway stock?](https://www.livemint.com/market/stock-market-news/irfc-share-price-down-65-from-record-high-can-maharatna-status-change-the-fortunes-for-railway-stock-11797304247874.html) | Mint | nf2b9d2d8ab |

@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 45 | 12 | 5 | 0.22 |
+| 2026-12 | 46 | 12 | 5 | 0.22 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -15,6 +15,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | management | n16e5078517 |
 | 2026-12-20 | 0 | [Vedanta Group chairman announces ₹1 trillion investment plan for Bihar](https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html) | Business Standard | management | nc039102010 |
 | 2026-12-18 | 2 | [Buyback after demerger: Vedanta Group company set to announce 1st share repurchase after listing; do you own?](https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html) | Mint | deal, payout | nfb832b9dec |
 | 2026-12-16 | -1 | [Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?](https://www.livemint.com/market/stock-market-news/vedanta-demerger-how-group-stocks-performed-in-6-months-4-of-5-stocks-fall-which-anil-agarwal-stock-should-you-buy-11797406195780.html) | Mint | deal | n074b3e49b4 |
@@ -54,12 +55,12 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-29 | 3 | [Vedanta cuts debt by Rs 4,624 crore in September quarter as net profit jumps 151%](https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-cuts-debt-by-rs-4624-crore-in-september-quarter-as-net-profit-jumps-151/articleshow/135278530.cms) | Economic Times | results, capital | n4cadfed56d |
 | 2026-10-28 | 0 | [Vedanta Group eyeing $20 billion profits over next two years: Chairman Anil Agarwal](https://www.thehindu.com/business/Industry/vedanta-group-eyeing-20-billion-profits-over-next-two-years-chairman-anil-agarwal/article71637399.ece) | The Hindu | management | n02382e55fe |
 | 2026-10-28 | 0 | [Vedanta vs Vedanta Aluminium Q2 results 2026 compared: Profit, revenue, EBITDA and debt explained of Anil Agarwal firms](https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-aluminium-q2-results-2026-compared-profit-revenue-ebitda-and-debt-explained-of-anil-agarwal-firms-11793198556956.html) | Mint | results, capital | n5a6d5f7683 |
-| 2026-10-28 | 3 | [Indian miner Vedanta posts quarterly profit rise on surge in base metal prices](https://www.thehindubusinessline.com/companies/indian-miner-vedanta-posts-quarterly-profit-rise-on-surge-in-base-metal-prices/article71635183.ece) | BusinessLine | results | n2f9d00d98b |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | n16e5078517 |
 | 2026-12-24 | 0 | [Top M&A Deals, Demergers of 2026: Sun Pharma-Organon, Vedanta, NSE & Jio](https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece) | BusinessLine | n0c4115a674 |
 | 2026-12-22 | 0 | [Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop](https://www.business-standard.com/markets/news/stocks-to-watch-beml-hcltech-vedanta-allcargo-global-crystal-crop-126122200089_1.html) | Business Standard | n58f1c8b636 |
 | 2026-12-20 | 0 | [Vedanta eyes Rs 1 lakh crore investment in Bihar over next 3-4 years: Anil Agarwal](https://news.webindia123.com/news/Articles/Business/20261220/4535367.html) | webindia123.com | n8835321a85 |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-23 | -3 | [Vedanta, HindZinc, Bajaj Auto, Eicher Motors, Maruti, Voltas: Impact of global metal price crash](https://www.businesstoday.in/markets/stocks/story/vedanta-hindzinc-bajaj-auto-eicher-motors-voltas-impact-of-global-metal-price-crash-569044-2026-11-23) | Business Today | n16a465eca3 |
 | 2026-11-22 | -1 | [Hindustan Zinc, Vedanta among 3 stocks at risk amid falling metal prices; Systematix remains bullish on 9 stocks](https://economictimes.indiatimes.com/markets/stocks/news/hindustan-zinc-vedanta-among-3-stocks-at-risk-amid-falling-metal-prices-systematix-bullish-on-9-auto-consumer-durable-stocks/articleshow/136071971.cms) | Economic Times | n99c0f911ee |
 | 2026-11-22 | 1 | [Vedanta's Anil Agarwal pitches PSU privatisation, 3-fold employment growth and self-certification](https://www.livemint.com/economy/vedantas-anil-agarwal-pitches-psu-privatisation-3-fold-employment-growth-and-self-certification-11795279320677.html) | Mint | n6669bdc948 |
-| 2026-11-21 | 1 | [Vedanta chief Anil Agarwal echoes PM Modi's reform call, pitches 3 ideas to boost jobs and investment](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-chief-anil-agarwal-echoes-modis-reform-call-pitches-3-ideas-to-boost-jobs-and-investment-psu-layoffs-deep-sea-exploration/articleshow/136048164.cms) | Economic Times | nc77b28b7b5 |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 62 | 2 | 32 | -1.18 |
+| 2026-12 | 63 | 2 | 32 | -1.16 |
 | 2026-11 | 55 | 18 | 6 | 0.40 |
 | 2026-10 | 75 | 19 | 23 | -0.32 |
 | 2026-09 | 9 | 1 | 8 | -1.67 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies](https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28) | Business Today | n85fc113b97 |
 | 2026-12-27 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html) | Mint | n6b255f7bef |
 | 2026-12-26 | 0 | [Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom](https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html) | Mint | n07f7421bc7 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-03 | 0 | [Consumer Commission Orders PNB to Refund or Deliver Auctioned Property Within 2 Months, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/consumer-commission-orders-pnb-to-hand-over-auctioned-property-or-give-refund-with-interest/136405429) | Economic Times | n08ee439b87 |
 | 2026-12-03 | -2 | [DCB, South Indian, KVB, CUB, PNB, Central Bank shares tumble ahead of RBI policy](https://www.businesstoday.in/markets/stocks/story/dcb-south-indian-kvb-cub-pnb-central-bank-shares-tumble-ahead-of-rbi-policy-571008-2026-12-03) | Business Today | na080fab9ff |
 | 2026-12-02 | -2 | [Bank Nifty falls below 63,500; HDFC, PNB fall up to 2% - check key levels to trade](https://www.moneycontrol.com/news/business/markets/bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade-14093633.html) | Moneycontrol | nbd5d5e5c8f |
-| 2026-12-01 | 0 | [PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details](https://www.livemint.com/money/personal-finance/pnb-bank-of-india-raise-mclr-rates-from-december-1-which-borrowers-will-pay-more-check-details-11796127320538.html) | Mint | n11c8c7888b |

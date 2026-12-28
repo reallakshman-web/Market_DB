@@ -2,6 +2,76 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64271",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Auction of Government of India Dated Securities",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
+  },
+  {
+   "id": "rbi64270",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Conversion/Switch of State Government Securities",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270"
+  },
+  {
+   "id": "rbi64269",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269"
+  },
+  {
+   "id": "rbi64268",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268"
+  },
+  {
+   "id": "rbi64267",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267"
+  },
+  {
+   "id": "rbi64266",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266"
+  },
+  {
+   "id": "rbi64265",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265"
+  },
+  {
+   "id": "rbi64264",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264"
+  },
+  {
+   "id": "rbi64263",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Report on Trend and Progress of Banking in India 2025-26",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+  },
+  {
+   "id": "rbi64262",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262"
+  },
+  {
    "id": "rbi64261",
    "day": "2026-12-28",
    "office": "Reserve Bank of India",
@@ -350,76 +420,6 @@
    "office": "Ministry of Statistics and Programme Implementation",
    "title": "Monthly Flash Report on Central Sector Infrastructure Projects tracks 1,862 Infrastructure Projects worth ₹38.11 lakh crore as of October 2026",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341198&lang=1&reg=20"
-  },
-  {
-   "id": "pib2341138",
-   "day": "2026-11-25",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Release of Report of the ‘Sub-Committee on Regional Accounts’ for the 2022-23 Series of National Accounts",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341138&lang=1&reg=20"
-  },
-  {
-   "id": "pib2340427",
-   "day": "2026-11-23",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Data Users Conference on the New Series of Gross Domestic Product (GDP), Consumer Price Index (CPI) and Index of Industrial Production (IIP) Held in Mumbai on 23 November 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2340427&lang=1&reg=20"
-  },
-  {
-   "id": "pib2340329",
-   "day": "2026-11-23",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Quarterly Bulletin of Unincorporated Sector Enterprises (QBUSE)",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2340329&lang=1&reg=20"
-  },
-  {
-   "id": "pib2339208",
-   "day": "2026-11-20",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Data Users Conference on the New Series of Gross Domestic Product (GDP), Consumer Price Index (CPI) and Index of Industrial Production (IIP) to be held in Mumbai on 23rd November 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2339208&lang=1&reg=20"
-  },
-  {
-   "id": "pib2338883",
-   "day": "2026-11-19",
-   "office": "Ministry of Finance",
-   "title": "Hon’ble Governor of Karnataka Dr. Sudha Yadav Inaugurates Audit Diwas 2026 Celebrations in Bengaluru",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2338883&lang=1&reg=20"
-  },
-  {
-   "id": "pib2336905",
-   "day": "2026-11-16",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "PRESS NOTE ON PERIODIC LABOUR FORCE SURVEY (PLFS) MONTHLY BULLETIN October, 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2336905&lang=1&reg=20"
-  },
-  {
-   "id": "pib2335894",
-   "day": "2026-11-13",
-   "office": "Ministry of Finance",
-   "title": "Union Minister Smt. Nirmala Sitharaman inaugurates ‘Bharatha Vana’ plantation Across 17.63 Acres in Mysuru",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335894&lang=1&reg=20"
-  },
-  {
-   "id": "pib2335785",
-   "day": "2026-11-13",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Inviting feedback and suggestions on the Report submitted by Committee on Knowledge Systems",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335785&lang=1&reg=20"
-  },
-  {
-   "id": "pib2335416",
-   "day": "2026-11-12",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335416&lang=1&reg=20"
-  },
-  {
-   "id": "pib2334791",
-   "day": "2026-11-10",
-   "office": "Ministry of Finance",
-   "title": "National Academy of Direct Taxes, Regional Campus, Bengaluru and IIM Bangalore sign MoU for collaboration in training, academics and research partnership to combine tax administration experience with management education",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2334791&lang=1&reg=20"
   }
  ]
 }

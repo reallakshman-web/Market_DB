@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 34 | 7 | 5 | 0.12 |
+| 2026-12 | 35 | 8 | 5 | 0.14 |
 | 2026-11 | 12 | 4 | 0 | 0.58 |
 | 2026-10 | 31 | 4 | 8 | -0.42 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 1 | [Why Dr Reddy's Labs shares closed higher after CEO exit](https://www.businesstoday.in/markets/stocks/story/why-dr-reddys-labs-shares-closed-higher-after-ceo-exit-575965-2026-12-28) | Business Today | management | nadfd0942ec |
 | 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation](https://www.moneycontrol.com/news/business/markets/dr-reddy-s-shares-rise-nearly-3-intraday-stock-outlook-remains-bullish-despite-ceo-s-resignation-14112374.html) | Moneycontrol | management | ndaf582542c |
 | 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish](https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html) | Business Standard | management | na72ddaee03 |
 | 2026-12-26 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027) | dailypioneer.com | management | n595b9ece4d |
@@ -53,6 +54,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Why Dr Reddy's Labs shares closed higher after CEO exit](https://www.businesstoday.in/markets/stocks/story/why-dr-reddys-labs-shares-closed-higher-after-ceo-exit-575965-2026-12-28) | Business Today | nadfd0942ec |
 | 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation](https://www.moneycontrol.com/news/business/markets/dr-reddy-s-shares-rise-nearly-3-intraday-stock-outlook-remains-bullish-despite-ceo-s-resignation-14112374.html) | Moneycontrol | ndaf582542c |
 | 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish](https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html) | Business Standard | na72ddaee03 |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
@@ -112,4 +114,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-23 | -2 | [Dr Reddy's Q2 net profit falls 36% to ₹925 crore - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/article71616094.ece) | BusinessLine | n3eeb52713b |
 | 2026-10-23 | -3 | [Dr Reddy's Q2 Results: Net profit falls 36% YoY to Rs 913 crore, revenue declines marginally](https://economictimes.indiatimes.com/markets/stocks/earnings/dr-reddys-q2-results-net-profit-falls-36-yoy-to-rs-913-crore-revenue-declines-marginally/articleshow/135147475.cms) | Economic Times | n0d6260d861 |
 | 2026-10-23 | -1 | [Dr Reddy's Q2 profit falls 36% YoY, rebounds sharply from Q1 as semaglutide hit fades](https://www.moneycontrol.com/news/business/earnings/dr-reddy-s-q2-profit-falls-36-yoy-rebounds-sharply-from-q1-as-semaglutide-hit-fades-14058738.html) | Moneycontrol | na0f065bcec |
-| 2026-10-23 | 0 | [Dr Reddy's launches new generic Ozempic brands amid Obeda supply disruption](https://www.business-standard.com/industry/news/dr-reddy-s-launches-new-generic-ozempic-brands-amid-obeda-supply-disruption-126102300794_1.html) | Business Standard | nb193e236ab |

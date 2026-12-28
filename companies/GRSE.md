@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 5 | 0 | 1.08 |
+| 2026-12 | 14 | 5 | 0 | 1.00 |
 | 2026-11 | 36 | 21 | 1 | 0.89 |
 | 2026-10 | 7 | 0 | 2 | -0.29 |
 
@@ -49,6 +49,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) | Mint | n4f3a5722a7 |
 | 2026-12-24 | 0 | [GRSE emerges as lowest bidder to build 22 interceptor boats for Coast Guard](https://dailypioneer.com/business/grse-emerges-as-lowest-bidder-to-build-22-interceptor-boats-for-coast-guard) | dailypioneer.com | nea3aeb1627 |
 | 2026-12-23 | 0 | [GRSE emerges L1 for delivering 22 interceptor boats to Indian Coast Guard](https://www.thehindubusinessline.com/news/grse-emerges-l1-for-delivering-22-interceptor-boats-to-indian-coast-guard/article71848866.ece) | BusinessLine | nfb772ffec9 |
 | 2026-12-23 | 0 | [Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers](https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms) | Economic Times | n6110b8cf5a |

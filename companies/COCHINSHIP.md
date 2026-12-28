@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 2 | 0 | 0.29 |
+| 2026-12 | 8 | 2 | 1 | 0.00 |
 | 2026-11 | 36 | 9 | 10 | -0.31 |
 | 2026-10 | 12 | 2 | 2 | 0.33 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -46,6 +46,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -2 | [Cochin Shipyard share price targets as stock hits 52 week low](https://www.businesstoday.in/markets/stocks/story/cochin-shipyard-shares-hit-52-week-low-approach-oversold-zone-whats-next-575944-2026-12-28) | Business Today | n9b8a38baa5 |
 | 2026-12-23 | 0 | [Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers](https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms) | Economic Times | n6110b8cf5a |
 | 2026-12-19 | 0 | [Quant Mid Cap Fund exits Cochin Shipyard and Persistent Systems, adds Mahanadi Coalfields and 1 more in November](https://economictimes.indiatimes.com/mf/analysis/quant-mid-cap-fund-exits-cochin-shipyard-and-persistent-systems-adds-mahanadi-coalfields-and-1-more-in-november/articleshow/136871942.cms) | Economic Times | n0916d58b0c |
 | 2026-12-16 | 1 | [Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship](https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html) | Mint | n90b4e4659a |

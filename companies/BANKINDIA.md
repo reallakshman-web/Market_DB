@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 42 | 5 | 5 | -0.05 |
+| 2026-12 | 44 | 5 | 7 | -0.09 |
 | 2026-11 | 18 | 2 | 2 | 0.06 |
 | 2026-10 | 18 | 6 | 4 | 0.17 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -29,6 +29,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?](https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-up-to-5-after-cybersecurity-incident-should-you-buy-sell-or-hold-14112537.html) | Moneycontrol | n26131bba66 |
+| 2026-12-28 | -1 | [Bank of India shares fall 5% after cyber incident after likely data breach](https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html) | Business Standard | n26c71133d3 |
 | 2026-12-28 | -1 | [Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?](https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html) | Mint | n877c660e37 |
 | 2026-12-28 | -3 | [Bank of India stock tumble 5% after cyber incident; halts online transfers, beneficiary additions](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-stock-tumble-5-after-cyber-incident-halts-online-transfers-beneficiary-additions/articleshow/137098695.cms) | Economic Times | nfdc6978de4 |
 | 2026-12-28 | 0 | [From Bank of India to NHG Health: Tracking recent cyberattacks, outages](https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html) | Business Standard | n9d876fc268 |
@@ -87,5 +89,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-03 | -1 | [A month after RBI's rate hike, banks start raising deposit rates as liquidity shrinks, Bank of India the latest to move](https://economictimes.indiatimes.com/industry/banking/finance/banking/a-month-after-rbis-rate-hike-banks-start-raising-deposit-rates-as-liquidity-shrinks-bank-of-india-the-latest-to-move/articleshow/135472353.cms) | Economic Times | n0029858ced |
 | 2026-11-02 | 0 | [Bank of India Announces 100% Processing Charge Waiver on Eligible Home and Four-Wheeler Loans](https://www.equitybulls.com/news/378322/bank-of-india-announces-100-processing-charge-waiver-on-eligible-home-and-four-w) | equitybulls.com | n6742514579 |
 | 2026-11-02 | -1 | [Bank of India hikes Rates on its Medium & Long Term Fixed Deposit](https://www.equitybulls.com/news/378296/bank-of-india-hikes-rates-on-its-medium-long-term-fixed-deposit) | equitybulls.com | nae025f057c |
-| 2026-11-02 | 0 | [Bank of India waives processing fees on home, car loans till March 2027; check eligibility](https://www.businesstoday.in/industry/banks/story/bank-of-india-waives-processing-fees-on-home-car-loans-till-march-2027-check-eligibility-565124-2026-11-02) | Business Today | n15e0147112 |
-| 2026-11-02 | 0 | [Bank of India, Suryoday SFB raise interest rates on fixed deposits](https://www.business-standard.com/industry/banking/bank-of-india-suryoday-sfb-raise-fixed-deposit-rates-126110200443_1.html) | Business Standard | n1ea37a4786 |

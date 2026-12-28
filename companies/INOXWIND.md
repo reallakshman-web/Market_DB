@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 1 | 0 | 0.50 |
+| 2026-12 | 3 | 2 | 0 | 1.00 |
 | 2026-11 | 9 | 1 | 4 | -0.67 |
 | 2026-10 | 4 | 1 | 2 | 0.00 |
 
@@ -25,6 +25,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 2 | [Tenneco Clean Air, Suzlon Energy, Inox Wind shares rally up to 15% as government begins assessment of 25 GW legacy wind projects](https://www.moneycontrol.com/news/business/markets/tenneco-clean-air-suzlon-energy-inox-wind-shares-rally-up-to-15-as-government-begins-assessment-of-25-gw-legacy-wind-projects-14112512.html) | Moneycontrol | n3c9864a95b |
 | 2026-12-27 | 0 | [Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html) | Mint | n0dfa6b0e59 |
 | 2026-12-15 | 1 | [Inox Wind shares in a free fall; analyst on road to recovery toward Rs 75 mark](https://www.businesstoday.in/markets/stocks/story/inox-wind-shares-in-a-free-fall-analyst-on-road-to-recovery-toward-rs-75-mark-573384-2026-12-15) | Business Today | nd2a82facc4 |
 | 2026-11-28 | 0 | [Tech Query: Mazagon Dock Shipbuilders, Inox Wind, Indian Hume Pipe Company, Ahluwalia Contracts (India) — What is the outlook? Where are these stocks headed?](https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-mazagon-dock-shipbuilders-inox-wind-indian-hume-pipe-company-ahluwalia-contracts-india-what-is-the-outlook-where-are-these-stocks-headed/article71750877.ece) | BusinessLine | n52c72cdc0a |

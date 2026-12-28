@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 1 | -0.67 |
+| 2026-12 | 4 | 1 | 1 | -0.25 |
 | 2026-11 | 2 | 1 | 0 | 0.50 |
 | 2026-10 | 6 | 1 | 1 | 0.00 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Solar exports: Emmvee eyes Europe and US revival amid expansion](https://www.deccanherald.com/business/from-europe-to-india-and-back-emmvees-solar-growth-story-4269825) | deccanherald.com | n188bf7d983 |
 | 2026-12-18 | -2 | [Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why](https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html) | Business Standard | n9e7e782c66 |
 | 2026-12-18 | 0 | [Waaree, Premier Energies, Emmvee, Vikram shares: JM cuts targets for solar module players](https://www.businesstoday.in/markets/stocks/story/waaree-premier-energies-emmvee-vikram-shares-jm-cuts-targets-for-solar-module-players-574166-2026-12-18) | Business Today | n90fadf8755 |
 | 2026-12-07 | 0 | [Emmvee Energy Pvt Ltd enters into PPA with Raibag Solar Power Pvt Ltd](https://www.equitybulls.com/news/380265/emmvee-energy-pvt-ltd-enters-into-ppa-raibag) | equitybulls.com | nd3a47971ff |

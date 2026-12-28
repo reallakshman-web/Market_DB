@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 6 | 0 | 1.10 |
+| 2026-12 | 11 | 7 | 0 | 1.27 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 4 | 0 | 0.67 |
 | 2026-09 | 2 | 2 | 0 | 1.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | payout | ne3498e94ed |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | order | n58ce8b4672 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | payout | n43a8f67255 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | order | n3a306ec9d1 |
@@ -35,6 +36,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | ne3498e94ed |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | n58ce8b4672 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | n3a306ec9d1 |

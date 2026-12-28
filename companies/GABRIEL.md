@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 0 | 0 | 0.00 |
+| 2026-12 | 5 | 1 | 0 | 0.40 |
 | 2026-11 | 1 | 1 | 0 | 2.00 |
 | 2026-10 | 4 | 2 | 0 | 0.50 |
 
@@ -21,6 +21,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 2 | [Auto ancillary stocks Lumax, Sharda Motor, Gabriel India rally up to 9%](https://www.business-standard.com/markets/news/auto-ancillary-stocks-lumax-sharda-motor-gabriel-india-rally-up-to-9-126122800494_1.html) | Business Standard | n24ff37a16a |
 | 2026-12-22 | 0 | [Gabriel India Ltd Update on Fire incident at Company's Plant situated at Sanand, Gujarat](https://www.equitybulls.com/news/381085/gabriel-india-ltd-update-fire-incident-company-s) | equitybulls.com | n5dede7e85b |
 | 2026-12-18 | 0 | [Gabriel India Ltd invests in JV company](https://www.equitybulls.com/news/380870/gabriel-india-ltd-invests-jv-company) | equitybulls.com | na63f9aaf0a |
 | 2026-12-15 | 0 | [Fire incident at Gabriel India's Plant situated at Sanand, Gujarat](https://www.equitybulls.com/news/380638/fire-incident-gabriel-india-s-plant-situated-sanand) | equitybulls.com | nd53e8493e1 |

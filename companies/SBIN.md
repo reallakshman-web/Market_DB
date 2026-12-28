@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 144 | 25 | 15 | 0.07 |
+| 2026-12 | 146 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies](https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28) | Business Today | n85fc113b97 |
+| 2026-12-28 | 0 | [From Axis Bank to SBI, several Indian banks face cyber-attack in December](https://www.deccanherald.com/business/companies/from-axis-bank-to-sbi-several-indian-banks-face-cyber-attack-in-december-4269610) | deccanherald.com | nce312bfe1f |
 | 2026-12-28 | 0 | [Cyberattacks hit SBI, Axis Bank and other lenders: 7 precautions to protect your money](https://www.moneycontrol.com/news/business/personal-finance/cyberattacks-hit-sbi-axis-bank-and-other-lenders-is-your-bank-account-safe-7-precautions-to-protect-your-money-14112357.html) | Moneycontrol | naf14cacf44 |
 | 2026-12-28 | 0 | [Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents](https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html) | Mint | n739bf734f7 |
 | 2026-12-28 | 0 | [Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html) | Moneycontrol | n80922b09f8 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-17 | 2 | [SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say](https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html) | Business Standard | n5a179bbaba |
 | 2026-12-17 | 0 | [Vijay Mallya case: SC stays Karnataka HC order on SBI-led consortium closing proceedings against fugitive businessman](https://economictimes.indiatimes.com/industry/cons-products/liquor/vijay-mallya-case-sc-stays-karnataka-hc-order-on-sbi-led-consortium-closing-proceedings-against-united-breweries/articleshow/136813142.cms) | Economic Times | ncf9b5b2a2f |
 | 2026-12-17 | 0 | [cybersecurity breaches in India 2026: Year in review: From SBI to Tata Electronics, major cybersecurity breaches in India in 2026](https://economictimes.indiatimes.com/tech/artificial-intelligence/year-in-review-from-sbi-to-tata-electronics-major-cybersecurity-breaches-in-india-in-2026/articleshow/136810135.cms) | Economic Times | n4d6dddf48e |
-| 2026-12-17 | 0 | [Carlsberg's India unit draws SBI, BlackRock as investors in $119.7 mn IPO anchor book](https://www.vccircle.com/carlsbergs-india-unit-draws-sbi-blackrock-as-investors-in-119-7-mn-ipo-anchor-book) | vccircle.com | ne4e920e4eb |
-| 2026-12-17 | 0 | [SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda FD rates: Which bank offers the highest interest rate after December 2026 revision](https://economictimes.indiatimes.com/wealth/invest/sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-fd-rates-which-bank-offers-the-highest-interest-rate-after-december-2026-revision/articleshow/136789572.cms) | Economic Times | n40fb8d6147 |

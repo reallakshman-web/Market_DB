@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 32 | 10 | 1 | 0.38 |
+| 2026-12 | 33 | 10 | 1 | 0.36 |
 | 2026-11 | 42 | 11 | 1 | 0.40 |
 | 2026-10 | 41 | 28 | 2 | 1.44 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) | Mint | n4f3a5722a7 |
 | 2026-12-20 | 1 | [Adani Ports docks into distressed assets to chart expansion course](https://www.newindianexpress.com/business/2026/Dec/20/adani-ports-docks-into-distressed-assets-to-chart-expansion-course) | newindianexpress.com | n82520a4576 |
 | 2026-12-19 | 0 | [NCLT clears Adani Ports' Rs 85 crore takeover of debt-ridden Tuticorin Coal Terminal against Rs 373 crore claims](https://www.moneycontrol.com/news/business/nclt-clears-adani-ports-rs-85-crore-takeover-of-debt-ridden-tuticorin-coal-terminal-against-rs-373-crore-claims-14107674.html) | Moneycontrol | n29406b340e |
 | 2026-12-09 | 0 | [Bernstein raises Adani Ports share price target with 'Outperform' rating. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/bernstein-raises-adani-ports-share-price-target-with-outperform-rating-heres-why/articleshow/136579387.cms) | Economic Times | nd3a78efbb8 |
@@ -119,4 +120,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-11-05 | 0 | [Adani Ports to acquire 100% stake in Netherlands-based Evos for USD 2.88 billion](https://news.webindia123.com/news/Articles/Business/20261105/4516319.html) | webindia123.com | n799cebad3e |
 | 2026-11-05 | 0 | [Adani Ports to acquire Dutch operator Evos in €1.18 billion deal](https://www.business-standard.com/companies/news/adani-ports-to-acquire-dutch-operator-evos-in-1-18-billion-deal-126110501810_1.html) | Business Standard | n7c748f3768 |
 | 2026-11-05 | 0 | [Adani Ports to buy Dutch storage operator Evos at $2.88 bn valuation](https://www.vccircle.com/adaniports-to-buy-dutch-storage-operator-evos-at-2-88-bn-valuation) | vccircle.com | nc3c74fd436 |
-| 2026-11-05 | 1 | [Adani Ports Expands Into European Energy Storage Market With €2.56 Billion Evos Acquisition](https://www.freepressjournal.in/business/adani-ports-expands-into-european-energy-storage-market-with-256-billion-evos-acquisition) | freepressjournal.in | nfb8bb6eb31 |

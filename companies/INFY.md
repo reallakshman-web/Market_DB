@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 90 | 12 | 27 | -0.32 |
+| 2026-12 | 92 | 12 | 28 | -0.33 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,8 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Infosys salary hike 2027: Employees may get 4-6% increments and nine months' arrears with January salary](https://www.livemint.com/money/infosys-salary-hike-2027-employees-may-get-4-6-increments-and-nine-months-arrears-with-january-salary-11798451571187.html) | Mint | ne0ece2809c |
+| 2026-12-28 | -1 | [H-1B visa approvals: Amazon, Google, Infosys lead; Microsoft, Meta slip](https://www.business-standard.com/immigration/h-1b-visa-approvals-amazon-google-infosys-lead-microsoft-meta-slip-126122800311_1.html) | Business Standard | nb4cdaec80c |
 | 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
 | 2026-12-28 | 0 | [Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January](https://www.moneycontrol.com/news/business/information-technology/infosys-may-give-average-salary-hikes-of-4-6-across-job-levels-pay-arrears-in-january-14112278.html) | Moneycontrol | n08c67d1457 |
 | 2026-12-28 | 0 | [H-1B Visa Approvals FY 2026: Amazon, Google and Infosys Lead H-1B Visa Approvals in FY 2026, ETTelecom](https://telecom.economictimes.indiatimes.com/news/internet/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/137094846) | Economic Times | n7dcf0b7e0e |
@@ -118,5 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-15 | 0 | [Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD](https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html) | Mint | n4e23b6c7e3 |
 | 2026-12-15 | 0 | [SBI Life, Sun Pharma, Power Grid, Infosys top gainers and losers on Nifty and Sensex on Tuesday](https://economictimes.indiatimes.com/markets/stocks/news/sbi-life-sun-pharma-power-grid-infosys-top-gainers-and-losers-on-nifty-and-sensex-on-tuesday/articleshow/136757011.cms) | Economic Times | n6cbb6f99b6 |
 | 2026-12-15 | 0 | [Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm](https://www.equitybulls.com/news/380695/infosys-recognized-leader-infrastructure-outsourcing) | equitybulls.com | nf051f4742a |
-| 2026-12-15 | 0 | [BT Closing Bell: Sensex, Nifty close lower; Infosys, PowerGrid, Kotak Mahindra Bank among top losers](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15) | Business Today | n996d965687 |
-| 2026-12-15 | 0 | [To build the next TCS, Infosys, mandate India Inc to invest 2% of dividends in startups: Former HCLTech CEO Vineet Nayar](https://www.moneycontrol.com/news/business/information-technology/to-build-the-next-tcs-infosys-mandate-india-inc-to-invest-2-of-dividends-in-startups-former-hcltech-ceo-vineet-nayar-14103100.html) | Moneycontrol | n711c24d34d |

@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 3 | 0 | 0.57 |
+| 2026-12 | 9 | 4 | 0 | 0.56 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
 
@@ -20,6 +20,8 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages](https://news.webindia123.com/news/Articles/Business/20261228/4537579.html) | webindia123.com | n0935524501 |
+| 2026-12-28 | 1 | [Tejas Networks shares jump 7% in fag end trade; what's driving the upmove in Tata Group backed stock?](https://www.businesstoday.in/markets/stocks/story/tejas-networks-shares-jump-7-in-fag-end-trade-whats-driving-the-upmove-in-tata-group-backed-stock-575962-2026-12-28) | Business Today | nf8536280e6 |
 | 2026-12-22 | 0 | [Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity](https://www.equitybulls.com/news/381003/tejas-networks-successfully-delivers-multi-terabit-long) | equitybulls.com | ncf7de69262 |
 | 2026-12-21 | 0 | [Tejas Networks Deploys 7Tbps Long-Haul Data Center Link for PowerTel, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/tejas-networks-delivers-long-haul-dci-link-to-powertel/136916043) | Economic Times | n9a2700a8fa |
 | 2026-12-21 | 0 | [Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)](https://www.thehindubusinessline.com/brandhub/pr-release/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/article71840510.ece) | BusinessLine | n5db84187bb |
