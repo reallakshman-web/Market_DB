@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 8 | 1 | 0.69 |
+| 2026-12 | 17 | 8 | 1 | 0.65 |
 | 2026-11 | 28 | 9 | 2 | 0.50 |
 | 2026-10 | 25 | 14 | 1 | 0.84 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -43,6 +43,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks](https://www.business-standard.com/markets/news/angel-one-says-tech-charts-signal-caution-for-nifty-50-recommends-3-stocks-126122800079_1.html) | Business Standard | n2a436c8d37 |
 | 2026-12-22 | 0 | [Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026](https://www.livemint.com/market/stock-market-news/angel-one-shares-fall-5-on-reported-promoter-stake-sale-plan-worth-up-to-rs-1-400-crore-stock-jumps-over-60-in-2026-11797940088485.html) | Mint | na0ea307a62 |
 | 2026-12-21 | 1 | [Nifty trend remains indecisive; Angel One bullish on these 3 stocks](https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html) | Business Standard | nd317381c3d |
 | 2026-12-17 | 0 | [Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?](https://www.livemint.com/market/stock-market-news/groww-motilal-oswal-and-angel-one-shares-360-one-capital-sees-up-to-23-returns-in-broking-stocks-right-time-to-buy-11797503829195.html) | Mint | n0e066bffdc |
@@ -102,4 +103,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-16 | -1 | [Axis Bank, Persistent Systems, Angel One: Stocks to trade — Key levels, target prices & stop loss](https://www.businesstoday.in/markets/stocks/story/axis-bank-persistent-systems-angel-one-stocks-to-trade-key-levels-target-prices-stop-loss-561953-2026-10-16) | Business Today | n3b121dc39d |
 | 2026-10-16 | 0 | [Stocks to Watch Today: Tech Mahindra, IIFL Finance, Persistent, Angel One, Lotus Developers, Solar Industries, Mankind, Agastya Energy, Premier Energies in focus on 16 October](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-tech-mahindra-iifl-finance-persistent-angel-one-lotus-developers-solar-industries-mankind-agastya-energy-premier-energies-in-focus-on-16-october-14053393.html) | Moneycontrol | n7866eb8f62 |
 | 2026-10-16 | 0 | [Stocks to watch: Jio Fin, Yes Bank, Wipro, L&T Fin, Angel One, Urban Co](https://www.business-standard.com/markets/news/stocks-to-watch-jio-fin-yes-bank-wipro-l-t-fin-angel-one-urban-co-126101600086_1.html) | Business Standard | n20d783b159 |
-| 2026-10-15 | 0 | [Angel One's consolidated PAT up 58.2% y-o-y in September quarter](https://www.thehindubusinessline.com/markets/angel-ones-consolidated-pat-up-582-y-o-y-in-september-quarter/article71588673.ece) | BusinessLine | nf95628e61f |

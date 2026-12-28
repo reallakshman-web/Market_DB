@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 59 | 10 | 5 | 0.08 |
+| 2026-12 | 62 | 10 | 5 | 0.08 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges](https://timesofindia.indiatimes.com/technology/tech-news/axis-bank-discloses-cybersecurity-incident-read-the-banks-disclosure-statement-to-stock-exchanges/articleshow/137090807.cms) | Times of India | n1ef1bb6486 |
+| 2026-12-28 | 0 | [Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders](https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html) | Mint | n827ca0a76b |
+| 2026-12-28 | 0 | [Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3](https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html) | Mint | n65ea715e67 |
 | 2026-12-28 | 0 | [Axis Bank says it detected cybersecurity incident but no impact on operations](https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece) | The Hindu | n59406937ca |
 | 2026-12-28 | 0 | [Axis Bank reports cyber incident amid spate of attacks on Indian lenders](https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html) | Business Standard | nf6395215f0 |
 | 2026-12-26 | 0 | [Banking changes from January 2027: Canara Bank, HDFC Bank, Axis Bank, others announce SMS alerts rules; Bank of India to retire old cheque books](https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26) | Business Today | nd51222b5fe |
@@ -117,6 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-01 | 1 | [Strong GDP Growth, Inflation Transmission Strengthen Case For 50 Bps RBI Rate Hike: Axis Bank Research](https://www.businessworld.in/article/strong-gdp-growth-inflation-transmission-strengthen-case-for-50-bps-rbi-rate-hike-axis-bank-research-636052) | businessworld.in | n8528df10d0 |
 | 2026-12-01 | 0 | [India hits 1 billion UPI QR codes; Yes, Axis Bank dominate](https://www.medianama.com/2026/12/223-upi-qr-codes-cross-1-billion-october-2026/) | medianama.com | nd3a23c0d3b |
 | 2026-12-01 | 1 | [Axis Bank shares rise 2% despite weak market mood; what's driving gains?](https://www.business-standard.com/markets/news/axis-bank-share-price-rise-2-percent-despite-weak-market-mood-what-s-driving-gains-126120100273_1.html) | Business Standard | n4061b08ecb |
-| 2026-12-01 | 0 | [Axis Bank shares: Highest, lowest targets after analyst meet; key re rating trigger](https://www.businesstoday.in/markets/stocks/story/axis-bank-shares-highest-and-lowest-targets-after-analyst-meet-key-rerating-trigger-570449-2026-12-01) | Business Today | n99f5842d1c |
-| 2026-12-01 | 2 | [Axis Bank stock outlook: Brokerages see up to 29% upside as lender targets stronger growth, profitability](https://www.moneycontrol.com/news/business/markets/axis-bank-stock-outlook-brokerages-see-up-to-29-upside-as-lender-targets-stronger-growth-profitability-14092323.html) | Moneycontrol | n2a9e515638 |
-| 2026-11-30 | -1 | [Salman Khan mortgages Mumbai commercial building to Axis Bank for ₹125 crore: What are the loan terms and risks?](https://www.livemint.com/industry/real-estate/salman-khan-mortgages-mumbai-commercial-building-to-axis-bank-for-125-crore-what-are-the-loan-terms-and-risks-11796039637945.html) | Mint | n48e29d9345 |

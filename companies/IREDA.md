@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 6 | 0 | 1.00 |
+| 2026-12 | 13 | 6 | 0 | 0.85 |
 | 2026-11 | 7 | 2 | 1 | 0.29 |
 | 2026-10 | 18 | 2 | 5 | -0.28 |
 | 2026-09 | 2 | 0 | 1 | -0.50 |
@@ -28,6 +28,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
+| 2026-12-28 | 0 | [Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html) | Mint | ne54674d7e9 |
 | 2026-12-24 | 0 | [IREDA, Bank of Maharashtra, SJVN: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/ireda-bank-of-maharashtra-sjvn-top-stocks-to-trade-check-key-levels-supports-resistance-575413-2026-12-24) | Business Today | ne05eeb101f |
 | 2026-12-23 | 3 | [IREDA Shares Surge 9%, Premier Energies, Waaree Energies Rise As PM Surya Ghar Portal Set To Reopen On January 4](https://www.freepressjournal.in/business/ireda-shares-surge-9-premier-energies-waaree-energies-rise-as-pm-surya-ghar-portal-set-to-reopen-on-january-4) | freepressjournal.in | n36d24a2b1c |
 | 2026-12-23 | 1 | [IREDA shares jump 11%, snap six session losing streak; dead cat bounce or more steam left?](https://www.businesstoday.in/markets/stocks/story/ireda-shares-jump-11-snap-six-session-losing-streak-dead-cat-bounce-or-more-steam-left-575239-2026-12-23) | Business Today | n88e341c15a |

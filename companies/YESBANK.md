@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 5 | 3 | 0.09 |
+| 2026-12 | 23 | 5 | 3 | 0.09 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html) | Mint | ne54674d7e9 |
 | 2026-12-28 | 0 | [SMBC eyes majority stake in Yes Bank - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/smbc-eyes-majority-stake-in-yes-bank/article71862615.ece) | BusinessLine | n2ffb510047 |
 | 2026-12-28 | 0 | [Yes Bank to consider fundraising amid reports of SMFG plans to up stake](https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html) | Mint | nec68444ec2 |
 | 2026-12-27 | -1 | [Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike](https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html) | Business Standard | n4d262b8257 |
@@ -118,4 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-03 | -1 | [Yes Bank bondholders step up pressure for restoration of ₹8,415 crore AT1 bonds](https://www.livemint.com/companies/news/yes-bank-bondholders-step-up-pressure-for-restoration-of-8-415-crore-at1-bonds-11793700909840.html) | Mint | n99f6fd7cd1 |
 | 2026-11-01 | -1 | [Yes Bank rejects wilful disobedience charge as AT-1 bond trustee warns contempt action](https://www.moneycontrol.com/banking/yes-bank-rejects-wilful-disobedience-charge-as-at-1-bond-trustee-warns-contempt-action-article-14065498.html) | Moneycontrol | n8aaa77476c |
 | 2026-10-31 | -1 | [Axis Trustee Demands Restoration Of ₹8,415 Crore Yes Bank AT1 Bonds Within 3 Days, Warns Of Contempt Proceedings](https://www.freepressjournal.in/business/axis-trustee-demands-restoration-of-8415-crore-yes-bank-at1-bonds-within-3-days-warns-of-contempt-proceedings) | freepressjournal.in | ncdc36c6cf5 |
-| 2026-10-31 | 0 | [ATSL's notice on re-instatement of written-down AT-1 Bonds: Yes Bank says fully committed to acting in accordance with SC Judgment](https://www.thehindubusinessline.com/money-and-banking/atsls-notice-on-re-instatement-of-written-down-at-1-bonds-yes-bank-says-fully-committed-to-acting-in-accordance-with-sc-judgment/article71648730.ece) | BusinessLine | n3b004e2e95 |

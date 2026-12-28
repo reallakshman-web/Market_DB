@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 5 | 0 | 1.71 |
+| 2026-12 | 8 | 5 | 0 | 1.50 |
 | 2026-11 | 4 | 3 | 0 | 1.00 |
 
 ## Company events
@@ -24,6 +24,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
 | 2026-12-27 | 3 | [Olectra Greentech bags ₹800 cr order to supply 700 electric buses to BMTC](https://www.business-standard.com/industry/news/olectra-greentech-bags-800-cr-order-to-supply-700-electric-buses-to-bmtc-126122700222_1.html) | Business Standard | nddcfeb418c |
 | 2026-12-27 | 3 | [Olectra Greentech Bags ₹800 Crore Order, 700 Electric Buses To Power Bengaluru's Green Mobility](https://www.freepressjournal.in/business/olectra-greentech-bags-800-crore-order-700-electric-buses-to-power-bengalurus-green-mobility) | freepressjournal.in | n417b3d5778 |
 | 2026-12-27 | 0 | [Olectra Greentech to Supply 700 Electric Buses to BMTC Under ₹800 Crore Order Through Evey Trans](https://www.equitybulls.com/news/381283/olectra-greentech-supply-700-electric-buses-bmtc-under) | equitybulls.com | ne565892f11 |

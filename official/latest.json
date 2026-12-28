@@ -2,6 +2,13 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64257",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 24, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
+  },
+  {
    "id": "rbi64256",
    "day": "2026-12-25",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Ministry of Statistics and Programme Implementation",
    "title": "Publications (Volume I and Summary Results of Factory Sector) of Annual Survey of Industries (ASI) 2024-25 (Survey period: October 2025 to June 2026) November, 2026",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2332475&lang=1&reg=20"
-  },
-  {
-   "id": "pib2331749",
-   "day": "2026-11-02",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "National Conference on “Gender Data and Statistics: From Evidence to Policy Insights | MoSPI and UN Women",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2331749&lang=1&reg=20"
   }
  ]
 }

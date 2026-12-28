@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 4 | 5 | 0.07 |
+| 2026-12 | 15 | 4 | 5 | 0.07 |
 | 2026-11 | 37 | 6 | 9 | -0.08 |
 | 2026-10 | 58 | 11 | 10 | -0.12 |
 | 2026-09 | 7 | 4 | 0 | 0.57 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28) | Business Today | nb913b1216c |
 | 2026-12-15 | 0 | [An Odisha man buys Rs 84,999 Ola Electric scooter, it breaks down within 2.5 months; consumer commission orders replacement or refund with Rs 20,000 compensation](https://timesofindia.indiatimes.com/city/bhubaneswar/an-odisha-man-buys-rs-84999-ola-electric-scooter-it-breaks-down-within-2-5-months-consumer-commission-orders-replacement-or-refund-with-rs-20000-compensation/articleshow/136762518.cms) | Times of India | ndd691a6a54 |
 | 2026-12-11 | 0 | [Ola Electric hits reset over vendor rows, sales slide and churn](https://economictimes.indiatimes.com/tech/startups/ola-electric-hits-reset-over-vendor-rows-sales-slide-and-churn/articleshow/136653460.cms) | Economic Times | n5ef4ac5f1d |
 | 2026-12-10 | 3 | [Ola Electric shares jump 12% in 2 days after Mukul Agrawal's entry; up 20% in 1 week: Is a turnaround coming? Do you own](https://www.livemint.com/market/stock-market-news/ola-electric-shares-jump-12-in-2-days-after-mukul-agrawals-entry-up-20-in-1-week-is-a-turnaround-coming-do-you-own-11796876173405.html) | Mint | ne69daf5986 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-27 | 1 | [Ola Electric shares surge 16%, biggest 1-day gain since April; why is the stock rallying despite brokerage downgrades?](https://www.livemint.com/market/stock-market-news/ola-electric-shares-surge-16-biggest-1-day-gain-since-april-why-is-the-stock-rallying-despite-brokerage-downgrades-11793103468902.html) | Mint | nb8275d649f |
 | 2026-10-27 | 0 | [SoftBank: SoftBank sold 1.2% stake in Ola Electric between January-October](https://economictimes.indiatimes.com/tech/technology/softbank-sold-1-2-stake-in-ola-electric-between-january-october/articleshow/135233952.cms) | Economic Times | nc003155a5e |
 | 2026-10-27 | 0 | [Share pledge, personal guarantee and 17% coupon debt: How Bhavish Aggarwal is funding Ola Electric rights subscription](https://www.moneycontrol.com/news/business/share-pledge-personal-guarantee-and-17-coupon-debt-how-bhavish-aggarwal-is-funding-ola-electric-rights-subscription-14061247.html) | Moneycontrol | n500254e093 |
-| 2026-10-27 | 1 | [Ola Electric shares climb nearly 14%; what should investors watch now?](https://www.businesstoday.in/markets/stocks/story/ola-electric-shares-climb-nearly-14-what-should-investors-watch-now-563891-2026-10-27) | Business Today | n2e30ed1fb3 |

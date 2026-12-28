@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 0 | 5 | -0.92 |
+| 2026-12 | 14 | 0 | 5 | -0.86 |
 | 2026-11 | 30 | 6 | 8 | -0.10 |
 | 2026-10 | 51 | 7 | 21 | -0.51 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -53,6 +53,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28) | Business Today | nb913b1216c |
 | 2026-12-23 | 0 | [Suzlon Energy shares rebound from 52-week low, but down 40% in 2026   Should you buy the dip or wait for turnaround?](https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html) | Mint | n41f795a308 |
 | 2026-12-22 | -3 | [Market sell off wipes out Rs 9.24 lakh crore as IIFL Finance, Capri Global, Suzlon fall up to 11%](https://www.businesstoday.in/markets/trending-stocks/story/market-sell-off-wipes-out-rs-9-24-lakh-crore-as-iifl-finance-capri-global-suzlon-fall-up-to-11-574972-2026-12-22) | Business Today | nd4e823ce52 |
 | 2026-12-22 | 0 | [Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows](https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html) | Business Standard | nc849e945cf |
@@ -112,4 +113,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | 0 | [Stocks in news: RIL, Jio, Trent, Suzlon Energy, IndiGo, Vedanta Power and RVNL](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-ril-jio-trent-suzlon-energy-indigo-vedanta-power-and-rvnl/articleshow/135324704.cms) | Economic Times | nd12f3ec99f |
 | 2026-10-29 | 0 | [Suzlon faces Adani, JSW challenge as wind energy market heats up; Q2 margins take a hit](https://economictimes.indiatimes.com/industry/renewables/suzlon-faces-adani-jsw-challenge-as-wind-energy-market-heats-up-q2-margins-take-a-hit/articleshow/135324194.cms) | Economic Times | n52920e8fc5 |
 | 2026-10-29 | -2 | [Suzlon Q2 profit falls 69% to ₹394 crore on deferred tax base effect](https://www.thehindubusinessline.com/companies/suzlon-q2-profit-falls-69-to-394-crore-on-deferred-tax-base-effect/article71640320.ece) | BusinessLine | nd8d2510339 |
-| 2026-10-29 | -2 | [Suzlon Energy's Q2 profit drops 69 pc to Rs 394 crore](https://ianslive.in/suzlon-energys-q2-profit-drops-69-pc-to-rs-394-crore--20261029194838) | ianslive.in | n3fd9cf618f |

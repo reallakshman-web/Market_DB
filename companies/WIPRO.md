@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 30 | 8 | 4 | 0.23 |
+| 2026-12 | 31 | 8 | 4 | 0.23 |
 | 2026-11 | 49 | 14 | 2 | 0.39 |
 | 2026-10 | 104 | 31 | 20 | 0.26 |
 | 2026-09 | 12 | 3 | 3 | -0.17 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [AI tech trends 2027: Wipro, LeadSquared & Ascendion predict agentic autonomy](https://www.deccanherald.com/business/ai-agents-to-negotiate-and-place-orders-in-2027-says-wipro-cto-sandhya-arun-4269315) | deccanherald.com | n9196539ef2 |
 | 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
 | 2026-12-23 | -2 | [Nifty IT falls 1.5% for second straight session; Tech Mahindra, HCL Tech, Wipro lead losses – Why ICICI Securities is cautious on the sector](https://www.moneycontrol.com/news/business/markets/nifty-it-falls-1-5-for-second-straight-session-tech-mahindra-hcl-tech-wipro-lead-losses-why-icici-securities-is-cautious-on-the-sector-14110205.html) | Moneycontrol | nfee4e7ea1f |
 | 2026-12-22 | -3 | [IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions](https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html) | Mint | n4633888a23 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-11-21 | 0 | [VS Raghavendra Rao Appointed as the Managing Director of Wipro GE Healthcare and President & CEO, GE HealthCare South Asia](https://www.business-standard.com/content/press-releases-ani/vs-raghavendra-rao-appointed-as-the-managing-director-of-wipro-ge-healthcare-and-president-ceo-ge-healthcare-south-asia-126112100019_1.html) | Business Standard | n0e857d5a51 |
 | 2026-11-20 | 0 | [Wipro GE Healthcare Names VS Raghavendra Rao MD, South Asia CEO Role Begins January 4](https://www.freepressjournal.in/business/wipro-ge-healthcare-names-vs-raghavendra-rao-md-south-asia-ceo-role-begins-january-4) | freepressjournal.in | nb0435b8cc6 |
 | 2026-11-20 | 0 | [VS Raghavendra Rao Appointed as the Managing Director of Wipro GE Healthcare and President & CEO, GE HealthCare South Asia](https://news.webindia123.com/news/Articles/Business/20261120/4522303.html) | webindia123.com | n2c878bdd3c |
-| 2026-11-18 | -2 | [Infosys, Wipro, other IT stocks fall as Nvidia earnings beat eases AI concerns](https://www.businesstoday.in/markets/stocks/story/infosys-wipro-other-it-stocks-fall-as-nvidia-earnings-beat-eases-ai-concerns-568132-2026-11-18) | Business Today | ndd884ff21c |

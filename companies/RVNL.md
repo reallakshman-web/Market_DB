@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 8 | 0 | 1.00 |
+| 2026-12 | 12 | 8 | 0 | 0.92 |
 | 2026-11 | 19 | 8 | 2 | 0.47 |
 | 2026-10 | 14 | 2 | 0 | 0.43 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -41,6 +41,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html) | Mint | ne54674d7e9 |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | n43a8f67255 |
 | 2026-12-25 | 2 | [Rail Vikas Nigam Ltd approves interim dividend of Rs. 1](https://www.equitybulls.com/news/381253/rail-vikas-nigam-ltd-approves-interim-dividend-rs) | equitybulls.com | na4e1619503 |
 | 2026-12-25 | 1 | [Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets](https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html) | Mint | n73f2b472d1 |

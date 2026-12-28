@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 6 | 0 | 1.33 |
+| 2026-12 | 10 | 6 | 0 | 1.20 |
 | 2026-11 | 1 | 1 | 0 | 3.00 |
 | 2026-10 | 6 | 2 | 1 | 0.00 |
 
@@ -21,6 +21,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28) | Business Today | nb913b1216c |
 | 2026-12-25 | 1 | [GMDC Secures CareEdge's Highest ESG Rating, Score Rises to 80.1](https://www.equitybulls.com/news/381224/gmdc-secures-careedge-s-highest-esg-rating-score) | equitybulls.com | n14f37b7359 |
 | 2026-12-24 | 3 | [GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?](https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html) | Mint | n1a2f46d026 |
 | 2026-12-24 | 2 | [GMDC shares surge 13%: Can the rare earth stock sustain its sharp upmove?](https://www.businesstoday.in/markets/stocks/story/gmdc-shares-surge-13-can-the-rare-earth-stock-sustain-its-sharp-upmove-575538-2026-12-24) | Business Today | n90c5abbd9f |

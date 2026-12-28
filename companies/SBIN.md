@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 139 | 25 | 15 | 0.07 |
+| 2026-12 | 140 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3](https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html) | Mint | n65ea715e67 |
 | 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | nbf6a19007e |
 | 2026-12-27 | 0 | [Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html) | Mint | n3f464a3a4f |
 | 2026-12-26 | 0 | [Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe](https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html) | Mint | n909da96f6c |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | 2 | [Sansera Engineering promoters offload Rs 1,660 crore stake after stock triples in 2026; SBI, Kotak, HDFC MFs among buyers](https://economictimes.indiatimes.com/markets/stocks/news/sansera-engineering-promoters-offload-rs-1660-crore-stake-after-stock-triples-in-2026-sbi-kotak-hdfc-mfs-among-buyers/articleshow/136796033.cms) | Economic Times | n86972abea7 |
 | 2026-12-16 | 0 | [SBI, HDFC Bank hike FD rate on select maturities up to 35 basis points](https://www.thehindubusinessline.com/money-and-banking/sbi-hdfc-bank-hike-fd-rate-on-select-maturities-up-to-35-basis-points/article71823170.ece) | BusinessLine | n77b5fc8fe8 |
 | 2026-12-16 | 0 | [HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI](https://www.business-standard.com/finance/news/hdfc-bank-raises-deposit-rates-by-up-to-45-bps-follows-sbi-icici-126121601223_1.html) | Business Standard | n0aea153988 |
-| 2026-12-16 | 0 | [Nexus Select Trust: Nexus Select Trust secures Rs 1,080 crore long-term financing from SBI in first major deal under new RBI rules](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/nexus-select-trust-secures-rs-1080-crore-long-term-financing-from-sbi-in-first-major-deal-under-new-rbi-rules/articleshow/136791661.cms) | Economic Times | n4c5d305421 |
