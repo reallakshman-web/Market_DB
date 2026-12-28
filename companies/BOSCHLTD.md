@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 19 | 8 | 4 | 0.42 |
+| 2026-12 | 20 | 9 | 4 | 0.45 |
 | 2026-11 | 29 | 18 | 1 | 1.34 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 | 2026-09 | 2 | 1 | 0 | 1.50 |
@@ -48,6 +48,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 1 | [Bosch shares slip 17% from recent 52 week high; should you add or wait?](https://www.businesstoday.in/markets/stocks/story/bosch-shares-slip-17-from-recent-52-week-high-should-you-add-or-wait-575880-2026-12-28) | Business Today | n3295a2abe9 |
 | 2026-12-24 | 1 | [Bosch share price slips 11% on huge volume after 34% rally in one month](https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html) | Business Standard | n52ced4f23b |
 | 2026-12-24 | -3 | [Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears](https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html) | Moneycontrol | n3ba2534445 |
 | 2026-12-24 | 0 | [Bosch crashes 12% after hitting record high yesterday's following split, bonus issue; why is the auto stock falling?](https://www.moneycontrol.com/news/business/markets/bosch-crashes-12-after-hitting-record-high-yesterday-s-following-split-bonus-issue-why-is-the-auto-stock-falling-14110786.html) | Moneycontrol | n29fb35a8f0 |

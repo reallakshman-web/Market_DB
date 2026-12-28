@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 33 | 2 | 3 | 0.03 |
+| 2026-12 | 34 | 2 | 3 | 0.03 |
 | 2026-11 | 40 | 5 | 4 | 0.00 |
 | 2026-10 | 46 | 19 | 2 | 0.59 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -60,6 +60,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Cupid, Groww, Lenskart to enter F&O segment from Dec 30: Check the complete list of stocks](https://www.businesstoday.in/markets/stocks/story/cupid-groww-lenskart-to-enter-fo-segment-from-dec-30-check-the-complete-list-of-stocks-575879-2026-12-28) | Business Today | nbafd040bed |
 | 2026-12-25 | 0 | [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts](https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html) | Mint | n9d4d398bf3 |
 | 2026-12-23 | 0 | [Groww crosses 5 crore demat accounts, capturing over 20% of India's market](https://www.moneycontrol.com/technology/groww-crosses-5-crore-demat-accounts-capturing-over-20-of-india-s-market-article-14110363.html) | Moneycontrol | n520afe4795 |
 | 2026-12-23 | 0 | [Groww crosses 5 crore demat accounts, becomes India's first investment platform to reach milestone](https://www.thehindubusinessline.com/markets/groww-crosses-5-crore-demat-account-mark-captures-2048-of-indias-total/article71848797.ece) | BusinessLine | n3353b1c4d4 |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-17 | 1 | [Capital Market stocks shine: Angel One jumps 6%; Groww, NSE hit new highs](https://www.business-standard.com/markets/news/capital-market-stocks-shine-angel-one-jumps-6-groww-nse-hit-new-highs-126111700369_1.html) | Business Standard | n49b1eadaca |
 | 2026-11-17 | 0 | [Lenskart, Meesho, Groww, Eternal among top new age stocks attracting FII interest in September quarter](https://www.businesstoday.in/markets/stocks/story/lenskart-meesho-groww-eternal-among-top-new-age-stock-bets-by-fiis-in-september-quarter-567766-2026-11-17) | Business Today | nddab8efd0f |
 | 2026-11-17 | 0 | [Groww, Alkem Labs, Gallant Ispat shares see Rs 2,334 crore worth block deals; stocks react](https://www.businesstoday.in/markets/stocks/story/groww-alkem-labs-gallant-ispat-shares-see-rs-2334-crore-worth-block-deals-stocks-react-567752-2026-11-17) | Business Today | naae4b8c1bd |
-| 2026-11-12 | 0 | [Coforge, Vedanta, Paytm, Adani Green, Groww shares: $2 bn inflows likely on MSCI rejig](https://www.businesstoday.in/markets/stocks/story/coforge-vedanta-paytm-adani-green-groww-shares-2-bn-inflows-likely-on-msci-rejig-566956-2026-11-12) | Business Today | ncb352b99e7 |

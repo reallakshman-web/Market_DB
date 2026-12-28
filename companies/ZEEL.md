@@ -6,7 +6,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 1 | 1 | 0.20 |
+| 2026-12 | 6 | 1 | 1 | 0.17 |
 | 2026-11 | 26 | 14 | 2 | 1.08 |
 | 2026-10 | 11 | 4 | 5 | -0.64 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -51,6 +51,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Zee Entertainment stock down 3%, hits multiyear low on huge volume](https://www.business-standard.com/markets/news/zee-entertainment-stock-down-3-hits-multiyear-low-on-huge-volume-126122800309_1.html) | Business Standard | nb5e04f92ce |
 | 2026-12-22 | 3 | [Zee promoter stake rises to 4.28% from 3.99% after ₹600 crore share buyback](https://www.business-standard.com/companies/news/zee-promoter-stake-rises-to-4-28-from-3-99-after-600-crore-share-buyback-126122201281_1.html) | Business Standard | n28a63d1c7f |
 | 2026-12-21 | -2 | [ED searches Zee Entertainment's registered office in promoter-linked probe](https://www.business-standard.com/companies/news/ed-searches-zee-entertainment-s-registered-office-in-promoter-linked-probe-126122101182_1.html) | Business Standard | nfc3d62d40f |
 | 2026-12-15 | 0 | [Zee Entertainment to buy 51% stake in White Fox Labs for ₹27 crore](https://www.thehindubusinessline.com/companies/zee-entertainment-to-buy-51-stake-in-white-fox-labs-for-27-crore/article71818039.ece) | BusinessLine | n647f17e3d7 |

@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 1 | 0 | 0.13 |
+| 2026-12 | 9 | 1 | 0 | 0.11 |
 | 2026-11 | 3 | 2 | 0 | 1.33 |
 | 2026-10 | 14 | 4 | 2 | 0.29 |
 | 2026-09 | 4 | 0 | 0 | 0.00 |
@@ -28,6 +28,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
 | 2026-12-14 | 0 | [Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box](https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html) | Business Standard | n58ecf6ee61 |
 | 2026-12-12 | 0 | [NTPC Green Energy Ltd commissions fifth part capacity of 6.3 MW](https://www.equitybulls.com/news/380546/ntpc-green-energy-ltd-commissions-fifth-part-capacity) | equitybulls.com | nef7cac48ce |
 | 2026-12-11 | 0 | [NTPC Green Energy reshuffles top leadership; check stock reaction](https://www.businesstoday.in/markets/stocks/story/ntpc-green-energy-reshuffles-top-leadership-check-stock-reaction-572513-2026-12-11) | Business Today | n64828ed543 |

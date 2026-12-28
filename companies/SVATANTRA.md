@@ -6,13 +6,14 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 55 | 4 | 5 | -0.02 |
+| 2026-12 | 56 | 4 | 6 | -0.07 |
 | 2026-11 | 6 | 1 | 0 | 0.17 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | -3 | [Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?](https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html) | Mint | capital | nfde4387ad1 |
 | 2026-12-23 | -1 | [IPO Listing LIVE Today: Svatantra Microfin dips after debut, Sillverton Industries up 4%](https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece) | BusinessLine | capital | n8b7cc8bf47 |
 | 2026-12-23 | 0 | [Svatantra Microfin share price: Stock lists at 2% premium over IPO price on BSE; should you buy, sell or hold?](https://www.moneycontrol.com/news/business/ipo/svatantra-microfin-share-price-stock-lists-at-2pc-premium-over-ipo-price-on-bse-should-you-buy-sell-or-hold-14109832.html) | Moneycontrol | capital | n34caab0eae |
 | 2026-12-23 | 0 | [Svatantra Microfin IPO listing today: Shares of Ananya Birla's microfinance lender to make D-Street debut after 2.3x subscription](https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfin-ipo-listing-today-shares-of-ananya-birlas-microfinance-lender-to-make-d-street-debut-after-2-3x-subscription/articleshow/136967079.cms) | Economic Times | capital | n2750f2c6ea |
@@ -52,12 +53,12 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-12-11 | 0 | [Ananya Birla-led Svatantra Microfin's ₹2,115-cr IPO to open on Dec 16](https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfins-2115-cr-ipo-to-open-on-dec-16/article71802756.ece) | BusinessLine | capital | n267a205e0f |
 | 2026-12-11 | 0 | [Advent-backed Svatantra Microfin sets ₹104-110 price band for ₹2,115 cr IPO](https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html) | Business Standard | capital | n4e2cde47aa |
 | 2026-12-11 | 0 | [Ananya Birla's Svatantra Microfin sets Rs 104-110 price band for Rs 2,115 crore IPO, eyes Rs 10,200 crore valuation](https://www.moneycontrol.com/news/business/ipo/ananya-birla-s-svatantra-microfin-sets-rs-104-110-price-band-for-rs-2-115-crore-ipo-eyes-rs-10-200-crore-valuation-14101338.html) | Moneycontrol | capital | nfc08c4f5b8 |
-| 2026-12-11 | 0 | [Ananya Birla's Svatantra Microfin fixes IPO price band for Rs 2,115 crore offer. Check all important details](https://economictimes.indiatimes.com/markets/ipos/fpos/ananya-birlas-svatantra-microfin-fixes-ipo-price-band-for-rs-2115-crore-offer-check-all-important-details/articleshow/136640744.cms) | Economic Times | capital | n41ae0e0f32 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -3 | [Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?](https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html) | Mint | nfde4387ad1 |
 | 2026-12-23 | -1 | [Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE](https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html) | Business Standard | ncfdca27696 |
 | 2026-12-23 | -1 | [Advent-backed Svatantra Microfin makes subdued market debut](https://www.vccircle.com/adventbacked-svatantra-microfin-makes-subdued-market-debut) | vccircle.com | nb3393219ef |
 | 2026-12-23 | 0 | [Svatantra Microfin lists at 2% premium, Sillverton Industries sees tepid start](https://www.thehindubusinessline.com/markets/svatantra-microfin-lists-at-2-premium-sillverton-industries-sees-tepid-start/article71847761.ece) | BusinessLine | ne253fd3e60 |
@@ -117,4 +118,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-28 | 0 | [Svatantra Microfin, 7 other cos get Sebi nod to launch IPO](https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-7-other-cos-get-sebi-nod-to-launch-ipo/articleshow/136238273.cms) | Economic Times | n05c9aeced4 |
 | 2026-11-28 | 1 | [SEBI approves 8 IPO: Svatantra Microfin, Sterlite Electric, Nobel Hygiene, MP Steel & 4 others get nod](https://www.businesstoday.in/markets/ipo-corner/story/sebi-approves-8-ipo-svatantra-microfin-sterlite-electric-nobel-hygiene-mp-steel-4-others-get-nod-570048-2026-11-28) | Business Today | n789262b624 |
 | 2026-11-27 | 0 | [Svatantra Microfin gets SEBI nod to proceed with ₹3,000 crore IPO](https://www.thehindubusinessline.com/markets/svatantra-microfin-gets-sebi-nod-to-proceed-with-3000-crore-ipo/article71750593.ece) | BusinessLine | nd5bee36d23 |
-| 2026-11-27 | 0 | [Sterlite Electric, Svatantra Microfin among 8 firms cleared for IPOs](https://www.livemint.com/market/ipo/sebi-approves-eight-ipos-sterlite-electric-svatantra-microfin-11795783678926.html) | Mint | naa02bdd2e9 |

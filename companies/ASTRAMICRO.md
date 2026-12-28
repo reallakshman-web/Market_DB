@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 1 | 1 | 0.40 |
+| 2026-12 | 6 | 1 | 1 | 0.33 |
 | 2026-11 | 3 | 2 | 0 | 1.33 |
 | 2026-10 | 2 | 1 | 0 | 0.50 |
 
@@ -21,6 +21,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html) | Moneycontrol | n80922b09f8 |
 | 2026-12-16 | 3 | [Data Patterns, Paras Defence, Astra Microwave: Defence stocks rally up to 7%; lead gains](https://www.businesstoday.in/markets/stocks/story/data-patterns-paras-defence-astra-microwave-defence-stocks-rally-up-to-7-lead-gains-573653-2026-12-16) | Business Today | nb890fef06a |
 | 2026-12-16 | -1 | [Stock Radar: Astra Microwave Products poised for a breakout; recommend staggered buying on dips: Hemang Gor](https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-astra-microwave-products-poised-for-a-breakout-recommend-staggered-buying-on-dips-hemang-gor/articleshow/136758892.cms) | Economic Times | n2b51c4fdf6 |
 | 2026-12-11 | 0 | [Astra Microwave Signs Agreement to Take a 5% Stake in Optical Equipment Maker Clear Communication Systems for ₹3 Crore](https://www.equitybulls.com/news/380510/astra-microwave-signs-agreement-take-5-stake-optical) | equitybulls.com | n69f29c41e5 |

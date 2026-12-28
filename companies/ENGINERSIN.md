@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 0 | 0 | 0.00 |
+| 2026-12 | 6 | 0 | 0 | 0.00 |
 | 2026-11 | 4 | 3 | 0 | 2.00 |
 | 2026-10 | 2 | 1 | 0 | 1.00 |
 | 2026-09 | 2 | 0 | 2 | -1.00 |
@@ -24,6 +24,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html) | Moneycontrol | n80922b09f8 |
 | 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
 | 2026-12-23 | 0 | [Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html) | Moneycontrol | nc4ea792a91 |
 | 2026-12-22 | 0 | [HAL, Paras Defence, Data Patterns, Engineers India, Azad Engineering shares: Expert identifies key support, target levels](https://www.businesstoday.in/markets/stocks/story/hal-paras-defence-data-patterns-engineers-india-azad-engineering-shares-expert-identifies-key-support-target-levels-574966-2026-12-22) | Business Today | na5103d0ce9 |

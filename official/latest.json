@@ -2,6 +2,34 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64261",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 27, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261"
+  },
+  {
+   "id": "rbi64260",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 26, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260"
+  },
+  {
+   "id": "rbi64259",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 25, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259"
+  },
+  {
+   "id": "rbi64258",
+   "day": "2026-12-28",
+   "office": "Reserve Bank of India",
+   "title": "Overseas Direct Investment for October 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258"
+  },
+  {
    "id": "rbi64257",
    "day": "2026-12-28",
    "office": "Reserve Bank of India",
@@ -392,34 +420,6 @@
    "office": "Ministry of Finance",
    "title": "National Academy of Direct Taxes, Regional Campus, Bengaluru and IIM Bangalore sign MoU for collaboration in training, academics and research partnership to combine tax administration experience with management education",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2334791&lang=1&reg=20"
-  },
-  {
-   "id": "pib2334642",
-   "day": "2026-11-10",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Press Note on Periodic Labour Force Survey (PLFS) Quarterly Bulletin July-September 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2334642&lang=1&reg=20"
-  },
-  {
-   "id": "pib2333550",
-   "day": "2026-11-06",
-   "office": "Ministry of Finance",
-   "title": "Department of Financial Services Conferred with the ‘PM Surya Ghar Excellence Award’ for Leading Government Building Solarisation",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2333550&lang=1&reg=20"
-  },
-  {
-   "id": "pib2333166",
-   "day": "2026-11-05",
-   "office": "Ministry of Finance",
-   "title": "In view of upcoming festive season and to enable States to accelerate capital spending and finance their development/ welfare related expenditure, Union Government releases regular tax devolution of ₹1,09,019 crore to State Governments in advance",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2333166&lang=1&reg=20"
-  },
-  {
-   "id": "pib2332475",
-   "day": "2026-11-04",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Publications (Volume I and Summary Results of Factory Sector) of Annual Survey of Industries (ASI) 2024-25 (Survey period: October 2025 to June 2026) November, 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2332475&lang=1&reg=20"
   }
  ]
 }

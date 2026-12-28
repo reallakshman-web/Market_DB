@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 1 | 1 | 0.50 |
+| 2026-12 | 5 | 1 | 1 | 0.40 |
 | 2026-11 | 5 | 3 | 2 | -0.20 |
 | 2026-10 | 7 | 4 | 1 | 1.00 |
 
@@ -25,6 +25,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
 | 2026-12-25 | 0 | [Sterlite Technologies Ltd receives orders worth USD 108 Mn](https://www.equitybulls.com/news/381206/sterlite-technologies-ltd-receives-orders-worth-usd-108) | equitybulls.com | nd5b25846f4 |
 | 2026-12-19 | 3 | [Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?](https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html) | Mint | n0b86cb3951 |
 | 2026-12-19 | -1 | [Sterlite Technologies: STL looks beyond China for critical raw materials as fibre supply delays exceed a year](https://economictimes.indiatimes.com/industry/telecom/stl-looks-beyond-china-for-critical-raw-materials-as-fibre-supply-delays-exceed-a-year/articleshow/136862011.cms) | Economic Times | neb4458a44d |

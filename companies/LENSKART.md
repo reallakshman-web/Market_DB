@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 3 | 1 | 0.08 |
+| 2026-12 | 25 | 3 | 1 | 0.08 |
 | 2026-11 | 41 | 20 | 1 | 0.93 |
 | 2026-10 | 17 | 1 | 3 | -0.18 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Cupid, Groww, Lenskart to enter F&O segment from Dec 30: Check the complete list of stocks](https://www.businesstoday.in/markets/stocks/story/cupid-groww-lenskart-to-enter-fo-segment-from-dec-30-check-the-complete-list-of-stocks-575879-2026-12-28) | Business Today | nbafd040bed |
 | 2026-12-21 | -1 | [Lenskart shares fall 3% after Steadview Capital offloads stake worth Rs 818 crore in block deal. Who bought shares?](https://economictimes.indiatimes.com/markets/stocks/news/lenskart-shares-in-focus-as-steadview-capital-offloads-stake-worth-rs-818-crore-in-block-deal-who-bought-shares/articleshow/136909764.cms) | Economic Times | n9ff696885b |
 | 2026-12-21 | 0 | [Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin](https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html) | Business Standard | n87c6910c40 |
 | 2026-12-18 | 0 | [Steadview Capital sells Lenskart shares worth Rs 818 crore](https://www.moneycontrol.com/news/business/markets/steadview-capital-sells-lenskart-shares-worth-rs-818-crore-14107303.html) | Moneycontrol | nd83bee8955 |
@@ -118,4 +119,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-04 | 2 | [In our business, profitability also tends to improve as we grow: Lenskart's Peyush Bansal](https://economictimes.indiatimes.com/tech/startups/in-our-business-profitability-also-tends-to-improve-as-we-grow-lenskarts-peyush-bansal/articleshow/135544466.cms) | Economic Times | n8852606ac7 |
 | 2026-11-04 | 2 | [Lenskart, Nykaa, PhysicsWallah see Q2 profits surge](https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/nykaa-lenskart-physicswallah-see-q2-profits-surge/articleshow/135540651.cms) | Economic Times | na0dbc10b2a |
 | 2026-11-04 | 3 | [Lenskart Q2 FY27 profit more than doubles to ₹232 crore as revenue rises 32.5%](https://www.equitybulls.com/news/378527/lenskart-q2-fy27-profit-more-than-doubles-to-232-crore-as-revenue-rises-32-5) | equitybulls.com | n609ec85c11 |
-| 2026-11-04 | 1 | [Lenskart outlines roadmap for 25% Ebitda margin, says growth will take priority](https://economictimes.indiatimes.com/tech/startups/lenskart-outlines-roadmap-for-25-ebitda-margin-says-growth-will-take-priority/articleshow/135542238.cms) | Economic Times | n4b5b3ee629 |

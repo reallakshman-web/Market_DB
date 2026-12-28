@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 32 | 5 | 5 | 0.00 |
+| 2026-12 | 33 | 6 | 5 | 0.06 |
 | 2026-11 | 12 | 4 | 0 | 0.58 |
 | 2026-10 | 31 | 4 | 8 | -0.42 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish](https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html) | Business Standard | management | na72ddaee03 |
 | 2026-12-26 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027) | dailypioneer.com | management | n595b9ece4d |
 | 2026-12-25 | -1 | [Dr Reddy's CEO Erez Israeli resigns, to step down on March 31](https://www.siasat.com/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-3607959/) | siasat.com | management | nf638babda9 |
 | 2026-12-25 | 0 | [Dr Reddy's CEO Erez Israeli to step down on March 31, 2027; G V Prasad to oversee transition](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/dr-reddys-ceo-erez-israeli-to-step-down-on-march-31-2027-g-v-prasad-to-oversee-transition/articleshow/137040802.cms) | Economic Times | management | n6b1b1b1789 |
@@ -51,6 +52,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 2 | [Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish](https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html) | Business Standard | na72ddaee03 |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
 | 2026-12-28 | 0 | [Dr Reddy's Labs may have a new chief in six months; innovation path clear: GV Prasad](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/drreddys-labs-may-have-a-new-chief-in-six-months-innovation-path-clear-gv-prasad/articleshow/137090668.cms) | Economic Times | n90c267298b |
 | 2026-12-26 | 0 | [Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027](https://dailypioneer.com/business/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027) | dailypioneer.com | n595b9ece4d |
@@ -110,4 +112,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-23 | -1 | [Dr Reddy's Q2 profit falls 36% YoY, rebounds sharply from Q1 as semaglutide hit fades](https://www.moneycontrol.com/news/business/earnings/dr-reddy-s-q2-profit-falls-36-yoy-rebounds-sharply-from-q1-as-semaglutide-hit-fades-14058738.html) | Moneycontrol | na0f065bcec |
 | 2026-10-23 | 0 | [Dr Reddy's launches new generic Ozempic brands amid Obeda supply disruption](https://www.business-standard.com/industry/news/dr-reddy-s-launches-new-generic-ozempic-brands-amid-obeda-supply-disruption-126102300794_1.html) | Business Standard | nb193e236ab |
 | 2026-10-23 | 0 | [Dr Reddy's rolls out new generic Ozempic brands amid Obeda supply disruption](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/dr-reddys-rolls-out-new-generic-ozempic-brands-amid-obeda-supply-disruption/articleshow/135141859.cms) | Economic Times | nfa94d5e9cd |
-| 2026-10-22 | -2 | [Pricing pressure in the US to weigh on Dr Reddy's Q2 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/pricing-pressure-in-the-us-to-weigh-on-dr-reddys-q2/article71612424.ece) | BusinessLine | ncf68c74338 |

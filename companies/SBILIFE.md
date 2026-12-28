@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 0 | 2 | -0.13 |
+| 2026-12 | 16 | 0 | 3 | -0.19 |
 | 2026-11 | 8 | 0 | 0 | 0.00 |
 | 2026-10 | 12 | 3 | 1 | 0.33 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -29,6 +29,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28) | Business Today | n7a044acd0a |
 | 2026-12-25 | 0 | [Bank of India suspends digital fund transfers after cyber alert; SBI Life spots suspicious activity](https://www.tribuneindia.com/news/business/bank-of-india-suspends-digital-fund-transfers-after-cyber-alert-sbi-life-spots-suspicious-activity/) | tribuneindia.com | n7011ce6916 |
 | 2026-12-25 | -1 | [BOI halts fund transfers after cyber scare; SBI Life flags security event](https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html) | Business Standard | n84da971183 |
 | 2026-12-25 | -1 | [BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event](https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event) | newindianexpress.com | ncb44259967 |

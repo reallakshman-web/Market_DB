@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 81 | 19 | 13 | 0.05 |
+| 2026-12 | 82 | 19 | 14 | 0.02 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
 | 2026-09 | 13 | 3 | 3 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
 | 2026-12-28 | 0 | [Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know](https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html) | Mint | n5e23a4398c |
 | 2026-12-27 | -1 | [IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals](https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html) | Mint | n0fa70c6f18 |
 | 2026-12-26 | -1 | [Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%](https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece) | BusinessLine | ned293f63a3 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-09 | 1 | [TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities](https://www.businesstoday.in/markets/stocks/story/tcs-wins-bis-manakonline-modernisation-mandate-jm-financial-flags-ai-cybersecurity-opportunities-572084-2026-12-09) | Business Today | n86ef0c522c |
 | 2026-12-08 | -3 | [TCS selected as the first systems integrator to bring Mistral's Crash Dynamics model to global auto-makers](https://www.equitybulls.com/news/380304/tcs-selected-first-systems-integrator-bring-mistral-s) | equitybulls.com | nf691055755 |
 | 2026-12-08 | 2 | [TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up](https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-rise-over-1-as-company-expands-ai-capabilities-through-mistral-tie-up/article71790372.ece) | BusinessLine | n3901f4ebeb |
-| 2026-12-08 | 3 | [Infosys, TCS, other IT stocks rise up to 3%, Tech Mahindra pares losses. What's behind the rally?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-rise-up-to-3-tech-mahindra-pares-losses-whats-behind-the-rally/articleshow/136551970.cms) | Economic Times | nd6f0b8264e |

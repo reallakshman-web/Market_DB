@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 31 | 15 | 1 | 0.77 |
+| 2026-12 | 33 | 16 | 1 | 0.76 |
 | 2026-11 | 9 | 2 | 2 | -0.22 |
 | 2026-10 | 3 | 1 | 0 | 1.00 |
 
@@ -26,6 +26,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
+| 2026-12-28 | 1 | [Bharat Forge, BEML, Data Patterns shares in focus after AMCA consortium wins L1 bid](https://www.businesstoday.in/markets/stocks/story/bharat-forge-beml-data-patterns-shares-in-focus-after-amca-consortium-wins-l1-bid-575820-2026-12-28) | Business Today | n08918abe94 |
 | 2026-12-27 | 0 | [DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project](https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html) | Mint | n280a1fdbb8 |
 | 2026-12-26 | 1 | [Bharat Forge beats Tata and L&T to build India's fifth-generation fighter; Baba Kalyani calls it 'defining moment'](https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html) | Mint | n9c14d909a5 |
 | 2026-12-26 | 0 | [Bharat Forge-Led Consortium Selected for AMCA, India's First Indigenous Fifth Generation Fighter Aircraft](https://www.equitybulls.com/news/381259/bharat-forge-led-consortium-selected-amca-india-s) | equitybulls.com | nbb5ac33061 |

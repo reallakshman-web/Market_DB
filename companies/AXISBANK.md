@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 62 | 10 | 5 | 0.08 |
+| 2026-12 | 69 | 11 | 8 | 0.04 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [Axis Bank shares decline after lender reports cyber security incident](https://www.business-standard.com/markets/news/axis-bank-shares-decline-after-lender-reports-cyber-security-incident-126122800232_1.html) | Business Standard | n304ce21085 |
+| 2026-12-28 | -1 | [Axis Bank shares under pressure after cybersecurity incident disclosure; lender says 'no impact on operations, business continuity'](https://www.moneycontrol.com/news/business/markets/axis-bank-shares-under-pressure-after-cybersecurity-incident-disclosure-lender-says-no-impact-on-operations-business-continuity-14112323.html) | Moneycontrol | nb62826e9bb |
+| 2026-12-28 | 0 | [Cyberattacks on Indian banks: What's behind the string of cyberattacks at Axis Bank, Kotak and others?](https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html) | Moneycontrol | n65106bcabb |
+| 2026-12-28 | 1 | [Axis Bank shares shed 2% after cybersecurity incident; lender joins growing list of banks affected](https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-shares-in-focus-after-cybersecurity-incident-lender-joins-growing-list-of-banks-affected/articleshow/137096221.cms) | Economic Times | n5a790ac03e |
+| 2026-12-28 | 0 | [Axis Bank detects cybersecurity incident, says banking services remain unaffected](https://www.thehindubusinessline.com/money-and-banking/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffected/article71863876.ece) | BusinessLine | nde28adc7d8 |
+| 2026-12-28 | 0 | [Axis Bank Reports Cybersecurity Incident, Assures Uninterrupted Banking Services](https://dailypioneer.com/business/axis-bank-cybersecurity-incident-banking-services-unaffected) | dailypioneer.com | n4eb5d69d3d |
+| 2026-12-28 | -1 | [Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28) | Business Today | n7a044acd0a |
 | 2026-12-28 | 0 | [Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges](https://timesofindia.indiatimes.com/technology/tech-news/axis-bank-discloses-cybersecurity-incident-read-the-banks-disclosure-statement-to-stock-exchanges/articleshow/137090807.cms) | Times of India | n1ef1bb6486 |
 | 2026-12-28 | 0 | [Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders](https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html) | Mint | n827ca0a76b |
 | 2026-12-28 | 0 | [Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3](https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html) | Mint | n65ea715e67 |
@@ -113,10 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | 0 | [Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium cards](https://www.moneycontrol.com/news/business/personal-finance/axis-bank-credit-card-devaluation-miles-conversion-cut-by-up-to-75-annual-fees-hiked-for-three-premium-cards-14093575.html) | Moneycontrol | nc75785c7fe |
 | 2026-12-02 | 0 | [HSBC India brings Apple Pay to credit card customers after Axis Bank](https://economictimes.indiatimes.com/industry/banking/finance/banking/hsbc-india-brings-apple-pay-to-credit-card-customers-after-axis-bank/articleshow/136361672.cms) | Economic Times | n0c7cd4671b |
 | 2026-12-02 | 0 | [Axis Bank needs to outshine rivals to meet its high goals](https://www.livemint.com/market/mark-to-market/axis-bank-medium-term-growth-targets-roe-nim-loan-growth-11796180504004.html) | Mint | n18a47269ce |
-| 2026-12-02 | -1 | [Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html) | Mint | n0e82c8054b |
-| 2026-12-01 | 1 | [Axis Bank eyes margin recovery from Q4FY27, ₹1,000 crore in AI-led savings](https://www.business-standard.com/finance/news/axis-bank-eyes-margin-recovery-from-q4fy27-1-000-crore-in-ai-led-savings-126120101156_1.html) | Business Standard | n251211ae79 |
-| 2026-12-01 | 0 | [Broker's call: Axis Bank (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-axis-bank-buy/article71765012.ece) | BusinessLine | n35c3cd5e63 |
-| 2026-12-01 | 0 | [Buy Axis Bank; target of Rs 1600: Prabhudas Lilladher](https://www.moneycontrol.com/news/business/stocks/buy-axis-bank-target-of-rs-1600-prabhudas-lilladher-3-14092855.html) | Moneycontrol | nb818e668d7 |
-| 2026-12-01 | 1 | [Strong GDP Growth, Inflation Transmission Strengthen Case For 50 Bps RBI Rate Hike: Axis Bank Research](https://www.businessworld.in/article/strong-gdp-growth-inflation-transmission-strengthen-case-for-50-bps-rbi-rate-hike-axis-bank-research-636052) | businessworld.in | n8528df10d0 |
-| 2026-12-01 | 0 | [India hits 1 billion UPI QR codes; Yes, Axis Bank dominate](https://www.medianama.com/2026/12/223-upi-qr-codes-cross-1-billion-october-2026/) | medianama.com | nd3a23c0d3b |
-| 2026-12-01 | 1 | [Axis Bank shares rise 2% despite weak market mood; what's driving gains?](https://www.business-standard.com/markets/news/axis-bank-share-price-rise-2-percent-despite-weak-market-mood-what-s-driving-gains-126120100273_1.html) | Business Standard | n4061b08ecb |

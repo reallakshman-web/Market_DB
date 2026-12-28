@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 1 | 1 | 0.00 |
+| 2026-12 | 9 | 1 | 2 | -0.22 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 35 | 14 | 3 | 0.63 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | -2 | [Info Edge shares fall 3% as Trump's offshoring review risks India's $100 billion GCC industry. What may be at stake?](https://economictimes.indiatimes.com/markets/stocks/news/info-edge-shares-fall-3-as-trumps-offshoring-review-risks-indias-100-billion-gcc-industry-what-may-be-at-stake/articleshow/137097513.cms) | Economic Times | deal | nbbdab35f64 |
 | 2026-12-07 | 0 | [Samay Raina joins Z47, Lightspeed and Info Edge Ventures to back Trackk: Gen Z-focused investing platform raises ₹74Cr](https://www.livemint.com/companies/news/samay-raina-joins-z47-lightspeed-and-info-edge-ventures-to-back-trackk-gen-z-focused-investing-platform-raises-rs-74cr-11796643163544.html) | Mint | capital | n93b47cf516 |
 | 2026-12-03 | 0 | [MPS Appoints Former Info Edge Engineering Leader Ramneek Thukral as Chief Technology Officer](https://www.equitybulls.com/news/380020/mps-appoints-former-info-edge-engineering-leader-ramneek) | equitybulls.com | management | ne27d879811 |
 | 2026-11-16 | 0 | [Bharat Semi raises $24 million in seed round led by Info Edge, South Park Common](https://www.livemint.com/companies/start-ups/bharat-semi-raises-24-million-seed-funding-info-edge-deeptech-startup-11794722449154.html) | Mint | capital | nf071b538e4 |
@@ -49,6 +50,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -2 | [Info Edge shares fall 3% as Trump's offshoring review risks India's $100 billion GCC industry. What may be at stake?](https://economictimes.indiatimes.com/markets/stocks/news/info-edge-shares-fall-3-as-trumps-offshoring-review-risks-indias-100-billion-gcc-industry-what-may-be-at-stake/articleshow/137097513.cms) | Economic Times | nbbdab35f64 |
 | 2026-12-23 | 0 | [Info Edge Share Price Today, Info Edge Stock Price Live NSE/BSE Updates](https://economictimes.indiatimes.com/info-edge-india-ltd/stocks/companyid-18352.cms) | Economic Times | n74d525a0d6 |
 | 2026-12-10 | -1 | [Naukri, HDFC AMC, Balrampur Chini: Top stocks to trade — Check key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/naukri-hdfc-amc-balrampur-chini-top-stocks-to-trade-check-key-levels-targets-stop-loss-572252-2026-12-10) | Business Today | n8e770e1304 |
 | 2026-12-10 | 0 | [Stock to buy today: Info Edge (India) (₹1,300) – BUY - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-info-edge-india-1300-buy/article71795893.ece) | BusinessLine | n28caf16736 |

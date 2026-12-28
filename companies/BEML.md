@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 25 | 12 | 0 | 1.20 |
+| 2026-12 | 28 | 13 | 0 | 1.11 |
 | 2026-11 | 23 | 14 | 1 | 1.13 |
 | 2026-10 | 9 | 2 | 0 | 0.33 |
 
@@ -39,6 +39,9 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
+| 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
+| 2026-12-28 | 1 | [Bharat Forge, BEML, Data Patterns shares in focus after AMCA consortium wins L1 bid](https://www.businesstoday.in/markets/stocks/story/bharat-forge-beml-data-patterns-shares-in-focus-after-amca-consortium-wins-l1-bid-575820-2026-12-28) | Business Today | n08918abe94 |
 | 2026-12-25 | 0 | [Bharat Forge, BEML And Data Patterns Selected As L1 Bidder For India's Indigenous 5th-Generation AMCA Fighter Jet Programme](https://www.freepressjournal.in/business/bharat-forge-beml-and-data-patterns-selected-as-l1-bidder-for-indias-indigenous-5th-generation-amca-fighter-jet-programme) | freepressjournal.in | n147699d257 |
 | 2026-12-22 | 0 | [Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop](https://www.business-standard.com/markets/news/stocks-to-watch-beml-hcltech-vedanta-allcargo-global-crystal-crop-126122200089_1.html) | Business Standard | n58f1c8b636 |
 | 2026-12-22 | 0 | [GIFT Nifty up 23 pts; Welspun, HCL Tech, Lupin, BEML, IIFL Finance, BoI, GESC among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-23-pts-welspun-hcl-tech-lupin-beml-iifl-finance-boi-gesc-among-top-stocks-in-focus-574861-2026-12-22) | Business Today | n19b9b6ee97 |

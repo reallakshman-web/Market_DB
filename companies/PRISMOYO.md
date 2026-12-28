@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 81 | 12 | 4 | 0.22 |
+| 2026-12 | 83 | 14 | 4 | 0.29 |
 | 2026-11 | 8 | 1 | 0 | 0.13 |
 | 2026-10 | 12 | 0 | 0 | 0.00 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 3 | [OYO shares rally 7%, extend gains to 43% above IPO price. What's driving the surge?](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-rally-7-extend-gains-to-43-above-ipo-price-whats-driving-the-surge/articleshow/137097034.cms) | Economic Times | capital | n4f2727b9e9 |
+| 2026-12-28 | 3 | [OYO share price jumps 11% to a fresh high, gains 47% from IPO price   Can the rally continue? What investors should know](https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html) | Mint | capital | n9194f42be0 |
 | 2026-12-24 | 2 | [OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?](https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html) | Mint | capital | n6ae51052f1 |
 | 2026-12-23 | 0 | [OYO parent PRISM to prepay Rs 2,500 crore of Term Loan B debt, may refinance remaining amount](https://www.moneycontrol.com/news/business/oyo-parent-prism-to-prepay-rs-2-500-crore-of-term-loan-b-debt-may-refinance-remaining-amount-14110032.html) | Moneycontrol | capital | n75937e9b67 |
 | 2026-12-23 | 0 | [Oyo parent Prism moves to repay ₹2,500 crore debt using IPO proceeds](https://www.business-standard.com/companies/news/oyo-parent-prism-moves-to-repay-2-500-crore-debt-using-ipo-proceeds-126122300150_1.html) | Business Standard | capital | n122876ac9d |
@@ -52,13 +54,13 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-12-11 | 0 | [Oravel Stays IPO: Should investors check into OYO?](https://www.moneycontrol.com/news/business/moneycontrol-research/oravel-stays-ipo-should-investors-check-into-oyo-14101383.html) | Moneycontrol | capital | nf03686c508 |
 | 2026-12-11 | 0 | [OYO parent raises Rs 1,507 crore from anchor investors; LIC, Singapore govt, Khazanah among buyers](https://www.moneycontrol.com/news/business/startup/oyo-parent-raises-rs-1-507-crore-from-anchor-investors-lic-singapore-govt-khazanah-among-buyers-14101382.html) | Moneycontrol | capital | nb7c165e0d9 |
 | 2026-12-11 | 0 | [OYO IPO: Rs 3,350-crore issue opens shortly for subscription; should you apply? 5 key factors to know](https://www.moneycontrol.com/news/business/ipo/oyo-ipo-rs-3-350-crore-issue-opens-shortly-for-subscription-should-you-apply-5-key-factors-to-know-14100999.html) | Moneycontrol | capital | n14e5215ffc |
-| 2026-12-11 | 0 | [OYO IPO opens today: Should you subscribe? Check price band, valuation, key dates and brokerage views](https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms) | Economic Times | target, capital | n8b5eb30806 |
-| 2026-12-11 | 0 | [Oyo parent PRISM allots ₹1,507 cr shares to anchor investors ahead of IPO](https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html) | Business Standard | capital | n8c900d9328 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 3 | [OYO shares rally 7%, extend gains to 43% above IPO price. What's driving the surge?](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-rally-7-extend-gains-to-43-above-ipo-price-whats-driving-the-surge/articleshow/137097034.cms) | Economic Times | n4f2727b9e9 |
+| 2026-12-28 | 3 | [OYO share price jumps 11% to a fresh high, gains 47% from IPO price   Can the rally continue? What investors should know](https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html) | Mint | n9194f42be0 |
 | 2026-12-24 | 3 | [OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms) | Economic Times | ncf4e029d65 |
 | 2026-12-24 | 2 | [Volume shocker: OYO share price zooms 18%, up 37% against issue price](https://www.business-standard.com/markets/news/volume-shocker-oyo-share-price-zooms-18-up-37-against-issue-price-126122400617_1.html) | Business Standard | n632bd9a64f |
 | 2026-12-24 | 2 | [OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?](https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html) | Mint | n6ae51052f1 |
@@ -117,5 +119,3 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-12-10 | 0 | [Oyo parent Prism is set to check into D-Street. Should investors stay?](https://www.livemint.com/market/ipo/oyo-ipo-prism-ipo-stock-market-investors-hotel-industry-india-11796882537365.html) | Mint | n06862ce198 |
 | 2026-12-10 | 0 | [OYO earns 80% of revenue outside India: What does a big global bet mean for investors?](https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-earns-80-of-revenue-outside-india-what-does-a-big-global-bet-mean-for-investors/articleshow/136612169.cms) | Economic Times | n3e1afbd1d1 |
 | 2026-12-09 | -1 | [OYO IPO: Key Risks, Opportunities and Investment Outlook](https://www.moneycontrol.com/mc-buzz/oyo-ipo-key-risks-opportunities-and-investment-outlook-article-14099970.html) | Moneycontrol | n7ce9565497 |
-| 2026-12-08 | 0 | [OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation](https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/) | medianama.com | n7f98e507ff |
-| 2026-12-08 | -2 | [OYO IPO: Rs 8,476-crore debt, Zostel dispute among five key risks investors should watch out for](https://www.moneycontrol.com/news/business/startup/oyo-ipo-rs-8-476-crore-debt-zostel-dispute-among-five-key-risks-investors-should-watch-out-for-14098903.html) | Moneycontrol | n703ed00fa8 |

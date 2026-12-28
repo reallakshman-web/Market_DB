@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 38 | 6 | 4 | 0.08 |
+| 2026-12 | 39 | 6 | 4 | 0.08 |
 | 2026-11 | 104 | 35 | 6 | 0.64 |
 | 2026-10 | 140 | 36 | 7 | 0.25 |
 | 2026-09 | 15 | 5 | 1 | 0.27 |
@@ -60,6 +60,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data](https://www.businesstoday.in/markets/stocks/story/vodafone-idea-bharti-airtel-jio-platforms-shares-jefferies-shares-targets-post-november-subscriber-data-575854-2026-12-28) | Business Today | na835731fea |
 | 2026-12-25 | 0 | [GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites](https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece) | BusinessLine | nda079c4def |
 | 2026-12-25 | 2 | [Jio Beats Airtel in November Subscriber Growth, Adds 1.84 Million Users: TRAI, ETTelecom](https://telecom.economictimes.indiatimes.com/news/industry/jio-beats-airtel-in-november-mobile-subscriber-growth-adding-1-84-million-users-trai-data-shows/137030929) | Economic Times | n78e2a6d0bc |
 | 2026-12-24 | 0 | [Airtel Cares asks PM to share mobile no in now-deleted reply to a Parliament post](https://dailypioneer.com/business/airtel-cares-asks-pm-to-share-mobile-no-in-now-deleted-reply-to-a-parliament-post) | dailypioneer.com | n7f47237414 |
@@ -119,4 +120,3 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-19 | 0 | [Airtel ranked as India's Most Valuable Brand : Kantar BrandZ India 2026](https://www.thehindubusinessline.com/info-tech/airtel-ranked-as-indias-most-valuable-brand-kantar-brandz-india-2026/article71720624.ece) | BusinessLine | n1e92bad70b |
 | 2026-11-19 | 1 | [Kantar BrandZ 2026 Ranking: Airtel tops India's most valuable brand rankings as top 100 brands lose 12% in 2026 Kantar ranking](https://economictimes.indiatimes.com/news/company/corporate-trends/airtel-tops-indias-most-valuable-brand-rankings-as-top-100-brands-lose-12-in-2026-kantar-ranking/articleshow/135989983.cms) | Economic Times | n1a0e5e0002 |
 | 2026-11-19 | 0 | [Mint Explainer: What using 5G spectrum for Wi-Fi could mean for Jio, Airtel and users](https://www.livemint.com/industry/telecom/5g-spectrum-for-wi-fi-could-mean-for-jio-airtel-and-users-telcos-broadband-11795071693814.html) | Mint | nd8e04f8cd9 |
-| 2026-11-19 | 1 | [India's top 10 brands lose collective value as Airtel claims top spot, Meesho rises fastest](https://www.livemint.com/companies/news/india-top-10-brands-collective-value-airtel-top-spot-meesho-rises-fastest-11795067977976.html) | Mint | n68a7ea016c |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 2 | 1 | 0.60 |
+| 2026-12 | 6 | 2 | 1 | 0.50 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -24,6 +24,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Sansera Engineering: From the road to the skies](https://www.moneycontrol.com/news/business/moneycontrol-research/sansera-engineering-from-the-road-to-the-skies-14112151.html) | Moneycontrol | n72252289bd |
 | 2026-12-16 | 0 | [BlackRock, Claypond Capital, Raymond buy 2.4% stake in InCred; Sansera Engineering promoters sell shares worth Rs 1,660 crore](https://www.moneycontrol.com/news/business/markets/blackrock-claypond-capital-raymond-buy-2-4-stake-in-incred-sansera-engineering-promoters-sell-shares-worth-rs-1-660-crore-14105570.html) | Moneycontrol | n7307677538 |
 | 2026-12-16 | 2 | [Sansera Engineering promoters offload Rs 1,660 crore stake after stock triples in 2026; SBI, Kotak, HDFC MFs among buyers](https://economictimes.indiatimes.com/markets/stocks/news/sansera-engineering-promoters-offload-rs-1660-crore-stake-after-stock-triples-in-2026-sbi-kotak-hdfc-mfs-among-buyers/articleshow/136796033.cms) | Economic Times | n86972abea7 |
 | 2026-12-16 | -1 | [Block deal effect: Sansera Engineering shares fall over 3% in early deals](https://www.businesstoday.in/markets/stocks/story/block-deal-effect-sansera-engineering-shares-fall-over-3-in-early-deals-573604-2026-12-16) | Business Today | n401cf98a4e |

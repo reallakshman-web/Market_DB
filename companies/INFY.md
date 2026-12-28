@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 87 | 12 | 26 | -0.31 |
+| 2026-12 | 90 | 12 | 27 | -0.32 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,9 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
+| 2026-12-28 | 0 | [Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January](https://www.moneycontrol.com/news/business/information-technology/infosys-may-give-average-salary-hikes-of-4-6-across-job-levels-pay-arrears-in-january-14112278.html) | Moneycontrol | n08c67d1457 |
+| 2026-12-28 | 0 | [H-1B Visa Approvals FY 2026: Amazon, Google and Infosys Lead H-1B Visa Approvals in FY 2026, ETTelecom](https://telecom.economictimes.indiatimes.com/news/internet/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/137094846) | Economic Times | n7dcf0b7e0e |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
 | 2026-12-28 | 0 | [Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know](https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html) | Mint | n5e23a4398c |
 | 2026-12-27 | 0 | [New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details](https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html) | Mint | n006c12fb62 |
@@ -117,6 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-15 | 0 | [Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm](https://www.equitybulls.com/news/380695/infosys-recognized-leader-infrastructure-outsourcing) | equitybulls.com | nf051f4742a |
 | 2026-12-15 | 0 | [BT Closing Bell: Sensex, Nifty close lower; Infosys, PowerGrid, Kotak Mahindra Bank among top losers](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15) | Business Today | n996d965687 |
 | 2026-12-15 | 0 | [To build the next TCS, Infosys, mandate India Inc to invest 2% of dividends in startups: Former HCLTech CEO Vineet Nayar](https://www.moneycontrol.com/news/business/information-technology/to-build-the-next-tcs-infosys-mandate-india-inc-to-invest-2-of-dividends-in-startups-former-hcltech-ceo-vineet-nayar-14103100.html) | Moneycontrol | n711c24d34d |
-| 2026-12-15 | 0 | [Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB](https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html) | Mint | ne4e163167f |
-| 2026-12-14 | 1 | ['India's quality of life better than many higher income countries': Infosys co founder reacts to American's praise](https://www.businesstoday.in/india/story/quality-of-life-in-india-better-than-many-higher-income-countries-infosys-co-founder-reacts-to-americans-praise-573228-2026-12-14) | Business Today | n9e89fd7397 |
-| 2026-12-14 | 0 | [BT Closing Bell: Sensex, Nifty close on a flat note; Trent, ITC, Infosys among top losers](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14) | Business Today | n22606e2085 |

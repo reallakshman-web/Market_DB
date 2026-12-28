@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 2 | 0 | 1.00 |
+| 2026-12 | 3 | 2 | 0 | 0.67 |
 | 2026-11 | 9 | 3 | 0 | 0.33 |
 | 2026-10 | 17 | 11 | 0 | 1.06 |
 
@@ -14,6 +14,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-28 | 0 | [Hexaware's new CEO Vivek Jetley to get $2.4 million in first-year cash pay](https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html) | Mint | management | n1a0ba6ba9e |
 | 2026-10-29 | 2 | [Hexaware Technologies Reports 12.9% Q3 Revenue Growth; Reported Profit Rises 16.1% Year on Year](https://www.equitybulls.com/news/378007/hexaware-technologies-reports-12-9-q3-revenue-growth-reported-profit-rises-16-1) | equitybulls.com | results | n00b797f44e |
 | 2026-10-25 | 1 | [IT stocks dividend record date this week: Cyient, LT Tech, Hexaware, Hypersoft, Sagility - Who pays most? Amount, return](https://www.livemint.com/market/stock-market-news/it-stocks-dividend-record-date-this-week-cyient-lt-tech-hexaware-hypersoft-sagility-who-pays-most-amount-return-11792938159348.html) | Mint | payout | n58b3c4a323 |
 | 2026-10-25 | 1 | [Dividend, stock split, resolution plans record date Oct 26: Hexaware, Midaas, Talwalkars Better Value, Ashapura Fashion](https://www.livemint.com/market/stock-market-news/dividend-stock-split-resolution-plans-record-date-oct-26-hexaware-midaas-talwalkars-better-value-ashapura-fashion-11792927230500.html) | Mint | payout | ndb900e4580 |
@@ -24,6 +25,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | 0 | [Hexaware's new CEO Vivek Jetley to get $2.4 million in first-year cash pay](https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html) | Mint | n1a0ba6ba9e |
 | 2026-12-18 | 1 | [Hexaware Named Strong Performer in Whitelane Research 2026 German IT Sourcing Study](https://www.equitybulls.com/news/380883/hexaware-named-strong-performer-whitelane-research-2026) | equitybulls.com | nb4e685b0af |
 | 2026-12-17 | 1 | [Hexaware Wins Golden Peacock Award for Excellence in Corporate Governance for the Fourth Time](https://www.equitybulls.com/news/380771/hexaware-wins-golden-peacock-award-excellence-corporate) | equitybulls.com | n6b14ba2a4e |
 | 2026-11-26 | 1 | [Hexaware Receives Guidewire 2026 Consulting Partner Outstanding Market Growth Award-EMEA](https://www.equitybulls.com/news/379704/hexaware-receives-guidewire-2026-consulting-partner) | equitybulls.com | nf304ab3f7b |

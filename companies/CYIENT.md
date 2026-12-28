@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 7 | 0 | 1.06 |
+| 2026-12 | 20 | 7 | 3 | 0.60 |
 | 2026-11 | 12 | 1 | 0 | 0.08 |
 | 2026-10 | 29 | 10 | 4 | 0.24 |
 | 2026-09 | 3 | 1 | 1 | 0.00 |
@@ -45,6 +45,10 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-28 | -1 | [Cyient DLM investors in a fix: JPMorgan's five concerns post management's revised guidance](https://www.businesstoday.in/markets/stocks/story/cyient-dlm-investors-in-a-fix-jpmorgans-five-concerns-post-managements-revised-guidance-575855-2026-12-28) | Business Today | n457c0553c1 |
+| 2026-12-28 | -2 | [Cyient DLM stock price tanks 20% on FY27 guidance cut](https://www.business-standard.com/markets/news/cyient-dlm-stock-price-tanks-20-on-fy27-guidance-cut-126122800157_1.html) | Business Standard | n5b8d9b7d06 |
+| 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
+| 2026-12-28 | -2 | [Cyient DLM shares hit lower circuit of 20% in early deals; here's why](https://www.businesstoday.in/markets/stocks/story/cyient-dlm-shares-hit-lower-circuit-of-20-in-early-deals-heres-why-575834-2026-12-28) | Business Today | n652013fa54 |
 | 2026-12-25 | 0 | [Cyient DLM Ltd - Outlook for Q3 FY27 and for the remainder of the financial year 2027](https://www.equitybulls.com/news/381234/cyient-dlm-ltd-outlook-q3-fy27-remainder-financial) | equitybulls.com | n2fef0325b9 |
 | 2026-12-24 | 1 | [Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What's behind cautious stance?](https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html) | Mint | n927b071bfa |
 | 2026-12-21 | 0 | [TCS, Infosys, HCL Tech, KPIT Tech, TechM, LTM, Cyient: Top IT stocks to buy; check price targets](https://www.businesstoday.in/markets/stocks/story/tcs-infosys-hcl-tech-kpit-tech-techm-ltm-cyient-top-it-stocks-to-buy-check-price-targets-574741-2026-12-21) | Business Today | n8c14402ea7 |
@@ -101,7 +105,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-06 | 0 | [Cyient Unveils Intelligent Engineering Solutions Business Unit and CYiNGINE AI Platform, ETTelecom](https://telecom.economictimes.indiatimes.com/news/enterprise-services/cyient-launches-ies-business-unit-cyingine-intelligence-platform-to-drive-enterprise-ai-growth/134727092) | Economic Times | ncecf6139b5 |
 | 2026-10-05 | 0 | [Trade Spotlight: How should you trade Capillary Technologies, Cyient, JSW Infrastructure, Infosys, Schneider Electric, and others on October 5?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-capillary-technologies-cyient-jsw-infrastructure-infosys-schneider-electric-and-others-on-october-5-14044409.html) | Moneycontrol | n6a0fb636fc |
 | 2026-10-04 | 0 | [LTM, Cyient, Zen, Birlasoft share price target, stop-loss - IT stocks to buy for over 32% returns ahead of Q2 results](https://www.livemint.com/market/stock-market-news/ltm-cyient-zen-birlasoft-share-price-target-stop-loss-it-stocks-to-buy-for-over-32-returns-ahead-of-q2-results-11791111110434.html) | Mint | n583ef82596 |
-| 2026-10-01 | 1 | [Cyient DLM Targets AI Data Centers and Robotics for Next Growth Phase, Says CEO, ETTelecom](https://telecom.economictimes.indiatimes.com/news/devices/cyient-dlm-sees-next-big-opportunity-in-ai-data-centers-robotics-says-ceo-rajendra-velagapudi/134610164) | Economic Times | n05055ab596 |
-| 2026-09-30 | -1 | [Top 2 stocks to buy or sell for short-term: Cyient, Max Healthcare by Nagaraj Shetti - Check stop loss, targets](https://www.livemint.com/market/stock-market-news/top-2-stocks-to-buy-or-sell-for-short-term-cyient-max-healthcare-by-nagaraj-shetti-check-stop-loss-targets-11790768211784.html) | Mint | n7427db144a |
-| 2026-09-30 | 1 | [ICICI Securities sees recovery in ER&D stocks in Q2; Tata Tech, Netweb, IKS, Cyient among top picks](https://www.businesstoday.in/markets/trending-stocks/story/icici-securities-sees-recovery-in-erd-stocks-in-q2-tata-tech-netweb-iks-cyient-among-top-picks-558802-2026-09-30) | Business Today | n5cd0939acc |
-| 2026-09-26 | 0 | [Top 4 breakout stocks to buy: Balrampur Chini, Datamatics, Castrol, Cyient by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/top-4-breakout-stocks-to-buy-balrampur-chini-datamatics-castrol-cyient-by-sumeet-bagadia-target-stoploss-outlook-11790356858190.html) | Mint | n1a800ad524 |
