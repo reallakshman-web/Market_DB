@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2026-12 | 1 | 0 | 1 | -3.00 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 5 | 2 | 1 | 0.20 |
 
@@ -22,6 +23,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -3 | [Rupee at 96, gold up 15%, AI crash a key risk: SBI Funds Management's big calls for 2027](https://www.businesstoday.in/latest/economy/story/rupee-at-96-gold-up-15-ai-crash-a-key-risk-sbi-funds-managements-big-calls-for-2027-576282-2026-12-29) | Business Today | n6a7b2237a3 |
 | 2026-11-30 | 1 | [SBI Funds Management Ltd and UCO Bank Enter Strategic Distribution Partnership to Expand Access to Mutual Funds Across India](https://www.equitybulls.com/news/379854/sbi-funds-management-ltd-uco-bank-enter-strategic) | equitybulls.com | n3065fb7674 |
 | 2026-10-29 | 1 | [SBI Funds Management assets rise to ₹13.1 lakh crore in September quarter](https://www.thehindubusinessline.com/markets/stock-markets/sbi-mutual-funds-aum-rises-10-to-131-lakh-crore-h1-operating-profit-up-11/article71639843.ece) | BusinessLine | n721a5e7b2e |
 | 2026-10-26 | -1 | [SBI Funds Management stock falls 7% on Q2 earnings; check details](https://www.businesstoday.in/markets/stocks/story/sbi-funds-management-stock-falls-on-q2-earnings-check-details-563603-2026-10-26) | Business Today | nc7ec9f9d5d |

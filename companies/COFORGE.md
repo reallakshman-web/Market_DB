@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 38 | 12 | 4 | 0.42 |
+| 2026-12 | 39 | 12 | 4 | 0.41 |
 | 2026-11 | 36 | 9 | 0 | 0.42 |
 | 2026-10 | 34 | 13 | 3 | 0.53 |
 | 2026-09 | 15 | 4 | 0 | 0.27 |
@@ -15,6 +15,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Coforge Launches Agentic State and Product Rollout to Help Insurers Turn New Markets into Revenue Faster](https://www.equitybulls.com/news/381326/coforge-launches-agentic-state-product-rollout-help) | equitybulls.com | results | n7fb75c4059 |
 | 2026-12-21 | 2 | [Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture results](https://www.moneycontrol.com/news/business/stocks/indian-it-sector-poised-for-stronger-growth-in-fy28-nomura-picks-tcs-infosys-coforge-after-accenture-results-14108279.html) | Moneycontrol | results | n3e1733d978 |
 | 2026-12-10 | -2 | [Coforge analyst day: IT major eyes $1 trillion AI opportunity but stock gets three downgrades](https://www.businesstoday.in/markets/stocks/story/coforge-analyst-day-it-major-eyes-1-trillion-ai-opportunity-but-stock-gets-three-downgrades-572337-2026-12-10) | Business Today | target | n55c322607a |
 | 2026-12-10 | -2 | [Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue](https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html) | Business Standard | results | nf7e3cfaf47 |
@@ -58,6 +59,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Coforge Launches Agentic State and Product Rollout to Help Insurers Turn New Markets into Revenue Faster](https://www.equitybulls.com/news/381326/coforge-launches-agentic-state-product-rollout-help) | equitybulls.com | n7fb75c4059 |
 | 2026-12-24 | -1 | [Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally](https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html) | Moneycontrol | neae9e5a458 |
 | 2026-12-24 | 0 | [Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies](https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html) | Business Standard | n7dcc5fb0f2 |
 | 2026-12-24 | 0 | [Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai Motor, Raghav Productivity Enhancers in focus on 24 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-carlsberg-india-bharat-electronics-xtranet-tech-tvs-motor-coforge-hyundai-motor-raghav-productivity-enhancers-in-focus-on-24-december-14110504.html) | Moneycontrol | n44df484f85 |
@@ -117,4 +119,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-11-11 | 0 | [MSCI Rejig: Adani Green, LIC, Coforge, Meesho shares set to enter India Standard Index; ICICI Life, PI Industries out?](https://www.livemint.com/market/stock-market-news/msci-rejig-adani-green-lic-coforge-meesho-shares-set-to-enter-india-standard-index-icici-life-pi-industries-out-11794390119879.html) | Mint | na2ca2d0d09 |
 | 2026-11-11 | 0 | [MSCI November rejig: Coforge, LIC, Adani Green and Meesho stocks likely to be added](https://www.thehindubusinessline.com/markets/msci-november-rejig-coforge-lic-adani-green-and-meesho-stocks-likely-to-be-added/article71688448.ece) | BusinessLine | na5690fadf8 |
 | 2026-11-09 | 0 | [BHEL, Coforge, JSW Infra, Meesho among top funda stock picks; check price targets & more](https://www.businesstoday.in/markets/trending-stocks/story/bhel-coforge-jsw-infra-meesho-among-top-funda-stock-picks-check-price-targets-more-566407-2026-11-09) | Business Today | n341d084d40 |
-| 2026-11-07 | 1 | [Mphasis, Coforge shine in strong Q2 for IT midcaps while Sonata faces seasonal headwinds](https://www.livemint.com/companies/company-results/mphasis-coforge-q2-earnings-sonata-hexaware-headwinds-11793957129564.html) | Mint | n551901161c |

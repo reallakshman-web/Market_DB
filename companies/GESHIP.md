@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 0 | 0.00 |
 | 2026-11 | 5 | 0 | 0 | 0.00 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 | 2026-09 | 3 | 1 | 0 | 1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [GE Shipping's Offshore Subsidiary Contracts to Buy 2 Newbuild Multi-Purpose Platform Supply Vessels](https://www.equitybulls.com/news/381341/ge-shipping-s-offshore-subsidiary-contracts-buy-2) | equitybulls.com | order | ne1d1a91908 |
 | 2026-12-23 | 0 | [GE Shipping contracts to buy 2 new-building Medium Range Tankers](https://www.equitybulls.com/news/381143/ge-shipping-contracts-buy-2-new-building-medium) | equitybulls.com | order | na237378722 |
 | 2026-12-18 | 0 | [GE Shipping contracts to buy secondhand Medium Range Tanker](https://www.equitybulls.com/news/380900/ge-shipping-contracts-buy-secondhand-medium-range-tanker) | equitybulls.com | order | n7978164f5d |
 | 2026-10-24 | 0 | [GE Shipping contracts to buy a secondhand Very Large Gas Carrier](https://www.equitybulls.com/news/377622/ge-shipping-contracts-to-buy-a-secondhand-very-large-gas-carrier) | equitybulls.com | order | n06b2c21d13 |
@@ -25,6 +26,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [GE Shipping's Offshore Subsidiary Contracts to Buy 2 Newbuild Multi-Purpose Platform Supply Vessels](https://www.equitybulls.com/news/381341/ge-shipping-s-offshore-subsidiary-contracts-buy-2) | equitybulls.com | ne1d1a91908 |
 | 2026-12-23 | 0 | [GE Shipping contracts to buy 2 new-building Medium Range Tankers](https://www.equitybulls.com/news/381143/ge-shipping-contracts-buy-2-new-building-medium) | equitybulls.com | na237378722 |
 | 2026-12-18 | 0 | [GE Shipping contracts to buy secondhand Medium Range Tanker](https://www.equitybulls.com/news/380900/ge-shipping-contracts-buy-secondhand-medium-range-tanker) | equitybulls.com | n7978164f5d |
 | 2026-11-30 | 0 | [GE Shipping takes delivery of 2019 built Kamsarmax Dry Bulk Carrier "Jag Apurva"](https://www.equitybulls.com/news/379827/ge-shipping-takes-delivery-2019-built-kamsarmax-dry) | equitybulls.com | n9e2570cc6a |

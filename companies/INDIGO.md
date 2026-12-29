@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 144 | 14 | 38 | -0.17 |
+| 2026-12 | 146 | 14 | 38 | -0.16 |
 | 2026-11 | 97 | 26 | 10 | 0.24 |
 | 2026-10 | 100 | 27 | 14 | 0.23 |
 | 2026-09 | 9 | 0 | 3 | -0.33 |
@@ -60,6 +60,8 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Kathmandu, Fujairah, Ras Al Khaimah: IndiGo to begin overseas flights from Navi Mumbai on February 15](https://www.businesstoday.in/industry/story/kathmandu-fujairah-ras-al-khaimah-indigo-to-begin-overseas-flights-from-navi-mumbai-on-february-15-576266-2026-12-29) | Business Today | nfb9af5ec9a |
+| 2026-12-29 | 0 | [IndiGo To Launch International Flights From NMIA; Start Kathmandu Service, Shift Fujairah & Ras Al Khaimah Routes From CSMIA](https://www.freepressjournal.in/business/indigo-to-launch-international-flights-from-nmia-start-kathmandu-service-shift-fujairah-ras-al-khaimah-routes-from-csmia) | freepressjournal.in | n08d1d6e72e |
 | 2026-12-29 | 3 | [IndiGo shares rise 2% after Emkay upgrades stock to Buy, check target price](https://www.businesstoday.in/markets/stocks/story/indigo-shares-rise-2-after-emkay-upgrades-stock-to-buy-check-target-price-576143-2026-12-29) | Business Today | nd9fbc54f2a |
 | 2026-12-29 | 0 | [IndiGo shares edge up amid weather disruption, tax order - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-edge-up-amid-weather-disruption-tax-order/article71867848.ece) | BusinessLine | n1622a8117d |
 | 2026-12-29 | 0 | [IndiGo shares rise as Emkay sees up to 30% upside, cites falling ATF prices, record market share](https://www.moneycontrol.com/news/business/markets/indigo-shares-rise-as-emkay-sees-up-to-30-upside-cites-falling-atf-prices-record-market-share-14112945.html) | Moneycontrol | n629b11b7cf |
@@ -118,5 +120,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-12-17 | 0 | [Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say](https://www.thehindubusinessline.com/economy/logistics/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828096.ece) | BusinessLine | n143009ba97 |
 | 2026-12-17 | 0 | [Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture](https://www.business-standard.com/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html) | Business Standard | ndd452143bb |
 | 2026-12-17 | 0 | [Adani Group Airline Plans: Adani in talks with IndiGo co-founder Rakesh Gangwal for airline entry: Report](https://timesofindia.indiatimes.com/business/india-business/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-for-airline-entry-report/articleshow/136824154.cms) | Times of India | nc33613221f |
-| 2026-12-17 | 0 | [Adani in talks with IndiGo co-founder Gangwal over airline venture: Report](https://www.moneycontrol.com/news/business/companies/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-report-14106395.html) | Moneycontrol | nd663807977 |
-| 2026-12-17 | 0 | [Adani explores entry into airline business, explores partnership with IndiGo co-founder Rakesh Gangwal, report says](https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html) | Mint | n7aaa251016 |

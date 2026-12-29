@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 1 | 2 | -0.63 |
+| 2026-12 | 10 | 1 | 2 | -0.50 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [Dixon scraps proposed joint venture with China's HKC, to pursue display manufacturing independently](https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html) | Moneycontrol | deal | ndf64a8db6c |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
 | 2026-12-12 | 0 | [JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more](https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms) | Economic Times | deal | na68170a177 |
 | 2026-12-09 | -3 | [Dixon Technologies shares fall 2% as JM Financial downgrades stock to 'Reduce'; sees 9% downside – check revised target price](https://www.moneycontrol.com/news/business/markets/dixon-technologies-shares-fall-2-as-jm-financial-downgrades-stock-to-reduce-sees-9-downside-check-revised-target-price-14099504.html) | Moneycontrol | target | n997a49a0f7 |
@@ -36,6 +37,8 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [How China's machinery export curbs threaten India's smartphone manufacturing ambitions: What it means for Dixon, Lava](https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html) | Mint | n3742e74049 |
+| 2026-12-29 | 0 | [Dixon scraps proposed joint venture with China's HKC, to pursue display manufacturing independently](https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html) | Moneycontrol | ndf64a8db6c |
 | 2026-12-17 | 0 | [Dixon, Syrma SGS, Avalon Tech shares: Why Emkay retains 'Buy' after Chennai plant visits](https://www.businesstoday.in/markets/stocks/story/dixon-syrma-sgs-avalon-tech-shares-why-emkay-retains-buy-after-chennai-plant-visits-573960-2026-12-17) | Business Today | n77542f8f59 |
 | 2026-12-15 | 0 | [ITC, Kalyan Jewellers, Dixon Technologies, Urban Company among stocks bought and sold by mutual funds in November](https://economictimes.indiatimes.com/mf/analysis/itc-kalyan-jewellers-dixon-technologies-urban-company-among-stocks-bought-and-sold-by-mutual-funds-in-november/articleshow/136753279.cms) | Economic Times | ncee3eecf28 |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | n51a875464b |

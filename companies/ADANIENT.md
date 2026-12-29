@@ -6,7 +6,7 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 45 | 1 | 6 | -0.16 |
+| 2026-12 | 46 | 1 | 6 | -0.15 |
 | 2026-11 | 19 | 2 | 0 | 0.21 |
 | 2026-10 | 40 | 11 | 8 | 0.25 |
 | 2026-09 | 2 | 0 | 1 | -0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [Adani Enterprises gets Rs 41.32 crore GST demand in Gujarat, plans to appeal](https://www.businesstoday.in/latest/corporate/story/adani-enterprises-gets-rs-41-32-crore-gst-demand-in-gujarat-plans-to-appeal-576275-2026-12-29) | Business Today | regulator | n504d407910 |
 | 2026-12-22 | 0 | [GQG Partners sells Rs 6,702 crore stake in Adani Enterprises](https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-sells-rs-6702-crore-stake-in-adani-enterprises/articleshow/136936558.cms) | Economic Times | deal | n8f5a0e3971 |
 | 2026-12-22 | 0 | [GQG sells stake worth Rs 6,702 crore in Adani Enterprises via bulk deals](https://economictimes.indiatimes.com/markets/stocks/news/gqg-sells-stake-worth-rs-6702-crore-in-adani-enterprises-via-bulk-deals/articleshow/136926658.cms) | Economic Times | deal, owners | nfc2a7e0493 |
 | 2026-12-21 | 0 | [GQG Partners sells 2.27% stake in Adani Enterprises for Rs 6,702 crore](https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece) | BusinessLine | deal | n70e7d80272 |
@@ -54,12 +55,12 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-28 | 0 | [Adani Enterprises Q2 profit drops 55% even as operating earnings surge 62%](https://www.business-standard.com/companies/quarterly-results/adani-enterprises-q2-profit-drops-55-even-as-operating-earnings-surge-62-126102801337_1.html) | Business Standard | results | n24c4f8a891 |
 | 2026-10-28 | 2 | [Adani Enterprises' Q2 revenue jumps 74 pc to Rs 38,023 crore; EBITDA rises 62 pc](https://ianslive.in/adani-enterprises-q2-revenue-jumps-74-pc-to-rs-38023-crore-ebitda-rises-62-pc--20261028161832) | ianslive.in | results | nc1a5c6d672 |
 | 2026-10-28 | 0 | [Adani Enterprises Q2 Profit Falls 55% To ₹1,492 Crore, Revenue Surges 75% To ₹37,216 Crore](https://www.freepressjournal.in/business/adani-enterprises-q2-profit-falls-55-to-1492-crore-revenue-surges-75-to-37216-crore) | freepressjournal.in | results | nd91bad14da |
-| 2026-10-28 | -1 | [Adani Enterprises Q2 profit plunges 54% to ₹1,492 crore despite revenue growth](https://www.thehindubusinessline.com/companies/adani-enterprises-q2-profit-plunges-54-to-1492-crore-despite-revenue-growth/article71635032.ece) | BusinessLine | results | n55d5c35d93 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Adani Enterprises gets Rs 41.32 crore GST demand in Gujarat, plans to appeal](https://www.businesstoday.in/latest/corporate/story/adani-enterprises-gets-rs-41-32-crore-gst-demand-in-gujarat-plans-to-appeal-576275-2026-12-29) | Business Today | n504d407910 |
 | 2026-12-24 | 0 | [Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts](https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html) | Mint | n98af67dbbf |
 | 2026-12-22 | 0 | [Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far](https://www.livemint.com/companies/news/adani-enterprises-plays-down-airline-venture-reports-with-indigo-co-founder-rakesh-gangwal-what-we-know-so-far-11797945253838.html) | Mint | n7a746eb4e7 |
 | 2026-12-22 | -1 | [Why Adani Enterprises stock fell 24% in 3 months; Can it bounce back? Buy, sell or hold? Here's what analysts say](https://www.livemint.com/market/stock-market-news/why-adani-enterprises-stock-fell-24-in-3-months-can-it-bounce-back-buy-sell-or-hold-here-what-analysts-say-11797931623440.html) | Mint | ncd0c73ee11 |
@@ -119,4 +120,3 @@ Listed on NSE. Other. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-09 | 0 | [GIFT Nifty up 66 points; Adani Enterprises, BHEL, Alkem Labs, Dabur among top stocks in focus](https://www.businesstoday.in/markets/stocks/story/gift-nifty-up-66-points-adani-enterprises-bhel-alkem-labs-dabur-among-top-stocks-in-focus-566387-2026-11-09) | Business Today | need1c85f1e |
 | 2026-11-09 | 0 | [Stocks in focus: SBI, L&T, Alkem Lab, Adani Enterprises, BEL, GRSE, BHEL, Waaree Renewable among others](https://www.thehindubusinessline.com/markets/stock-markets/stocks-in-focus-sbi-lt-alkem-lab-adani-enterprises-bel-grse-bhel-waaree-renewable-among-others/article71681276.ece) | BusinessLine | n4a58f66626 |
 | 2026-11-09 | 0 | [Top stocks to watch today: Tata Steel, Adani Enterprises, Marico shares in focus on Monday, 9 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-adani-enterprises-marico-shares-in-focus-on-monday-9-november-full-list-11794187790707.html) | Mint | n341011b6ad |
-| 2026-11-09 | 0 | [Stocks in news: M&M, BHEL, Adani Enterprises, Wipro, Tata Steel, Siemens and Divi's Labs](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-mm-bhel-adani-enterprises-wipro-tata-steel-siemens-and-divis-labs/articleshow/135665949.cms) | Economic Times | neb03555019 |

@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2026-12-29.
+Stories and average tone cover the 90 days up to 2026-12-30.
 
 | Fund house | Stories | Tone |
 |---|---|---|
@@ -14,11 +14,11 @@ Stories and average tone cover the 90 days up to 2026-12-29.
 | [Baroda BNP Paribas Mutual Fund](baroda-bnp-paribas.md) | 7 | -0.29 |
 | [Canara Robeco Mutual Fund](canara-robeco.md) | 7 | 0.14 |
 | [Capitalmind Mutual Fund](capitalmind.md) | 1 | 2.00 |
-| [DSP Mutual Fund](dsp.md) | 14 | 0.00 |
+| [DSP Mutual Fund](dsp.md) | 13 | 0.00 |
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |
 | [Franklin Templeton Mutual Fund](franklin-templeton.md) | 17 | 0.18 |
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
-| [HDFC Mutual Fund](hdfc.md) | 58 | 0.16 |
+| [HDFC Mutual Fund](hdfc.md) | 55 | 0.15 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
 | [HSBC Mutual Fund](hsbc.md) | 5 | -0.20 |
 | [ICICI Prudential Mutual Fund](icici-prudential.md) | 42 | 0.40 |
@@ -40,7 +40,7 @@ Stories and average tone cover the 90 days up to 2026-12-29.
 | [quant Mutual Fund](quant.md) | 10 | 0.00 |
 | Quantum Mutual Fund | 0 | - |
 | [Samco Mutual Fund](samco.md) | 1 | 0.00 |
-| [SBI Mutual Fund](sbi.md) | 49 | 0.33 |
+| [SBI Mutual Fund](sbi.md) | 49 | 0.27 |
 | Shriram Mutual Fund | 0 | - |
 | [Sundaram Mutual Fund](sundaram.md) | 4 | -0.25 |
 | [Tata Mutual Fund](tata.md) | 12 | -0.08 |

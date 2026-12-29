@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 121 | 15 | 17 | 0.03 |
+| 2026-12 | 124 | 15 | 19 | 0.02 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -15,6 +15,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | regulator | ne8318e3f6f |
+| 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | management, regulator | ncb3ef0295c |
+| 2026-12-29 | -1 | [Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank](https://www.thehindubusinessline.com/money-and-banking/alleged-extra-payments-to-msrdc-us-court-appoints-dutch-investment-firm-as-the-lead-plaintiff-in-lawsuit-against-hdfc-bank/article71869511.ece) | BusinessLine | management, regulator | n42a912d537 |
 | 2026-12-29 | 0 | [HDFC Bank: US court appoints Dutch fund as lead plaintiff in securities case](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-us-court-appoints-dutch-fund-as-lead-plaintiff-in-securities-case-576224-2026-12-29) | Business Today | management, regulator | n7cfccd4427 |
 | 2026-12-24 | -1 | [Thane Sessions Court Dismisses Cheating Case Against Former HDFC Bank CEO Aditya Puri; Rules ₹55,000 Dispute Is Civil In Nature](https://www.freepressjournal.in/mumbai/thane-sessions-court-dismisses-cheating-case-against-former-hdfc-bank-ceo-aditya-puri-rules-55000-dispute-is-civil-in-nature) | freepressjournal.in | management, regulator | na87f067624 |
 | 2026-12-22 | -1 | [HDFC Bank to announce Q3 results on this date. Should you buy the stock after a 13% drop in 2026?](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms) | Economic Times | results | nf59f5702ee |
@@ -52,14 +55,14 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-11 | 0 | [HDFC Bank shares cross ₹811 as shareholders approve Bagchi's appointment](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-cross-811-as-shareholders-approve-bagchis-appointment/article71688704.ece) | BusinessLine | management | nd98233a635 |
 | 2026-11-09 | 0 | [Diwali Stock Picks 2026: Tata Steel, BEL, HDFC Bank - 25 brokerages reveal 187 shares to buy in Samvat 2083](https://www.livemint.com/market/stock-market-news/diwali-stock-picks-2026-tata-steel-bel-hdfc-bank-25-brokerages-reveal-187-shares-to-buy-in-samvat-2083-full-list-11794134434530.html) | Mint | target | n59629f0c68 |
 | 2026-11-08 | 0 | [How SBI is steadily catching up with HDFC Bank in the margin race](https://www.livemint.com/companies/news/how-sbi-is-steadily-catching-up-with-hdfc-bank-in-the-margin-race-11793966592420.html) | Mint | results | nd432236057 |
-| 2026-11-05 | 3 | [HDFC Bank shares witness strong buying, rise 7% in 1 month. Can new CEO, improving fundamentals drive next leg of rally?](https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-witness-strong-buying-rise-7-in-1-month-can-new-ceo-improving-fundamentals-drive-next-leg-of-rally-11793861115989.html) | Mint | management | nf5c60aa396 |
-| 2026-10-27 | 1 | [Anup Bagchi appointed HDFC Bank CEO and MD, faces growth and margin challenges](https://www.rediff.com/business/report/anup-bagchi-appointed-hdfc-bank-ceo-and-md-faces-growth-and-margin-challenges/20261027.htm) | rediff.com | results, management | nfe8f12789d |
-| 2026-10-27 | 0 | [HDFC Bank Announces Leadership Transition: Anup Bagchi Takes Charge as MD & CEO Following Tenure Completion of Sashidhar Jagdishan](https://www.equitybulls.com/news/377767/hdfc-bank-announces-leadership-transition-anup-bagchi-takes-charge-as-md-ceo-fol) | equitybulls.com | management | n17ad73f529 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | ne8318e3f6f |
+| 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | ncb3ef0295c |
+| 2026-12-29 | -1 | [Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank](https://www.thehindubusinessline.com/money-and-banking/alleged-extra-payments-to-msrdc-us-court-appoints-dutch-investment-firm-as-the-lead-plaintiff-in-lawsuit-against-hdfc-bank/article71869511.ece) | BusinessLine | n42a912d537 |
 | 2026-12-29 | 0 | [HDFC Bank: US court appoints Dutch fund as lead plaintiff in securities case](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-us-court-appoints-dutch-fund-as-lead-plaintiff-in-securities-case-576224-2026-12-29) | Business Today | n7cfccd4427 |
 | 2026-12-29 | -2 | [HDFC Bank shares falls, annual streak at risk - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece) | BusinessLine | na2cd52aadf |
 | 2026-12-29 | 0 | [HDFC Bank To Swiggy: Test Your Biz IQ!](https://www.rediff.com/business/report/hdfc-bank-to-swiggy-test-your-biz-iq/20261229.htm) | rediff.com | n6c6d5770a6 |
@@ -117,6 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-15 | 0 | [Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB](https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html) | Mint | ne4e163167f |
 | 2026-12-15 | 0 | [HDFC Bank sees second major leadership change in a week](https://www.moneycontrol.com/news/business/banks/hdfc-bank-sees-second-major-leadership-change-in-a-week-14104073.html) | Moneycontrol | ne46ee5b2b2 |
 | 2026-12-14 | 1 | [HDFC Bank shares holds flat after early gains fade - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-holds-flat-after-early-gains-fade/article71813043.ece) | BusinessLine | ne1e3bf0982 |
-| 2026-12-14 | 0 | [HDFC Bank, SBI, ICICI Bank, Axis Bank shares: What 50 European, US investors are saying](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-sbi-icici-bank-axis-bank-shares-what-50-european-us-investors-are-saying-573027-2026-12-14) | Business Today | n806dc13499 |
-| 2026-12-14 | 0 | [Bank stocks back in business: Is there more upside left in ICICI Bank, Axis Bank and HDFC Bank?](https://economictimes.indiatimes.com/wealth/invest/bank-stocks-back-in-business-is-there-more-upside-left-in-icici-bank-axis-bank-and-hdfc-bank/articleshow/136660536.cms) | Economic Times | nbb5259a462 |
-| 2026-12-14 | 0 | [HDFC Bank, ICICI Bank, Canara Bank SMS alert rules to change from January 2027: What customers need to know](https://www.businesstoday.in/personal-finance/banking/story/hdfc-bank-icici-bank-canara-bank-sms-alert-rules-to-change-from-january-2027-what-customers-need-to-know-572821-2026-12-14) | Business Today | n8bf1bee449 |

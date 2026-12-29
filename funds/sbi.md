@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 1 | 1 | 0.12 |
+| 2026-12 | 18 | 1 | 2 | -0.06 |
 | 2026-11 | 16 | 9 | 0 | 0.63 |
 | 2026-10 | 16 | 4 | 2 | 0.25 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -48,6 +48,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -3 | [Rupee at 96, gold up 15%, AI crash a key risk: SBI Funds Management's big calls for 2027](https://www.businesstoday.in/latest/economy/story/rupee-at-96-gold-up-15-ai-crash-a-key-risk-sbi-funds-managements-big-calls-for-2027-576282-2026-12-29) | Business Today | n6a7b2237a3 |
 | 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | ncee68149f3 |
 | 2026-12-29 | 0 | [MeitY: SBI Funds International to Manage $200 Million Global South Digital Public Infrastructure Fund, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/sbi-funds-international-to-manage-200-mn-social-impact-fund-for-dpi-adoption-in-global-south/137125910) | Economic Times | ndbc17f2b80 |
 | 2026-12-29 | 0 | [SBI Funds International to manage $200 million Social Impact Fund](https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece) | BusinessLine | nc42fd0be54 |
