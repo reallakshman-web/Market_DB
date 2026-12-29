@@ -616,7 +616,7 @@
 | [MTAR Technologies (MTARTECH)](MTARTECH.md) | 17 | 1.00 |
 | [Paras Defence (PARAS)](PARAS.md) | 30 | 1.00 |
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
-| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 343 | 0.06 |
+| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 344 | 0.06 |
 | [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 63 | -0.24 |
 | [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 114 | 0.73 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |

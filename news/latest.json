@@ -2,6 +2,81 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n7cb1eca1e4",
+   "at": "2026-12-30T01:45+05:30",
+   "title": "IndiGo to start overseas flights from Navi Mumbai from February 15",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-to-start-overseas-flights-from-navi-mumbai-from-february-15/article71869518.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "INDIGO"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n79939f9b40",
+   "at": "2026-12-30T01:45+05:30",
+   "title": "NPCI set to extend UPI market cap deadline for the third time",
+   "url": "https://www.thehindubusinessline.com/companies/npci-set-to-extend-upi-market-cap-deadline-for-the-third-time/article71869229.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n2fb576d0bd",
+   "at": "2026-12-30T01:45+05:30",
+   "title": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
+   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
+   "site": "BusinessLine",
+   "tone": -2
+  },
+  {
+   "id": "n253c67427e",
+   "at": "2026-12-30T01:45+05:30",
+   "title": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+   "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/articleshow/137145394.cms",
+   "site": "Economic Times",
+   "tone": 2
+  },
+  {
+   "id": "n13d3985227",
+   "at": "2026-12-30T01:45+05:30",
+   "title": "India's automotive sector to reach ₹23.65 trillion by FY28: Report",
+   "url": "https://www.thehindubusinessline.com/economy/indias-automotive-sector-to-reach-2365-trillion-by-fy28-report/article71869435.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n1e7f248555",
+   "at": "2026-12-30T01:00+05:30",
+   "title": "RBI penalizes 4 Karnataka cooperative banks ₹65 lakh: Why were they fined? Should customers be concerned?",
+   "url": "https://www.livemint.com/money/personal-finance/rbi-fines-4-cooperative-banks-65-lakh-for-regulatory-lapses-should-customers-be-concerned-about-their-bank-11798562060873.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n105a077418",
+   "at": "2026-12-30T01:00+05:30",
+   "title": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
+   "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nc8777b0906",
+   "at": "2026-12-30T00:45+05:30",
+   "title": "RBI Proposes Greater Flexibility For Non-Deposit-Taking NBFCs In Branch Closures, Retains Mandatory 2-Month Notice Period",
+   "url": "https://www.freepressjournal.in/business/rbi-proposes-greater-flexibility-for-non-deposit-taking-nbfcs-in-branch-closures-retains-mandatory-2-month-notice-period",
+   "site": "freepressjournal.in",
+   "tone": 0
+  },
+  {
+   "id": "n38c97e06b0",
+   "at": "2026-12-30T00:45+05:30",
+   "title": "RBI issues issues amended directions to curb digital frauds",
+   "url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
+   "site": "The Hindu",
+   "tone": 0
+  },
+  {
    "id": "nec53e32f17",
    "at": "2026-12-30T00:15+05:30",
    "title": "Raymond Ltd is now Raymond Aerospace, Defence & Engineering Ltd",
@@ -1684,81 +1759,6 @@
    "url": "https://www.deccanherald.com/business/markets-fall-amid-rising-crude-oil-prices-sensex-dips-337-points-nifty-ends-below-25300-4271183",
    "site": "deccanherald.com",
    "tone": -1
-  },
-  {
-   "id": "n82a0db7f64",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Flexi, Small and Mid-Cap Funds Corner Nearly 63 Percent of Equity Fund Inflows in 2026: Paisabazaar Insights",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538089.html",
-   "site": "webindia123.com",
-   "tone": 0
-  },
-  {
-   "id": "n430ad96236",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Electronics Exports Hit ₹4.24 Lakh Crore, India's Manufacturing Engine Shifts Into Higher Gear",
-   "url": "https://www.freepressjournal.in/business/electronics-exports-hit-424-lakh-crore-indias-manufacturing-engine-shifts-into-higher-gear",
-   "site": "freepressjournal.in",
-   "tone": 1
-  },
-  {
-   "id": "n3cbeb38420",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "LPG Price Gap Leaves Oil Firms With ₹74,000 Crore Burden, Government Aid Falls Short",
-   "url": "https://www.freepressjournal.in/business/lpg-price-gap-leaves-oil-firms-with-74000-crore-burden-government-aid-falls-short",
-   "site": "freepressjournal.in",
-   "tone": -1
-  },
-  {
-   "id": "n38da225e3b",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "CAS chaos: Nifty briefly spikes 370 points to cross 25,550 on last monthly expiry in 2026, closes above 25,270",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-nifty-briefly-spikes-370-points-to-cross-25550-on-last-monthly-expiry-in-2026-closes-above-25270/articleshow/137136733.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n268272c00a",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Cupid shares rebound over 6% after two-day fall. What are technicals indicating for 2026 multibagger?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-shares-rebound-over-6-after-two-day-fall-what-are-technicals-indicating-for-2026-multibagger/articleshow/137129212.cms",
-   "site": "Economic Times",
-   "tone": 3
-  },
-  {
-   "id": "n22b7d48f60",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Cybersecurity stocks surge up to 70% in one month but analysts feel the party is just getting started. What's ahead in 2027?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cybersecurity-stocks-surge-up-to-70-in-one-month-but-analysts-feel-the-party-is-just-getting-started-whats-ahead-in-2027/articleshow/137129602.cms",
-   "site": "Economic Times",
-   "tone": 2
-  },
-  {
-   "id": "n1ba01b3fa7",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Anjali LabTech shares retreat 4% after rallying 55% in stellar D-Street debut",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/anjali-labtech-shares-retreat-4-after-rallying-55-in-stellar-d-street-debut/articleshow/137129792.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n07662de332",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Rupee rate: Rupee slides 2 paise against US dollar in Mumbai",
-   "url": "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-9360-against-us-dollar-as-crude-prices-rise-4271169",
-   "site": "deccanherald.com",
-   "tone": 0
-  },
-  {
-   "id": "nc8b62a62c2",
-   "at": "2026-12-29T16:45+05:30",
-   "title": "SBI Data Breach: 4,280 Customers Affected, Key Questions Remain Unanswered",
-   "url": "https://dailypioneer.com/business/sbi-data-breach-4280-customers-affected-govt-leaves-key-questions-unanswered",
-   "site": "dailypioneer.com",
-   "companies": [
-    "SBIN"
-   ],
-   "tone": 0
   }
  ]
 }
