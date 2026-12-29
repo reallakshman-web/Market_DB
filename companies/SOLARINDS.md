@@ -6,7 +6,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 4 | 1 | 1 | 0.25 |
 | 2026-11 | 6 | 5 | 0 | 1.67 |
 | 2026-10 | 5 | 1 | 0 | 0.20 |
 | 2026-09 | 2 | 2 | 0 | 2.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 3 | [Solar Industries wins ₹3,400 cr defence export orders - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece) | BusinessLine | order | n6ef1697d65 |
 | 2026-12-05 | 0 | [Saatvik Solar Industries Pvt Ltd receives order for supply to 200 MW project](https://www.equitybulls.com/news/380164/saatvik-solar-industries-pvt-ltd-receives-order-supply) | equitybulls.com | order | n10e6f8ebb3 |
 | 2026-11-28 | 2 | [Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom](https://www.livemint.com/market/stock-market-news/defence-stocks-set-for-fresh-rally-bel-solar-industries-hal-motilal-oswal-names-3-shares-to-buy-as-big-orders-loom-11795769903953.html) | Mint | order | na95135d2a9 |
 | 2026-11-03 | 3 | [Q2 results impact: Solar Industries shares gain as profit rises 79%](https://www.moneycontrol.com/news/business/earnings/q2-results-impact-solar-industries-shares-gain-as-profit-rises-79-14067660.html) | Moneycontrol | results | na1f126f0f9 |
@@ -25,6 +26,8 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [Solar Industries wins ₹3,400 cr defence export orders - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece) | BusinessLine | n6ef1697d65 |
+| 2026-12-29 | -2 | [Solar Industries stock plunges 17% in two days; here's what DAM Capital says](https://www.businesstoday.in/markets/stocks/story/solar-industries-shares-turn-green-post-rs-3400-crore-order-win-576193-2026-12-29) | Business Today | n96950e47ee |
 | 2026-12-16 | 0 | [BEL, Siemens, HAL, BHEL, Hitachi, Solar Industries, Cummins: Fresh targets for CG & defence stocks](https://www.businesstoday.in/markets/trending-stocks/story/bel-siemens-hal-bhel-hitachi-solar-industries-cummins-fresh-targets-for-cg-defence-stocks-573648-2026-12-16) | Business Today | n5cc24b1f7e |
 | 2026-12-05 | 0 | [Saatvik Solar Industries Pvt Ltd receives order for supply to 200 MW project](https://www.equitybulls.com/news/380164/saatvik-solar-industries-pvt-ltd-receives-order-supply) | equitybulls.com | n10e6f8ebb3 |
 | 2026-11-29 | 0 | [India's defence boom enters its next phase: Why BEL and Solar Industries are in focus](https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms) | Economic Times | n30af034312 |

@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 8 | 1 | 0.61 |
+| 2026-12 | 20 | 10 | 1 | 0.75 |
 | 2026-11 | 28 | 9 | 2 | 0.50 |
 | 2026-10 | 25 | 14 | 1 | 0.84 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 2 | [India's options trading rebounds 86% after CAS disruption, says Motilal Oswal; brokerage bullish on NSE, BSE, Angel One](https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html) | Moneycontrol | target | n1bff6ffffd |
+| 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | results, target | n5434160c57 |
 | 2026-12-22 | 0 | [Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026](https://www.livemint.com/market/stock-market-news/angel-one-shares-fall-5-on-reported-promoter-stake-sale-plan-worth-up-to-rs-1-400-crore-stock-jumps-over-60-in-2026-11797940088485.html) | Mint | deal, owners | na0ea307a62 |
 | 2026-12-15 | 2 | [Capital Market Stocks: Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?](https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html) | Business Standard | results | ne8c59c3d6a |
 | 2026-12-07 | 2 | [Angel One logs highest order volume in 25 months as commodity turnover hits record high in November](https://www.businesstoday.in/markets/stocks/story/angel-one-logs-highest-order-volume-in-25-months-as-commodity-turnover-hits-record-high-in-november-571523-2026-12-07) | Business Today | order | n3cbae2c296 |
@@ -43,6 +45,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [India's options trading rebounds 86% after CAS disruption, says Motilal Oswal; brokerage bullish on NSE, BSE, Angel One](https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html) | Moneycontrol | n1bff6ffffd |
+| 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | n5434160c57 |
 | 2026-12-29 | 0 | [NSE, BSE, Groww, Angel One: Why MOFSL raised targets for stock exchanges, brokers](https://www.businesstoday.in/markets/stocks/story/nse-bse-groww-angel-one-why-mofsl-raised-targets-for-stock-exchanges-brokers-576075-2026-12-29) | Business Today | n2386e1010d |
 | 2026-12-28 | 0 | [Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks](https://www.business-standard.com/markets/news/angel-one-says-tech-charts-signal-caution-for-nifty-50-recommends-3-stocks-126122800079_1.html) | Business Standard | n2a436c8d37 |
 | 2026-12-22 | 0 | [Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026](https://www.livemint.com/market/stock-market-news/angel-one-shares-fall-5-on-reported-promoter-stake-sale-plan-worth-up-to-rs-1-400-crore-stock-jumps-over-60-in-2026-11797940088485.html) | Mint | na0ea307a62 |
@@ -101,5 +105,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-16 | 2 | [Angel One Reports Q2 FY27 Consolidated Net Profit Surge of 58.2% YoY to ₹3,350 Million; Total User Base Reaches 40 Million](https://www.equitybulls.com/category.php?id=377038) | equitybulls.com | n6d400efbd8 |
 | 2026-10-16 | 1 | [Angel One Dividend 2026: Check amount, record date, yield, history, Q2 results of broking stock](https://www.livemint.com/market/stock-market-news/angel-one-dividend-2026-check-amount-record-date-yield-history-returns-of-broking-stock-11792131987175.html) | Mint | nd349472949 |
 | 2026-10-16 | 2 | [Angel One Net Profit Jumps 58.2% To ₹335 Crore In Q2 FY27; Total Users Reach 4 Crore](https://www.freepressjournal.in/business/angel-one-net-profit-jumps-582-to-335-crore-in-q2-fy27-total-users-reach-4-crore) | freepressjournal.in | nf2a087166e |
-| 2026-10-16 | -1 | [Axis Bank, Persistent Systems, Angel One: Stocks to trade — Key levels, target prices & stop loss](https://www.businesstoday.in/markets/stocks/story/axis-bank-persistent-systems-angel-one-stocks-to-trade-key-levels-target-prices-stop-loss-561953-2026-10-16) | Business Today | n3b121dc39d |
-| 2026-10-16 | 0 | [Stocks to Watch Today: Tech Mahindra, IIFL Finance, Persistent, Angel One, Lotus Developers, Solar Industries, Mankind, Agastya Energy, Premier Energies in focus on 16 October](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-tech-mahindra-iifl-finance-persistent-angel-one-lotus-developers-solar-industries-mankind-agastya-energy-premier-energies-in-focus-on-16-october-14053393.html) | Moneycontrol | n7866eb8f62 |

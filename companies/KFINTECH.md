@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 1 | 0 | 0.29 |
+| 2026-12 | 8 | 1 | 1 | 0.13 |
 | 2026-11 | 4 | 2 | 0 | 0.50 |
 | 2026-10 | 9 | 4 | 1 | 1.11 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | -1 | [360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html) | Mint | target | n342fcde2f5 |
 | 2026-12-22 | 0 | [Ujin Pharma, Hotel Polo Towers, Appl Containers IPO allotment today: How to check status on NSE, BSE, KFin Tech, MUFG Intime, Bigshare](https://economictimes.indiatimes.com/markets/ipos/fpos/ujin-pharma-hotel-polo-towers-appl-containers-ipo-allotment-today-how-to-check-status-on-nse-bse-kfin-tech-mufg-intime-bigshare/articleshow/136937111.cms) | Economic Times | capital | n8a242760e8 |
 | 2026-12-15 | 2 | [Capital Market Stocks: Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?](https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html) | Business Standard | results | ne8c59c3d6a |
 | 2026-12-11 | 0 | [Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE](https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms) | Economic Times | capital | nf431326aa3 |
@@ -34,6 +35,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html) | Mint | n342fcde2f5 |
 | 2026-12-22 | 0 | [Ujin Pharma, Hotel Polo Towers, Appl Containers IPO allotment today: How to check status on NSE, BSE, KFin Tech, MUFG Intime, Bigshare](https://economictimes.indiatimes.com/markets/ipos/fpos/ujin-pharma-hotel-polo-towers-appl-containers-ipo-allotment-today-how-to-check-status-on-nse-bse-kfin-tech-mufg-intime-bigshare/articleshow/136937111.cms) | Economic Times | n8a242760e8 |
 | 2026-12-20 | 0 | [Technical Call: KFin Technologies - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/technical-call-kfin-technologies/article71835003.ece) | BusinessLine | n90374a399d |
 | 2026-12-15 | 2 | [Capital Market Stocks: Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?](https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html) | Business Standard | ne8c59c3d6a |

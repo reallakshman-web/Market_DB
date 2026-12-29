@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 0 | 0 | 0.00 |
+| 2026-12 | 11 | 1 | 0 | 0.27 |
 | 2026-11 | 5 | 1 | 1 | 0.20 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels](https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html) | Mint | ne2c1769cc4 |
 | 2026-12-09 | 0 | [Adani Secures ₹5,000 Crore HUDCO Loan for Dharavi Redevelopment Project, ETRealty](https://realty.economictimes.indiatimes.com/news/industry/adani-secures-5000-crore-hudco-loan-for-first-phase-of-dharavi-redevelopment/136580061) | Economic Times | n7dd88903cf |
 | 2026-12-09 | 0 | [Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html) | Mint | nd4f66ff4a0 |
 | 2026-12-09 | 0 | [Stocks in focus, Dec 9: Godrej Consumer, SpiceJet, Godrej Properties, Dhampur Bio, HUDCO, DCM Shriram, TTK Prestige, Tonbo Imaging, KPI Green Energy](https://www.thehindubusinessline.com/markets/stocks-in-focus-dec-9-godrej-consumer-spicejet-godrej-properties-dhampur-bio-hudco-dcm-shriram-ttk-prestige-tonbo-imaging-kpi-green-energy/article71793998.ece) | BusinessLine | n82918cfe05 |

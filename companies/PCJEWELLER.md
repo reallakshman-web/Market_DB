@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 11 | 4 | 0.52 |
+| 2026-12 | 24 | 12 | 4 | 0.54 |
 | 2026-11 | 7 | 1 | 6 | -1.14 |
 | 2026-10 | 37 | 27 | 3 | 1.68 |
 | 2026-09 | 8 | 7 | 0 | 2.13 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 1 | [PC Jeweller shares rise 2% as Rs 480 crore QIP opens, second in less than a month](https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-rise-2-as-rs-480-crore-qip-opens-second-in-less-than-a-month/articleshow/137129376.cms) | Economic Times | capital | nfcb4e4b41f |
 | 2026-12-29 | 1 | [PC Jeweller shares gain 2% as QIP issue opens; key details](https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-gain-2-after-qip-issue-opens-at-rs13-41-floor-price-key-details-576089-2026-12-29) | Business Today | capital | n92e9220e20 |
 | 2026-12-29 | 1 | [PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price](https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html) | Moneycontrol | capital | n7973a4f005 |
 | 2026-12-10 | 0 | [PC Jeweller raises Rs 520 cr via sale of shares to instituti](https://dailypioneer.com/business/pc-jeweller-raises-rs-520-crore-qip-business-expansion) | dailypioneer.com | capital | nafc06304eb |
@@ -54,12 +55,12 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-09-28 | 3 | [PC Jeweller shares rise 4% as firm becomes debt-free; stock rallies 89% in 6 months](https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-in-focus-as-firm-becomes-debt-free-stock-rallies-89-in-6-months/articleshow/134531041.cms) | Economic Times | capital | n1fa2c18d79 |
 | 2026-09-28 | 3 | [PC Jeweller shares in focus as firm becomes 'debt free'; stock near 52 week high](https://www.businesstoday.in/markets/trending-stocks/story/pc-jeweller-shares-in-focus-as-firm-becomes-debt-free-stock-near-52-week-high-558116-2026-09-28) | Business Today | capital | nf794395bf1 |
 | 2026-09-27 | 2 | [PC Jeweller Limited achieves Debt-Free status](https://www.equitybulls.com/category.php?id=375816) | equitybulls.com | capital | nad311fa7bf |
-| 2026-09-26 | 2 | [PC Jeweller clears Rs 3,000 crore debt, becomes debt-free after settling dues with 14 banks](https://www.moneycontrol.com/news/business/pc-jeweller-clears-rs-3-000-crore-debt-becomes-debt-free-after-settling-dues-with-14-banks-14038905.html) | Moneycontrol | capital | n94eb5da91d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [PC Jeweller shares rise 2% as Rs 480 crore QIP opens, second in less than a month](https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-rise-2-as-rs-480-crore-qip-opens-second-in-less-than-a-month/articleshow/137129376.cms) | Economic Times | nfcb4e4b41f |
 | 2026-12-29 | 1 | [PC Jeweller shares gain 2% as QIP issue opens; key details](https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-gain-2-after-qip-issue-opens-at-rs13-41-floor-price-key-details-576089-2026-12-29) | Business Today | n92e9220e20 |
 | 2026-12-29 | 1 | [PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price](https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html) | Moneycontrol | n7973a4f005 |
 | 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-10-16 | 0 | [Aditya Kumar Halwasiya Acquires PC Jeweller Shares Worth Rs 73.59 Crore, ETRetail](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/aditya-kumar-halwasiya-acquires-5-10-crore-pc-jeweller-shares-for-rs-73-59-crore/134990317) | Economic Times | n5fb2a02c1c |
 | 2026-10-16 | 3 | [PC Jeweller shares hit 52 week high; stock jumps 75% YTD; what analysts say](https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-hit-52-week-high-stock-jumps-75-ytd-what-analysts-say-562142-2026-10-16) | Business Today | na304fb0fe7 |
 | 2026-10-16 | 2 | [PC Jeweller, Shanti Gold & other jewellery stocks rally up to 10%. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/shanti-gold-pc-jeweller-other-jewellery-stocks-rally-up-to-10-as-gold-etf-fof-subscriptions-face-curbs/articleshow/134983846.cms) | Economic Times | n21edafbeaa |
-| 2026-10-16 | 0 | [PC Jeweller share: 70% returns in 6 months! What is driving the stock? Experts give 3 reasons to buy](https://www.livemint.com/market/stock-market-news/pc-jeweller-share-50-returns-in-6-months-what-is-driving-the-stock-experts-give-3-reasons-to-buy-target-stoploss-11792125424010.html) | Mint | nca3c2f9774 |

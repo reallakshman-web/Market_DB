@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 33 | 7 | 2 | 0.15 |
+| 2026-12 | 34 | 7 | 2 | 0.15 |
 | 2026-11 | 39 | 7 | 1 | 0.28 |
 | 2026-10 | 68 | 25 | 6 | 0.50 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Bajaj Finance, Shriram Finance, CIFC, MMFS shares: Stick to quality names, says InCred Equities](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-shriram-finance-cifc-mmfs-shares-stick-to-quality-names-says-incred-equities-576206-2026-12-29) | Business Today | ndd5907beda |
 | 2026-12-23 | -2 | [Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,450; Bajaj Finance, TechM slip up to 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms) | Economic Times | n43b9bc7896 |
 | 2026-12-21 | 0 | [Bajaj Finance to invest Rs 400 crore to double down on payments business, exit merchant acquiring](https://www.moneycontrol.com/banking/bajaj-finance-to-invest-rs-400-crore-to-double-down-on-payments-business-exit-merchant-acquiring-article-14108290.html) | Moneycontrol | n59a7ef7b72 |
 | 2026-12-17 | 1 | [Shriram Finance vs Bajaj Finance FD: Interest rate hiked — Check money gains on ₹1 lakh, ₹3 lakh and ₹5 lakh deposits](https://www.livemint.com/money/shriram-vs-bajaj-finance-fd-interest-rates-hiked-check-calculate-money-gains-rs-1-lakh-3-lakh-and-5-lakh-fixed-deposits-11797494376181.html) | Mint | n880915dc84 |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-12 | 0 | [Bajaj Finance unveils share sale to raise up to $1.25 billion](https://economictimes.indiatimes.com/markets/stocks/news/bajaj-finance-unveils-share-sale-to-raise-up-to-1-25-billion/articleshow/135751856.cms) | Economic Times | n5b56bd1007 |
 | 2026-11-11 | 0 | [Bajaj Finance launches ₹11,700-crore QIP at ₹992.25 per share](https://www.thehindubusinessline.com/markets/bajaj-finance-launches-11700-crore-share-sale-sets-floor-price-at-99225/article71690436.ece) | BusinessLine | n873f636db0 |
 | 2026-11-11 | 0 | [Bajaj Finance opens QIP at Rs 992.25 floor price, may offer up to 5% discount](https://economictimes.indiatimes.com/markets/stocks/news/bajaj-finance-opens-qip-at-rs-992-25-floor-price-may-offer-up-to-5-discount/articleshow/135738099.cms) | Economic Times | n2b746f40f8 |
-| 2026-11-11 | 0 | [Bajaj Finance to launch Rs 11,700 crore QIP this week: Report](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-to-launch-rs-11700-crore-qip-this-week-report-566825-2026-11-11) | Business Today | n158619cc4d |

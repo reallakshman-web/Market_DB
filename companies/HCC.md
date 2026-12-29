@@ -6,13 +6,15 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 3 | 1 | 1.00 |
+| 2026-12 | 10 | 5 | 1 | 1.40 |
 | 2026-11 | 3 | 0 | 1 | -0.33 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 3 | [Hindustan Construction Company bags ₹375-cr order from Adani Group](https://www.thehindubusinessline.com/companies/hindustan-construction-company-bags-375-cr-order-from-adani-group/article71868244.ece) | BusinessLine | order | ndd10852d3b |
+| 2026-12-29 | 3 | [HCC shares gain 5% on ₹375 crore order win from Adani Group firm](https://www.businesstoday.in/markets/stocks/story/hcc-shares-gain-on-rs375-crore-order-win-from-adani-group-firm-576203-2026-12-29) | Business Today | order | n589d2a54f8 |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | order | n58ce8b4672 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | order | n3a306ec9d1 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway line project in West Bengal](https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece) | BusinessLine | order | nfd1229d1cb |
@@ -27,6 +29,8 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [Hindustan Construction Company bags ₹375-cr order from Adani Group](https://www.thehindubusinessline.com/companies/hindustan-construction-company-bags-375-cr-order-from-adani-group/article71868244.ece) | BusinessLine | ndd10852d3b |
+| 2026-12-29 | 3 | [HCC shares gain 5% on ₹375 crore order win from Adani Group firm](https://www.businesstoday.in/markets/stocks/story/hcc-shares-gain-on-rs375-crore-order-win-from-adani-group-firm-576203-2026-12-29) | Business Today | n589d2a54f8 |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | n58ce8b4672 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 cr railway contract from IRCON](https://dailypioneer.com/business/hcc-bags-rs-234-cr-railway-contract-from-ircon) | dailypioneer.com | n3a306ec9d1 |
 | 2026-12-25 | 0 | [HCC bags Rs 234 crore IRCON contract for Sivok-Rangpo railway line project in West Bengal](https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece) | BusinessLine | nfd1229d1cb |

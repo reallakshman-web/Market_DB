@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 37 | 5 | 0 | 0.24 |
+| 2026-12 | 38 | 5 | 0 | 0.24 |
 | 2026-11 | 37 | 3 | 5 | -0.19 |
 | 2026-10 | 29 | 5 | 2 | 0.28 |
 | 2026-09 | 9 | 2 | 0 | 0.44 |
@@ -59,6 +59,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Zydus Lifesciences settles US generic pharmaceuticals pricing antitrust litigation](https://www.thehindubusinessline.com/companies/zydus-lifesciences-settles-us-antitrust-litigation-involving-generic-drug-pricing/article71868019.ece) | BusinessLine | nd980259b11 |
 | 2026-12-24 | 0 | [A giant leap in Paediatric and Neonatal care at Zydus Hospital, Ahmedabad](https://www.business-standard.com/content/press-releases-ani/a-giant-leap-in-paediatric-and-neonatal-care-at-zydus-hospital-ahmedabad-126122400384_1.html) | Business Standard | n792ef4731c |
 | 2026-12-23 | 0 | [Over 6,500 women take to Mumbai's streets; visually impaired runner completes 100 km at Zydus Pinkathon, Presented by Mutual Funds Sahi Hai](https://www.business-standard.com/content/press-releases-ani/over-6-500-women-take-to-mumbai-s-streets-visually-impaired-runner-completes-100-km-at-zydus-pinkathon-presented-by-mutual-funds-sahi-hai-126122300009_1.html) | Business Standard | nef89670f84 |
 | 2026-12-21 | 0 | [Zydus Lifesciences to acquire Hospira's 50% stake in oncology JV](https://www.thehindubusinessline.com/companies/zydus-lifesciences-to-acquire-hospiras-50-pc-stake-in-jv/article71840992.ece) | BusinessLine | n23572f7ce9 |
@@ -118,4 +119,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-25 | 0 | [Zydus Lifesciences incorporates wholly owned subsidiary in Australia](https://www.thehindubusinessline.com/companies/zydus-lifesciences-sets-up-wholly-owned-subsidiary-in-australia/article71740210.ece) | BusinessLine | n1bbbb0bd5e |
 | 2026-11-22 | 0 | [Zydus Lifesciences: KYC and KYB: Zydus Lifesciences – From the chemist's counter to US pharmacies. Part 1 of 3](https://economictimes.indiatimes.com/prime/kyc-and-kyb-zydus-lifesciences-from-the-chemists-counter-to-us-pharmacies-part-1-of-3/primearticleshow/136068075.cms) | Economic Times | n279c47afe0 |
 | 2026-11-14 | 0 | [USFDA concludes inspection at Zydus' LiqMeds in U.K. with four observations](https://www.thehindu.com/business/Industry/usfda-concludes-inspection-at-zydus-liqmeds-in-uk-with-4-observations/article71701350.ece) | The Hindu | n94d0383922 |
-| 2026-11-14 | 0 | [Closure of USFDA inspection at Zydus' LiqMeds, UK](https://www.equitybulls.com/news/378929/closure-of-usfda-inspection-at-zydus-liqmeds-uk) | equitybulls.com | nba72c8a608 |

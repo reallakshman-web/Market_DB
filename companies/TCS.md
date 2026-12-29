@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 83 | 19 | 15 | 0.00 |
+| 2026-12 | 84 | 19 | 16 | -0.04 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
 | 2026-09 | 13 | 3 | 3 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -3 | [Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events](https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html) | Mint | n6ae091cea6 |
 | 2026-12-29 | -2 | [Tata Group's market cap falls Rs 3 lakh crore in 2026; TCS accounts for 88% of decline](https://www.moneycontrol.com/news/business/markets/tata-group-s-market-cap-falls-rs-3-lakh-crore-in-2026-tcs-accounts-for-88-of-decline-14112587.html) | Moneycontrol | nc3859740f5 |
 | 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
 | 2026-12-28 | 0 | [Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know](https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html) | Mint | n5e23a4398c |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-09 | 0 | [TCS bags deal to modernise BIS portal - The HinduBusinessLine](https://www.thehindubusinessline.com/info-tech/tcs-bags-deal-to-modernise-bis-portal/article71794423.ece) | BusinessLine | n09af8b5db1 |
 | 2026-12-09 | 0 | [BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform](https://www.thehindu.com/business/bis-onboards-tcs-to-strengthen-its-portal-manakonline-as-an-ai-powered-digital-platform/article71794436.ece) | The Hindu | n0e43ddbcb1 |
 | 2026-12-09 | 1 | [TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities](https://www.businesstoday.in/markets/stocks/story/tcs-wins-bis-manakonline-modernisation-mandate-jm-financial-flags-ai-cybersecurity-opportunities-572084-2026-12-09) | Business Today | n86ef0c522c |
-| 2026-12-08 | -3 | [TCS selected as the first systems integrator to bring Mistral's Crash Dynamics model to global auto-makers](https://www.equitybulls.com/news/380304/tcs-selected-first-systems-integrator-bring-mistral-s) | equitybulls.com | nf691055755 |

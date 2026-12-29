@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 36 | 2 | 3 | 0.03 |
+| 2026-12 | 37 | 3 | 3 | 0.08 |
 | 2026-11 | 40 | 5 | 4 | 0.00 |
 | 2026-10 | 46 | 19 | 2 | 0.59 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | results, target | n5434160c57 |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
 | 2026-12-10 | 0 | [Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals](https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms) | Economic Times | owners | ne0456a873c |
 | 2026-12-10 | 0 | [Mphasis, Meesho, Groww see big block deals today; stocks react](https://www.businesstoday.in/markets/stocks/story/mphasis-meesho-groww-see-big-block-deals-today-stocks-react-572274-2026-12-10) | Business Today | owners | nad041a41f6 |
@@ -54,12 +55,12 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-14 | 2 | [Groww Q2 profit jumps; Hocco eyes big funding scoop](https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/groww-q2-profit-jumps-54-hocco-eyes-rs-400-crore-funding/articleshow/134944009.cms) | Economic Times | results | n75733756b2 |
 | 2026-10-14 | 3 | [Q2 Results Today Highlights: Groww Q2 profit jumps 54%, Canara Bank up 8.4%; HDB Financial profit rises, Tata Tech revenue surges 28%, Leela net profit up 27%](https://www.thehindubusinessline.com/markets/q2-results-today-highlights-bhel-bilionbrains-garage-ventures-canara-bank-icicigi-ceat-hdb-financial-tata-tech-company-results-14-october-2026/article71579002.ece) | BusinessLine | results | n59266b0059 |
 | 2026-10-14 | 2 | [Groww parent Q2 profit rises 54% to ₹725 cr - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/groww-parent-q2-profit-rises-54-to-725-cr/article71582884.ece) | BusinessLine | results | n7c55181379 |
-| 2026-10-14 | -3 | [Groww's Q2 net profit dips 1.4 pc to Rs 724.7 crore sequentially in FY27; shares fall](https://ianslive.in/growws-q2-net-profit-dips-14-pc-sequentially-to-rs-7247-crore-in-fy27--20261014142258) | ianslive.in | results | n3cac46556d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | n5434160c57 |
 | 2026-12-29 | 0 | [NSE, BSE, Groww, Angel One: Why MOFSL raised targets for stock exchanges, brokers](https://www.businesstoday.in/markets/stocks/story/nse-bse-groww-angel-one-why-mofsl-raised-targets-for-stock-exchanges-brokers-576075-2026-12-29) | Business Today | n2386e1010d |
 | 2026-12-28 | 0 | [India's new SIP registrations slow down in 2026, even as Groww retains its lead](https://www.moneycontrol.com/technology/india-s-new-sip-registrations-slow-down-in-2026-even-as-groww-retains-its-commanding-lead-article-14112378.html) | Moneycontrol | na78b94619d |
 | 2026-12-28 | 0 | [Cupid, Groww, Lenskart to enter F&O segment from Dec 30: Check the complete list of stocks](https://www.businesstoday.in/markets/stocks/story/cupid-groww-lenskart-to-enter-fo-segment-from-dec-30-check-the-complete-list-of-stocks-575879-2026-12-28) | Business Today | nbafd040bed |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-17 | 0 | [Block Deals: Ribbit Capital sells Groww stake worth Rs 1,905 crore; Happy Forgings promoters offload 1.7% stake](https://www.moneycontrol.com/news/business/markets/block-deals-ribbit-capital-sells-groww-stake-worth-rs-1-905-crore-happy-forgings-promoters-offload-1-7-stake-14082803.html) | Moneycontrol | nd007782188 |
 | 2026-11-17 | 0 | [Groww block deal: Ribbit Capital entities sell shares worth Rs 1,905 crore; Morgan Stanley Asia, BlackRock, BNP Paribas among buyers](https://economictimes.indiatimes.com/markets/stocks/news/groww-block-deal-ribbit-capital-entities-sell-shares-worth-rs-1905-crore-morgan-stanley-asia-blackrock-bnp-paribas-among-buyers/articleshow/135931013.cms) | Economic Times | n333473335c |
 | 2026-11-17 | -1 | [NSE, BSE, Groww stocks pare gains as report says SEBI may limit MTF bets to curb volatility](https://www.moneycontrol.com/news/business/markets/nse-bse-groww-stocks-pare-gains-as-report-says-sebi-may-limit-mtf-bets-to-curb-volatility-14082228.html) | Moneycontrol | n7af8b4a453 |
-| 2026-11-17 | 1 | [Capital Market stocks shine: Angel One jumps 6%; Groww, NSE hit new highs](https://www.business-standard.com/markets/news/capital-market-stocks-shine-angel-one-jumps-6-groww-nse-hit-new-highs-126111700369_1.html) | Business Standard | n49b1eadaca |

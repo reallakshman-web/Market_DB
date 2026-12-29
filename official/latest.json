@@ -2,6 +2,41 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64278",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
+  },
+  {
+   "id": "rbi64277",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "State Government Securities - Full Auction Result",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277"
+  },
+  {
+   "id": "rbi64276",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
+  },
+  {
+   "id": "rbi64275",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "Government Sponsored Schemes – Implementation",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275"
+  },
+  {
+   "id": "rbi64274",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274"
+  },
+  {
    "id": "rbi64273",
    "day": "2026-12-29",
    "office": "Reserve Bank of India",
@@ -14,6 +49,13 @@
    "office": "Reserve Bank of India",
    "title": "Money Market Operations as on December 28, 2026",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
+  },
+  {
+   "id": "pib2356447",
+   "day": "2026-12-29",
+   "office": "Ministry of Statistics and Programme Implementation",
+   "title": "Release of Trial Overall Index of Services Production (ISP) along with sub-sectoral indices for October 2026 (Base Year 2024–25)",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356447&lang=1&reg=20"
   },
   {
    "id": "rbi64271",
@@ -378,48 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Union Minister for Finance & Corporate Affairs Smt. Nirmala Sitharaman delivers keynote address at 69th Foundation Day of Directorate of Revenue Intelligence (DRI) in New Delhi, today",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345596&lang=1&reg=20"
-  },
-  {
-   "id": "pib2345314",
-   "day": "2026-12-03",
-   "office": "Ministry of Finance",
-   "title": "High-Level Committee on Banking for Viksit Bharat Holds Stakeholder Consultations in Mumbai",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345314&lang=1&reg=20"
-  },
-  {
-   "id": "pib2345119",
-   "day": "2026-12-03",
-   "office": "Ministry of Finance",
-   "title": "DRI seizes 21.54 kg heroin in Tamil Nadu; two persons arrested",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345119&lang=1&reg=20"
-  },
-  {
-   "id": "pib2344941",
-   "day": "2026-12-02",
-   "office": "Ministry of Finance",
-   "title": "Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344941&lang=1&reg=20"
-  },
-  {
-   "id": "pib2344366",
-   "day": "2026-12-01",
-   "office": "Ministry of Finance",
-   "title": "NLMC successfully conducts pre-bid meetings for e-auction of 11 residential flats in Prayagraj with reserve prices starting from ₹46.93 lakh; and a residential flat in Chennai at reserve price of ₹1.687 crore",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344366&lang=1&reg=20"
-  },
-  {
-   "id": "pib2344231",
-   "day": "2026-12-01",
-   "office": "Ministry of Finance",
-   "title": "NLMC extends registration and bid submission timelines for e-auction of 5.12-acre prime land parcel at Zakhira, New Delhi, from 30th Nov. 2026 to 10th Dec. 2026; e-auction scheduled for 24 December 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344231&lang=1&reg=20"
-  },
-  {
-   "id": "pib2344230",
-   "day": "2026-12-01",
-   "office": "Ministry of Finance",
-   "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344230&lang=1&reg=20"
   }
  ]
 }

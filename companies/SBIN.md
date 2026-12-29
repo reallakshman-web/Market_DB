@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 158 | 25 | 16 | 0.06 |
+| 2026-12 | 160 | 25 | 16 | 0.06 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI Data Breach: 4,280 Customers Affected, Key Questions Remain Unanswered](https://dailypioneer.com/business/sbi-data-breach-4280-customers-affected-govt-leaves-key-questions-unanswered) | dailypioneer.com | nc8b62a62c2 |
+| 2026-12-29 | 0 | [Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers](https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms) | Times of India | nad870ca4d8 |
 | 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
 | 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | ncee68149f3 |
 | 2026-12-29 | 0 | [South Korea visa rules 2027: HDFC Infinia, ICICI Emeralde and SBI Aurum cardholders get ITR exemption](https://www.moneycontrol.com/news/business/personal-finance/beyond-rewards-and-lounge-access-hdfc-infinia-icici-emeralde-and-sbi-aurum-can-now-simplify-south-korea-visa-applications-14112957.html) | Moneycontrol | n9957a73ba0 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-19 | 0 | [RBI May Hit Pause On Rate Hikes Until Union Budget 2027, SBI Sees GDP Growth At 7.7%](https://www.freepressjournal.in/business/rbi-may-hit-pause-on-rate-hikes-until-union-budget-2027-sbi-sees-gdp-growth-at-77) | freepressjournal.in | n7a47ae6100 |
 | 2026-12-19 | -3 | [SBI account holder gets Rs 53,000 credit alert on Google Pay, stranger calls crying & offers her Rs 28,000 to return the rest; one bank check exposes shocking scam](https://economictimes.indiatimes.com/news/new-updates/sbi-account-holder-gets-rs-53000-credit-alert-on-google-pay-stranger-calls-crying-offers-her-rs-28000-to-return-the-rest-one-bank-check-exposes-shocking-scam/articleshow/136870401.cms) | Economic Times | nacbed6b6cf |
 | 2026-12-19 | 0 | [Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-four-days-21-27-december-check-rbi-calendar-christmas-sunday-11797645279909.html) | Mint | nb82b9f03bc |
-| 2026-12-19 | 0 | [Saturday bank holiday: Are SBI, HDFC Bank, ICICI Bank and others open or closed today, December 19, 2026?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-sbi-hdfc-bank-icici-bank-and-others-open-or-closed-today-december-19-2026/articleshow/136786242.cms) | Economic Times | na4ee7bc456 |
-| 2026-12-18 | 0 | [Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors](https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece) | BusinessLine | n2e002b48ff |

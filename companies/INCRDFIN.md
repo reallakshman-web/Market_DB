@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 46 | 8 | 3 | 0.15 |
+| 2026-12 | 47 | 8 | 3 | 0.15 |
 | 2026-11 | 10 | 3 | 0 | 0.50 |
 | 2026-10 | 6 | 5 | 0 | 1.33 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Bajaj Finance, Shriram Finance, CIFC, MMFS shares: Stick to quality names, says InCred Equities](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-shriram-finance-cifc-mmfs-shares-stick-to-quality-names-says-incred-equities-576206-2026-12-29) | Business Today | ndd5907beda |
 | 2026-12-19 | 0 | [InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?](https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html) | Mint | nbceb3e908d |
 | 2026-12-17 | 3 | [InCred Holdings shares extend rally to 2nd day post-listing, surge up to 21%](https://www.moneycontrol.com/news/business/markets/incred-holdings-shares-extend-rally-to-2nd-day-post-listing-surge-up-to-21-14106137.html) | Moneycontrol | n7f3cd0b19c |
 | 2026-12-17 | 1 | [InCred Holdings shares jump 14% to fresh high after BlackRock, Claypond Capital, Raymond acquire Rs 234-cr stake](https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-jump-14-to-fresh-high-after-blackrock-claypond-capital-raymond-acquire-rs-234-cr-stake/articleshow/136819450.cms) | Economic Times | na596890108 |
@@ -118,4 +119,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-31 | 1 | [Shares down 28% in 6 months but InCred is bullish on this stock with 58% future returns - Do you own? Check target price](https://www.livemint.com/market/stock-market-news/shares-down-28-in-6-months-but-incred-is-bullish-on-this-stock-with-58-future-returns-do-you-own-check-target-price-11793435762387.html) | Mint | n0ce5dcc9c6 |
 | 2026-10-24 | 3 | [Cables and wires stock turned multibagger with 318% return in 5 years; InCred sees 29% upside - Do you own? Target price](https://www.livemint.com/market/stock-market-news/cables-and-wires-stock-turned-multibagger-with-318-return-in-5-years-incred-sees-29-upside-do-you-own-target-price-11792836482555.html) | Mint | n11c076b234 |
 | 2026-10-22 | 1 | [UltraTech Cement shares down 11% in a year: InCred Equities says recovery ahead](https://www.livemint.com/market/stock-market-news/ultratech-cement-shares-down-11-in-a-year-incred-equities-says-recovery-ahead-check-target-upside-rationale-11792649432607.html) | Mint | n94d8544fa7 |
-| 2026-10-18 | 1 | [InCred Capital Expands Global Footprint with Launch of US Operations; Appoints Arunava Das as CEO, North America](https://www.equitybulls.com/news/371865/incred-capital-expands-global-footprint-with-launch-of-us-operations-appoints-ar) | equitybulls.com | nba62e6bd66 |
