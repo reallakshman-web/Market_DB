@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 92 | 12 | 28 | -0.33 |
+| 2026-12 | 93 | 12 | 29 | -0.33 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29) | Business Today | nbc727df997 |
 | 2026-12-28 | 0 | [Infosys salary hike 2027: Employees may get 4-6% increments and nine months' arrears with January salary](https://www.livemint.com/money/infosys-salary-hike-2027-employees-may-get-4-6-increments-and-nine-months-arrears-with-january-salary-11798451571187.html) | Mint | ne0ece2809c |
 | 2026-12-28 | -1 | [H-1B visa approvals: Amazon, Google, Infosys lead; Microsoft, Meta slip](https://www.business-standard.com/immigration/h-1b-visa-approvals-amazon-google-infosys-lead-microsoft-meta-slip-126122800311_1.html) | Business Standard | nb4cdaec80c |
 | 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | 0 | [Infosys tightens hybrid work rules, raises minimum office hours from 3.5 to 6, retains 10-day mandate](https://www.moneycontrol.com/news/business/information-technology/infosys-tightens-hybrid-work-rules-raises-minimum-office-hours-from-3-5-to-6-retains-10-day-mandate-14104852.html) | Moneycontrol | n167c376fb5 |
 | 2026-12-15 | 0 | [Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD](https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html) | Mint | n4e23b6c7e3 |
 | 2026-12-15 | 0 | [SBI Life, Sun Pharma, Power Grid, Infosys top gainers and losers on Nifty and Sensex on Tuesday](https://economictimes.indiatimes.com/markets/stocks/news/sbi-life-sun-pharma-power-grid-infosys-top-gainers-and-losers-on-nifty-and-sensex-on-tuesday/articleshow/136757011.cms) | Economic Times | n6cbb6f99b6 |
-| 2026-12-15 | 0 | [Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm](https://www.equitybulls.com/news/380695/infosys-recognized-leader-infrastructure-outsourcing) | equitybulls.com | nf051f4742a |

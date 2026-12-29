@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 4 | 0 | 0.27 |
+| 2026-12 | 23 | 4 | 0 | 0.26 |
 | 2026-11 | 13 | 2 | 1 | 0.08 |
 | 2026-10 | 74 | 26 | 3 | 0.57 |
 | 2026-09 | 8 | 0 | 1 | -0.25 |
@@ -57,6 +57,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [HCLTech AI Labs: Over 500 global enterprises seek support to scale AI adoption](https://www.thehindubusinessline.com/info-tech/hcltech-sees-rising-demand-to-scale-ai-adoption-across-global-enterprises/article71865877.ece) | BusinessLine | n5896da249f |
 | 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
 | 2026-12-22 | 1 | [HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems](https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html) | Mint | nad67d16fba |
 | 2026-12-22 | 0 | [HCLTech secures Societe Generale IT outsourcing deal worth up to $250 million](https://economictimes.indiatimes.com/tech/information-tech/hcltech-secures-societe-generale-it-outsourcing-deal-worth-up-to-250-million/articleshow/136958056.cms) | Economic Times | ne1b1838f2c |
@@ -116,4 +117,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-13 | 1 | [HCLTech sparks IT-led surge; Nifty posts sharpest single-day gain since June](https://www.thehindubusinessline.com/markets/hcltech-sparks-it-led-surge-nifty-posts-sharpest-single-day-gain-since-june/article71579061.ece) | BusinessLine | n17d32726c0 |
 | 2026-10-13 | 1 | [HCLTech jumps as margin beat, deal wins outweigh software weakness](https://www.thehindubusinessline.com/markets/hcltech-jumps-as-margin-beat-deal-wins-outweigh-software-weakness/article71577962.ece) | BusinessLine | n1f3269226d |
 | 2026-10-13 | 0 | [Buy HCL Technologies; target of Rs 1435: Anand Rathi](https://www.moneycontrol.com/news/business/buy-hcl-technologies-target-of-rs-1435-anand-rathi-14050746.html) | Moneycontrol | n28898e5258 |
-| 2026-10-13 | 3 | [HCLTech Q2 FY27 Results: Net Profit Soars 21.2% To ₹5,132 Crore, AI Revenue Jumps 78% As FY27 Growth Guidance Rises](https://www.freepressjournal.in/tech/hcltech-q2-fy27-results-net-profit-soars-212-to-5132-crore-ai-revenue-jumps-78-as-fy27-growth-guidance-rises) | freepressjournal.in | nef848f9a10 |

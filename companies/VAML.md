@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 31 | 16 | 1 | 1.10 |
+| 2026-12 | 36 | 18 | 2 | 0.97 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 20 | 9 | 5 | 0.35 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,11 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 1 | [Vedanta Aluminium shares fall 2% on buyback record date, CFO's exit](https://www.business-standard.com/markets/news/vedanta-aluminium-shares-fall-2-on-buyback-record-date-cfo-s-exit-126122900144_1.html) | Business Standard | management, payout | n88d0c554e7 |
+| 2026-12-29 | 1 | [Vedanta Aluminium shares fall 3% as CFO Anup Agarwal resigns; coincides with buyback record date](https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-shares-will-be-in-focus-for-these-2-reasons-heres-what-shareholders-should-know/articleshow/137126834.cms) | Economic Times | management, payout | nfddd11610d |
+| 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | management | nd8d031589a |
+| 2026-12-29 | 0 | [Who is Anup Agarwal? Vedanta Aluminium's former CFO who stepped down effective immediately: Here's why](https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html) | Mint | management | nd0ac8be8dd |
+| 2026-12-29 | -1 | [Vedanta Aluminium shares fall 2.5% as CFO Anup Agarwal resigns; Rahul Arora named interim CFO](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-shares-fall-2-5-as-cfo-anup-agarwal-resigns-rahul-arora-named-interim-cfo-14112834.html) | Moneycontrol | management | nc25bb447ce |
 | 2026-12-28 | 2 | [Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status](https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html) | Mint | payout | naccaafa978 |
 | 2026-12-27 | 2 | [Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html) | Mint | payout | n44829eb66f |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | payout | nfd7b6924a5 |
@@ -48,6 +53,11 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [Vedanta Aluminium shares fall 2% on buyback record date, CFO's exit](https://www.business-standard.com/markets/news/vedanta-aluminium-shares-fall-2-on-buyback-record-date-cfo-s-exit-126122900144_1.html) | Business Standard | n88d0c554e7 |
+| 2026-12-29 | 1 | [Vedanta Aluminium shares fall 3% as CFO Anup Agarwal resigns; coincides with buyback record date](https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-shares-will-be-in-focus-for-these-2-reasons-heres-what-shareholders-should-know/articleshow/137126834.cms) | Economic Times | nfddd11610d |
+| 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | nd8d031589a |
+| 2026-12-29 | 0 | [Who is Anup Agarwal? Vedanta Aluminium's former CFO who stepped down effective immediately: Here's why](https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html) | Mint | nd0ac8be8dd |
+| 2026-12-29 | -1 | [Vedanta Aluminium shares fall 2.5% as CFO Anup Agarwal resigns; Rahul Arora named interim CFO](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-shares-fall-2-5-as-cfo-anup-agarwal-resigns-rahul-arora-named-interim-cfo-14112834.html) | Moneycontrol | nc25bb447ce |
 | 2026-12-28 | 2 | [Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status](https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html) | Mint | naccaafa978 |
 | 2026-12-27 | 2 | [Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html) | Mint | n44829eb66f |
 | 2026-12-27 | 2 | [Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms) | Economic Times | nfd7b6924a5 |
@@ -103,5 +113,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-04 | 0 | [Best Vedanta share to buy amid Q2 results? Vedanta Power vs Hindustan Zinc vs Vedanta Aluminium vs Vedanta Oil & Gas](https://www.livemint.com/market/stock-market-news/best-vedanta-share-to-buy-amid-q2-results-vedanta-power-vs-hindustan-zinc-vs-vedanta-aluminium-vs-vedanta-oil-gas-11791089427498.html) | Mint | nbf4bd9c2b3 |
 | 2026-10-04 | 1 | [Vedanta Aluminium Metal Reports Record Q2 FY27 Production Driven by Smelter Expansion and Alumina Ramp-Up](https://www.equitybulls.com/category.php?id=376302) | equitybulls.com | n9d2f4efea4 |
 | 2026-10-03 | 0 | [Copper boom stocks: Hindustan Copper, Vedanta Aluminium, Hindustan Zinc, Vedanta, NALCO - Experts views on metal shares](https://www.livemint.com/market/stock-market-news/copper-boom-stocks-hindustan-copper-vedanta-aluminium-hindustan-zinc-vedanta-nalco-experts-views-on-metal-shares-11790966320438.html) | Mint | nb2a9f078d4 |
-| 2026-10-02 | 1 | [Vedanta firms dividend comparison: Which firm is real king? Vedanta Iron, Vedanta Oil & Gas, or Vedanta Aluminium?](https://www.livemint.com/market/stock-market-news/vedanta-firms-dividend-comparison-which-firm-is-real-king-vedanta-iron-vedanta-oil-gas-or-vedanta-aluminium-11790935606361.html) | Mint | ne1b84c554d |
-| 2026-09-27 | 0 | [Cochin Shipyard, Voltas, BEL, Tata Steel, Axis Bank, Vedanta Aluminium: Top stocks to buy](https://www.livemint.com/market/stock-market-news/cochin-shipyard-voltas-bel-tata-steel-axis-bank-vedanta-aluminium-top-stocks-to-buy-target-sl-by-ganesh-dongre-11790489265585.html) | Mint | n3d8ba2c58a |

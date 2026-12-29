@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 6 | 0 | 0.79 |
+| 2026-12 | 15 | 7 | 0 | 0.87 |
 | 2026-11 | 7 | 2 | 1 | 0.29 |
 | 2026-10 | 18 | 2 | 5 | -0.28 |
 | 2026-09 | 2 | 0 | 1 | -0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 2 | [IREDA shares rise 4% today after 15% fall in 2026   What's behind the rally? Check target price, stop-loss, returns](https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html) | Mint | target | nf90bc99c00 |
 | 2026-12-05 | 1 | [IREDA board approves up to ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?](https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html) | Mint | capital | naf283ee1a7 |
 | 2026-12-04 | 2 | [IREDA shares jump 5% after board approves fundraise of up to Rs 2,994 crore through QIP](https://economictimes.indiatimes.com/markets/stocks/news/ireda-shares-jump-5-after-board-approves-fundraise-of-up-to-rs-2994-crore-through-qip/articleshow/136447843.cms) | Economic Times | capital | n867bc3b5fe |
 | 2026-11-30 | 0 | [IREDA shares in focus: Navratna PSU to consider QIP, board meeting on December 4](https://www.businesstoday.in/markets/stocks/story/ireda-shares-in-focus-navratna-psu-to-consider-qip-board-meeting-on-december-4-570171-2026-11-30) | Business Today | capital | nc23c665da0 |
@@ -28,6 +29,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [IREDA shares rise 4% today after 15% fall in 2026   What's behind the rally? Check target price, stop-loss, returns](https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html) | Mint | nf90bc99c00 |
 | 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
 | 2026-12-28 | 0 | [Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html) | Mint | ne54674d7e9 |

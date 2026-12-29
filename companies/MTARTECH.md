@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 9 | 0 | 1.58 |
+| 2026-12 | 13 | 10 | 0 | 1.69 |
 | 2026-11 | 4 | 0 | 3 | -1.25 |
 
 ## Company events
@@ -19,6 +19,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [Sigma Advanced, MTAR Technologies, Centum Electronics: Defence stocks rally up to 400% in 2026; triggers behind the rally](https://www.businesstoday.in/markets/stocks/story/sigma-advanced-mtar-technologies-centum-electronics-defence-stocks-rise-up-to-400-in-2026-triggers-behind-the-rally-576074-2026-12-29) | Business Today | nae51f4f8b2 |
 | 2026-12-11 | 0 | [MTAR Technologies shares in focus as it signs MoU with Telangana govt to secure 60 acres land, plans Rs 1,000-cr investment](https://economictimes.indiatimes.com/markets/stocks/news/mtar-technologies-shares-in-focus-as-it-signs-mou-with-telangana-govt-to-secure-60-acres-land-plans-rs-1000-cr-investment/articleshow/136642163.cms) | Economic Times | n74e8611b4c |
 | 2026-12-11 | 0 | [MTAR Technologies to invest Rs 1,000 crore in Telangana, create 5,000 jobs; stock in focus today](https://www.businesstoday.in/markets/stocks/story/mtar-technologies-to-invest-rs-1000-crore-in-telangana-create-5000-jobs-stock-in-focus-today-572501-2026-12-11) | Business Today | n2a05b1dbeb |
 | 2026-12-11 | 0 | [MTAR Technologies Ltd enters into MoU with Government of Telangana](https://www.equitybulls.com/news/380484/mtar-technologies-ltd-enters-into-mou-government-telangana) | equitybulls.com | ne2a9a5ce2b |

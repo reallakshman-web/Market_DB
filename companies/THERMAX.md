@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 2 | 0 | 0.67 |
+| 2026-12 | 4 | 2 | 0 | 0.50 |
 | 2026-11 | 6 | 2 | 3 | -0.83 |
 | 2026-10 | 6 | 2 | 1 | 0.50 |
 
@@ -27,6 +27,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [BHEL, Diamond Power, Thermax: Top capital goods stocks to buy; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/bhel-diamond-power-thermax-top-capital-goods-stocks-to-buy-check-price-targets-576067-2026-12-29) | Business Today | nb8edf796e6 |
 | 2026-12-03 | 1 | [Thermax Share Price: Thermax soars 11% in subdued market; what's driving stock price?](https://www.business-standard.com/markets/news/thermax-soars-11-in-subdued-market-what-s-driving-stock-price-126120300344_1.html) | Business Standard | n30026c404b |
 | 2026-12-03 | 1 | [Thermax share price target: Thermax stock jumps up to 11% as Jefferies sees 86% upside in bull case](https://www.moneycontrol.com/news/business/markets/thermax-shares-jump-up-to-11-as-jefferies-sees-86-upside-in-bull-case-check-target-price-14094807.html) | Moneycontrol | nb8c4919104 |
 | 2026-12-02 | 0 | [Broker's Call: Thermax (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-thermax-buy/article71768623.ece) | BusinessLine | nbde2246a62 |

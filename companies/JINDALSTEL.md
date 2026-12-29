@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 3 | 0 | 0.60 |
+| 2026-12 | 6 | 3 | 0 | 0.50 |
 | 2026-11 | 12 | 1 | 2 | -0.08 |
 | 2026-10 | 17 | 5 | 1 | 0.47 |
 
@@ -31,6 +31,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Tata Steel, VAML, Hindalco, JSW, Jindal Steel shares: Top metal picks, targets](https://www.businesstoday.in/markets/stocks/story/tata-steel-vaml-hindalco-jsw-jindal-steel-shares-top-metal-picks-targets-576085-2026-12-29) | Business Today | ndb8dd2ff8d |
 | 2026-12-24 | 1 | [Jindal Steel: Nuvama expects limited growth beyond FY29, here's why](https://www.businesstoday.in/markets/stocks/story/jindal-steel-nuvama-expects-limited-growth-beyond-fy29-heres-why-575458-2026-12-24) | Business Today | nbcb8c03f06 |
 | 2026-12-16 | 1 | [Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?](https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html) | Mint | nee8851af90 |
 | 2026-12-15 | 0 | [Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price](https://www.livemint.com/market/stock-market-news/tata-steel-sail-jindal-steel-jsw-steel-kotaks-top-stocks-to-buy-from-metal-sector-for-30-returns-with-target-price-11797330340219.html) | Mint | n2b7a744ca4 |

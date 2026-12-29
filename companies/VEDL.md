@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 48 | 12 | 5 | 0.21 |
+| 2026-12 | 50 | 12 | 5 | 0.20 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -15,6 +15,8 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | management | nd8d031589a |
+| 2026-12-29 | 0 | [Vedanta Group: CFOs of two demerged companies step down; what we know](https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29) | Business Today | management | nfe9540f678 |
 | 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | management | n16e5078517 |
 | 2026-12-20 | 0 | [Vedanta Group chairman announces ₹1 trillion investment plan for Bihar](https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html) | Business Standard | management | nc039102010 |
 | 2026-12-18 | 2 | [Buyback after demerger: Vedanta Group company set to announce 1st share repurchase after listing; do you own?](https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html) | Mint | deal, payout | nfb832b9dec |
@@ -53,13 +55,13 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-29 | 0 | [Best Vedanta stock to buy after Q2 results 2026: Vedanta Iron and Steel, Vedanta Oil and Gas, others — Which is better?](https://www.livemint.com/market/stock-market-news/best-vedanta-stock-to-buy-after-q2-results-2026-vedanta-iron-and-steel-vedanta-oil-and-gas-others-which-is-better-11793255299161.html) | Mint | results | n86eed37d7e |
 | 2026-10-29 | 0 | [Vedanta Group plans ₹80,000 crore investment in Bengal's power and aluminium sector, chairman Anil Agarwal discusses proposal with CM Suvendu Adhikari at Nabanna](https://timesofindia.indiatimes.com/city/kolkata/vedanta-group-plans-80000-crore-investment-in-bengals-power-and-aluminium-sector-chairman-anil-agarwal-discusses-proposal-with-cm-suvendu-adhikari-at-nabanna/articleshow/135279625.cms) | Times of India | management | n64843555b8 |
 | 2026-10-29 | 3 | [Vedanta cuts debt by Rs 4,624 crore in September quarter as net profit jumps 151%](https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-cuts-debt-by-rs-4624-crore-in-september-quarter-as-net-profit-jumps-151/articleshow/135278530.cms) | Economic Times | results, capital | n4cadfed56d |
-| 2026-10-28 | 0 | [Vedanta Group eyeing $20 billion profits over next two years: Chairman Anil Agarwal](https://www.thehindu.com/business/Industry/vedanta-group-eyeing-20-billion-profits-over-next-two-years-chairman-anil-agarwal/article71637399.ece) | The Hindu | management | n02382e55fe |
-| 2026-10-28 | 0 | [Vedanta vs Vedanta Aluminium Q2 results 2026 compared: Profit, revenue, EBITDA and debt explained of Anil Agarwal firms](https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-aluminium-q2-results-2026-compared-profit-revenue-ebitda-and-debt-explained-of-anil-agarwal-firms-11793198556956.html) | Mint | results, capital | n5a6d5f7683 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | nd8d031589a |
+| 2026-12-29 | 0 | [Vedanta Group: CFOs of two demerged companies step down; what we know](https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29) | Business Today | nfe9540f678 |
 | 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
 | 2026-12-28 | 0 | [Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26](https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece) | BusinessLine | n2ad543ee28 |
 | 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | n16e5078517 |
@@ -118,5 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-27 | 2 | [Sensex, Nifty down today but ​Hindustan Zinc, Vedanta Aluminium to Vedanta Power are rising - Vedanta boost reason here](https://www.livemint.com/market/stock-market-news/sensex-nifty-down-today-but-hindustan-zinc-vedanta-aluminium-to-vedanta-power-are-rising-vedanta-boost-reason-here-11795752280141.html) | Mint | nf3bc45f6bb |
 | 2026-11-24 | 0 | [Vedanta seeks premium over imported LNG prices for Rajasthan gas sale](https://www.business-standard.com/companies/news/vedanta-seeks-premium-over-imported-lng-prices-for-rajasthan-gas-sale-126112400426_1.html) | Business Standard | n4e89c2772f |
 | 2026-11-24 | 0 | [Vedanta seeks premium over LNG price for 1.8 mmscmd gas from Rajasthan block](https://www.thehindubusinessline.com/companies/vedanta-seeks-premium-over-lng-price-for-18-mmscmd-gas-from-rajasthan-block/article71737794.ece) | BusinessLine | n234c8e77e5 |
-| 2026-11-24 | 0 | [Vedanta seeks premium over LNG price for 1.8 mmscmd gas from Rajasthan block- Moneycontrol.com](https://www.moneycontrol.com/news/business/companies/vedanta-seeks-premium-over-lng-price-for-1-8-mmscmd-gas-from-rajasthan-block-14087880.html) | Moneycontrol | n1c61ba0fe1 |
-| 2026-11-23 | -3 | [Vedanta, HindZinc, Bajaj Auto, Eicher Motors, Maruti, Voltas: Impact of global metal price crash](https://www.businesstoday.in/markets/stocks/story/vedanta-hindzinc-bajaj-auto-eicher-motors-voltas-impact-of-global-metal-price-crash-569044-2026-11-23) | Business Today | n16a465eca3 |

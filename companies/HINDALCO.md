@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 5 | 1 | 0.57 |
+| 2026-12 | 15 | 5 | 1 | 0.53 |
 | 2026-11 | 48 | 16 | 5 | 0.42 |
 | 2026-10 | 12 | 1 | 5 | -0.42 |
 
@@ -44,6 +44,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Tata Steel, VAML, Hindalco, JSW, Jindal Steel shares: Top metal picks, targets](https://www.businesstoday.in/markets/stocks/story/tata-steel-vaml-hindalco-jsw-jindal-steel-shares-top-metal-picks-targets-576085-2026-12-29) | Business Today | ndb8dd2ff8d |
 | 2026-12-24 | 0 | [New smelter to copper foil: Hindalco's next big copper push in Gujarat](https://www.thehindubusinessline.com/companies/new-smelter-to-copper-foil-hindalcos-next-big-copper-push-in-gujarat/article71852289.ece) | BusinessLine | n389abd9920 |
 | 2026-12-24 | 0 | [BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1](https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html) | Business Standard | n74e72b80e8 |
 | 2026-12-17 | 0 | [Stocks to Watch: Hindalco, Nippon Life, Jio Financial, Atlanta Electricals, Unichem Lab](https://www.thehindubusinessline.com/markets/stock-markets/stocks-to-watch-hindalco-nippon-life-jio-financial-atlanta-electricals-unichem-lab/article71825417.ece) | BusinessLine | nc5b2268a81 |
@@ -103,4 +104,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-06 | 3 | [Hindalco Q2 result: Net profit jumps 59% to ₹7,533 cr, revenue rises 39%](https://www.business-standard.com/companies/quarterly-results/hindalco-q2-result-net-profit-jumps-59-to-7-533-cr-revenue-rises-39-126110601026_1.html) | Business Standard | n96f2057f04 |
 | 2026-11-06 | 1 | [Hindalco Industries Reports Consolidated Net Profit Of ₹7,533 Crore For The September Quarter With Revenue Rising To ₹91,708 Crore](https://www.freepressjournal.in/business/hindalco-industries-reports-consolidated-net-profit-of-7533-crore-for-the-september-quarter-with-revenue-rising-to-91708-crore) | freepressjournal.in | n458888bb24 |
 | 2026-11-06 | 3 | [Hindalco Q2 Results: Revenue jumps 39% YoY to Rs 91,708 crore; profit rises 59% on one-time gain](https://economictimes.indiatimes.com/markets/stocks/earnings/hindalco-q2-results-revenue-jumps-39-yoy-to-rs-91708-crore-profit-rises-59-on-one-time-gain/articleshow/135600738.cms) | Economic Times | n63e7226b00 |
-| 2026-11-06 | 3 | [Hindalco Q2 results: Net profit rises 59% to Rs 7,532 crore, beats estimates](https://www.moneycontrol.com/news/business/earnings/hindalco-q2-results-net-profit-rises-59-to-rs-7-532-crore-beats-estimates-14072934.html) | Moneycontrol | n139b29d1d9 |

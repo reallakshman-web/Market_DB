@@ -40,7 +40,7 @@ Stories and average tone cover the 90 days up to 2026-12-29.
 | [quant Mutual Fund](quant.md) | 10 | 0.00 |
 | Quantum Mutual Fund | 0 | - |
 | [Samco Mutual Fund](samco.md) | 1 | 0.00 |
-| [SBI Mutual Fund](sbi.md) | 47 | 0.34 |
+| [SBI Mutual Fund](sbi.md) | 48 | 0.33 |
 | Shriram Mutual Fund | 0 | - |
 | [Sundaram Mutual Fund](sundaram.md) | 4 | -0.25 |
 | [Tata Mutual Fund](tata.md) | 12 | -0.08 |

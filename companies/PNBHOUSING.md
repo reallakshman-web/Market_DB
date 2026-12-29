@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 0 | 0.00 |
 | 2026-11 | 3 | 2 | 0 | 0.67 |
 | 2026-10 | 18 | 6 | 3 | 0.50 |
 
@@ -28,6 +28,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html) | Moneycontrol | nece63085dd |
 | 2026-12-16 | 0 | [PNB Housing Finance raises Rs 1,000 crore via NCDs, more on this debt instrument](https://www.businesstoday.in/markets/stocks/story/pnb-housing-finance-raises-rs1000-crore-via-ncds-more-on-this-debt-instrument-573586-2026-12-16) | Business Today | nc0284972d5 |
 | 2026-12-11 | 0 | [Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral, PNB Housing Finance](https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html) | Mint | n097640aed6 |
 | 2026-11-12 | 0 | [Buy PNB Housing Finance; target of Rs 1500: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-pnb-housing-finance-target-of-rs-1500-motilal-oswal-14077862.html) | Moneycontrol | n30031bdb34 |

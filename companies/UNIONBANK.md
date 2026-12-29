@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 4 | 8 | -0.13 |
+| 2026-12 | 24 | 4 | 8 | -0.13 |
 | 2026-11 | 12 | 2 | 2 | 0.25 |
 | 2026-10 | 20 | 11 | 1 | 1.15 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -40,6 +40,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Union Bank of India infrastructure bonds: Bank plans ₹10,000-crore 10-year issue in January](https://www.thehindubusinessline.com/money-and-banking/union-bank-of-india-plans-10000-crore-infrastructure-bond-issue-in-january/article71867369.ece) | BusinessLine | n125cf90abc |
 | 2026-12-25 | 0 | [Rupee forecast: Union Bank sees rupee at 92-94 against US dollar over next month](https://www.thehindubusinessline.com/markets/forex/rupee-may-trade-at-92-94-per-dollar-as-strong-dollar-year-end-demand-weigh-ubi/article71855490.ece) | BusinessLine | n91e19e2725 |
 | 2026-12-23 | 0 | [CBI books Laxmipathi Balaji Sugar for cheating Union Bank of ₹267.15 crore](https://www.thehindubusinessline.com/news/cbi-books-laxmipathi-balaji-sugar-for-cheating-union-bank-of-26715-crore/article71849119.ece) | BusinessLine | n54a4ee4aef |
 | 2026-12-21 | 0 | [Union Bank Of India Hikes MCLR By Up To 10 Bps, Will Borrowers Face A Bigger EMI Burden?](https://www.freepressjournal.in/business/union-bank-of-india-hikes-mclr-by-up-to-10-bps-will-borrowers-face-a-bigger-emi-burden) | freepressjournal.in | nd8a4075b95 |

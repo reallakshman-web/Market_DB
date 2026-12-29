@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 2 | 2 | 0.36 |
+| 2026-12 | 13 | 4 | 2 | 0.69 |
 | 2026-11 | 6 | 4 | 1 | 1.50 |
 | 2026-10 | 13 | 10 | 0 | 1.92 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | order | n2ed66f35be |
 | 2026-12-17 | 3 | [Welspun Corp wins ₹2,200 crore US line pipe order; order book hits record](https://www.thehindubusinessline.com/markets/stock-markets/welspun-corp-wins-2200-crore-us-line-pipe-order-order-book-hits-record/article71825790.ece) | BusinessLine | order | n3ce14dcba9 |
 | 2026-12-17 | 3 | [Welspun Corp wins Rs 2,200 crore order; global order book hits record high](https://www.businesstoday.in/markets/stocks/story/welspun-corp-wins-rs-2200-crore-order-global-order-book-hits-record-high-573876-2026-12-17) | Business Today | order | n7d1513f207 |
 | 2026-12-01 | 0 | [Welspun Corp's associate company bags multiple contracts](https://www.equitybulls.com/news/379962/welspun-corp-s-associate-company-bags-multiple-contracts) | equitybulls.com | order | na1d8b361f0 |
@@ -37,6 +38,8 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | n2ed66f35be |
+| 2026-12-29 | 2 | [Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-meesho-welspun-corp-tmcv-to-enter-fo-segment-stocks-rally-up-to-190-in-2026-576087-2026-12-29) | Business Today | n6658d51539 |
 | 2026-12-22 | -1 | [Welspun Living, Welspun Corp shares fall up to 5% after cybersecurity incident](https://www.businesstoday.in/markets/stocks/story/welspun-living-welspun-corp-shares-fall-up-to-5-after-cybersecurity-incident-575029-2026-12-22) | Business Today | n7d0424fb80 |
 | 2026-12-22 | 0 | [Welspun Corp, Bank of India, Shree Renuka shares in focus after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/welspun-corp-bank-of-india-shree-renuka-shares-in-focus-after-cybersecurity-incidents-574865-2026-12-22) | Business Today | n36e3ea3251 |
 | 2026-12-22 | -1 | [Another cyberattack! Welspun Corp, other group companies fall up to 3% after firm reports attack on subsidiaries](https://economictimes.indiatimes.com/markets/stocks/news/another-cyberattack-welspun-corp-other-group-companies-in-focus-after-firm-reports-attack-on-subsidiaries/articleshow/136937653.cms) | Economic Times | na6782debe6 |

@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 139 | 11 | 38 | -0.22 |
+| 2026-12 | 140 | 12 | 38 | -0.21 |
 | 2026-11 | 97 | 26 | 10 | 0.24 |
 | 2026-10 | 100 | 27 | 14 | 0.23 |
 | 2026-09 | 9 | 0 | 3 | -0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 2 | [Emkay upgrades IndiGo to Buy, raises December 2027 target price by 30%](https://www.business-standard.com/markets/news/emkay-upgrades-indigo-to-buy-raises-december-2027-target-price-by-30-126122900296_1.html) | Business Standard | target | n64d015d9c8 |
 | 2026-12-22 | 2 | [IndiGo shares fall 6% in one week but Nuvama raises target price, sees 14% upside. Why is it bullish?](https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-fall-6-in-one-week-but-nuvama-raises-target-price-sees-14-upside-why-is-it-bullish/articleshow/136946434.cms) | Economic Times | target | n13d9ca240f |
 | 2026-12-22 | 0 | [Akasa Air eyes IPO by 2030, fresh aircraft orders: Can it break the IndiGo Air India duopoly?](https://www.businesstoday.in/latest/corporate/story/akasa-air-eyes-ipo-by-2030-fresh-aircraft-orders-can-it-break-the-indigo-air-india-duopoly-574933-2026-12-22) | Business Today | order, capital | n0d1605446d |
 | 2026-12-18 | 2 | [Buzzing Stocks: Consolidated Construction surges 20% on multiple order wins; InterGlobe Aviation falls 4%, BSE shares gain 4%](https://www.moneycontrol.com/news/business/stocks/buzzing-stocks-consolidated-construction-surges-20-on-multiple-order-wins-interglobe-aviation-falls-4-bse-shares-gain-4-14106646.html) | Moneycontrol | order | n6cee83e4ce |
@@ -54,12 +55,12 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-11-02 | 0 | [IndiGo up 5% in 2 sessions on Q2, softer oil, new aviation rules in focus](https://www.business-standard.com/markets/news/indigo-up-5-in-2-sessions-on-q2-softer-oil-new-aviation-rules-in-focus-126110200347_1.html) | Business Standard | results | nade4bbd719 |
 | 2026-11-02 | 0 | [IndiGo sees opportunities despite challenging industry conditions: CEO](https://www.business-standard.com/industry/aviation/indigo-sees-opportunities-despite-challenging-industry-conditions-ceo-126110200331_1.html) | Business Standard | management | n83846f5b32 |
 | 2026-11-02 | 1 | [Lower airport charges, taxes will boost expansion in Indian market: IndiGo CEO](https://www.moneycontrol.com/news/business/companies/lower-airport-charges-taxes-will-boost-expansion-in-indian-market-indigo-ceo-14066271.html) | Moneycontrol | management | ncaa0951824 |
-| 2026-11-02 | 0 | [IndiGo sees 'incredible opportunities' despite challenging industry conditions: CEO Willie Walsh](https://www.newindianexpress.com/india/2026/Nov/02/indigo-sees-incredible-opportunities-despite-challenging-industry-conditions-ceo-willie-walsh) | newindianexpress.com | management | n3cbd16776e |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [Emkay upgrades IndiGo to Buy, raises December 2027 target price by 30%](https://www.business-standard.com/markets/news/emkay-upgrades-indigo-to-buy-raises-december-2027-target-price-by-30-126122900296_1.html) | Business Standard | n64d015d9c8 |
 | 2026-12-25 | 0 | [IndiGo Extends Riyadh Flight Suspension Till Jan 15, To Resume Dammam Services From Jan 7](https://www.freepressjournal.in/business/indigo-extends-riyadh-flight-suspension-till-jan-15-to-resume-dammam-services-from-jan-7) | freepressjournal.in | n81ec5937f1 |
 | 2026-12-25 | 0 | [IndiGo flight update: Riyadh suspension extended until January 15, Dammam services to resume January 7](https://www.thehindubusinessline.com/economy/logistics/indigo-extends-riyadh-flight-suspension-until-january-15-dammam-services-to-resume-on-january-7/article71855498.ece) | BusinessLine | n89e7c97e3b |
 | 2026-12-24 | 0 | [DGCA may review IndiGo's measures to prevent A321neo tail strikes during safety audits: AAIB](https://www.moneycontrol.com/news/business/dgca-may-review-indigo-s-measures-to-prevent-a321neo-tail-strikes-during-safety-audits-aaib-14111124.html) | Moneycontrol | nd148c8c320 |
@@ -119,4 +120,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-12-17 | 0 | [IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains](https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-2-to-emerge-as-top-nifty-loser-as-crude-oil-prices-extend-gains-14105941.html) | Moneycontrol | n67375e3d4d |
 | 2026-12-17 | -1 | [BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-300-pts-nifty-below-25547-indigo-hdfc-bank-itc-top-losers-573880-2026-12-17) | Business Today | n68e2ff1dee |
 | 2026-12-17 | -1 | [Delhi airport IndiGo, Air India flight status today December 17: Check latest update on delayed or cancelled fligths due to heavy fog](https://economictimes.indiatimes.com/news/new-updates/delhi-airport-indigo-air-india-flight-status-today-december-17-check-latest-update-on-delayed-or-cancelled-fligths-due-to-heavy-fog/articleshow/136808097.cms) | Economic Times | n5d16902d10 |
-| 2026-12-16 | 0 | [IndiGo Mumbai Tbilisi flights: IndiGo to resume daily Mumbai-Tbilisi flights in February 2027, restoring important India-Georgia link](https://economictimes.indiatimes.com/nri/visit/indigo-to-resume-daily-mumbai-tbilisi-flights-in-february-2027-restoring-important-india-georgia-link/articleshow/136782935.cms) | Economic Times | nfba28e2b38 |

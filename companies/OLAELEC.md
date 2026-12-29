@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 4 | 5 | 0.06 |
+| 2026-12 | 20 | 8 | 5 | 0.40 |
 | 2026-11 | 37 | 6 | 9 | -0.08 |
 | 2026-10 | 58 | 11 | 10 | -0.12 |
 | 2026-09 | 7 | 4 | 0 | 0.57 |
@@ -15,6 +15,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | order | n2ed66f35be |
 | 2026-12-15 | 0 | [An Odisha man buys Rs 84,999 Ola Electric scooter, it breaks down within 2.5 months; consumer commission orders replacement or refund with Rs 20,000 compensation](https://timesofindia.indiatimes.com/city/bhubaneswar/an-odisha-man-buys-rs-84999-ola-electric-scooter-it-breaks-down-within-2-5-months-consumer-commission-orders-replacement-or-refund-with-rs-20000-compensation/articleshow/136762518.cms) | Times of India | order | ndd691a6a54 |
 | 2026-12-09 | 0 | [Ola Electric: Mukul Agarwal picks 1.09% stake in the EV Company](https://www.indiainfoline.com/news/companies/ola-electric-mukul-agarwal-picks-1-09-stake-in-the-ev-company) | indiainfoline.com | deal | nc227afdc39 |
 | 2026-12-09 | 2 | [Ola Electric shares rally 8% as ace investor Mukul Agrawal buys 1.09% stake](https://www.moneycontrol.com/news/business/markets/ola-electric-shares-rally-8-as-ace-investor-mukul-agrawal-buys-1-09-stake-14099740.html) | Moneycontrol | deal | nedb5168bb3 |
@@ -54,12 +55,15 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-24 | -2 | [Goldman Sachs Ola Electric Downgrade: Why stock rating changed to sell; 23% downside seen - New target price, rationale](https://www.livemint.com/market/stock-market-news/goldman-sachs-ola-electric-downgrade-why-stock-rating-changed-to-sell-23-downside-seen-new-target-price-rationale-11792817294346.html) | Mint | target | ncfc8fa045e |
 | 2026-10-23 | -3 | [Ola Electric shares plunge to six-month low after Goldman Sachs gives 'sell' call, downgrades target price](https://www.moneycontrol.com/news/business/markets/ola-electric-shares-plunge-to-six-month-low-after-goldman-sachs-gives-sell-call-downgrades-target-price-14058508.html) | Moneycontrol | target | n8ae18a964a |
 | 2026-10-23 | -3 | [Ola Electric shares fall over 6 pc as analysts downgrade to sell](https://ianslive.in/ola-electric-shares-fall-over-6-pc-as-analysts-downgrade-to-sell--20261023110608) | ianslive.in | target | nd9ab88acf9 |
-| 2026-10-23 | -3 | [Ola Electric shares dip 5% after Goldman Sachs downgrades stock to Sell. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-shares-dip-5-after-goldman-sachs-downgrades-stock-to-sell-heres-why/articleshow/135134048.cms) | Economic Times | target | n06c53bd8b0 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | n2ed66f35be |
+| 2026-12-29 | 1 | [Ola Electric Mobility shares jump over 8% on F&O inclusion: What changes for investors? Technical levels to watch](https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html) | Mint | n4a7544ecb6 |
+| 2026-12-29 | 1 | [Ola Electric, Himadri Speciality Chemical shares jump up to 8% on inclusion in F&O segment](https://www.moneycontrol.com/news/business/markets/ola-electric-himadri-shares-jump-up-to-8-on-inclusion-in-f-o-segment-14112840.html) | Moneycontrol | n707c4a698e |
+| 2026-12-29 | 2 | [Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-meesho-welspun-corp-tmcv-to-enter-fo-segment-stocks-rally-up-to-190-in-2026-576087-2026-12-29) | Business Today | n6658d51539 |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-28 | 0 | [Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/suzlon-ola-electric-gmdc-top-stocks-to-trade-check-key-levels-supports-resistance-575816-2026-12-28) | Business Today | nb913b1216c |
 | 2026-12-15 | 0 | [An Odisha man buys Rs 84,999 Ola Electric scooter, it breaks down within 2.5 months; consumer commission orders replacement or refund with Rs 20,000 compensation](https://timesofindia.indiatimes.com/city/bhubaneswar/an-odisha-man-buys-rs-84999-ola-electric-scooter-it-breaks-down-within-2-5-months-consumer-commission-orders-replacement-or-refund-with-rs-20000-compensation/articleshow/136762518.cms) | Times of India | ndd691a6a54 |
@@ -116,7 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-29 | -1 | [Ola Electric, Vedanta, CarTrade Tech: Top stocks to trade — Check key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-vedanta-cartrade-tech-top-stocks-to-trade-check-key-levels-targets-stop-loss-564424-2026-10-29) | Business Today | n516dd465ee |
 | 2026-10-28 | 1 | [Ola Electric stock jumps 11% in week; rights issue fully subscribed ahead of closing date - Check key details](https://www.livemint.com/market/stock-market-news/ola-electric-stock-jumps-11-in-week-rights-issue-fully-subscribed-ahead-of-closing-date-check-key-details-11793204693665.html) | Mint | n28d0f0dd12 |
 | 2026-10-28 | 0 | [Ola Electric's Rs 1,000 crore rights issue fully subscribed with two days to go](https://www.moneycontrol.com/news/business/markets/ola-electric-s-rs-1-000-crore-rights-issue-fully-subscribed-with-two-days-to-go-14062746.html) | Moneycontrol | nd9eadd089d |
-| 2026-10-28 | 2 | [Ola Electric's ₹1,000 cr rights issue fully subscribed as shares rally 23%](https://www.business-standard.com/companies/news/ola-electric-s-1-000-cr-rights-issue-fully-subscribed-as-shares-rally-23-126102801875_1.html) | Business Standard | nc296f2d02d |
-| 2026-10-28 | 0 | [Ola Electric's Rs 1,000-crore rights issue fully subscribed ahead of closing date](https://economictimes.indiatimes.com/tech/technology/ola-electrics-rs-1000-crore-rights-issue-fully-subscribed-ahead-of-closing-date/articleshow/135271017.cms) | Economic Times | n0dab7e8139 |
-| 2026-10-27 | 1 | [Ola Electric shares surge 16%, biggest 1-day gain since April; why is the stock rallying despite brokerage downgrades?](https://www.livemint.com/market/stock-market-news/ola-electric-shares-surge-16-biggest-1-day-gain-since-april-why-is-the-stock-rallying-despite-brokerage-downgrades-11793103468902.html) | Mint | nb8275d649f |
-| 2026-10-27 | 0 | [SoftBank: SoftBank sold 1.2% stake in Ola Electric between January-October](https://economictimes.indiatimes.com/tech/technology/softbank-sold-1-2-stake-in-ola-electric-between-january-october/articleshow/135233952.cms) | Economic Times | nc003155a5e |

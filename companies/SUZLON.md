@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 2 | 6 | -0.59 |
+| 2026-12 | 18 | 2 | 7 | -0.61 |
 | 2026-11 | 30 | 6 | 8 | -0.10 |
 | 2026-10 | 51 | 7 | 21 | -0.51 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | -1 | [Suzlon shareholders face biggest loss in seven years, here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shareholders-face-biggest-loss-in-seven-years-heres-what-brokerages-say-576103-2026-12-29) | Business Today | target | nb9cc5b04a6 |
 | 2026-12-03 | 0 | [Suzlon's margins will be stable at 15%: Girish Tanti](https://www.moneycontrol.com/news/business/suzlon-s-margins-will-be-stable-at-15-girish-tanti-14095002.html) | Moneycontrol | results | nf192a1fc0d |
 | 2026-11-24 | -1 | [Suzlon Energy: Record order book, record deliveries but why is the stock falling?](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-record-order-book-record-deliveries-but-why-is-the-stock-falling-569238-2026-11-24) | Business Today | order | nff59c57c39 |
 | 2026-11-11 | 0 | [Suzlon, Waaree Energies, NTPC Green, ACME Solar shares: Targets post Q2 results](https://www.businesstoday.in/markets/stocks/story/suzlon-waaree-energies-ntpc-green-acme-solar-shares-targets-post-q2-results-566777-2026-11-11) | Business Today | results | nf8b64a61b3 |
@@ -53,6 +54,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [Suzlon shareholders face biggest loss in seven years, here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shareholders-face-biggest-loss-in-seven-years-heres-what-brokerages-say-576103-2026-12-29) | Business Today | nb9cc5b04a6 |
 | 2026-12-28 | -1 | [Suzlon Energy shares climb 5% from recent 52 week low; what do technical charts indicate?](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shares-climb-5-from-recent-52-week-low-what-do-technical-charts-indicate-576005-2026-12-28) | Business Today | ndcd3135b0c |
 | 2026-12-28 | 2 | [Tenneco Clean Air, Suzlon Energy, Inox Wind shares rally up to 15% as government begins assessment of 25 GW legacy wind projects](https://www.moneycontrol.com/news/business/markets/tenneco-clean-air-suzlon-energy-inox-wind-shares-rally-up-to-15-as-government-begins-assessment-of-25-gw-legacy-wind-projects-14112512.html) | Moneycontrol | n3c9864a95b |
 | 2026-12-28 | 1 | [Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027](https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html) | Mint | n894577a778 |
@@ -112,4 +114,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | -1 | [Suzlon Energy shares fall 4% as Nuvama, others slash target prices after Q2 margins disappoint. What lies ahead?](https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-shares-fall-4-as-nuvama-others-slash-target-prices-after-q2-margins-disappoint-what-lies-ahead/articleshow/135342553.cms) | Economic Times | n00ccc6702b |
 | 2026-10-30 | 0 | [Stocks in news today: RIL, Suzlon Energy, Trent, Deepak Nitrite and more](https://www.businesstoday.in/markets/stocks/story/stocks-in-news-today-ril-suzlon-energy-trent-deepak-nitrite-and-more-564679-2026-10-30) | Business Today | n925cf063a6 |
 | 2026-10-30 | 0 | [Suzlon share price targets see sharp cuts; what UBS, Investec, Ambit, ICICI Sec, Axis say post Q2 results](https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-targets-see-sharp-cuts-what-ubs-investec-ambit-icici-sec-axis-say-post-q2-results-564676-2026-10-30) | Business Today | n012a163029 |
-| 2026-10-30 | 3 | [Suzlon Energy Q2 profit up 1.3%, revenue rises 26%](https://economictimes.indiatimes.com/markets/stocks/earnings/suzlon-energy-q2-profit-up-1-3-revenue-rises-26/articleshow/135338430.cms) | Economic Times | n8e38d55394 |

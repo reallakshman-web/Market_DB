@@ -6,7 +6,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 1 | 0 | 0.50 |
+| 2026-12 | 3 | 2 | 0 | 0.67 |
 | 2026-11 | 2 | 2 | 0 | 2.50 |
 | 2026-10 | 6 | 4 | 0 | 0.83 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [Ola Electric, Himadri Speciality Chemical shares jump up to 8% on inclusion in F&O segment](https://www.moneycontrol.com/news/business/markets/ola-electric-himadri-shares-jump-up-to-8-on-inclusion-in-f-o-segment-14112840.html) | Moneycontrol | n707c4a698e |
 | 2026-12-09 | 0 | [Stocks in news: Adani Power, Himadri Speciality Chemical, Vedanta Aluminium, HUDCO, Sky Gold, Godrej Properties and others](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-adani-power-himadri-speciality-chemical-vedanta-aluminium-hudco-sky-gold-godrej-properties-and-others/articleshow/136570100.cms) | Economic Times | ne784b6fb04 |
 | 2026-12-08 | 1 | [Himadri Speciality Chemical Achieves Strong Rating in S&P Global's Corporate Sustainability Assessment 2026](https://www.equitybulls.com/news/380361/himadri-speciality-chemical-achieves-strong-rating-s-p) | equitybulls.com | naf28661f30 |
 | 2026-11-12 | 2 | [Motilal Oswal initiates coverage on Himadri Speciality Chemical with Buy rating, pegs 39% upside](https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-initiates-coverage-on-himadri-speciality-chemical-with-buy-rating-pegs-39-upside/articleshow/135769538.cms) | Economic Times | n8fb303b79c |

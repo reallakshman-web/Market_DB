@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 35 | 2 | 3 | 0.03 |
+| 2026-12 | 36 | 2 | 3 | 0.03 |
 | 2026-11 | 40 | 5 | 4 | 0.00 |
 | 2026-10 | 46 | 19 | 2 | 0.59 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -60,6 +60,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [NSE, BSE, Groww, Angel One: Why MOFSL raised targets for stock exchanges, brokers](https://www.businesstoday.in/markets/stocks/story/nse-bse-groww-angel-one-why-mofsl-raised-targets-for-stock-exchanges-brokers-576075-2026-12-29) | Business Today | n2386e1010d |
 | 2026-12-28 | 0 | [India's new SIP registrations slow down in 2026, even as Groww retains its lead](https://www.moneycontrol.com/technology/india-s-new-sip-registrations-slow-down-in-2026-even-as-groww-retains-its-commanding-lead-article-14112378.html) | Moneycontrol | na78b94619d |
 | 2026-12-28 | 0 | [Cupid, Groww, Lenskart to enter F&O segment from Dec 30: Check the complete list of stocks](https://www.businesstoday.in/markets/stocks/story/cupid-groww-lenskart-to-enter-fo-segment-from-dec-30-check-the-complete-list-of-stocks-575879-2026-12-28) | Business Today | nbafd040bed |
 | 2026-12-25 | 0 | [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts](https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html) | Mint | n9d4d398bf3 |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-17 | 0 | [Groww block deal: Ribbit Capital entities sell shares worth Rs 1,905 crore; Morgan Stanley Asia, BlackRock, BNP Paribas among buyers](https://economictimes.indiatimes.com/markets/stocks/news/groww-block-deal-ribbit-capital-entities-sell-shares-worth-rs-1905-crore-morgan-stanley-asia-blackrock-bnp-paribas-among-buyers/articleshow/135931013.cms) | Economic Times | n333473335c |
 | 2026-11-17 | -1 | [NSE, BSE, Groww stocks pare gains as report says SEBI may limit MTF bets to curb volatility](https://www.moneycontrol.com/news/business/markets/nse-bse-groww-stocks-pare-gains-as-report-says-sebi-may-limit-mtf-bets-to-curb-volatility-14082228.html) | Moneycontrol | n7af8b4a453 |
 | 2026-11-17 | 1 | [Capital Market stocks shine: Angel One jumps 6%; Groww, NSE hit new highs](https://www.business-standard.com/markets/news/capital-market-stocks-shine-angel-one-jumps-6-groww-nse-hit-new-highs-126111700369_1.html) | Business Standard | n49b1eadaca |
-| 2026-11-17 | 0 | [Lenskart, Meesho, Groww, Eternal among top new age stocks attracting FII interest in September quarter](https://www.businesstoday.in/markets/stocks/story/lenskart-meesho-groww-eternal-among-top-new-age-stock-bets-by-fiis-in-september-quarter-567766-2026-11-17) | Business Today | nddab8efd0f |

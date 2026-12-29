@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 68 | 20 | 11 | 0.34 |
+| 2026-12 | 69 | 20 | 11 | 0.33 |
 | 2026-11 | 32 | 5 | 4 | 0.09 |
 | 2026-10 | 103 | 22 | 24 | -0.11 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -60,6 +60,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [HDFC Bank To Swiggy: Test Your Biz IQ!](https://www.rediff.com/business/report/hdfc-bank-to-swiggy-test-your-biz-iq/20261229.htm) | rediff.com | n6c6d5770a6 |
 | 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | n934b9c5baf |
 | 2026-12-25 | 0 | [Why is Swiggy offering up to ₹1,000 in rewards for scanning red objects? How to participate in the campaign](https://www.livemint.com/news/india/why-is-swiggy-offering-up-to-1-000-in-rewards-for-scanning-red-objects-how-to-participate-in-the-campaign-11798203545274.html) | Mint | n529b08b64a |
 | 2026-12-24 | 1 | ['Ad spend zero, sales zero': Raghav Chadha flags Zomato, Swiggy fees in Rajya Sabha as quick-commerce bills climb](https://www.livemint.com/news/india/ad-spend-zero-sales-zero-raghav-chadha-flags-zomato-swiggy-fees-in-rajya-sabha-as-quick-commerce-bills-climb-11798111557996.html) | Mint | n55abed1e37 |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-08 | 0 | [Swiggy's Instamart to shut operations in 10 tier-II, III cities days after trimming workforce](https://www.moneycontrol.com/news/business/startup/swiggy-s-instamart-to-shut-operations-in-10-tier-ii-iii-cities-days-after-trimming-workforce-14099076.html) | Moneycontrol | n99d35348ee |
 | 2026-12-08 | 0 | [Masters' Union University placements 2026: 4 students get ₹1 cr salary package offers; Swiggy, Zomato among top firms](https://www.livemint.com/companies/masters-union-university-placements-2026-4-students-get-1-cr-salary-package-offers-swiggy-zomato-among-top-firms-11796715471897.html) | Mint | n9e2fef1d01 |
 | 2026-12-04 | 0 | [Swiggy Share Price Today, Swiggy Stock Price Live NSE/BSE Updates](https://economictimes.indiatimes.com/swiggy-ltd/stocks/companyid-2232501.cms) | Economic Times | nabba2ee124 |
-| 2026-12-03 | -3 | [Swiggy shares slip 7%, approach 52 week low; here's why](https://www.businesstoday.in/markets/stocks/story/swiggy-shares-slip-7-approach-52-week-low-heres-why-570987-2026-12-03) | Business Today | nba81be7d45 |

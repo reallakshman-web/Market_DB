@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 152 | 25 | 15 | 0.07 |
+| 2026-12 | 154 | 25 | 15 | 0.06 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI Digital Banking Services Restored After Overnight Technical Glitch](https://www.freepressjournal.in/business/sbi-digital-banking-services-restored-after-overnight-technical-glitch) | freepressjournal.in | n4639b82454 |
+| 2026-12-29 | 0 | [MeitY: SBI Funds International to Manage $200 Million Global South Digital Public Infrastructure Fund, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/sbi-funds-international-to-manage-200-mn-social-impact-fund-for-dpi-adoption-in-global-south/137125910) | Economic Times | ndbc17f2b80 |
 | 2026-12-29 | 0 | [SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents](https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html) | Mint | na7fb904864 |
 | 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |
 | 2026-12-29 | 0 | [SBI Data Exposure On Dark Web Affects 4,280 Customers: Full Details](https://www.rediff.com/business/report/sbi-data-exposure-on-dark-web-affects-4280-customers/20261228.htm) | rediff.com | nd8f905449c |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-18 | 2 | [PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers](https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-rally-up-to-3-5-on-proposed-fdi-limit-hike-to-49-sbi-among-top-nifty-gainers-14106894.html) | Moneycontrol | n1524adbd62 |
 | 2026-12-18 | 2 | [BOI, PNB, Union Bank, Indian Bank, SBI shares surge on FDI limit hike report; key details](https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18) | Business Today | n1198d6bd00 |
 | 2026-12-18 | 0 | [Bank holiday today: Are SBI, HDFC branches in Shillong closed for death anniversary of U SoSo Tham on 18 December?](https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-branches-in-shillong-closed-for-death-anniversary-of-u-soso-tham-on-18-december-11797558438406.html) | Mint | n14fe1c332f |
-| 2026-12-18 | 0 | [Supreme Court stays Karnataka HC order, restrains SBI from selling Mallya's UBL shares](https://www.newindianexpress.com/states/karnataka/2026/Dec/17/supreme-court-stays-karnataka-hc-order-restrains-sbi-from-selling-mallyas-ubl-shares) | newindianexpress.com | nfef46d66dc |
-| 2026-12-17 | 0 | [Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank](https://www.livemint.com/money/personal-finance/planning-to-open-a-fixed-deposit-compare-revised-rates-for-general-and-senior-citizensat-sbi-hdfc-bank-indian-ba-11797512484757.html) | Mint | n31ba42408d |

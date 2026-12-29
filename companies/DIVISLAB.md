@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 2 | 0 | 1.00 |
+| 2026-12 | 5 | 3 | 0 | 1.20 |
 | 2026-11 | 9 | 8 | 0 | 2.00 |
 | 2026-10 | 4 | 0 | 1 | -0.50 |
 
@@ -26,6 +26,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [Divi's Labs Share Price: Divi's Labs zooms 51% from October low; hits new high in tepid market](https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html) | Business Standard | necf13ddee3 |
 | 2026-12-23 | 1 | [Divi's Labs, Acutaas, Data Patterns: Chadan Taparia is bullish on 3 stocks](https://www.business-standard.com/markets/news/divi-s-labs-acutaas-data-patterns-chadan-taparia-is-bullish-on-3-stocks-126122300095_1.html) | Business Standard | nbc55a1bd86 |
 | 2026-12-13 | 0 | [Divi's Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight](https://www.thehindubusinessline.com/portfolio/big-story/divis-labs-laurus-labs-anthem-biosciences-gland-pharma-and-sai-life-sciences-cdmo-sector-in-spotlight/article71805237.ece) | BusinessLine | nd60cf50fd8 |
 | 2026-12-03 | 0 | [F&O Radar: Bull Call Spread strategy for Divi's Laboratories till December 29 expiry](https://economictimes.indiatimes.com/markets/stocks/news/fo-radar-bull-call-spread-strategy-for-divis-laboratories-till-december-29-expiry/articleshow/136401617.cms) | Economic Times | n0c9ba3d303 |

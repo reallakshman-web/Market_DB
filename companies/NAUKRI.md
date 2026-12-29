@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 1 | 2 | -0.22 |
+| 2026-12 | 12 | 1 | 3 | -0.25 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 35 | 14 | 3 | 0.63 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -50,6 +50,9 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [Cyberattack: CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity incidents; here's what companies said](https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html) | Moneycontrol | nf136893331 |
+| 2026-12-29 | 0 | [Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/info-edge-bandhan-bank-creditaccess-grameen-shares-in-focus-after-cybersecurity-incidents-576070-2026-12-29) | Business Today | ncdf396952a |
+| 2026-12-29 | 0 | [Info Edge discloses cybersecurity incidents at Jeevansathi, Zwayam; Naukri unaffected](https://www.businesstoday.in/technology/story/info-edge-discloses-cybersecurity-incidents-at-jeevansathi-zwayam-naukri-unaffected-576061-2026-12-29) | Business Today | nc884aee2db |
 | 2026-12-28 | -2 | [Info Edge shares fall 3% as Trump's offshoring review risks India's $100 billion GCC industry. What may be at stake?](https://economictimes.indiatimes.com/markets/stocks/news/info-edge-shares-fall-3-as-trumps-offshoring-review-risks-indias-100-billion-gcc-industry-what-may-be-at-stake/articleshow/137097513.cms) | Economic Times | nbbdab35f64 |
 | 2026-12-23 | 0 | [Info Edge Share Price Today, Info Edge Stock Price Live NSE/BSE Updates](https://economictimes.indiatimes.com/info-edge-india-ltd/stocks/companyid-18352.cms) | Economic Times | n74d525a0d6 |
 | 2026-12-10 | -1 | [Naukri, HDFC AMC, Balrampur Chini: Top stocks to trade — Check key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/naukri-hdfc-amc-balrampur-chini-top-stocks-to-trade-check-key-levels-targets-stop-loss-572252-2026-12-10) | Business Today | n8e770e1304 |

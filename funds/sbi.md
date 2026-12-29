@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 1 | 1 | 0.13 |
+| 2026-12 | 16 | 1 | 1 | 0.13 |
 | 2026-11 | 16 | 9 | 0 | 0.63 |
 | 2026-10 | 16 | 4 | 2 | 0.25 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -47,6 +47,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [MeitY: SBI Funds International to Manage $200 Million Global South Digital Public Infrastructure Fund, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/sbi-funds-international-to-manage-200-mn-social-impact-fund-for-dpi-adoption-in-global-south/137125910) | Economic Times | ndbc17f2b80 |
 | 2026-12-29 | 0 | [SBI Funds International to manage $200 million Social Impact Fund](https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece) | BusinessLine | nc42fd0be54 |
 | 2026-12-22 | 3 | [Rs 711 crore block deal: SBI MF acquires 44 lakh shares worth Rs 711 crore in this multibagger stock via block deals](https://economictimes.indiatimes.com/markets/stocks/news/sbi-mf-acquires-44-lakh-shares-worth-rs-711-crore-in-this-multibagger-stock-via-block-deals/articleshow/136955947.cms) | Economic Times | nfdced55dbd |
 | 2026-12-22 | 0 | [SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology](https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html) | Moneycontrol | nbe38e5ae39 |

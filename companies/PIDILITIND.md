@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 4 | 1 | 0.50 |
+| 2026-12 | 7 | 4 | 1 | 0.43 |
 | 2026-11 | 6 | 1 | 0 | 0.17 |
 | 2026-10 | 7 | 2 | 0 | 0.43 |
 | 2026-09 | 3 | 2 | 0 | 0.67 |
@@ -28,6 +28,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [BEL, Eicher among 38 Nifty 500 stocks on 6-yr winning run; Pidilite hits 15](https://www.business-standard.com/markets/news/bel-eicher-among-38-nifty-500-stocks-on-6-yr-winning-run-pidilite-hits-15-126122900203_1.html) | Business Standard | n8b78edc490 |
 | 2026-12-19 | -1 | [Pidilite's Sudhanshu Vats believes in taking risks and exploring all options](https://www.livemint.com/mint-lounge/business-of-life/sudhanshu-vats-pidilite-career-path-11797526940111.html) | Mint | n34aa1f4d18 |
 | 2026-12-14 | 1 | [HUL, Nykaa, Pidilite, Trent: HSBC Global on growth outlook of four consumer stocks](https://www.businesstoday.in/markets/stocks/story/hul-nykaa-pidilite-trent-hsbc-global-on-growth-outlook-of-four-consumer-stocks-573073-2026-12-14) | Business Today | nc6cc3c0b7c |
 | 2026-12-11 | 0 | [Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html) | Moneycontrol | n4366be88fd |

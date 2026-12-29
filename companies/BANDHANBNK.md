@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 0 | 0 | 0.00 |
+| 2026-12 | 13 | 0 | 3 | -0.31 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 11 | 0 | 0.77 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -36,6 +36,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -2 | [Bandhan Bank shares plunge over 2% after cybersecurity incident disclosure](https://www.business-standard.com/markets/news/bandhan-bank-shares-plunge-over-2-after-cybersecurity-incident-disclosure-126122900301_1.html) | Business Standard | n3a4d7df24e |
+| 2026-12-29 | -1 | [Cyberattack strikes bank again! Bandhan Bank shares fall after private lender detects cybersecurity incident](https://economictimes.indiatimes.com/markets/stocks/news/cyberattack-strikes-again-bandhan-bank-shares-in-focus-after-private-lender-detects-cybersecurity-incident/articleshow/137127173.cms) | Economic Times | n76bd3e7e4f |
+| 2026-12-29 | 0 | [Bandhan Bank Detects Cybersecurity Incident, Says Operations Unaffected](https://www.freepressjournal.in/business/bandhan-bank-detects-cybersecurity-incident-says-operations-unaffected) | freepressjournal.in | na7ba81abe4 |
+| 2026-12-29 | -1 | [Cyberattack: CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity incidents; here's what companies said](https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html) | Moneycontrol | nf136893331 |
+| 2026-12-29 | 0 | [Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected](https://news.webindia123.com/news/Articles/Business/20261229/4537908.html) | webindia123.com | n23adb861fd |
+| 2026-12-29 | 0 | [Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/info-edge-bandhan-bank-creditaccess-grameen-shares-in-focus-after-cybersecurity-incidents-576070-2026-12-29) | Business Today | ncdf396952a |
 | 2026-12-29 | 0 | [Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far](https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html) | Mint | na0b03724e6 |
 | 2026-12-29 | 0 | [Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement](https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html) | Mint | n4ddffb9edb |
 | 2026-12-29 | 0 | [Bandhan Bank detects cyber incident: What it means for your account, UPI and digital transactions](https://www.businesstoday.in/industry/banks/story/bandhan-bank-detects-cyber-incident-what-it-means-for-your-account-upi-and-digital-transactions-576059-2026-12-29) | Business Today | nd04a9fe364 |

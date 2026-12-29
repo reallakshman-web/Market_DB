@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 118 | 15 | 16 | 0.05 |
+| 2026-12 | 119 | 15 | 16 | 0.05 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [HDFC Bank To Swiggy: Test Your Biz IQ!](https://www.rediff.com/business/report/hdfc-bank-to-swiggy-test-your-biz-iq/20261229.htm) | rediff.com | n6c6d5770a6 |
 | 2026-12-29 | 0 | [HDFC Bank Glitches, Axis Bank Cyber Attack Impact Financial Services](https://www.rediff.com/business/report/hdfc-bank-glitch-axis-bank-cyber-attack-core-services-safe/20261228.htm) | rediff.com | n4919cb565e |
 | 2026-12-28 | 0 | [HDFC Bank merchant app, soundbox services hit by technical glitch; core banking unaffected](https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-merchant-app-soundbox-services-hit-by-technical-glitch-core-banking-unaffected/articleshow/137108330.cms) | Economic Times | nd334a8eadc |
 | 2026-12-28 | 0 | [HDFC Bank says no cyber attack after merchant services face disruption from third party provider](https://www.businesstoday.in/industry/banks/story/hdfc-bank-says-no-cyber-attack-after-merchant-services-face-disruption-from-third-party-provider-575925-2026-12-28) | Business Today | n1f183a216d |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-14 | 0 | [HDFC Bank, ICICI Bank, Canara Bank SMS alert rules to change from January 2027: What customers need to know](https://www.businesstoday.in/personal-finance/banking/story/hdfc-bank-icici-bank-canara-bank-sms-alert-rules-to-change-from-january-2027-what-customers-need-to-know-572821-2026-12-14) | Business Today | n8bf1bee449 |
 | 2026-12-13 | 0 | [HDFC Bank customers receive duplicate November transaction alerts: What happened and what should you do?](https://www.livemint.com/money/hdfc-bank-customers-receive-duplicate-november-transaction-alerts-what-happened-and-what-should-you-do-11797173706277.html) | Mint | n0934232e0c |
 | 2026-12-13 | 1 | [₹122 lakh crore wealth created over 2021-26! HDFC Bank, TCS, Nestle — Check top 10 most attractive stocks for investors](https://www.livemint.com/market/stock-market-news/wealth-creation-122-lakh-crore-2021-26-hdfc-bank-tcs-nestle-check-top-10-most-attractive-stocks-investors-motilal-oswal-11797155682994.html) | Mint | n4fcb71a85e |
-| 2026-12-13 | 0 | [Old HDFC Bank Debit Alerts Spark Panic Among Customers, Here's What Happened & What You Should Do](https://www.freepressjournal.in/business/old-hdfc-bank-debit-alerts-spark-panic-among-customers-heres-what-happened-what-you-should-do) | freepressjournal.in | n0a7aaf429b |
