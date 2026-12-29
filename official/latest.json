@@ -2,6 +2,13 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64273",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273"
+  },
+  {
    "id": "rbi64272",
    "day": "2026-12-29",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Cabinet-delegated alternative mechanism approves asset monetisation proposals of Central Public Sector Enterprises (CPSEs) worth over ₹1,162 crore",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344230&lang=1&reg=20"
-  },
-  {
-   "id": "pib2343633",
-   "day": "2026-11-30",
-   "office": "Ministry of Finance",
-   "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343633&lang=1&reg=20"
   }
  ]
 }

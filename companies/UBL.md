@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-12 | 4 | 0 | 0 | 0.00 |
 | 2026-11 | 4 | 1 | 1 | -0.25 |
 | 2026-10 | 10 | 7 | 1 | 1.60 |
 
@@ -26,6 +26,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Carlsberg vs United Breweries: Which beer stock deserves a place in your portfolio?](https://www.livemint.com/market/stock-market-news/carlsberg-vs-united-breweries-which-beer-stock-deserves-a-place-in-your-portfolio-11798454123407.html) | Mint | nee4f616d35 |
 | 2026-12-22 | 0 | [United Breweries Limited Introduces Kingfisher Smooth in Meghalaya](https://www.equitybulls.com/news/381060/united-breweries-limited-introduces-kingfisher-smooth) | equitybulls.com | n0e8bea9b6f |
 | 2026-12-17 | 0 | [Carlsberg India vs United Breweries: How soon-to-be-listed Tuborg beer-maker stacks up against listed Kingfisher-maker](https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-vs-united-breweries-how-soon-to-be-listed-tuborg-beer-maker-stacks-up-against-listed-kingfisher-maker/articleshow/136814695.cms) | Economic Times | n590396ab0a |
 | 2026-12-14 | 0 | [United Breweries secures rights for indigenous UB-301 barley to cut premium imports](https://economictimes.indiatimes.com/industry/cons-products/liquor/united-breweries-secures-rights-for-indigenous-ub-301-barley-to-cut-premium-imports/articleshow/136727009.cms) | Economic Times | nc18c596c11 |

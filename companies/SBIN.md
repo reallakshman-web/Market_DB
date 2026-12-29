@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 154 | 25 | 15 | 0.06 |
+| 2026-12 | 158 | 25 | 16 | 0.06 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | owners | ncee68149f3 |
 | 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | capital | nbf6a19007e |
 | 2026-12-25 | 0 | [SBI Raises ₹10,000 Crore Through 10-Year Infra Bonds At 7.86% Coupon Rate](https://www.freepressjournal.in/business/sbi-raises-10000-crore-through-10-year-infra-bonds-at-786-coupon-rate) | freepressjournal.in | capital | nfa2d4d3584 |
 | 2026-12-24 | 0 | [SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon](https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html) | Business Standard | capital | n2c8a50bb2e |
@@ -54,12 +55,15 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | 0 | [HC impleads CBI for assistance over SBI sanctioning ₹500 crore loan to M/s Sem India Fab](https://www.thehindu.com/news/national/telangana/hc-impleads-cbi-for-assistance-over-sbi-sanctioning-500-crore-loan-to-ms-sem-india-fab/article71751590.ece) | The Hindu | regulator | nc2593f58d2 |
 | 2026-11-25 | 1 | [RBI approves SBI Mutual Fund to acquire up to 9.99% stake in South Indian Bank](https://dailypioneer.com/india/rbi-approves-sbi-mutual-fund-to-acquire-up-to-999-stake-in-south-indian-bank) | dailypioneer.com | deal | n4e094b890d |
 | 2026-11-24 | 0 | [Chandigarh apple trader's Rs 14.64 lakh claim rejected after truck accident over 3.31pm loading time, consumer commission orders SBI General Insurance to pay with 9% interest](https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-apple-traders-rs-14-64-lakh-claim-rejected-after-truck-accident-over-3-31pm-loading-time-consumer-commission-orders-sbi-general-insurance-to-pay-with-9-interest/articleshow/136135097.cms) | Times of India | order | n257f6b2b5b |
-| 2026-11-24 | 1 | [South Indian Bank shares in focus as RBI approves SBI Mutual Fund to acquire up to 9.99% stake; stock up 612% in 5 years](https://www.livemint.com/market/stock-market-news/south-indian-bank-shares-in-focus-as-rbi-approves-sbi-mutual-fund-to-acquire-up-to-9-99-stake-stock-up-612-in-5-years-11795526894476.html) | Mint | deal | n757e12f694 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
+| 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | ncee68149f3 |
+| 2026-12-29 | 0 | [South Korea visa rules 2027: HDFC Infinia, ICICI Emeralde and SBI Aurum cardholders get ITR exemption](https://www.moneycontrol.com/news/business/personal-finance/beyond-rewards-and-lounge-access-hdfc-infinia-icici-emeralde-and-sbi-aurum-can-now-simplify-south-korea-visa-applications-14112957.html) | Moneycontrol | n9957a73ba0 |
+| 2026-12-29 | -1 | [SBI digital services restored after overnight outage; shares slip over 1%](https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece) | The Hindu | n2a99ce39f5 |
 | 2026-12-29 | 0 | [SBI Digital Banking Services Restored After Overnight Technical Glitch](https://www.freepressjournal.in/business/sbi-digital-banking-services-restored-after-overnight-technical-glitch) | freepressjournal.in | n4639b82454 |
 | 2026-12-29 | 0 | [MeitY: SBI Funds International to Manage $200 Million Global South Digital Public Infrastructure Fund, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/sbi-funds-international-to-manage-200-mn-social-impact-fund-for-dpi-adoption-in-global-south/137125910) | Economic Times | ndbc17f2b80 |
 | 2026-12-29 | 0 | [SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents](https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html) | Mint | na7fb904864 |
@@ -116,7 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-19 | 0 | [Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-four-days-21-27-december-check-rbi-calendar-christmas-sunday-11797645279909.html) | Mint | nb82b9f03bc |
 | 2026-12-19 | 0 | [Saturday bank holiday: Are SBI, HDFC Bank, ICICI Bank and others open or closed today, December 19, 2026?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-are-sbi-hdfc-bank-icici-bank-and-others-open-or-closed-today-december-19-2026/articleshow/136786242.cms) | Economic Times | na4ee7bc456 |
 | 2026-12-18 | 0 | [Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors](https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece) | BusinessLine | n2e002b48ff |
-| 2026-12-18 | 0 | [Vijay Mallya debt case: SC stays Karnataka HC order favouring Diageo over SBI-led lenders](https://www.newindianexpress.com/business/2026/Dec/18/vijay-mallya-case-sc-stays-karnataka-hc-order-favouring-diageo-over-sbi-led-lenders) | newindianexpress.com | n0bb066d93e |
-| 2026-12-18 | 2 | [PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers](https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-rally-up-to-3-5-on-proposed-fdi-limit-hike-to-49-sbi-among-top-nifty-gainers-14106894.html) | Moneycontrol | n1524adbd62 |
-| 2026-12-18 | 2 | [BOI, PNB, Union Bank, Indian Bank, SBI shares surge on FDI limit hike report; key details](https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18) | Business Today | n1198d6bd00 |
-| 2026-12-18 | 0 | [Bank holiday today: Are SBI, HDFC branches in Shillong closed for death anniversary of U SoSo Tham on 18 December?](https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-branches-in-shillong-closed-for-death-anniversary-of-u-soso-tham-on-18-december-11797558438406.html) | Mint | n14fe1c332f |

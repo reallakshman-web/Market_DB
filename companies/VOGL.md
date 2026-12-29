@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 1 | -1.50 |
+| 2026-12 | 3 | 0 | 2 | -1.33 |
 | 2026-11 | 2 | 2 | 0 | 2.00 |
 | 2026-10 | 6 | 2 | 1 | 0.50 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | -1 | [Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra and why did he resign?](https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html) | Mint | management | n10d472a57a |
 | 2026-11-23 | 3 | [United Drilling Tools Wins ₹1.73 Crore Order From Vedanta Oil and Gas](https://www.equitybulls.com/news/379404/united-drilling-tools-wins-1-73-crore-order) | equitybulls.com | order | ndcfcad9573 |
 | 2026-11-02 | 1 | [Vedanta Oil and Gas shares jump 14% in 2 days, m-cap swells by Rs 1,600 crore after Q2 results](https://economictimes.indiatimes.com/markets/stocks/news/vedanta-oil-and-gas-shares-jump-14-in-2-days-m-cap-swells-by-rs-1600-crore-after-q2-results/articleshow/135448408.cms) | Economic Times | results | nb809d507ac |
 | 2026-10-30 | 0 | [Vedanta Oil and Gas Shares Jump 12% to ₹31.18 Despite 21% QoQ Fall in Q2 FY27 Net Profit; Here's Why](https://www.indiainfoline.com/news/companies/vedanta-oil-and-gas-shares-jump-12-to-31-18-despite-21-qoq-fall-in-q2-fy27-net-profit-heres-why) | indiainfoline.com | results | n3c7c82bb58 |
@@ -28,6 +29,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra and why did he resign?](https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html) | Mint | n10d472a57a |
 | 2026-12-29 | 0 | [Vedanta Oil and Gas Ltd Share Price Today, VOGL Share Price NSE, BSE](https://www.businesstoday.in/stocks/vedanta-oil-and-gas-ltd-vogl-share-price-537617) | Business Today | n33b6bf4f48 |
 | 2026-12-21 | -3 | [Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views](https://www.livemint.com/market/stock-market-news/vedanta-oil-and-gas-shares-anil-agarwal-owned-stock-crashes-6-opportunity-to-buy-or-wait-for-more-dip-experts-views-11797837250402.html) | Mint | nf3d0b3927f |
 | 2026-11-23 | 3 | [United Drilling Tools Wins ₹1.73 Crore Order From Vedanta Oil and Gas](https://www.equitybulls.com/news/379404/united-drilling-tools-wins-1-73-crore-order) | equitybulls.com | ndcfcad9573 |

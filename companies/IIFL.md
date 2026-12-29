@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 32 | 2 | 21 | -1.13 |
+| 2026-12 | 33 | 2 | 22 | -1.15 |
 | 2026-11 | 65 | 13 | 6 | 0.09 |
 | 2026-10 | 10 | 3 | 0 | 0.50 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | -2 | [IIFL Finance shares fall 2%; Blackstone commitment cheers brokerages, but tax concerns remain; HSBC sees 66% upside](https://www.moneycontrol.com/news/business/markets/iifl-finance-shares-fall-2-blackstone-commitment-cheers-brokerages-but-tax-concerns-remain-hsbc-sees-66-upside-check-target-prices-14113015.html) | Moneycontrol | target | ncbb0df38be |
 | 2026-12-29 | 1 | [IIFL Finance shares jump 3% as Blackstone reaffirms Rs 5,000 crore investment despite tax overhang; Motilal Oswal revises target price](https://economictimes.indiatimes.com/markets/stocks/news/iifl-finance-shares-jump-3-as-blackstone-reaffirms-rs-5000-crore-investment-despite-tax-overhang-motilal-oswal-revises-target-price/articleshow/137127458.cms) | Economic Times | target | nb8f568f676 |
 | 2026-12-24 | -1 | [IIFL Finance says court stays proceedings over $1 bn penalty](https://www.vccircle.com/iiflfinance-says-court-stays-proceedings-over-1-bn-penalty) | vccircle.com | regulator | nfbc3450d1b |
 | 2026-12-24 | 0 | [Extremely confident that no penalty is leviable: IIFL Finance MD Jain](https://www.business-standard.com/companies/news/extremely-confident-that-no-penalty-is-leviable-iifl-finance-md-jain-126122301198_1.html) | Business Standard | regulator | na4729cc0e2 |
@@ -53,12 +54,12 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-18 | 0 | [Block deal: Rs 3,454 crore IIFL Finance shares may change hands at 4% discount; seller details](https://www.businesstoday.in/markets/stocks/story/block-deal-rs-3454-crore-iifl-finance-shares-may-change-hands-at-4-discount-seller-details-568042-2026-11-18) | Business Today | owners | nd38b28c0b6 |
 | 2026-11-18 | 0 | [Fairfax to sell 13% via 3.4k cr block deal, exit IIFL Finance](https://timesofindia.indiatimes.com/business/india-business/fairfax-to-sell-13-via-3-4k-cr-block-deal-exit-iifl-finance/articleshow/135944596.cms) | Times of India | owners | n6757b7a80b |
 | 2026-11-17 | 0 | [Fairfax to exit IIFL Finance via ₹3,454-crore block deal at ₹611 a share](https://www.business-standard.com/industry/news/fairfax-to-exit-iifl-finance-via-3-454-crore-block-deal-at-611-a-share-126111701181_1.html) | Business Standard | owners | n82489921cb |
-| 2026-11-17 | 0 | [Fairfax to put entire 13.25% stake in IIFL Finance on the block after IDBI acquisition](https://www.livemint.com/companies/fairfax-puts-entire-370-mn-iifl-finance-stake-on-the-block-after-idbi-acquisition-11794920000664.html) | Mint | deal | nbcc687e5f0 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -2 | [IIFL Finance shares fall 2%; Blackstone commitment cheers brokerages, but tax concerns remain; HSBC sees 66% upside](https://www.moneycontrol.com/news/business/markets/iifl-finance-shares-fall-2-blackstone-commitment-cheers-brokerages-but-tax-concerns-remain-hsbc-sees-66-upside-check-target-prices-14113015.html) | Moneycontrol | ncbb0df38be |
 | 2026-12-29 | 1 | [IIFL Finance shares jump 3% as Blackstone reaffirms Rs 5,000 crore investment despite tax overhang; Motilal Oswal revises target price](https://economictimes.indiatimes.com/markets/stocks/news/iifl-finance-shares-jump-3-as-blackstone-reaffirms-rs-5000-crore-investment-despite-tax-overhang-motilal-oswal-revises-target-price/articleshow/137127458.cms) | Economic Times | nb8f568f676 |
 | 2026-12-28 | 0 | [Blackstone to proceed with IIFL Finance investment despite tax proceedings](https://www.business-standard.com/companies/news/blackstone-to-proceed-with-iifl-finance-investment-despite-tax-proceedings-126122801148_1.html) | Business Standard | n0ac47375b0 |
 | 2026-12-28 | -1 | [IIFL Finance says Rs 9,292 crore tax notice based on aggregation of gold loan repayments](https://www.moneycontrol.com/news/business/banks/iifl-finance-says-rs-9-292-crore-tax-notice-based-on-aggregation-of-gold-loan-repayments-14112617.html) | Moneycontrol | n5a8bb03dd5 |
@@ -118,4 +119,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-18 | 1 | [IIFL Finance shares jump 5% after 13% stake changes hands in block deal, Fairfax likely seller](https://economictimes.indiatimes.com/markets/stocks/news/iifl-finance-shares-jump-5-after-13-stake-changes-hands-in-block-deal-fairfax-likely-seller/articleshow/135948021.cms) | Economic Times | n52dc28a630 |
 | 2026-11-18 | 0 | [Stocks to watch, Nov 18: ArMee Info, IIFL Finance, RITES, Supreme Petrochem, Glenmark, Mankind Pharma, Ashok Buildcon, Advait Energy, Apollo Micro, Nykaa](https://www.thehindubusinessline.com/markets/stock-markets/stocks-to-watch-nov-18-armee-info-iifl-finance-rites-supreme-petrochem-glenmark-mankind-pharma-ashok-buildcon-advait-energy-apollo-micro-nykaa/article71714363.ece) | BusinessLine | n4999b83cca |
 | 2026-11-18 | 0 | [GIFT Nifty down 151 pts; HCL Tech, IIFL Finance, Cipla, Groww, RITES, Tatas among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-151-pts-hcl-tech-iifl-finance-cipla-groww-rites-tatas-among-top-stocks-in-focus-568037-2026-11-18) | Business Today | nf4969f315f |
-| 2026-11-18 | 0 | [Block deal: Rs 3,454 crore IIFL Finance shares may change hands at 4% discount; seller details](https://www.businesstoday.in/markets/stocks/story/block-deal-rs-3454-crore-iifl-finance-shares-may-change-hands-at-4-discount-seller-details-568042-2026-11-18) | Business Today | nd38b28c0b6 |

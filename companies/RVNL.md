@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 9 | 0 | 0.88 |
+| 2026-12 | 17 | 10 | 0 | 0.88 |
 | 2026-11 | 19 | 8 | 2 | 0.47 |
 | 2026-10 | 14 | 2 | 0 | 0.43 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 1 | [RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date](https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html) | Mint | payout | n8ecea41ddd |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | payout | ne3498e94ed |
 | 2026-12-25 | 1 | [Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns](https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html) | Mint | payout | n43a8f67255 |
 | 2026-12-25 | 2 | [Rail Vikas Nigam Ltd approves interim dividend of Rs. 1](https://www.equitybulls.com/news/381253/rail-vikas-nigam-ltd-approves-interim-dividend-rs) | equitybulls.com | payout | na4e1619503 |
@@ -42,6 +43,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date](https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html) | Mint | n8ecea41ddd |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
 | 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |

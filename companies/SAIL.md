@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 36 | 3 | 4 | 0.03 |
+| 2026-12 | 37 | 3 | 4 | 0.03 |
 | 2026-11 | 12 | 0 | 2 | -0.33 |
 | 2026-10 | 22 | 7 | 0 | 0.68 |
 | 2026-09 | 12 | 2 | 0 | 0.17 |
@@ -50,6 +50,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-22 | 3 | [Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns](https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html) | Mint | n73c09d49ea |
 | 2026-12-16 | 1 | [INOXAP expands SAIL partnership with new gas supply deal for Bhilai plant](https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html) | Business Standard | n2a05416161 |
 | 2026-12-15 | 0 | [Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price](https://www.livemint.com/market/stock-market-news/tata-steel-sail-jindal-steel-jsw-steel-kotaks-top-stocks-to-buy-from-metal-sector-for-30-returns-with-target-price-11797330340219.html) | Mint | n2b7a744ca4 |
@@ -109,4 +110,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-23 | 0 | [Steel Sector Report - Metals & Mining - Addressing key investor debates; Prefer JSW Steel, ArcelorMittal, and SAIL - Aditya Birla Money Limited](https://www.equitybulls.com/news/377540/steel-sector-report-metals-mining-addressing-key-investor-debates-prefer-jsw-ste) | equitybulls.com | n54032ae18d |
 | 2026-10-12 | 1 | [SAIL, HZL, Jindal Steel, Tata Steel, Nalco, Hindalco shares jump up to 3%; top stock pick](https://www.businesstoday.in/markets/stocks/story/sail-hindustan-zinc-jindal-steel-tata-steel-nalco-hindalco-shares-jump-up-to-3-top-stock-pick-560941-2026-10-12) | Business Today | nca938f547e |
 | 2026-10-10 | 0 | [SEPC inks ₹854 cr-order with SAIL in West Bengal - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sepc-inks-854-cr-order-with-sail-in-west-bengal/article71567802.ece) | BusinessLine | n1a3f6b0547 |
-| 2026-10-09 | 1 | [Rs 1,024-crore market cap, Rs 10,000-crore order book: This penny stock jumps 11% after SAIL deal](https://economictimes.indiatimes.com/markets/stocks/news/rs-1024-crore-market-cap-rs-10000-crore-order-book-this-penny-stock-jumps-11-after-sail-deal/articleshow/134827035.cms) | Economic Times | nfbf2f237fd |

@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 65 | 7 | 22 | -0.25 |
+| 2026-12 | 66 | 7 | 22 | -0.24 |
 | 2026-11 | 84 | 53 | 3 | 1.20 |
 | 2026-10 | 192 | 43 | 17 | 0.27 |
 | 2026-09 | 8 | 1 | 1 | 0.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [RIL shares: Rs 1,200 1,175 key accumulation zone, says Vishnukant Upadhyay](https://www.businesstoday.in/markets/stocks/story/ril-shares-rs-1200-1175-key-accumulation-zone-says-vishnukant-upadhyay-576186-2026-12-29) | Business Today | ndda7fbf387 |
 | 2026-12-27 | 0 | [YEARENDERS 2026: (left to right) Salman Khan and Varun Dhawan during a press conference for the IIFA Awards in Mumbai on October 22. Singer and Fenty Beauty CEO and Co-Founder Rihanna along with Reliance Industries Non-Executive Director Is](https://theshillongtimes.com/2026/12/27/yearenders-2026-left-to-right-salman-khan-and-varun-dhawan-during-a-press-conference-for-the-iifa-awards-in-mumbai-on-october-22-singer-and-fenty-beauty-ceo-and-co-founder-rihanna-along-with-relia/) | theshillongtimes.com | n7e137388ee |
 | 2026-12-25 | 0 | [Former bureaucrat seeks details of RIL's ₹16,371 cr settlement with Centre](https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html) | Business Standard | na40d0b26d6 |
 | 2026-12-24 | 0 | [Ex-bureaucrat seeks disclosure of ₹16,371 cr RIL gas migration settlement](https://www.business-standard.com/industry/news/ex-bureaucrat-seeks-disclosure-of-16-371-cr-ril-gas-migration-settlement-126122400493_1.html) | Business Standard | nc5062654b0 |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-05 | 0 | [F&O Talk: 26,100 remains key resistance level for Nifty, says Sudeep Shah; gives RIL, HDFC Bank and 5 stocks for next week](https://economictimes.indiatimes.com/markets/expert-view/fo-talk-26100-remains-key-resistance-level-for-nifty-says-sudeep-shah-gives-ril-hdfc-bank-and-5-stocks-for-next-week/articleshow/136478375.cms) | Economic Times | nefce740fbd |
 | 2026-12-04 | 0 | [Reliance Industries Seen Delivering 18% Earnings CAGR Through FY29: Report](https://www.businessworld.in/article/reliance-industries-seen-delivering-18-earnings-cagr-through-fy29-report-636744) | businessworld.in | n059258cb86 |
 | 2026-12-04 | 1 | [Reliance Industries poised for multi-year earnings breakout, 18 pc CAGR growth seen: Morgan Stanley](https://aninews.in/news/business/reliance-industries-poised-for-multi-year-earnings-breakout-18-pc-cagr-growth-seen-morgan-stanley20261204171506/) | aninews.in | n7712d8a66b |
-| 2026-12-04 | 0 | [Morgan Stanley Reliance target price: Reliance Industries shares can breakout after a decade: Why Morgan Stanley gave Rs 1,706 target price](https://economictimes.indiatimes.com/markets/stocks/news/reliance-industries-shares-can-breakout-after-a-decade-why-morgan-stanley-gave-rs-1706-target-price/articleshow/136451322.cms) | Economic Times | n169483b9c9 |

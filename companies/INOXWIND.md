@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 2 | 0 | 1.00 |
+| 2026-12 | 5 | 2 | 2 | 0.00 |
 | 2026-11 | 9 | 1 | 4 | -0.67 |
 | 2026-10 | 4 | 1 | 2 | 0.00 |
 
@@ -25,6 +25,8 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | -1 | [Inox Wind falls most in six weeks, hits Rs 50 mark; what's next?](https://www.businesstoday.in/markets/stocks/story/inox-wind-falls-most-in-six-weeks-hits-rs-50-mark-whats-next-576183-2026-12-29) | Business Today | n94e78b3909 |
+| 2026-12-29 | -2 | [Down 59% in 2026! Inox Wind shares fall 6% today on profit booking](https://www.livemint.com/market/stock-market-news/down-59-in-2026-inox-wind-shares-fall-6-today-on-profit-booking-what-should-investors-do-11798522956249.html) | Mint | n93ea6b0ce2 |
 | 2026-12-28 | 2 | [Tenneco Clean Air, Suzlon Energy, Inox Wind shares rally up to 15% as government begins assessment of 25 GW legacy wind projects](https://www.moneycontrol.com/news/business/markets/tenneco-clean-air-suzlon-energy-inox-wind-shares-rally-up-to-15-as-government-begins-assessment-of-25-gw-legacy-wind-projects-14112512.html) | Moneycontrol | n3c9864a95b |
 | 2026-12-27 | 0 | [Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html) | Mint | n0dfa6b0e59 |
 | 2026-12-15 | 1 | [Inox Wind shares in a free fall; analyst on road to recovery toward Rs 75 mark](https://www.businesstoday.in/markets/stocks/story/inox-wind-shares-in-a-free-fall-analyst-on-road-to-recovery-toward-rs-75-mark-573384-2026-12-15) | Business Today | nd2a82facc4 |

@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 1 | 0 | 1.00 |
 | 2026-11 | 4 | 1 | 0 | 0.25 |
 | 2026-10 | 29 | 5 | 3 | 0.14 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -33,6 +33,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 2 | [Sagility shares gain 2% as Kotak sees up to 42% upside, expects double-digit organic growth to sustain](https://www.moneycontrol.com/news/business/markets/sagility-shares-gain-2-as-kotak-sees-42-upside-expects-double-digit-organic-growth-to-sustain-14112977.html) | Moneycontrol | n93f3b17269 |
 | 2026-12-06 | 0 | [Best 3 stocks to buy under ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html) | Mint | n1e2c6965d2 |
 | 2026-11-26 | 1 | [Rupee rebound is bad news for IT stocks. Jefferies sees rerating potential only for Infosys, Sagility](https://economictimes.indiatimes.com/markets/stocks/news/rupee-rebound-is-bad-news-for-it-stocks-jefferies-sees-rerating-potential-only-for-infosys-sagility/articleshow/136181612.cms) | Economic Times | n01b1ac83e7 |
 | 2026-11-22 | 0 | [Best 3 stocks to buy under ₹100: IDFC First Bank, Jayaswal Neco Industries, Sagility by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-idfc-first-bank-jayaswal-neco-industries-sagility-by-sumeet-bagadia-targets-sl-11795278599364.html) | Mint | n3f765f1d5d |

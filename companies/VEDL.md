@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 50 | 12 | 5 | 0.20 |
+| 2026-12 | 51 | 12 | 5 | 0.20 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -60,6 +60,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | nd8d031589a |
 | 2026-12-29 | 0 | [Vedanta Group: CFOs of two demerged companies step down; what we know](https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29) | Business Today | nfe9540f678 |
 | 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-27 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://aninews.in/news/business/pv-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon20261127165015/) | aninews.in | n62fd983a32 |
 | 2026-11-27 | 2 | [Sensex, Nifty down today but ​Hindustan Zinc, Vedanta Aluminium to Vedanta Power are rising - Vedanta boost reason here](https://www.livemint.com/market/stock-market-news/sensex-nifty-down-today-but-hindustan-zinc-vedanta-aluminium-to-vedanta-power-are-rising-vedanta-boost-reason-here-11795752280141.html) | Mint | nf3bc45f6bb |
 | 2026-11-24 | 0 | [Vedanta seeks premium over imported LNG prices for Rajasthan gas sale](https://www.business-standard.com/companies/news/vedanta-seeks-premium-over-imported-lng-prices-for-rajasthan-gas-sale-126112400426_1.html) | Business Standard | n4e89c2772f |
-| 2026-11-24 | 0 | [Vedanta seeks premium over LNG price for 1.8 mmscmd gas from Rajasthan block](https://www.thehindubusinessline.com/companies/vedanta-seeks-premium-over-lng-price-for-18-mmscmd-gas-from-rajasthan-block/article71737794.ece) | BusinessLine | n234c8e77e5 |

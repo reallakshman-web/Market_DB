@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 1 | 1 | 0.07 |
+| 2026-12 | 16 | 1 | 1 | 0.06 |
 | 2026-11 | 26 | 2 | 2 | 0.08 |
 | 2026-10 | 48 | 17 | 1 | 0.52 |
 | 2026-09 | 4 | 0 | 1 | -0.25 |
@@ -15,6 +15,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [RWA flags commercial use of DLF-4 club; DTCP orders inspection, developer denies charge, ETRealty](https://realty.economictimes.indiatimes.com/news/commercial/dtcp-orders-inspection-of-dlf-4-club-after-rwa-raises-commercial-use-concerns-builder-rejects-claim/137127595) | Economic Times | order | nfdf0c74e03 |
 | 2026-12-24 | -2 | [DLF Primus: Supreme Court Orders CBI Probe into Haryana Civic Bodies Over Real Estate Failures, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/slack-haryana-civic-bodies-hurting-homebuyers-supreme-court/137001624) | Economic Times | regulator | ndc9a7d29b6 |
 | 2026-12-09 | 0 | [Parag Parikh Flexi Cap Fund raises stake in Coal India, DLF and 8 others, cuts exposure in 2 stocks](https://economictimes.indiatimes.com/mf/analysis/parag-parikh-flexi-cap-fund-raises-stake-in-coal-india-dlf-and-8-others-cuts-exposure-in-2-stocks/articleshow/136584304.cms) | Economic Times | deal, capital | n9096f24054 |
 | 2026-12-03 | 0 | ['Turned a blind eye': SC slams Haryana govt over DLF's The Primus project, orders audit](https://www.newindianexpress.com/india/2026/Dec/03/turned-a-blind-eye-sc-slams-haryana-govt-over-dlfs-the-primus-project-orders-audit) | newindianexpress.com | order | n498b96531a |
@@ -48,6 +49,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [RWA flags commercial use of DLF-4 club; DTCP orders inspection, developer denies charge, ETRealty](https://realty.economictimes.indiatimes.com/news/commercial/dtcp-orders-inspection-of-dlf-4-club-after-rwa-raises-commercial-use-concerns-builder-rejects-claim/137127595) | Economic Times | nfdf0c74e03 |
 | 2026-12-24 | -2 | [DLF Primus: Supreme Court Orders CBI Probe into Haryana Civic Bodies Over Real Estate Failures, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/slack-haryana-civic-bodies-hurting-homebuyers-supreme-court/137001624) | Economic Times | ndc9a7d29b6 |
 | 2026-12-22 | 0 | [Bhumi Pednekar buys Rs 5 crore luxury apartment in DLF's The Westpark in Mumbai's Andheri West](https://www.businesstoday.in/real-estate/story/bhumi-pednekar-buys-rs-5-crore-luxury-apartment-in-dlfs-the-westpark-in-mumbais-andheri-west-575033-2026-12-22) | Business Today | ndb6ea2a1e4 |
 | 2026-12-19 | 0 | [F&O Strategy: Consider strangle on DLF - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/commodity-analysis/fo-strategy-consider-strangle-on-dlf/article71834542.ece) | BusinessLine | nb3cea1634d |
@@ -107,4 +109,3 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 | 2026-10-18 | 0 | [DLF plans Rs 58,000-crore luxury housing launches over next 2-3 years](https://www.moneycontrol.com/news/business/real-estate/dlf-plans-rs-58-000-crore-luxury-housing-launches-over-next-2-3-years-14054783.html) | Moneycontrol | nd1d34d7368 |
 | 2026-10-18 | 0 | [DLF to launch projects worth Rs 58,000 crore in 2-3 yrs in Delhi-NCR, Mumbai amid luxury housing demand](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/dlf-to-launch-projects-worth-rs-58000-crore-in-2-3-yrs-in-delhi-ncr-mumbai-amid-luxury-housing-demand/articleshow/135027346.cms) | Economic Times | na40d66045d |
 | 2026-10-17 | 2 | [DLF MD outlines 3 growth drivers, expects revenue to rise as projects finish amid ₹20,000 cr FY27 sales bookings target](https://www.livemint.com/industry/real-estate/dlf-md-outlines-3-growth-drivers-expects-revenue-to-rise-as-projects-finish-amid-20-000-cr-fy27-sales-bookings-target-11792255214931.html) | Mint | nb8c9289243 |
-| 2026-10-17 | 1 | [DLF acquires additional 7.5 acres land in Gurugram to expand luxury housing project](https://www.moneycontrol.com/news/business/real-estate/dlf-acquires-additional-7-5-acres-land-in-gurugram-to-expand-luxury-housing-project-14054546.html) | Moneycontrol | n53f08548ff |

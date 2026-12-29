@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 2 | 0 | 0.80 |
+| 2026-12 | 6 | 3 | 0 | 0.83 |
 | 2026-11 | 9 | 1 | 2 | -0.22 |
 | 2026-10 | 5 | 0 | 0 | 0.00 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform](https://economictimes.indiatimes.com/markets/stocks/news/zaggle-prepaid-shares-jump-4-after-deal-with-dabur-india-for-zaggle-zoyer-platform/articleshow/137129900.cms) | Economic Times | n166c683fd9 |
 | 2026-12-25 | 0 | [Zaggle Prepaid Ocean Services Ltd inks agreement with Gujarat Energy Ltd](https://www.equitybulls.com/news/381199/zaggle-prepaid-ocean-services-ltd-inks-agreement-gujarat) | equitybulls.com | n6dcef892fc |
 | 2026-12-24 | 1 | [Zaggle Prepaid shares gain 4% on contract win from Gujarat Energy](https://www.businesstoday.in/markets/stocks/story/zaggle-prepaid-shares-gain-on-contract-win-from-gujarat-energy-575505-2026-12-24) | Business Today | n90062a5663 |
 | 2026-12-22 | 3 | [Down 56% in 2026! Vijay Kedia portfolio stock Zaggle Prepaid jumps 8% on fresh order win](https://www.livemint.com/market/stock-market-news/down-56-in-2026-vijay-kedia-portfolio-stock-zaggle-prepaid-jumps-8-on-fresh-order-win-buy-or-sell-11797916108321.html) | Mint | na6815eba50 |

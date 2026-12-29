@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 5 | 3 | 0.07 |
+| 2026-12 | 15 | 5 | 3 | 0.07 |
 | 2026-11 | 15 | 6 | 1 | 0.47 |
 | 2026-10 | 35 | 20 | 1 | 1.00 |
 
@@ -49,6 +49,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-22 | 0 | [Titan Company, JSW Steel, Asian Paints, SBI Life top gainers and losers on Nifty and Sensex on Tuesday](https://economictimes.indiatimes.com/markets/stocks/news/titan-company-jsw-steel-asian-paints-sbi-life-top-gainers-and-losers-on-nifty-and-sensex-on-tuesday/articleshow/136950322.cms) | Economic Times | n0381ac146a |
 | 2026-12-22 | 0 | [JSW Steel shareholders approve ESOP plan amendments to increase options from 80,00,000 to 1,50,00,000 equity shares](https://www.livemint.com/companies/news/jsw-steel-shareholders-approve-esop-plan-amendments-to-increase-options-from-80-00-000-to-1-50-00-000-equity-shares-11797908146761.html) | Mint | nfbce8aeccf |
 | 2026-12-18 | 3 | [Devson Catalyst Secures Repeat Orders from Tata Steel Limited and Maiden Pilot Order from JSW Steel](https://www.equitybulls.com/news/380878/devson-catalyst-secures-repeat-orders-tata-steel-limited) | equitybulls.com | n40f305b064 |
@@ -108,4 +109,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-19 | 1 | [JSW Steel rises 2.5% to become top Nifty gainer as Odisha HC quashes Rs 696 crore demand](https://www.moneycontrol.com/news/business/markets/jsw-steel-rises-2-5-to-become-top-nifty-gainer-as-odisha-hc-quashes-rs-696-crore-demand-14055471.html) | Moneycontrol | n2fc73095d2 |
 | 2026-10-19 | 0 | [Odisha HC quashes ₹696 cr demand, sets aside ₹1,473 cr notice to JSW Steel](https://www.business-standard.com/companies/news/jsw-steel-odisha-hc-quashes-rs-696-crore-demand-sets-aside-rs-1473-crore-notice-126101900279_1.html) | Business Standard | ncbdf8f53cd |
 | 2026-10-18 | 0 | [JSW Steel gets relief in ₹2,169 crore mining dispute: What was the case and what Orissa HC ruled](https://www.livemint.com/companies/what-was-the-jsw-steel-mining-case-orissa-hc-quashes-696-crore-demand-orders-fresh-review-of-1-473-crore-11792321515297.html) | Mint | n84bbedba58 |
-| 2026-10-18 | 1 | [JSW Steel gets relief as Odisha HC quashes Rs 696 crore demand; sets aside Rs 1,473 crore notice](https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/jsw-steel-gets-relief-as-odisha-hc-quashes-rs-696-crore-demand-sets-aside-rs-1473-crore-notice/articleshow/135026375.cms) | Economic Times | n49887a295e |

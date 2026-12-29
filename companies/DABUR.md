@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 0 | 0 | 0.00 |
+| 2026-12 | 10 | 1 | 0 | 0.10 |
 | 2026-11 | 38 | 15 | 10 | 0.34 |
 | 2026-10 | 12 | 11 | 0 | 1.42 |
 | 2026-09 | 2 | 2 | 0 | 1.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform](https://economictimes.indiatimes.com/markets/stocks/news/zaggle-prepaid-shares-jump-4-after-deal-with-dabur-india-for-zaggle-zoyer-platform/articleshow/137129900.cms) | Economic Times | n166c683fd9 |
 | 2026-12-22 | 0 | [Dabur launches Réal Trio campaign for party season - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/dabur-launches-real-trio-campaign-for-party-season/article71844729.ece) | BusinessLine | ncf0fa90b4a |
 | 2026-12-02 | 0 | [Budget themed stocks in focus; expert shares BEL, CG Power, Dabur, Biocon, Lupin as top picks](https://www.businesstoday.in/markets/stocks/story/budget-themed-stocks-in-focus-expert-shares-bel-cg-power-dabur-biocon-lupin-as-top-picks-570668-2026-12-02) | Business Today | nf3ab2daf7a |
 | 2026-12-01 | 0 | [Who is Sachin Budhraja? Dabur appoints former Reckitt executive as CEO of international business](https://www.livemint.com/companies/people/who-is-sachin-budhraja-dabur-appoints-former-reckitt-executive-as-ceo-of-international-business-11796139328572.html) | Mint | na47a890dae |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-10-06 | 1 | [Dabur India spurts 4% on upbeat Q2 business update](https://www.business-standard.com/markets/news/dabur-india-spurts-4-on-upbeat-q2-business-update-126100600560_1.html) | Business Standard | nc7bc473401 |
 | 2026-10-06 | 2 | [Dabur India shares jump 3% as FMCG growth accelerates; rural demand outpaces urban](https://www.moneycontrol.com/news/business/stocks/dabur-india-shares-jump-3-as-fmcg-growth-accelerates-rural-demand-outpaces-urban-14045660.html) | Moneycontrol | nf19c049ace |
 | 2026-10-06 | 1 | [Dabur India expects double-digit revenue growth in Q2 FY27](https://economictimes.indiatimes.com/industry/cons-products/fmcg/dabur-india-forecasts-strong-double-digit-revenue-growth-amidst-geopolitical-tensions-and-inflation/articleshow/134727198.cms) | Economic Times | n3d2f84e3fe |
-| 2026-09-26 | 1 | [NCLT Approves Sesa Care Merger With Dabur India](https://www.freepressjournal.in/business/nclt-approves-sesa-care-merger-with-dabur-india) | freepressjournal.in | n2dacdf559d |

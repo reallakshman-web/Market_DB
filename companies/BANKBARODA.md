@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 25 | 2 | 8 | -0.32 |
+| 2026-12 | 26 | 2 | 8 | -0.31 |
 | 2026-11 | 31 | 9 | 1 | 0.68 |
 | 2026-10 | 42 | 8 | 13 | -0.14 |
 
@@ -49,6 +49,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
 | 2026-12-29 | 0 | [Why Bank of Baroda will have to pay ₹73.5 lakh to 7 locker holders - Know the case](https://www.livemint.com/money/bank-of-baroda-tunnel-heist-bank-to-pay-73-5-lakh-to-7-locker-holders-11798475812261.html) | Mint | n3bac11999a |
 | 2026-12-24 | 0 | [SBI, Bank of Baroda, Bank of India, other PSBs stocks in focus on proposal to raise foreign investment limit to 49%](https://www.businesstoday.in/markets/stocks/story/sbi-bank-of-baroda-bank-of-india-other-psbs-stocks-in-focus-on-proposal-to-raise-foreign-investment-limit-to-49-575427-2026-12-24) | Business Today | nc3db96aa24 |
 | 2026-12-21 | 0 | [MMRDA gets Rs 1,163 cr bids for 2 residential plots in BKC; SEBI, Bank of Baroda win](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/mmrda-gets-rs-1163-cr-bids-for-2-residential-plots-in-bkc-sebi-bank-of-baroda-win/articleshow/136913587.cms) | Economic Times | n7a6f4a86b1 |
@@ -108,4 +109,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-31 | 2 | [Bank of Baroda's Q2 profit surges 36% YoY on NSE stake sale](https://economictimes.indiatimes.com/markets/stocks/earnings/bank-of-barodas-q2-profit-surges-36-yoy-on-nse-stake-sale/articleshow/135387894.cms) | Economic Times | ne29107ae71 |
 | 2026-10-30 | 0 | [Bank of Baroda logs highest quarterly net profit at ₹6,532 cr in Q2FY27](https://www.thehindubusinessline.com/money-and-banking/bank-of-baroda-logs-highest-quarterly-net-profit-at-6532-cr-in-q2fy27/article71645747.ece) | BusinessLine | na2d0a12a00 |
 | 2026-10-30 | 2 | [Bank of Baroda net profit up 36% to Rs 6532 crore](https://timesofindia.indiatimes.com/business/india-business/bank-of-baroda-net-profit-up-36-to-rs-6532-crore/articleshow/135367349.cms) | Times of India | nc5094d9413 |
-| 2026-10-30 | 3 | [Bank of Baroda raises FY27 credit growth guidance to 13-15%, deposit growth to 11-13%](https://www.moneycontrol.com/news/business/banks/bank-of-baroda-raises-fy27-credit-growth-guidance-to-13-15-deposit-growth-to-11-13-14064656.html) | Moneycontrol | ned648da298 |
