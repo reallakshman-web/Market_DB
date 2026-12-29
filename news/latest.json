@@ -2,6 +2,153 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nfe9c879cdb",
+   "at": "2026-12-29T07:15+05:30",
+   "title": "How to invest Rs 10 lakh in 2027: 3 wealth managers share their strategies",
+   "url": "https://economictimes.indiatimes.com/mf/analysis/how-to-invest-rs-10-lakh-in-2027-wealth-managers-picks-for-three-risk-profiles/articleshow/137121853.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "nd12546de57",
+   "at": "2026-12-29T07:15+05:30",
+   "title": "Dollar demand, costlier oil pull rupee down by 56 paise to 93.49",
+   "url": "https://economictimes.indiatimes.com/markets/forex/dollar-demand-costlier-oil-pull-rupee-down-by-56-paise-to-93-49/articleshow/137124729.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n4ad36d2cbd",
+   "at": "2026-12-29T07:15+05:30",
+   "title": "15 top stock picks for 2027 as brokerages turn selective",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/15-stocks-to-bet-on-in-2027-as-market-gains-narrow/articleshow/137121763.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n227d0ae529",
+   "at": "2026-12-29T07:15+05:30",
+   "title": "Market breadth turns weak in December. What's weighing on stocks?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-breadth-hits-9-month-low-weakness-visible-across-segments/articleshow/137124535.cms",
+   "site": "Economic Times",
+   "tone": -1
+  },
+  {
+   "id": "n13f7b7a1b1",
+   "at": "2026-12-29T07:15+05:30",
+   "title": "Pharma counters shine as IT, FMCG struggle to recover",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/pharma-counters-shine-as-it-fmcg-struggle-to-recover/articleshow/137124257.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
+   "id": "ne3290b3830",
+   "at": "2026-12-29T07:00+05:30",
+   "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+   "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+   "site": "The Hindu",
+   "tone": 0
+  },
+  {
+   "id": "n9c142b4623",
+   "at": "2026-12-29T07:00+05:30",
+   "title": "Stock market today: Live updates",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "site": "cnbc.com",
+   "tone": 0
+  },
+  {
+   "id": "n34f890fa64",
+   "at": "2026-12-29T07:00+05:30",
+   "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+   "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+   "site": "The Hindu",
+   "tone": 0
+  },
+  {
+   "id": "nd191573148",
+   "at": "2026-12-29T06:30+05:30",
+   "title": "REC Limited avails ECB loan facility of $300M from NDB",
+   "url": "https://dailypioneer.com/india/rec-limited-avails-ecb-loan-facility-of-300m-from-ndb",
+   "site": "dailypioneer.com",
+   "companies": [
+    "RECLTD"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "neea3790cb3",
+   "at": "2026-12-29T06:00+05:30",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "url": "https://www.livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "na6248a5e61",
+   "at": "2026-12-29T06:00+05:30",
+   "title": "Japan's AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+   "url": "https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n47483fdc8e",
+   "at": "2026-12-29T06:00+05:30",
+   "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
+   "url": "https://www.livemint.com/market/dollar-jumps-em-assets-dip-as-cuba-strike-boosts-haven-bets-11798494927048.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "ne4fe29dea6",
+   "at": "2026-12-29T04:15+05:30",
+   "title": "Oil prices slip as stronger dollar offsets Cuba strikes, Middle East tensions",
+   "url": "https://www.hindustantimes.com/business/oil-prices-slip-as-stronger-dollar-offsets-cuba-strikes-middle-east-tensions-101798492359029.html",
+   "site": "Hindustan Times",
+   "tone": 0
+  },
+  {
+   "id": "nae80966b98",
+   "at": "2026-12-29T04:15+05:30",
+   "title": "Gold rose 4.1 times globally but 9.3 times in India since 2008: What explains the difference?",
+   "url": "https://www.businesstoday.in/latest/economy/story/gold-rose-4-1-times-globally-but-9-3-times-in-india-since-2008-what-explains-the-difference-576049-2026-12-28",
+   "site": "Business Today",
+   "tone": 1
+  },
+  {
+   "id": "n725abf6953",
+   "at": "2026-12-29T04:15+05:30",
+   "title": "Undisclosed foreign stocks worth ₹5 crore? You could regularise them for just ₹1 lakh under FAST DS",
+   "url": "https://www.businesstoday.in/personal-finance/story/undisclosed-foreign-stocks-worth-rs5-crore-you-could-regularise-them-for-just-rs1-lakh-under-fast-ds-576040-2026-12-28",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "ne424480904",
+   "at": "2026-12-29T03:45+05:30",
+   "title": "US stocks end lower as Cuba strikes revive geopolitical concerns",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-lower-as-cuba-strikes-revive-geopolitical-concerns/articleshow/137121867.cms",
+   "site": "Economic Times",
+   "tone": -2
+  },
+  {
+   "id": "n53b5e8af8e",
+   "at": "2026-12-29T03:45+05:30",
+   "title": "Legacy players power 63% surge in India's electric two-wheeler market",
+   "url": "https://economictimes.indiatimes.com/industry/renewables/legacy-players-power-63-surge-in-indias-electric-two-wheeler-market/articleshow/137120853.cms",
+   "site": "Economic Times",
+   "tone": 2
+  },
+  {
+   "id": "n567ddb89c5",
+   "at": "2026-12-29T03:15+05:30",
+   "title": "US Treasury yields rise after weak auctions revive supply worries",
+   "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
    "id": "nde87fdb010",
    "at": "2026-12-29T02:45+05:30",
    "title": "Rupee fell the most in six months on slower FII inflow - The HinduBusinessLine",
@@ -1583,171 +1730,6 @@
    "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html",
    "site": "Business Standard",
    "tone": 1
-  },
-  {
-   "id": "ne3498e94ed",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date",
-   "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28",
-   "site": "Business Today",
-   "companies": [
-    "RVNL",
-    "IRCON",
-    "IRCTC"
-   ],
-   "tone": 3
-  },
-  {
-   "id": "ncb5f2276a0",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Vidhigya Institute Announces Nationwide Free Coaching Initiative Following CLAT and AILET 2027 Results",
-   "url": "https://www.business-standard.com/content/press-releases-ani/vidhigya-institute-announces-nationwide-free-coaching-initiative-following-clat-and-ailet-2027-results-126122800762_1.html",
-   "site": "Business Standard",
-   "tone": 0
-  },
-  {
-   "id": "nc52046f3d9",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Govt Reviews Proposals to Rationalise Capital Gains Tax, STT on Equities: Finance Ministry",
-   "url": "https://dailypioneer.com/business/govt-receives-proposals-to-rationalise-capital-gains-tax-stt-on-equities-finance-ministry",
-   "site": "dailypioneer.com",
-   "tone": 1
-  },
-  {
-   "id": "nadfd0942ec",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Why Dr Reddy's Labs shares closed higher after CEO exit",
-   "url": "https://www.businesstoday.in/markets/stocks/story/why-dr-reddys-labs-shares-closed-higher-after-ceo-exit-575965-2026-12-28",
-   "site": "Business Today",
-   "companies": [
-    "DRREDDY"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n9b8a38baa5",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Cochin Shipyard share price targets as stock hits 52 week low",
-   "url": "https://www.businesstoday.in/markets/stocks/story/cochin-shipyard-shares-hit-52-week-low-approach-oversold-zone-whats-next-575944-2026-12-28",
-   "site": "Business Today",
-   "companies": [
-    "COCHINSHIP"
-   ],
-   "tone": -2
-  },
-  {
-   "id": "n9b0038f0d9",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "FPI outflows not a sign of fading global confidence in India: MoS Finance",
-   "url": "https://www.businesstoday.in/india/story/fpi-outflows-not-a-sign-of-fading-global-confidence-in-india-mos-finance-575974-2026-12-28",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n9154744a34",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Indian realty PE investment falls 20% as domestic capital share hits 77%",
-   "url": "https://www.business-standard.com/industry/news/indian-realty-pe-investment-falls-20-as-domestic-capital-share-hits-77-126122800730_1.html",
-   "site": "Business Standard",
-   "tone": -1
-  },
-  {
-   "id": "n8eb1d73167",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Digital rupee: India in talks with other central banks on cross-border settlement design",
-   "url": "https://www.moneycontrol.com/news/business/economy/digital-rupee-india-in-talks-with-other-central-banks-on-cross-border-settlement-design-14112558.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "n8ce603875d",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "India's FY27 GDP Growth Forecasted at 7.5%, Inflation to Average 5.3%: Ficci Survey Insights",
-   "url": "https://dailypioneer.com/business/indias-fy27-gdp-growth-pegged-at-75-retail-inflation-seen-at-53-ficci-survey",
-   "site": "dailypioneer.com",
-   "tone": 1
-  },
-  {
-   "id": "n8c0b849f34",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "IRFC taps Japanese yen to refinance rupee debt, secures $100 million loan from DBS Bank",
-   "url": "https://www.moneycontrol.com/news/business/irfc-taps-japanese-yen-to-refinance-rupee-debt-secures-100-million-loan-from-dbs-bank-14112563.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "IRFC"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n85fc113b97",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies",
-   "url": "https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28",
-   "site": "Business Today",
-   "companies": [
-    "SBIN",
-    "PNB"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n8005e9c9ac",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Dhirubhai Ambani's 1977 IPO revolution: How dividends and bonus shares created India's equity cult",
-   "url": "https://www.businesstoday.in/latest/corporate/story/dhirubhai-ambanis-1977-ipo-revolution-how-dividends-and-bonus-shares-created-indias-equity-cult-575951-2026-12-28",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n6a38ee92cc",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Rupee logs sharpest single session percentage drop in over five months; here's why",
-   "url": "https://www.businesstoday.in/markets/story/rupee-logs-sharpest-single-session-percentage-drop-in-over-five-months-heres-why-575981-2026-12-28",
-   "site": "Business Today",
-   "tone": -1
-  },
-  {
-   "id": "n43cf92a851",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "BT Closing Bell: Sensex, Nifty end higher; key triggers to watch in final week of 2026",
-   "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n437d14a0a6",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "Mining contracts, consumer goods output falls: India's industrial growth slows to 2.8% in November",
-   "url": "https://www.businesstoday.in/latest/economy/story/mining-contracts-consumer-goods-output-falls-indias-industrial-growth-slows-to-2-8-in-november-575984-2026-12-28",
-   "site": "Business Today",
-   "tone": -1
-  },
-  {
-   "id": "n26a941873d",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "'How much of Tata Sons' profits are paid as dividends?': Mohandas Pai challenges the case against listing",
-   "url": "https://www.businesstoday.in/latest/corporate/story/how-much-of-tata-sons-profits-are-paid-as-dividends-mohandas-pai-challenges-the-case-against-listing-575955-2026-12-28",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n1f183a216d",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "HDFC Bank says no cyber attack after merchant services face disruption from third party provider",
-   "url": "https://www.businesstoday.in/industry/banks/story/hdfc-bank-says-no-cyber-attack-after-merchant-services-face-disruption-from-third-party-provider-575925-2026-12-28",
-   "site": "Business Today",
-   "companies": [
-    "HDFCBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n1daa58b350",
-   "at": "2026-12-28T17:30+05:30",
-   "title": "No proposal to restore Old Pension Scheme for central government employees, govt informs Parliament",
-   "url": "https://www.moneycontrol.com/news/business/economy/no-proposal-to-restore-old-pension-scheme-for-central-government-employees-govt-informs-parliament-14112553.html",
-   "site": "Moneycontrol",
-   "tone": 0
   }
  ]
 }

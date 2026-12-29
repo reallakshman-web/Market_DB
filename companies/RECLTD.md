@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 4 | 0 | 0.58 |
+| 2026-12 | 13 | 4 | 0 | 0.54 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 13 | 6 | 0 | 0.62 |
 | 2026-09 | 4 | 2 | 1 | 0.50 |
@@ -36,6 +36,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [REC Limited avails ECB loan facility of $300M from NDB](https://dailypioneer.com/india/rec-limited-avails-ecb-loan-facility-of-300m-from-ndb) | dailypioneer.com | nd191573148 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | n078d3fcc40 |
 | 2026-12-22 | 0 | [H G Infra Engineering Ltd receives LOI from REC Power Development and Consultancy Ltd](https://www.equitybulls.com/news/381067/h-g-infra-engineering-ltd-receives-loi-rec) | equitybulls.com | n31c85d5a38 |
 | 2026-12-22 | 3 | [Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns](https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html) | Mint | n73c09d49ea |

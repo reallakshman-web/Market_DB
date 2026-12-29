@@ -52,7 +52,7 @@
 | [Indian Railway Finance (IRFC)](IRFC.md) | 29 | 0.59 |
 | [Indian Renewable Energy Development Agency (IREDA)](IREDA.md) | 39 | 0.21 |
 | [Power Finance Corporation (PFC)](PFC.md) | 19 | 0.84 |
-| [REC (RECLTD)](RECLTD.md) | 27 | 0.56 |
+| [REC (RECLTD)](RECLTD.md) | 28 | 0.54 |
 | [Cholamandalam Investment (CHOLAFIN)](CHOLAFIN.md) | 14 | 0.36 |
 | [Shriram Finance (SHRIRAMFIN)](SHRIRAMFIN.md) | 69 | 0.10 |
 | [Muthoot Finance (MUTHOOTFIN)](MUTHOOTFIN.md) | 33 | 0.30 |
