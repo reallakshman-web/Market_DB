@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 5 | 1 | 1.00 |
+| 2026-12 | 11 | 5 | 1 | 0.91 |
 | 2026-11 | 7 | 1 | 2 | 0.00 |
 | 2026-10 | 27 | 18 | 1 | 1.30 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | ['India comes first for now': CEO Tarun Mehta wants to make Ather Energy the country's 'best product brand' in 5 years](https://www.livemint.com/auto-news/india-comes-first-for-now-ceo-tarun-mehta-wants-to-make-ather-energy-the-country-s-best-product-brand-in-5-years-11798546420705.html) | Mint | management | n5dcc34926d |
 | 2026-12-22 | 3 | [Ather Energy share price target raised at record highs: What will drive next leg of growth?](https://www.businesstoday.in/markets/stocks/story/ather-energy-share-price-target-raised-at-record-highs-what-will-drive-next-leg-of-growth-574901-2026-12-22) | Business Today | target | nf84c104174 |
 | 2026-12-18 | 2 | [Ather Energy hits record high for third day, overbought on charts; here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/ather-energy-hits-record-high-for-third-day-overbought-on-charts-heres-what-brokerages-say-574285-2026-12-18) | Business Today | target | n31d21fcf63 |
 | 2026-12-17 | 2 | [Ather Energy share price target: Ather Energy stock hit fresh record high as JPMorgan sees 22% upside](https://www.moneycontrol.com/news/business/markets/ather-energy-shares-hit-fresh-record-high-as-jpmorgan-sees-22pc-upside-14105984.html) | Moneycontrol | target | n2241822f9f |
@@ -42,6 +43,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | ['India comes first for now': CEO Tarun Mehta wants to make Ather Energy the country's 'best product brand' in 5 years](https://www.livemint.com/auto-news/india-comes-first-for-now-ceo-tarun-mehta-wants-to-make-ather-energy-the-country-s-best-product-brand-in-5-years-11798546420705.html) | Mint | n5dcc34926d |
 | 2026-12-22 | 0 | [Exclusive: Ather Energy CBO Ravneet Phokela on EV battery life, 10-year warranty, 90% battery health and resale value](https://www.livemint.com/auto-news/exclusive-ather-energy-cbo-ravneet-phokela-on-ev-battery-life-10-year-warranty-90-battery-health-and-resale-value-11797932291818.html) | Mint | n80c2707600 |
 | 2026-12-22 | 3 | [Ather Energy share price target raised at record highs: What will drive next leg of growth?](https://www.businesstoday.in/markets/stocks/story/ather-energy-share-price-target-raised-at-record-highs-what-will-drive-next-leg-of-growth-574901-2026-12-22) | Business Today | nf84c104174 |
 | 2026-12-18 | 2 | [Ather Energy hits record high for third day, overbought on charts; here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/ather-energy-hits-record-high-for-third-day-overbought-on-charts-heres-what-brokerages-say-574285-2026-12-18) | Business Today | n31d21fcf63 |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 160 | 25 | 16 | 0.06 |
+| 2026-12 | 162 | 26 | 16 | 0.06 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [India's exports shown significant resilience: SBI Chief Economic Advisor Ghosh](https://www.thehindubusinessline.com/news/indias-exports-shown-significant-resilience-sbi-chief-economic-advisor-ghosh/article71868569.ece) | BusinessLine | n6a16b52503 |
+| 2026-12-29 | 1 | [Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods](https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html) | Mint | nf5135f67e7 |
 | 2026-12-29 | 0 | [SBI Data Breach: 4,280 Customers Affected, Key Questions Remain Unanswered](https://dailypioneer.com/business/sbi-data-breach-4280-customers-affected-govt-leaves-key-questions-unanswered) | dailypioneer.com | nc8b62a62c2 |
 | 2026-12-29 | 0 | [Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers](https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms) | Times of India | nad870ca4d8 |
 | 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-19 | 1 | [₹57,557 Crore Lifeline For Maharashtra Farmers, SBI Projects Marginal Rise In Fiscal Deficit](https://www.freepressjournal.in/business/57557-crore-lifeline-for-maharashtra-farmers-sbi-projects-marginal-rise-in-fiscal-deficit) | freepressjournal.in | nbcb29e0342 |
 | 2026-12-19 | -1 | [SBI warns customers against fake reward points messages carrying malicious APK links: What you should know](https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html) | Mint | nf1c9bb911f |
 | 2026-12-19 | 0 | [RBI May Hit Pause On Rate Hikes Until Union Budget 2027, SBI Sees GDP Growth At 7.7%](https://www.freepressjournal.in/business/rbi-may-hit-pause-on-rate-hikes-until-union-budget-2027-sbi-sees-gdp-growth-at-77) | freepressjournal.in | n7a47ae6100 |
-| 2026-12-19 | -3 | [SBI account holder gets Rs 53,000 credit alert on Google Pay, stranger calls crying & offers her Rs 28,000 to return the rest; one bank check exposes shocking scam](https://economictimes.indiatimes.com/news/new-updates/sbi-account-holder-gets-rs-53000-credit-alert-on-google-pay-stranger-calls-crying-offers-her-rs-28000-to-return-the-rest-one-bank-check-exposes-shocking-scam/articleshow/136870401.cms) | Economic Times | nacbed6b6cf |
-| 2026-12-19 | 0 | [Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-four-days-21-27-december-check-rbi-calendar-christmas-sunday-11797645279909.html) | Mint | nb82b9f03bc |

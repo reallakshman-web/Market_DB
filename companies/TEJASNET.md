@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 5 | 0 | 0.60 |
+| 2026-12 | 11 | 5 | 0 | 0.55 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
 
@@ -20,6 +20,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages](https://www.equitybulls.com/news/381307/tejas-networks-pratap-technocrats-partner-deliver-three) | equitybulls.com | nfb2c6d03d7 |
 | 2026-12-28 | 1 | [Tejas Networks Wins BharatNet Phase III Router Deal for Rajasthan, Haryana and Assam, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/bharatnet-phase-3-tejas-partners-with-pratap-technocrats-to-supply-routers-for-multiple-packages/137109504) | Economic Times | n6c620f29c4 |
 | 2026-12-28 | 0 | [Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages](https://news.webindia123.com/news/Articles/Business/20261228/4537579.html) | webindia123.com | n0935524501 |
 | 2026-12-28 | 1 | [Tejas Networks shares jump 7% in fag end trade; what's driving the upmove in Tata Group backed stock?](https://www.businesstoday.in/markets/stocks/story/tejas-networks-shares-jump-7-in-fag-end-trade-whats-driving-the-upmove-in-tata-group-backed-stock-575962-2026-12-28) | Business Today | nf8536280e6 |

@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 8 | 0 | 1.33 |
+| 2026-12 | 13 | 9 | 0 | 1.31 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 4 | 0 | 0.67 |
 | 2026-09 | 2 | 2 | 0 | 1.50 |
@@ -15,6 +15,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | payout | n35156c037d |
 | 2026-12-29 | 2 | [Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history](https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html) | Mint | payout | nf26a5b6664 |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | payout | ne3498e94ed |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | order | n58ce8b4672 |
@@ -37,6 +38,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | n35156c037d |
 | 2026-12-29 | 2 | [Railway stock dividend alert: Last chance to buy Ircon shares to qualify for ₹2/share; record date, dividend history](https://www.livemint.com/market/stock-market-news/railway-stock-dividend-alert-last-chance-to-buy-ircon-shares-to-qualify-for-rs-2-share-record-date-dividend-history-11798528164345.html) | Mint | nf26a5b6664 |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | ne3498e94ed |
 | 2026-12-26 | 3 | [HCC secures Rs. 234 crore railway contract from IRCON](https://www.equitybulls.com/news/381254/hcc-secures-rs-234-crore-railway-contract-ircon) | equitybulls.com | n58ce8b4672 |

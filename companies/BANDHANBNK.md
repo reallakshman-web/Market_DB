@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 15 | 1 | 4 | -0.27 |
+| 2026-12 | 17 | 1 | 4 | -0.24 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 11 | 0 | 0.77 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -36,6 +36,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Bandhan Bank detects cyber security incident, takes necessary steps](https://www.thehindubusinessline.com/money-and-banking/bandhan-bank-detects-cyber-security-incident-takes-necessary-steps/article71869529.ece) | BusinessLine | n57edc9a1c5 |
+| 2026-12-29 | 0 | [Bandhan Bank updates on cyber security incident](https://www.equitybulls.com/news/381318/bandhan-bank-updates-cyber-security-incident) | equitybulls.com | nea66d98a4f |
 | 2026-12-29 | 1 | [Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine](https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html) | Mint | n89f915c979 |
 | 2026-12-29 | -1 | [Bandhan Bank shares fall 3% after lender reports cyber security incident; here's what the bank said](https://www.businesstoday.in/markets/stocks/story/bandhan-bank-shares-fall-3-after-lender-reports-cyber-security-incident-heres-what-the-bank-said-576154-2026-12-29) | Business Today | n199bb0b1e1 |
 | 2026-12-29 | -2 | [Bandhan Bank shares plunge over 2% after cybersecurity incident disclosure](https://www.business-standard.com/markets/news/bandhan-bank-shares-plunge-over-2-after-cybersecurity-incident-disclosure-126122900301_1.html) | Business Standard | n3a4d7df24e |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 0 | 2 | -0.40 |
+| 2026-12 | 6 | 0 | 2 | -0.33 |
 | 2026-11 | 11 | 3 | 0 | 0.27 |
 | 2026-10 | 8 | 2 | 2 | -0.25 |
 
@@ -34,6 +34,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Equitas Small Finance Bank Ltd Secures $50 Million lending from International Finance Corporation under RBI's OFCB framework](https://www.equitybulls.com/news/381298/equitas-small-finance-bank-ltd-secures-50-million) | equitybulls.com | n7dd5587334 |
 | 2026-12-28 | 0 | [Equitas Small Finance Bank secures $80 million from IFC, private financers](https://www.thehindubusinessline.com/money-and-banking/equitas-small-finance-bank-secures-80-million-from-ifc-private-financers/article71864360.ece) | BusinessLine | nf26b860aff |
 | 2026-12-28 | 0 | [Equitas Small Finance Bank raises $80 million, with $50 million from IFC](https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html) | Business Standard | n56570d92cf |
 | 2026-12-23 | 0 | [Equitas Small Finance Bank Revises Fixed Deposit Rates, Peak Rate at 8.25% for General Citizens](https://www.equitybulls.com/news/381091/equitas-small-finance-bank-revises-fixed-deposit-rates) | equitybulls.com | n50ce5c45b5 |

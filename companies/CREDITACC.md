@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 0 | 3 | -0.43 |
+| 2026-12 | 8 | 0 | 3 | -0.38 |
 | 2026-10 | 8 | 2 | 0 | 0.25 |
 
 ## Company events
@@ -24,6 +24,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [CreditAccess Grameen Ltd updates on Cyber Security Incident](https://www.equitybulls.com/news/381317/creditaccess-grameen-ltd-updates-cyber-security-incident) | equitybulls.com | n2031684132 |
 | 2026-12-29 | 0 | [CreditAccess Grameen shares in focus as lender flags cybersecurity incident amid a fresh wave of attacks](https://economictimes.indiatimes.com/markets/stocks/news/creditaccess-grameen-shares-in-focus-as-lender-flags-cybersecurity-incident-amid-a-fresh-wave-of-attacks/articleshow/137127119.cms) | Economic Times | nc5107b75c2 |
 | 2026-12-29 | -1 | [Cyberattack: CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity incidents; here's what companies said](https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html) | Moneycontrol | nf136893331 |
 | 2026-12-29 | 0 | [Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/info-edge-bandhan-bank-creditaccess-grameen-shares-in-focus-after-cybersecurity-incidents-576070-2026-12-29) | Business Today | ncdf396952a |

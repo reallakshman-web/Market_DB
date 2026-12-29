@@ -2,6 +2,41 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64283",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283"
+  },
+  {
+   "id": "rbi64282",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282"
+  },
+  {
+   "id": "rbi64281",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281"
+  },
+  {
+   "id": "rbi64280",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280"
+  },
+  {
+   "id": "rbi64279",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279"
+  },
+  {
    "id": "rbi64278",
    "day": "2026-12-29",
    "office": "Reserve Bank of India",
@@ -385,41 +420,6 @@
    "office": "Ministry of Finance",
    "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347914&lang=1&reg=20"
-  },
-  {
-   "id": "pib2347826",
-   "day": "2026-12-10",
-   "office": "Ministry of Finance",
-   "title": "NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in New Delhi",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347826&lang=1&reg=20"
-  },
-  {
-   "id": "pib2347196",
-   "day": "2026-12-08",
-   "office": "Ministry of Finance",
-   "title": "DRI seizes 1.834 kg foreign-origin smuggled gold worth Rs. 2.32 crore; two arrested",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347196&lang=1&reg=20"
-  },
-  {
-   "id": "pib2346681",
-   "day": "2026-12-07",
-   "office": "Ministry of Finance",
-   "title": "Lok Sabha Speaker Shri Om Birla graces Foundation Day and inaugurates the 80th Batch of IRS Officer Trainees at National Academy of Direct Taxes, Nagpur",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346681&lang=1&reg=20"
-  },
-  {
-   "id": "pib2346203",
-   "day": "2026-12-06",
-   "office": "Ministry of Finance",
-   "title": "Central Bureau of Narcotics (CBN) Rajasthan Unit seizes 1.5 kg hydroponic weed (ganja) and 50 LSD blots in two separate operations involving international parcels received from Thailand and France",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346203&lang=1&reg=20"
-  },
-  {
-   "id": "pib2345596",
-   "day": "2026-12-04",
-   "office": "Ministry of Finance",
-   "title": "Union Minister for Finance & Corporate Affairs Smt. Nirmala Sitharaman delivers keynote address at 69th Foundation Day of Directorate of Revenue Intelligence (DRI) in New Delhi, today",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345596&lang=1&reg=20"
   }
  ]
 }

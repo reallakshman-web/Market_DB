@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 1 | 0 | 0.33 |
+| 2026-12 | 4 | 1 | 0 | 0.25 |
 | 2026-11 | 7 | 3 | 1 | 0.43 |
 | 2026-10 | 1 | 1 | 0 | 1.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -23,6 +23,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Broker's Call: Apollo Tyres (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-apollo-tyres-buy/article71868739.ece) | BusinessLine | n21ffb5e795 |
 | 2026-12-19 | 1 | [Apollo Tyres sees slowing demand, quick recovery](https://economictimes.indiatimes.com/industry/auto/tyres/apollo-tyres-sees-slowing-demand-quick-recovery/articleshow/136861609.cms) | Economic Times | n1fd94e5a1c |
 | 2026-12-14 | 0 | [Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html) | Moneycontrol | n646c2f7fff |
 | 2026-12-11 | 0 | [Brent slips below $88 per barrel: BPCL, Apollo Tyres, other crude-sensitive shares rise up to 4%](https://www.moneycontrol.com/news/business/markets/brent-slips-below-88-per-barrel-bpcl-apollo-tyres-other-crude-sensitive-shares-rise-up-to-4-14101523.html) | Moneycontrol | na9f4d42216 |

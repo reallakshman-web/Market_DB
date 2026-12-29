@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 110 | 20 | 2 | 0.38 |
+| 2026-12 | 111 | 20 | 2 | 0.38 |
 | 2026-11 | 43 | 23 | 2 | 1.14 |
 | 2026-10 | 76 | 43 | 1 | 1.29 |
 | 2026-09 | 8 | 4 | 0 | 1.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [L&T's Vyoma.AI unveils LTN Compute with NVIDIA](https://www.equitybulls.com/news/381295/l-t-s-vyoma-ai-unveils-ltn-compute) | equitybulls.com | n927f5e9e29 |
 | 2026-12-29 | 0 | [How L&T And NVIDIA Are Building India's AI Computing Future](https://www.rediff.com/business/report/lt-arm-unveils-nvidia-backed-ai-platform-plans-ai-factory/20261228.htm) | rediff.com | nb8d66c56ef |
 | 2026-12-28 | 0 | [L&T, NVIDIA join hands to build gigawatt-scale AI factory in India](https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece) | The Hindu | na7102ece6e |
 | 2026-12-28 | 0 | [L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India](https://www.business-standard.com/companies/news/lt-vyoma-ai-nvidia-ltn-compute-gigawatt-scale-ai-factory-india-126122800204_1.html) | Business Standard | n47bfdb6d92 |
@@ -119,4 +120,3 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 | 2026-12-16 | 1 | [Hope AI investments will improve profits going forward: L&T CMD](https://www.business-standard.com/industry/news/hope-ai-investments-will-improve-profits-going-forward-l-t-cmd-126121600869_1.html) | Business Standard | nf0c5aee6a9 |
 | 2026-12-16 | 0 | [Larsen & Toubro's AI Strategy: Boosting Profits And Efficiency](https://www.rediff.com/business/report/lt-cmd-hopes-ai-investments-will-improve-profits/20261216.htm) | rediff.com | n991aff6178 |
 | 2026-12-16 | 0 | [Telangana govt completes Rs 1,461-crore takeover of Hyderabad Metro from L&T](https://www.moneycontrol.com/news/india/telangana-govt-completes-rs-1-461-crore-takeover-of-hyderabad-metro-from-l-t-14105246.html) | Moneycontrol | n5b8befa1f5 |
-| 2026-12-16 | 0 | [Hyderabad Metro Rail: HMRL Acquires Entire Equity Held by L&T](https://www.deccanchronicle.com/southern-states/telangana/hyderabad-metro-rail-hmrl-acquires-entire-equity-held-by-lt-2014426) | deccanchronicle.com | n67dc90cdc5 |

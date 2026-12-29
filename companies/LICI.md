@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 3 | 2 | -0.05 |
+| 2026-12 | 23 | 3 | 2 | -0.04 |
 | 2026-11 | 60 | 19 | 6 | 0.40 |
 | 2026-10 | 64 | 6 | 11 | -0.34 |
 | 2026-09 | 5 | 0 | 0 | 0.00 |
@@ -15,6 +15,9 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [LIC receives Rs 506-crore GST demand notice for alleged short payment in FY25](https://www.moneycontrol.com/news/india/lic-receives-rs-506-crore-gst-demand-notice-for-alleged-short-payment-in-fy25-14113276.html) | Moneycontrol | regulator | ncab0832dd6 |
+| 2026-12-29 | 0 | [LIC Faces ₹505.91 Crore GST Demand In Maharashtra, Sees No Material Financial Impact](https://www.freepressjournal.in/business/lic-faces-50591-crore-gst-demand-in-maharashtra-sees-no-material-financial-impact) | freepressjournal.in | regulator | na0e71d323d |
+| 2026-12-29 | 0 | [LIC Faces Rs 506 Crore GST Demand Notice for Alleged Short Payment in 2024-25](https://dailypioneer.com/business/lic-rs-506-crore-gst-demand-notice-maharashtra) | dailypioneer.com | regulator | n5a15796a4f |
 | 2026-12-16 | -3 | [ED raids Subhash Chandra-linked premises in LIC loan case: Inside his insolvency proceedings and NCLT order](https://www.livemint.com/companies/people/ed-raids-subhash-chandra-linked-premises-in-lic-loan-case-inside-his-insolvency-proceedings-and-nclt-order-11797407231812.html) | Mint | regulator | n24d3d1e5ef |
 | 2026-12-16 | -3 | [ED Raids 17 Essel Group Premises In Mumbai And Delhi, Searches Chairman Subhash Chandra's Residence In ₹980 Crore LIC Loan Fraud Case](https://www.freepressjournal.in/mumbai/ed-raids-17-essel-group-premises-in-mumbai-and-delhi-searches-chairman-subhash-chandras-residence-in-980-crore-lic-loan-fraud-case) | freepressjournal.in | management, regulator | n2f4d230430 |
 | 2026-12-14 | 3 | [Can LIC Shares Rally Nearly 35%?, Nirmal Bang Bets On Strong Earnings Growth With ₹550 Target](https://www.freepressjournal.in/business/can-lic-shares-rally-nearly-35-nirmal-bang-bets-on-strong-earnings-growth-with-550-target) | freepressjournal.in | results | ne9cace7082 |
@@ -52,14 +55,14 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-06 | 2 | [At 12k cr, LIC profit rises 20% in Q2](https://timesofindia.indiatimes.com/business/india-business/at-12k-cr-lic-profit-rises-20-in-q2/articleshow/135589511.cms) | Times of India | results | n3b983ec02b |
 | 2026-11-06 | 2 | [LIC Q2 profit surges 20% to Rs 12,076 crore](https://dailypioneer.com/india/lic-q2-profit-surges-20-to-rs-12076-crore) | dailypioneer.com | results | neb664a6586 |
 | 2026-11-06 | 1 | [Higher premium income lifts LIC profit by 20% to Rs12,076 cr in Q2](https://www.newindianexpress.com/business/2026/Nov/05/higher-premium-income-lifts-lic-profit-by-20-to-rs12076-cr-in-q2) | newindianexpress.com | results | n62083f0009 |
-| 2026-11-05 | 2 | [LIC's Q2FY27 standalone net profit up 20% at ₹12,076 crore](https://www.thehindubusinessline.com/money-and-banking/lics-q2fy27-standalone-net-profit-up-20-at-12076-crore/article71671032.ece) | BusinessLine | results | n115668a266 |
-| 2026-11-05 | 3 | [LIC Q2 Net Profit Jumps 20% To Rs 12,076 Cr On Strong Premium Growth](https://www.businessworld.in/article/lic-q2-net-profit-jumps-20-to-rs-12-076-cr-on-strong-premium-growth-632326) | businessworld.in | results | nc26194f81f |
-| 2026-11-05 | 3 | [LIC Q2 profit rises 20% to ₹12,115 crore as VNB margin and net premium expands](https://www.thehindu.com/business/lic-q2-profit-rises-20-to-12115-crore-as-vnb-margin-and-net-premium-expands/article71670728.ece) | The Hindu | results | n0930c747b8 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [LIC receives Rs 506-crore GST demand notice for alleged short payment in FY25](https://www.moneycontrol.com/news/india/lic-receives-rs-506-crore-gst-demand-notice-for-alleged-short-payment-in-fy25-14113276.html) | Moneycontrol | ncab0832dd6 |
+| 2026-12-29 | 0 | [LIC Faces ₹505.91 Crore GST Demand In Maharashtra, Sees No Material Financial Impact](https://www.freepressjournal.in/business/lic-faces-50591-crore-gst-demand-in-maharashtra-sees-no-material-financial-impact) | freepressjournal.in | na0e71d323d |
+| 2026-12-29 | 0 | [LIC Faces Rs 506 Crore GST Demand Notice for Alleged Short Payment in 2024-25](https://dailypioneer.com/business/lic-rs-506-crore-gst-demand-notice-maharashtra) | dailypioneer.com | n5a15796a4f |
 | 2026-12-16 | -3 | [ED raids Subhash Chandra-linked premises in LIC loan case: Inside his insolvency proceedings and NCLT order](https://www.livemint.com/companies/people/ed-raids-subhash-chandra-linked-premises-in-lic-loan-case-inside-his-insolvency-proceedings-and-nclt-order-11797407231812.html) | Mint | n24d3d1e5ef |
 | 2026-12-16 | -3 | [ED Raids 17 Essel Group Premises In Mumbai And Delhi, Searches Chairman Subhash Chandra's Residence In ₹980 Crore LIC Loan Fraud Case](https://www.freepressjournal.in/mumbai/ed-raids-17-essel-group-premises-in-mumbai-and-delhi-searches-chairman-subhash-chandras-residence-in-980-crore-lic-loan-fraud-case) | freepressjournal.in | n2f4d230430 |
 | 2026-12-15 | 0 | [Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB](https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html) | Mint | ne4e163167f |
@@ -117,6 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-09 | 0 | [Distribution ring-fenced from impact of new Irdai norms: LIC](https://timesofindia.indiatimes.com/business/india-business/distribution-ring-fenced-from-impact-of-new-irdai-norms-lic/articleshow/135667350.cms) | Times of India | nc8b0a40389 |
 | 2026-11-08 | 0 | [HSIE Results Daily: Life Insurance Corporation of India, Titan, Apollo Hospitals Enterprise, Aurobindo Pharma, Berger Paints, IPCA Laboratories, Astral, The Ramco Cements, Kansai Nerolac, Century Plyboards India, Vinati Organics, Galaxy Sur](https://www.equitybulls.com/news/378758/hsie-results-daily-life-insurance-corporation-of-india-titan-apollo-hospitals-en) | equitybulls.com | n2558d7de95 |
 | 2026-11-07 | 1 | [LIC delivers strong Q2 performance, IDBI Bank disinvestment unlikely to hit bancassurance: CEO](https://ianslive.in/lic-delivers-strong-q2-performance-idbi-bank-disinvestment-unlikely-to-hit-bancassurance-ceo--20261107193737) | ianslive.in | n9278880fa5 |
-| 2026-11-07 | 0 | [LIC to step up focus on non-par savings, protection products](https://economictimes.indiatimes.com/industry/banking/finance/insure/lic-to-step-up-focus-on-non-par-savings-protection-products/articleshow/135617953.cms) | Economic Times | ncf38e4236a |
-| 2026-11-06 | 0 | [Broker's call: LIC India (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-lic-india-buy/article71674554.ece) | BusinessLine | n2079b7a4ad |
-| 2026-11-06 | 0 | [LIC expects limited impact from IRDAI commission caps, says CEO](https://www.thehindubusinessline.com/money-and-banking/lic-expects-limited-impact-from-irdais-proposed-commission-caps-says-ceo/article71673709.ece) | BusinessLine | n54359b9b6d |

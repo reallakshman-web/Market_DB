@@ -4,9 +4,9 @@
 
 | Company | Stories | Tone |
 |---|---|---|
-| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 480 | 0.15 |
-| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 199 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 560 | 0.04 |
+| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 481 | 0.15 |
+| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 200 | 0.14 |
+| [State Bank of India (SBIN)](SBIN.md) | 562 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 141 | 0.51 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 182 | 0.23 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 76 | 0.17 |
@@ -21,13 +21,13 @@
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 67 | 0.22 |
-| [Bandhan Bank (BANDHANBNK)](BANDHANBNK.md) | 38 | 0.34 |
+| [Bandhan Bank (BANDHANBNK)](BANDHANBNK.md) | 40 | 0.33 |
 | [RBL Bank (RBLBANK)](RBLBANK.md) | 46 | 0.33 |
 | [City Union Bank (CUB)](CUB.md) | 27 | 0.19 |
 | [Central Bank of India (CENTRALBK)](CENTRALBK.md) | 20 | 1.05 |
 | [CSB Bank (CSBBANK)](CSBBANK.md) | 15 | 0.20 |
 | [DCB Bank (DCBBANK)](DCBBANK.md) | 18 | 0.44 |
-| [Equitas Small Finance Bank (EQUITASBNK)](EQUITASBNK.md) | 24 | -0.04 |
+| [Equitas Small Finance Bank (EQUITASBNK)](EQUITASBNK.md) | 25 | -0.04 |
 | [IDBI Bank (IDBI)](IDBI.md) | 275 | -0.21 |
 | [Indian Overseas Bank (IOB)](IOB.md) | 17 | 0.53 |
 | [Jammu and Kashmir Bank (J&KBANK)](J_KBANK.md) | 11 | 0.82 |
@@ -45,11 +45,11 @@
 | [ICICI Life Insurance (ICICILIFE)](ICICILIFE.md) | 51 | 0.33 |
 | [ICICI Prudential AMC (ICICIAMC)](ICICIAMC.md) | 24 | 0.83 |
 | [ICICI Lombard (ICICIGI)](ICICIGI.md) | 25 | 0.60 |
-| [Life Insurance Corporation (LICI)](LICI.md) | 144 | 0.01 |
+| [Life Insurance Corporation (LICI)](LICI.md) | 147 | 0.01 |
 | [One97 Communications (PAYTM)](PAYTM.md) | 208 | 0.14 |
 | [PB Fintech (POLICYBZR)](POLICYBZR.md) | 53 | 0.13 |
 | [Jio Financial Services (JIOFIN)](JIOFIN.md) | 36 | 0.11 |
-| [Indian Railway Finance (IRFC)](IRFC.md) | 29 | 0.59 |
+| [Indian Railway Finance (IRFC)](IRFC.md) | 30 | 0.60 |
 | [Indian Renewable Energy Development Agency (IREDA)](IREDA.md) | 40 | 0.25 |
 | [Power Finance Corporation (PFC)](PFC.md) | 19 | 0.84 |
 | [REC (RECLTD)](RECLTD.md) | 28 | 0.54 |
@@ -63,7 +63,7 @@
 | [SBI Cards (SBICARD)](SBICARD.md) | 16 | 0.19 |
 | [HDFC Asset Management (HDFCAMC)](HDFCAMC.md) | 36 | 0.19 |
 | [Nippon Life India Asset Management (NAM-INDIA)](NAM-INDIA.md) | 5 | 0.20 |
-| [BSE Ltd (BSE)](BSE.md) | 37 | 1.38 |
+| [BSE Ltd (BSE)](BSE.md) | 38 | 1.39 |
 | [Multi Commodity Exchange (MCX)](MCX.md) | 10 | -0.20 |
 | [Central Depository Services (CDSL)](CDSL.md) | 25 | 0.56 |
 | [Computer Age Management Services (CAMS)](CAMS.md) | 15 | 0.73 |
@@ -86,7 +86,7 @@
 | [Capri Global (CGCL)](CGCL.md) | 33 | -0.18 |
 | [Choice International (CHOICEIN)](CHOICEIN.md) | 6 | 0.50 |
 | [Cholamandalam Financial Holdings (CHOLAHLDNG)](CHOLAHLDNG.md) | 2 | 0.50 |
-| [CreditAccess Grameen (CREDITACC)](CREDITACC.md) | 15 | -0.07 |
+| [CreditAccess Grameen (CREDITACC)](CREDITACC.md) | 16 | -0.06 |
 | CRISIL Ltd (CRISIL) | 0 | - |
 | [Edelweiss Financial Services (EDELWEISS)](EDELWEISS.md) | 5 | 0.80 |
 | [Fibe (FIBE)](FIBE.md) | 37 | 0.38 |
@@ -97,7 +97,7 @@
 | [Home First Finance (HOMEFIRST)](HOMEFIRST.md) | 3 | 0.00 |
 | [Indian Energy Exchange (IEX)](IEX.md) | 26 | 0.31 |
 | [IFCI (IFCI)](IFCI.md) | 5 | 0.40 |
-| [IIFL Finance (IIFL)](IIFL.md) | 108 | -0.25 |
+| [IIFL Finance (IIFL)](IIFL.md) | 110 | -0.25 |
 | [InCred (INCRDFIN)](INCRDFIN.md) | 63 | 0.32 |
 | [India Shelter Finance (INDIASHLTR)](INDIASHLTR.md) | 1 | 1.00 |
 | [JM Financial (JMFINANCIL)](JMFINANCIL.md) | 42 | 0.17 |
@@ -151,7 +151,7 @@
 | [CE Info Systems (MAPMYINDIA)](MAPMYINDIA.md) | 9 | 0.11 |
 | [Mastek (MASTEK)](MASTEK.md) | 9 | 0.22 |
 | [Netweb Technologies (NETWEB)](NETWEB.md) | 25 | 0.24 |
-| [Newgen Software (NEWGEN)](NEWGEN.md) | 5 | 0.60 |
+| [Newgen Software (NEWGEN)](NEWGEN.md) | 6 | 0.50 |
 | [RateGain (RATEGAIN)](RATEGAIN.md) | 5 | 0.60 |
 | [Redington (REDINGTON)](REDINGTON.md) | 16 | 0.63 |
 | [Route Mobile (ROUTE)](ROUTE.md) | 4 | 0.00 |
@@ -186,7 +186,7 @@
 | [ITI Ltd (ITI)](ITI.md) | 2 | 1.50 |
 | [RailTel Corporation (RAILTEL)](RAILTEL.md) | 53 | 0.34 |
 | [Sterlite Technologies (STLTECH)](STLTECH.md) | 18 | 0.61 |
-| [Tejas Networks (TEJASNET)](TEJASNET.md) | 16 | 0.56 |
+| [Tejas Networks (TEJASNET)](TEJASNET.md) | 17 | 0.53 |
 | [Tata Teleservices Maharashtra (TTML)](TTML.md) | 2 | 1.50 |
 | [Zee Entertainment (ZEEL)](ZEEL.md) | 43 | 0.51 |
 | [Sun TV Network (SUNTV)](SUNTV.md) | 4 | -0.50 |
@@ -245,7 +245,7 @@
 | [Tata Steel (TATASTEEL)](TATASTEEL.md) | 373 | -0.05 |
 | [JSW Steel (JSWSTEEL)](JSWSTEEL.md) | 65 | 0.66 |
 | [Hindalco Industries (HINDALCO)](HINDALCO.md) | 76 | 0.30 |
-| [Vedanta (VEDL)](VEDL.md) | 211 | 0.39 |
+| [Vedanta (VEDL)](VEDL.md) | 213 | 0.38 |
 | [Hindustan Zinc (HINDZINC)](HINDZINC.md) | 75 | 0.44 |
 | [NMDC (NMDC)](NMDC.md) | 45 | 0.24 |
 | [Steel Authority of India (SAIL)](SAIL.md) | 71 | 0.17 |
@@ -283,7 +283,7 @@
 | [Bosch (BOSCHLTD)](BOSCHLTD.md) | 50 | 0.96 |
 | [Bharat Forge (BHARATFORG)](BHARATFORG.md) | 47 | 0.55 |
 | [MRF (MRF)](MRF.md) | 28 | -0.04 |
-| [Apollo Tyres (APOLLOTYRE)](APOLLOTYRE.md) | 11 | 0.45 |
+| [Apollo Tyres (APOLLOTYRE)](APOLLOTYRE.md) | 12 | 0.42 |
 | [Balkrishna Industries (BALKRISIND)](BALKRISIND.md) | 5 | -0.20 |
 | [Exide Industries (EXIDEIND)](EXIDEIND.md) | 13 | 0.54 |
 | [Amara Raja Energy & Mobility (ARE&M)](ARE_M.md) | 10 | 0.20 |
@@ -293,7 +293,7 @@
 | [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 217 | 0.24 |
 | [Ola Electric (OLAELEC)](OLAELEC.md) | 115 | -0.02 |
 | [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 189 | 0.15 |
-| [Ather Energy (ATHERENERG)](ATHERENERG.md) | 44 | 1.02 |
+| [Ather Energy (ATHERENERG)](ATHERENERG.md) | 45 | 1.00 |
 | [Belrise Industries (BELRISE)](BELRISE.md) | 12 | 0.92 |
 | [CEAT (CEATLTD)](CEATLTD.md) | 12 | 0.25 |
 | [Craftsman Automation (CRAFTSMAN)](CRAFTSMAN.md) | 6 | 0.00 |
@@ -491,7 +491,7 @@
 | [Star Cement (STARCEMENT)](STARCEMENT.md) | 2 | 0.00 |
 | [SRF (SRF)](SRF.md) | 22 | 0.14 |
 | [PI Industries (PIIND)](PIIND.md) | 16 | -1.56 |
-| [UPL (UPL)](UPL.md) | 18 | -0.22 |
+| [UPL (UPL)](UPL.md) | 19 | -0.21 |
 | [Coromandel International (COROMANDEL)](COROMANDEL.md) | 4 | 0.00 |
 | Chambal Fertilisers (CHAMBLFERT) | 0 | - |
 | [Deepak Nitrite (DEEPAKNTR)](DEEPAKNTR.md) | 7 | 1.00 |
@@ -542,9 +542,9 @@
 | [Signature Global (SIGNATURE)](SIGNATURE.md) | 44 | 0.34 |
 | [Sobha (SOBHA)](SOBHA.md) | 18 | -0.06 |
 | [Sunteck Realty (SUNTECK)](SUNTECK.md) | 8 | 0.63 |
-| [Larsen & Toubro (LT)](LT.md) | 229 | 0.83 |
-| [Rail Vikas Nigam (RVNL)](RVNL.md) | 50 | 0.60 |
-| [Ircon International (IRCON)](IRCON.md) | 27 | 0.89 |
+| [Larsen & Toubro (LT)](LT.md) | 230 | 0.82 |
+| [Rail Vikas Nigam (RVNL)](RVNL.md) | 51 | 0.61 |
+| [Ircon International (IRCON)](IRCON.md) | 28 | 0.89 |
 | [NBCC India (NBCC)](NBCC.md) | 57 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |
 | [Ashoka Buildcon (ASHOKA)](ASHOKA.md) | 38 | 0.63 |
@@ -617,7 +617,7 @@
 | [Paras Defence (PARAS)](PARAS.md) | 30 | 1.00 |
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
 | [InterGlobe Aviation (INDIGO)](INDIGO.md) | 341 | 0.06 |
-| [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 60 | -0.32 |
+| [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 63 | -0.24 |
 | [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 116 | 0.76 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |
 | [Delhivery (DELHIVERY)](DELHIVERY.md) | 25 | 0.48 |

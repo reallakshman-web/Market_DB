@@ -6,7 +6,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 1 | 4 | -0.33 |
+| 2026-12 | 13 | 1 | 4 | -0.31 |
 | 2026-11 | 5 | 2 | 2 | -0.20 |
 | 2026-10 | 1 | 1 | 0 | 1.00 |
 
@@ -28,6 +28,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [UPL targets $200 mn from non-core asset sale - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/upl-targets-200-mn-from-non-core-asset-sale/article71868298.ece) | BusinessLine | n65c4e456e5 |
 | 2026-12-10 | 0 | [Broker's Call: UPL (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-upl-buy/article71799261.ece) | BusinessLine | n17fd76c4fd |
 | 2026-12-10 | -2 | [UPL's rejig plan allays a key investor worry. But there is another risk](https://www.livemint.com/market/mark-to-market/upl-reworked-plan-upl-share-price-advanta-specialty-chemicals-india-11796887619061.html) | Mint | n51eb135da6 |
 | 2026-12-09 | 0 | [Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets](https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html) | Mint | n9156c18af6 |

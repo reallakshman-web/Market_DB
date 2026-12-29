@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 51 | 12 | 5 | 0.20 |
+| 2026-12 | 53 | 12 | 6 | 0.17 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -15,6 +15,8 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | management | n7a75147064 |
+| 2026-12-29 | -1 | [Vedanta Group CFOs Resign on Same Day; Rahul Arora Appointed Interim CFO](https://dailypioneer.com/business/two-vedanta-group-cfos-resign-in-a-day-rahul-arora-named-interim-cfo) | dailypioneer.com | management | ne60399faf7 |
 | 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | management | nd8d031589a |
 | 2026-12-29 | 0 | [Vedanta Group: CFOs of two demerged companies step down; what we know](https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29) | Business Today | management | nfe9540f678 |
 | 2026-12-28 | 0 | [Trident Appoints Sunil Duggal As Group CEO, Former Vedanta Chief Takes Charge](https://www.freepressjournal.in/business/trident-appoints-sunil-duggal-as-group-ceo-former-vedanta-chief-takes-charge) | freepressjournal.in | management | n16e5078517 |
@@ -53,13 +55,13 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-29 | 0 | [Vedanta lines up $ 25 bn investment over 3 years for organic growth; eyes $50 bn revenue](https://www.moneycontrol.com/news/business/vedanta-lines-up-25-bn-investment-over-3-years-for-organic-growth-eyes-50-bn-revenue-14063778.html) | Moneycontrol | results | n3a7ef78b1d |
 | 2026-10-29 | 1 | [Vedanta Oil And Gas Q2 Results, Company Swings To ₹746 Crore Profit From ₹92 Crore Loss; Revenue Rises 6%](https://www.freepressjournal.in/business/vedanta-oil-and-gas-q2-results-company-swings-to-746-crore-profit-from-92-crore-loss-revenue-rises-6) | freepressjournal.in | results | na0756825b4 |
 | 2026-10-29 | 0 | [Best Vedanta stock to buy after Q2 results 2026: Vedanta Iron and Steel, Vedanta Oil and Gas, others — Which is better?](https://www.livemint.com/market/stock-market-news/best-vedanta-stock-to-buy-after-q2-results-2026-vedanta-iron-and-steel-vedanta-oil-and-gas-others-which-is-better-11793255299161.html) | Mint | results | n86eed37d7e |
-| 2026-10-29 | 0 | [Vedanta Group plans ₹80,000 crore investment in Bengal's power and aluminium sector, chairman Anil Agarwal discusses proposal with CM Suvendu Adhikari at Nabanna](https://timesofindia.indiatimes.com/city/kolkata/vedanta-group-plans-80000-crore-investment-in-bengals-power-and-aluminium-sector-chairman-anil-agarwal-discusses-proposal-with-cm-suvendu-adhikari-at-nabanna/articleshow/135279625.cms) | Times of India | management | n64843555b8 |
-| 2026-10-29 | 3 | [Vedanta cuts debt by Rs 4,624 crore in September quarter as net profit jumps 151%](https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-cuts-debt-by-rs-4624-crore-in-september-quarter-as-net-profit-jumps-151/articleshow/135278530.cms) | Economic Times | results, capital | n4cadfed56d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | n7a75147064 |
+| 2026-12-29 | -1 | [Vedanta Group CFOs Resign on Same Day; Rahul Arora Appointed Interim CFO](https://dailypioneer.com/business/two-vedanta-group-cfos-resign-in-a-day-rahul-arora-named-interim-cfo) | dailypioneer.com | ne60399faf7 |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-29 | 0 | [Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas](https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html) | Mint | nd8d031589a |
 | 2026-12-29 | 0 | [Vedanta Group: CFOs of two demerged companies step down; what we know](https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29) | Business Today | nfe9540f678 |
@@ -118,5 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-28 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://www.business-standard.com/content/press-releases-ani/p-v-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon-126112800008_1.html) | Business Standard | ne6a3979db9 |
 | 2026-11-27 | 0 | [Vedanta chief Anil Agarwal hails ₹11,000 crore heavy equipment scheme. Here's what he said](https://www.businesstoday.in/india/story/vedanta-chief-anil-agarwal-hails-rs11000-crore-heavy-equipment-scheme-heres-what-he-said-570042-2026-11-27) | Business Today | n3513b919c1 |
 | 2026-11-27 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://aninews.in/news/business/pv-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon20261127165015/) | aninews.in | n62fd983a32 |
-| 2026-11-27 | 2 | [Sensex, Nifty down today but ​Hindustan Zinc, Vedanta Aluminium to Vedanta Power are rising - Vedanta boost reason here](https://www.livemint.com/market/stock-market-news/sensex-nifty-down-today-but-hindustan-zinc-vedanta-aluminium-to-vedanta-power-are-rising-vedanta-boost-reason-here-11795752280141.html) | Mint | nf3bc45f6bb |
-| 2026-11-24 | 0 | [Vedanta seeks premium over imported LNG prices for Rajasthan gas sale](https://www.business-standard.com/companies/news/vedanta-seeks-premium-over-imported-lng-prices-for-rajasthan-gas-sale-126112400426_1.html) | Business Standard | n4e89c2772f |

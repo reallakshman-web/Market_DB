@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 3 | 0 | 0.57 |
+| 2026-12 | 8 | 4 | 0 | 0.63 |
 | 2026-11 | 8 | 2 | 2 | 0.13 |
 | 2026-10 | 14 | 9 | 1 | 0.86 |
 | 2026-09 | 6 | 0 | 1 | -0.17 |
@@ -33,6 +33,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 1 | [IRFC Gets Major Tax Relief As ₹396.91 Crore Demand Slashed To ₹50,000, Further Appeal Planned](https://www.freepressjournal.in/business/irfc-gets-major-tax-relief-as-39691-crore-demand-slashed-to-50000-further-appeal-planned) | freepressjournal.in | n264e9c3324 |
 | 2026-12-28 | 0 | [IRFC taps Japanese yen to refinance rupee debt, secures $100 million loan from DBS Bank](https://www.moneycontrol.com/news/business/irfc-taps-japanese-yen-to-refinance-rupee-debt-secures-100-million-loan-from-dbs-bank-14112563.html) | Moneycontrol | n8c0b849f34 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | na1b61674ac |
 | 2026-12-20 | 1 | [Nirmala Sitharaman receives ₹1,245 crore dividend cheque from IRFC; PSU get Maharatna status](https://www.livemint.com/companies/news/nirmala-sitharaman-receives-1-245-crore-dividend-cheque-from-irfc-psu-get-maharatna-status-11797748680366.html) | Mint | n44dcb9e80d |
