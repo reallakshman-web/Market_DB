@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 35 | 8 | 1 | 0.23 |
+| 2026-12 | 38 | 8 | 1 | 0.21 |
 | 2026-11 | 35 | 19 | 1 | 1.06 |
 | 2026-10 | 24 | 7 | 1 | 0.58 |
 
@@ -59,6 +59,9 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
+| 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
+| 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |
 | 2026-12-24 | 0 | [Nykaa Beauty Product Sales 2026: Nykaa Sells 200 Million Beauty Products in 2026 as Tier II and III Cities Drive 70% of New Customers, ETRetail](https://retail.economictimes.indiatimes.com/news/health-and-beauty/nykaa-records-over-200-million-beauty-product-sales-in-2026-tier-ii-and-iii-cities-drive-70-pc-of-new-customers/137013268) | Economic Times | nf3e57f7c34 |
 | 2026-12-24 | 0 | [Nykaa Best of 2026: India's Beauty Wrapped](https://www.business-standard.com/content/press-releases-ani/nykaa-best-of-2026-india-s-beauty-wrapped-126122401119_1.html) | Business Standard | n64794607a8 |
 | 2026-12-24 | 0 | [Nykaa Best of 2026: Indias Beauty Wrapped](https://news.webindia123.com/news/Articles/Business/20261224/4537255.html) | webindia123.com | n21199cb64a |
@@ -116,6 +119,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-05 | 0 | [GIFT Nifty up 313 pts; Adani Power, BSE, Lenskart, Nykaa, Auro Pharma among stop stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-313-pts-adani-power-bse-lenskart-nykaa-auro-pharma-among-stop-stocks-in-focus-565785-2026-11-05) | Business Today | n43e0d3d944 |
 | 2026-11-05 | 0 | [Stocks to watch: Titan, Airtel, BSE, Nykaa, Dabur India, Adani Power, Cupid](https://www.business-standard.com/markets/news/stocks-to-watch-titan-airtel-bse-nykaa-dabur-india-adani-power-cupid-126110500092_1.html) | Business Standard | nde8eb8bfe1 |
 | 2026-11-05 | 0 | [Stocks to Watch Today: Adani Power, Cupid, Aurobindo Pharma, BSE, Apollo Hospitals, Lenskart, Nykaa, Dabur, Entero Healthcare, Shipping Corporation in focus on 5 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-adani-power-cupid-aurobindo-pharma-bse-apollo-hospitals-lenskart-nykaa-dabur-entero-healthcare-shipping-corporation-in-focus-on-5-november-14070409.html) | Moneycontrol | n4cfc0b18d6 |
-| 2026-11-05 | 0 | [Stocks in news: BSE, Lenskart, Nykaa, Bharti Airtel, LIC, Aurobindo Pharma and Nalco](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-bse-lenskart-nykaa-bharti-airtel-lic-aurobindo-pharma-and-nalco/articleshow/135548122.cms) | Economic Times | nb7f68c7517 |
-| 2026-11-04 | 3 | [Nykaa Q2 Net Profit Nearly Triples To Rs 101 Cr, Revenue Rises 28%](https://www.businessworld.in/article/nykaa-q2-net-profit-nearly-triples-to-rs-101-cr-revenue-rises-28-632143) | businessworld.in | n9c68aa6530 |
-| 2026-11-04 | 3 | [Nykaa Q2 profit more than triples, operating revenue grows 28%](https://economictimes.indiatimes.com/tech/startups/nykaa-q2-profit-more-than-triples-operating-revenue-grows-28/articleshow/135544803.cms) | Economic Times | n101c6bd03c |

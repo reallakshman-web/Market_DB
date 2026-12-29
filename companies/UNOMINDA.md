@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 1 | 1 | 0.50 |
+| 2026-12 | 5 | 1 | 1 | 0.40 |
 | 2026-11 | 4 | 2 | 0 | 1.25 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Stocks to buy: Havells, Uno Minda among three stock trading ideas by Geojit's Anand James](https://www.business-standard.com/markets/news/stocks-to-buy-havells-uno-minda-among-three-stock-trading-ideas-by-geojit-s-anand-james-126122900057_1.html) | Business Standard | nfd1a7eb749 |
 | 2026-12-11 | 0 | [MSCI Feb Review: NSE, SAIL, Glenmark, Ather Energy And Uno Minda Likely To Enter India Standard Index](https://www.freepressjournal.in/business/msci-feb-review-nse-sail-glenmark-ather-energy-and-uno-minda-likely-to-enter-india-standard-index) | freepressjournal.in | n01c227d703 |
 | 2026-12-08 | 3 | [Accord Transformer & Switchgear Secures Orders Worth ₹1.76 Crore from Uno Minda and Sunsure Energy](https://www.equitybulls.com/news/380315/accord-transformer-switchgear-secures-orders-worth-1-76) | equitybulls.com | nc9aa99d586 |
 | 2026-12-04 | -1 | [Trent, Biocon, Uno Minda: Top stocks to trade — Check key levels, target price & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/trent-biocon-uno-minda-top-stocks-to-trade-check-key-levels-target-price-stop-loss-571166-2026-12-04) | Business Today | n32e6e551cf |

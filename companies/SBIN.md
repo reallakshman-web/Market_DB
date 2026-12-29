@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 150 | 25 | 15 | 0.07 |
+| 2026-12 | 152 | 25 | 15 | 0.07 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents](https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html) | Mint | na7fb904864 |
+| 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |
 | 2026-12-29 | 0 | [SBI Data Exposure On Dark Web Affects 4,280 Customers: Full Details](https://www.rediff.com/business/report/sbi-data-exposure-on-dark-web-affects-4280-customers/20261228.htm) | rediff.com | nd8f905449c |
 | 2026-12-29 | 0 | [SBI Funds International to manage $200 million Social Impact Fund](https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece) | BusinessLine | nc42fd0be54 |
 | 2026-12-29 | 0 | [Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt](https://www.livemint.com/industry/banking/worried-about-your-sbi-account-3-75-lakh-records-reportedly-on-dark-web-only-4-280-customers-affected-says-govt-11798478391022.html) | Mint | n1c8b74b4b0 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-18 | 0 | [Bank holiday today: Are SBI, HDFC branches in Shillong closed for death anniversary of U SoSo Tham on 18 December?](https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-branches-in-shillong-closed-for-death-anniversary-of-u-soso-tham-on-18-december-11797558438406.html) | Mint | n14fe1c332f |
 | 2026-12-18 | 0 | [Supreme Court stays Karnataka HC order, restrains SBI from selling Mallya's UBL shares](https://www.newindianexpress.com/states/karnataka/2026/Dec/17/supreme-court-stays-karnataka-hc-order-restrains-sbi-from-selling-mallyas-ubl-shares) | newindianexpress.com | nfef46d66dc |
 | 2026-12-17 | 0 | [Planning to open a fixed deposit? Compare revised rates for general and senior citizens at SBI, HDFC Bank & Indian Bank](https://www.livemint.com/money/personal-finance/planning-to-open-a-fixed-deposit-compare-revised-rates-for-general-and-senior-citizensat-sbi-hdfc-bank-indian-ba-11797512484757.html) | Mint | n31ba42408d |
-| 2026-12-17 | 0 | [SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due](https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html) | Business Standard | n0aa62259a4 |
-| 2026-12-17 | -1 | [Vijay Mallya's ₹2,700-crore shares: SC stays Diageo-SBI dispute order, questions bank's ₹8,751-crore claim](https://www.livemint.com/news/india/vijay-mallyas-2-700-crore-shares-sc-stays-diageo-sbi-dispute-order-questions-banks-8-751-crore-claim-11797502959440.html) | Mint | n653e2305e8 |

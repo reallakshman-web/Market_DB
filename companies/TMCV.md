@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 50 | 15 | 2 | 0.38 |
+| 2026-12 | 51 | 15 | 2 | 0.37 |
 | 2026-11 | 87 | 25 | 15 | 0.10 |
 | 2026-10 | 79 | 19 | 3 | 0.29 |
 | 2026-09 | 12 | 0 | 3 | -0.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
 | 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
 | 2026-12-22 | 0 | [JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout](https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html) | Business Standard | na6f426e336 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | 0 | [Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-nse-tata-group-texmaco-rail-tata-motors-shares-in-focus-on-friday-27-november-full-list-11795742921342.html) | Mint | ncfca814638 |
 | 2026-11-25 | 0 | [NSE, Milky Mist, Tata Motors PV: Top stocks to see fresh brokerage initiations with upto 67% upside](https://www.businesstoday.in/markets/trending-stocks/story/nse-milky-mist-tata-motors-pv-top-stocks-to-see-fresh-brokerage-initiations-with-upto-67-upside-569323-2026-11-25) | Business Today | nf394100f88 |
 | 2026-11-25 | 0 | [Tata Motors, Hyundai Motor India to raise prices; check stock reaction](https://www.businesstoday.in/markets/stocks/story/tata-motors-hyundai-motor-india-to-raise-prices-check-stock-reaction-569279-2026-11-25) | Business Today | n003890ee91 |
-| 2026-11-25 | 0 | [Stocks to watch: Tata Motors PV, Hyundai Motor, Lenskart, Gland Pharma](https://www.business-standard.com/markets/news/stocks-to-watch-tata-motors-pv-hyundai-motor-lenskart-gland-pharma-126112500074_1.html) | Business Standard | n77dc95ad8f |

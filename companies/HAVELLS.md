@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 8 | 2 | 0 | 0.25 |
 | 2026-10 | 13 | 3 | 3 | 0.00 |
 
@@ -28,6 +28,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Stocks to buy: Havells, Uno Minda among three stock trading ideas by Geojit's Anand James](https://www.business-standard.com/markets/news/stocks-to-buy-havells-uno-minda-among-three-stock-trading-ideas-by-geojit-s-anand-james-126122900057_1.html) | Business Standard | nfd1a7eb749 |
 | 2026-12-06 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html) | Mint | n6b7ecfa407 |
 | 2026-11-29 | 0 | [Broader indices outperform but APL Apollo Tubes, Ashok Leyland, Havells India tumble up to 29%](https://www.moneycontrol.com/news/business/markets/broader-indices-outperform-but-apl-apollo-tubes-ashok-leyland-havells-india-tumble-up-to-29-14091105.html) | Moneycontrol | n20a2137fc1 |
 | 2026-11-27 | 0 | [Urban Company gains 2% on AC biz entry; Voltas, Blue Star, Havells fall](https://www.business-standard.com/markets/news/urban-company-gains-2-on-ac-biz-entry-voltas-blue-star-havells-fall-126112700181_1.html) | Business Standard | n51e040e8f0 |

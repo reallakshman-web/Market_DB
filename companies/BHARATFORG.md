@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 34 | 16 | 1 | 0.74 |
+| 2026-12 | 35 | 16 | 1 | 0.71 |
 | 2026-11 | 9 | 2 | 2 | -0.22 |
 | 2026-10 | 3 | 1 | 0 | 1.00 |
 
@@ -26,6 +26,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |
 | 2026-12-29 | 0 | [Bharat Forge to Invest Rs 284 Crore in US and German Subsidiaries](https://www.deccanchronicle.com/business/market/bharat-forge-to-invest-rs-284-crore-in-us-and-german-subsidiaries-2018189) | deccanchronicle.com | n4129de035e |
 | 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
 | 2026-12-28 | 1 | [Bharat Forge, BEML, Data Patterns shares in focus after AMCA consortium wins L1 bid](https://www.businesstoday.in/markets/stocks/story/bharat-forge-beml-data-patterns-shares-in-focus-after-amca-consortium-wins-l1-bid-575820-2026-12-28) | Business Today | n08918abe94 |

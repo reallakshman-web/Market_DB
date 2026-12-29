@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 54 | 17 | 2 | 0.41 |
+| 2026-12 | 55 | 17 | 2 | 0.40 |
 | 2026-11 | 95 | 27 | 17 | 0.05 |
 | 2026-10 | 82 | 21 | 3 | 0.33 |
 | 2026-09 | 14 | 0 | 4 | -0.29 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
 | 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
 | 2026-12-22 | 0 | [JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout](https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html) | Business Standard | na6f426e336 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-28 | -1 | [S&P cuts Tata Motors PV ratings on weaker JLR margins, poor cash](https://economictimes.indiatimes.com/industry/auto/cars-uvs/sp-cuts-tata-motors-pv-ratings-on-weaker-jlr-margins-poor-cash/articleshow/136232398.cms) | Economic Times | n0c91acac6e |
 | 2026-11-27 | 0 | [S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on cash burn](https://www.thehindubusinessline.com/companies/sp-cuts-tata-motors-pv-rating-to-bbb-jlr-to-bb-on-cash-burn/article71751339.ece) | BusinessLine | n2088accc57 |
 | 2026-11-27 | -3 | [S&P downgrades Tata Motors PV on JLRs weak performance - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sp-downgrades-tata-motors-pv-on-jlrs-weak-performance/article71750380.ece) | BusinessLine | n87d8414e11 |
-| 2026-11-27 | 0 | [Tata Power, Tata Steel, Tata Motors, Tata Chemicals: Tata stocks in focus as Tata Trusts sues Tata Sons](https://www.businesstoday.in/markets/stocks/story/tata-power-tata-steel-tata-motors-tata-chemicals-tata-stocks-in-focus-as-tata-trusts-sue-tata-sons-569795-2026-11-27) | Business Today | ndaa17fc74b |

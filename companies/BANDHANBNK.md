@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-12 | 7 | 0 | 0 | 0.00 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 11 | 0 | 0.77 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -36,6 +36,10 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far](https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html) | Mint | na0b03724e6 |
+| 2026-12-29 | 0 | [Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement](https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html) | Mint | n4ddffb9edb |
+| 2026-12-29 | 0 | [Bandhan Bank detects cyber incident: What it means for your account, UPI and digital transactions](https://www.businesstoday.in/industry/banks/story/bandhan-bank-detects-cyber-incident-what-it-means-for-your-account-upi-and-digital-transactions-576059-2026-12-29) | Business Today | nd04a9fe364 |
+| 2026-12-29 | 0 | [GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-24-pts-sbi-bharat-forge-bandhan-bank-rvnl-nykaa-among-top-stocks-in-focus-576060-2026-12-29) | Business Today | n403d42ca51 |
 | 2026-12-22 | 0 | [GIC-backed holding co of Bandhan Bank eyes 2027 IPO after pausing stake sale](https://www.vccircle.com/gicbacked-holding-co-of-bandhan-bank-eyes-2027-ipo-after-pausing-stake-sale) | vccircle.com | n1510e6a884 |
 | 2026-12-10 | 0 | [Bandhan Bank 2.0 Remains A Work In Progress](https://www.rediff.com/business/special/bandhan-bank-20-remains-a-work-in-progress/20261210.htm) | rediff.com | n4a2f272ecf |
 | 2026-12-09 | 0 | [When the RBI read Bandhan Bank the riot act](https://www.livemint.com/companies/news/bandhan-bank-inside-the-vault-of-a-banking-empire-11796807835721.html) | Mint | n034b8f9e56 |

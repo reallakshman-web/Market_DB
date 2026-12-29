@@ -6,9 +6,9 @@
 |---|---|---|
 | [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 478 | 0.15 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 199 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 550 | 0.04 |
+| [State Bank of India (SBIN)](SBIN.md) | 552 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 140 | 0.51 |
-| [Axis Bank (AXISBANK)](AXISBANK.md) | 181 | 0.23 |
+| [Axis Bank (AXISBANK)](AXISBANK.md) | 182 | 0.23 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 76 | 0.17 |
 | [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 98 | 0.07 |
 | [Punjab National Bank (PNB)](PNB.md) | 193 | -0.39 |
@@ -21,7 +21,7 @@
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 67 | 0.22 |
-| [Bandhan Bank (BANDHANBNK)](BANDHANBNK.md) | 26 | 0.65 |
+| [Bandhan Bank (BANDHANBNK)](BANDHANBNK.md) | 30 | 0.57 |
 | [RBL Bank (RBLBANK)](RBLBANK.md) | 46 | 0.33 |
 | [City Union Bank (CUB)](CUB.md) | 27 | 0.19 |
 | [Central Bank of India (CENTRALBK)](CENTRALBK.md) | 20 | 1.05 |
@@ -136,7 +136,7 @@
 | [Tata Elxsi (TATAELXSI)](TATAELXSI.md) | 32 | 0.53 |
 | [KPIT Technologies (KPITTECH)](KPITTECH.md) | 13 | -0.46 |
 | [L&T Technology Services (LTTS)](LTTS.md) | 20 | 0.50 |
-| [Cyient (CYIENT)](CYIENT.md) | 65 | 0.15 |
+| [Cyient (CYIENT)](CYIENT.md) | 66 | 0.15 |
 | [Tata Technologies (TATATECH)](TATATECH.md) | 16 | 0.19 |
 | [Affle (AFFLE)](AFFLE.md) | 9 | 0.33 |
 | [Black Box Ltd (BBOX)](BBOX.md) | 1 | 0.00 |
@@ -161,7 +161,7 @@
 | [Zensar Technologies (ZENSARTECH)](ZENSARTECH.md) | 12 | 0.75 |
 | [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 295 | 0.35 |
 | [Swiggy (SWIGGY)](SWIGGY.md) | 203 | 0.07 |
-| [FSN E-Commerce (NYKAA)](NYKAA.md) | 94 | 0.63 |
+| [FSN E-Commerce (NYKAA)](NYKAA.md) | 97 | 0.61 |
 | [Info Edge (NAUKRI)](NAUKRI.md) | 49 | 0.45 |
 | [Lenskart (LENSKART)](LENSKART.md) | 83 | 0.45 |
 | [Meesho (MEESHO)](MEESHO.md) | 125 | 0.30 |
@@ -245,7 +245,7 @@
 | [Tata Steel (TATASTEEL)](TATASTEEL.md) | 371 | -0.05 |
 | [JSW Steel (JSWSTEEL)](JSWSTEEL.md) | 64 | 0.67 |
 | [Hindalco Industries (HINDALCO)](HINDALCO.md) | 74 | 0.31 |
-| [Vedanta (VEDL)](VEDL.md) | 207 | 0.40 |
+| [Vedanta (VEDL)](VEDL.md) | 208 | 0.39 |
 | [Hindustan Zinc (HINDZINC)](HINDZINC.md) | 75 | 0.44 |
 | [NMDC (NMDC)](NMDC.md) | 45 | 0.24 |
 | [Steel Authority of India (SAIL)](SAIL.md) | 70 | 0.17 |
@@ -281,7 +281,7 @@
 | [Ashok Leyland (ASHOKLEY)](ASHOKLEY.md) | 53 | 0.68 |
 | [Samvardhana Motherson (MOTHERSON)](MOTHERSON.md) | 34 | 0.41 |
 | [Bosch (BOSCHLTD)](BOSCHLTD.md) | 50 | 0.96 |
-| [Bharat Forge (BHARATFORG)](BHARATFORG.md) | 46 | 0.57 |
+| [Bharat Forge (BHARATFORG)](BHARATFORG.md) | 47 | 0.55 |
 | [MRF (MRF)](MRF.md) | 28 | -0.04 |
 | [Apollo Tyres (APOLLOTYRE)](APOLLOTYRE.md) | 11 | 0.45 |
 | [Balkrishna Industries (BALKRISIND)](BALKRISIND.md) | 5 | -0.20 |
@@ -289,9 +289,9 @@
 | [Amara Raja Energy & Mobility (ARE&M)](ARE_M.md) | 10 | 0.20 |
 | [Sona BLW Precision (SONACOMS)](SONACOMS.md) | 10 | 1.20 |
 | [Escorts Kubota (ESCORTS)](ESCORTS.md) | 21 | -0.14 |
-| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 231 | 0.23 |
-| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 216 | 0.24 |
-| [Ola Electric (OLAELEC)](OLAELEC.md) | 110 | -0.08 |
+| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 232 | 0.23 |
+| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 217 | 0.24 |
+| [Ola Electric (OLAELEC)](OLAELEC.md) | 111 | -0.08 |
 | [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 189 | 0.15 |
 | [Ather Energy (ATHERENERG)](ATHERENERG.md) | 44 | 1.02 |
 | [Belrise Industries (BELRISE)](BELRISE.md) | 12 | 0.92 |
@@ -307,7 +307,7 @@
 | [JK Tyre (JKTYRE)](JKTYRE.md) | 24 | 0.67 |
 | [Minda Corporation (MINDACORP)](MINDACORP.md) | 9 | 0.00 |
 | [Motherson Sumi Wiring (MSUMI)](MSUMI.md) | 7 | 0.71 |
-| [Olectra Greentech (OLECTRA)](OLECTRA.md) | 17 | 1.76 |
+| [Olectra Greentech (OLECTRA)](OLECTRA.md) | 18 | 1.67 |
 | [Ramkrishna Forgings (RKFORGE)](RKFORGE.md) | 8 | 0.75 |
 | [Sansera Engineering (SANSERA)](SANSERA.md) | 8 | 0.50 |
 | [Schaeffler India (SCHAEFFLER)](SCHAEFFLER.md) | 15 | 0.20 |
@@ -316,7 +316,7 @@
 | [Tenneco Clean Air (TENNIND)](TENNIND.md) | 4 | 2.00 |
 | [Tube Investments (TIINDIA)](TIINDIA.md) | 2 | 2.50 |
 | [Timken India (TIMKEN)](TIMKEN.md) | 2 | 0.50 |
-| [Uno Minda (UNOMINDA)](UNOMINDA.md) | 9 | 0.78 |
+| [Uno Minda (UNOMINDA)](UNOMINDA.md) | 10 | 0.70 |
 | ZF Commercial Vehicle (ZFCVINDIA) | 0 | - |
 | [Sun Pharmaceutical (SUNPHARMA)](SUNPHARMA.md) | 83 | -0.06 |
 | [Dr Reddy's Laboratories (DRREDDY)](DRREDDY.md) | 78 | -0.01 |
@@ -412,7 +412,7 @@
 | [Titan Company (TITAN)](TITAN.md) | 144 | 0.29 |
 | [Asian Paints (ASIANPAINT)](ASIANPAINT.md) | 48 | 0.65 |
 | [Berger Paints (BERGEPAINT)](BERGEPAINT.md) | 15 | 0.40 |
-| [Havells India (HAVELLS)](HAVELLS.md) | 22 | 0.09 |
+| [Havells India (HAVELLS)](HAVELLS.md) | 23 | 0.09 |
 | [Voltas (VOLTAS)](VOLTAS.md) | 44 | 0.41 |
 | [Dixon Technologies (DIXON)](DIXON.md) | 34 | 0.12 |
 | [Crompton Greaves Consumer (CROMPTON)](CROMPTON.md) | 15 | 0.13 |
@@ -433,7 +433,7 @@
 | [Kansai Nerolac (KANSAINER)](KANSAINER.md) | 7 | 0.29 |
 | [Lalithaa Jewellery (LALITHAA)](LALITHAA.md) | 9 | 0.56 |
 | [LG Electronics India (LGEINDIA)](LGEINDIA.md) | 59 | 0.44 |
-| [PC Jeweller (PCJEWELLER)](PCJEWELLER.md) | 64 | 1.00 |
+| [PC Jeweller (PCJEWELLER)](PCJEWELLER.md) | 65 | 0.98 |
 | [PG Electroplast (PGEL)](PGEL.md) | 4 | 0.75 |
 | [PN Gadgil Jewellers (PNGJL)](PNGJL.md) | 1 | 0.00 |
 | [Safari Industries (SAFARI)](SAFARI.md) | 5 | 0.80 |
@@ -543,7 +543,7 @@
 | [Sobha (SOBHA)](SOBHA.md) | 18 | -0.06 |
 | [Sunteck Realty (SUNTECK)](SUNTECK.md) | 8 | 0.63 |
 | [Larsen & Toubro (LT)](LT.md) | 229 | 0.83 |
-| [Rail Vikas Nigam (RVNL)](RVNL.md) | 46 | 0.63 |
+| [Rail Vikas Nigam (RVNL)](RVNL.md) | 49 | 0.59 |
 | [Ircon International (IRCON)](IRCON.md) | 26 | 0.85 |
 | [NBCC India (NBCC)](NBCC.md) | 57 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |

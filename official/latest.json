@@ -2,6 +2,13 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64272",
+   "day": "2026-12-29",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 28, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
+  },
+  {
    "id": "rbi64271",
    "day": "2026-12-28",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Public Sector Banks (PSBs) continue to raise profitability with efficient risk management",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343633&lang=1&reg=20"
-  },
-  {
-   "id": "pib2341198",
-   "day": "2026-11-25",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Monthly Flash Report on Central Sector Infrastructure Projects tracks 1,862 Infrastructure Projects worth ₹38.11 lakh crore as of October 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341198&lang=1&reg=20"
   }
  ]
 }

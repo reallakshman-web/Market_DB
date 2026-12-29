@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 7 | 7 | 0.08 |
+| 2026-12 | 25 | 7 | 7 | 0.08 |
 | 2026-11 | 12 | 1 | 0 | 0.08 |
 | 2026-10 | 29 | 10 | 4 | 0.24 |
 | 2026-09 | 3 | 1 | 1 | 0.00 |
@@ -46,6 +46,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [YES Bank, Cyient, Olectra Greentech: Top stocks to trade — Check key levels, targets & more](https://www.businesstoday.in/markets/trending-stocks/story/yes-bank-cyient-olectra-greentech-top-stocks-to-trade-check-key-levels-targets-more-576058-2026-12-29) | Business Today | n81d7ad5bc3 |
 | 2026-12-28 | -2 | [Cyient DLM's profit warning weighs on EMS stocks amid supply disruptions](https://www.business-standard.com/markets/news/cyient-dlm-s-profit-warning-weighs-on-ems-stocks-amid-supply-disruptions-126122800816_1.html) | Business Standard | ncfe845d1d9 |
 | 2026-12-28 | -3 | [Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut](https://www.thehindubusinessline.com/markets/stock-markets/cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy27-revenue-growth-guidance-cut/article71864522.ece) | BusinessLine | n62c217f81b |
 | 2026-12-28 | -2 | [Cyient DLM shares hit 20 pc lower circuit after FY27 guidance cut](https://ianslive.in/cyient-dlm-shares-hit-20-pc-lower-circuit-after-fy27-guidance-cut--20261228121659) | ianslive.in | n2aec165556 |
@@ -105,4 +106,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-16 | 0 | [Cyient DLM Ltd Share Price Today, CYIENTDLM Share Price NSE, BSE](https://www.businesstoday.in/stocks/cyient-dlm-ltd-cyientdlm-share-price-388585) | Business Today | n32cc58c84f |
 | 2026-10-12 | 0 | [Trade Spotlight: How should you trade City Union Bank, NTPC Green Energy, Cyient, Persistent Systems, Trent, and others on October 12?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-city-union-bank-ntpc-green-energy-cyient-persistent-systems-trent-and-others-on-october-12-14049701.html) | Moneycontrol | n08ece50a9e |
 | 2026-10-07 | 0 | [Stock to buy today: Cyient (₹1,119.20) – BUY - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-cyient-111920-buy/article71551612.ece) | BusinessLine | ne23d204910 |
-| 2026-10-07 | 0 | [Stock Market Today Live: Stock to buy today: Cyient (₹1,119.20)](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7th-october-2026/article71552907.ece) | BusinessLine | n95a65fa97f |

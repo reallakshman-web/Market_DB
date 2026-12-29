@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 9 | 4 | 0.50 |
+| 2026-12 | 21 | 9 | 4 | 0.48 |
 | 2026-11 | 7 | 1 | 6 | -1.14 |
 | 2026-10 | 37 | 27 | 3 | 1.68 |
 | 2026-09 | 8 | 7 | 0 | 2.13 |
@@ -59,6 +59,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
 | 2026-12-21 | 2 | [PC Jeweller approves ₹750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan](https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html) | Mint | n3fd12c8407 |
 | 2026-12-21 | 1 | [PC Jeweller's ₹750 crore bet: What is its expansion plan after releasing first tranche of ₹400 crore?](https://www.livemint.com/companies/news/pc-jeweller-s-rs-750-crore-bet-what-is-its-expansion-plan-as-it-releases-first-tranche-of-rs-400-crore-11797829320160.html) | Mint | nd63136ae00 |
 | 2026-12-21 | -1 | [3 stocks to buy under ₹50: Pradip Halder picks PC Jeweller, OYO, Kwality Wall's; check price targets, stop loss](https://www.livemint.com/market/stock-market-news/3-stocks-to-buy-under-rs-50-pradip-halder-picks-pc-jeweller-oyo-kwality-walls-check-price-targets-stop-loss-11797823771813.html) | Mint | n5113e1959c |
@@ -118,4 +119,3 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-10-16 | 0 | [PC Jeweller share: 70% returns in 6 months! What is driving the stock? Experts give 3 reasons to buy](https://www.livemint.com/market/stock-market-news/pc-jeweller-share-50-returns-in-6-months-what-is-driving-the-stock-experts-give-3-reasons-to-buy-target-stoploss-11792125424010.html) | Mint | nca3c2f9774 |
 | 2026-10-12 | 3 | [PC Jeweller share price jumps 68% in 6 months; Debt-free status and Q2 growth in focus](https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-jumps-68-in-6-months-debt-free-status-and-q2-growth-in-focus-is-the-rally-far-from-over-11791778526406.html) | Mint | n678efaf086 |
 | 2026-10-12 | 3 | [PC Jeweller shares jump 5% to fresh 52-week high, market value swells by Rs 2,500 crore in 4 sessions](https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-jump-5-to-fresh-52-week-high-market-value-swells-by-rs-2500-crore-in-4-sessions/articleshow/134883453.cms) | Economic Times | n997036f8e9 |
-| 2026-10-09 | 2 | [PC Jeweller shares extend gains, rise 14% in three straight sessions; check details](https://www.moneycontrol.com/news/business/pc-jeweller-shares-extend-gains-rise-14-in-three-straight-sessions-check-details-14048582.html) | Moneycontrol | n4f26c7e8d0 |
