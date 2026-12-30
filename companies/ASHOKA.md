@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 34 | 16 | 4 | 0.68 |
 | 2026-10 | 3 | 1 | 0 | 0.33 |
 
@@ -33,6 +33,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
 | 2026-12-17 | 0 | [Ashoka Buildcon Completes ₹450.60 Crore Sale of Three Highway SPVs](https://www.equitybulls.com/news/380803/ashoka-buildcon-completes-450-60-crore-sale-three) | equitybulls.com | n7be32e94ce |
 | 2026-11-23 | 1 | [Ashoka Buildcon shares jump 7% after securing projects worth over Rs 4,200 crore from NHAI and Rajasthan Metro](https://economictimes.indiatimes.com/markets/stocks/news/ashoka-buildcon-shares-jump-7-after-securing-projects-worth-over-rs-4200-crore-from-nhai-and-rajasthan-metro/articleshow/136089837.cms) | Economic Times | ne6b75ce12d |
 | 2026-11-23 | 1 | [Ashoka Buildcon shares jump 8% as company bags Rs 1,465 crore NHAI project](https://www.businesstoday.in/markets/stocks/story/ashoka-buildcon-shares-jump-8-as-company-bags-rs-1465-crore-nhai-project-569012-2026-11-23) | Business Today | nc7ecc0b79b |

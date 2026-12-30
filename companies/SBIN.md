@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 163 | 26 | 16 | 0.06 |
+| 2026-12 | 164 | 26 | 17 | 0.05 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -2 | [SBI stock drops 2% as digital banking outage raises concerns](https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms) | Economic Times | n58f5b45c88 |
 | 2026-12-29 | 0 | [SBI recruites 1500 Probationary Officers; plans to hire 17,000 people in FY27](https://www.thehindubusinessline.com/money-and-banking/sbi-recruites-1500-probationary-officers-plans-to-hire-17000-people-in-fy27/article71869830.ece) | BusinessLine | n28f75d8442 |
 | 2026-12-29 | 0 | [India's exports shown significant resilience: SBI Chief Economic Advisor Ghosh](https://www.thehindubusinessline.com/news/indias-exports-shown-significant-resilience-sbi-chief-economic-advisor-ghosh/article71868569.ece) | BusinessLine | n6a16b52503 |
 | 2026-12-29 | 1 | [Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods](https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html) | Mint | nf5135f67e7 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-20 | 0 | [Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar](https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html) | Mint | n72b1930711 |
 | 2026-12-19 | 0 | [SBI's ₹10,000 crore infrastructure bonds get AAA ratings from ICRA and CARE](https://www.thehindubusinessline.com/money-and-banking/sbis-10000-crore-infrastructure-bonds-get-aaa-rating-from-icra-care/article71835378.ece) | BusinessLine | naae83a5337 |
 | 2026-12-19 | 1 | [₹57,557 Crore Lifeline For Maharashtra Farmers, SBI Projects Marginal Rise In Fiscal Deficit](https://www.freepressjournal.in/business/57557-crore-lifeline-for-maharashtra-farmers-sbi-projects-marginal-rise-in-fiscal-deficit) | freepressjournal.in | nbcb29e0342 |
-| 2026-12-19 | -1 | [SBI warns customers against fake reward points messages carrying malicious APK links: What you should know](https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html) | Mint | nf1c9bb911f |

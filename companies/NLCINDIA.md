@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 1 | 0 | 0.25 |
+| 2026-12 | 5 | 1 | 0 | 0.20 |
 | 2026-11 | 17 | 2 | 0 | 0.18 |
 | 2026-10 | 7 | 1 | 0 | 0.43 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -34,6 +34,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
 | 2026-12-21 | 0 | [NLC India arm signs power purchase pacts with Gujarat Urja Vikas Nigam for solar, wind projects](https://www.thehindubusinessline.com/companies/nlc-india-arm-signs-power-purchase-pacts-with-gujarat-urja-vikas-nigam-for-solar-wind-projects/article71840826.ece) | BusinessLine | n5a1bef366d |
 | 2026-12-18 | 1 | [Upcoming PSU IPOs in 2027: SECL, NLC India, IIFCL - Tentative timeline, issue size, dividend policy, and other details](https://www.livemint.com/market/ipo/upcoming-psu-ipos-in-2027-secl-nlc-renewables-and-iifcl-check-tentative-timeline-issue-size-dividend-policy-other-11797587960968.html) | Mint | nd8f2ea9617 |
 | 2026-12-11 | 0 | [Stocks to Watch Today: Integris Medtech, Travelstack, NLC India, MTAR, Praj Industries, Milky Mist, Gland Pharma, Adani Green Energy, DCB Bank in focus on 11 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-integris-medtech-travelstack-nlc-india-mtar-praj-industries-milky-mist-gland-pharma-adani-green-energy-dcb-bank-in-focus-on-11-december-14101254.html) | Moneycontrol | neaa9646844 |

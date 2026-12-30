@@ -5,8 +5,8 @@
 | Company | Stories | Tone |
 |---|---|---|
 | [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 460 | 0.13 |
-| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 193 | 0.16 |
-| [State Bank of India (SBIN)](SBIN.md) | 554 | 0.04 |
+| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 194 | 0.16 |
+| [State Bank of India (SBIN)](SBIN.md) | 555 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 122 | 0.51 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 179 | 0.23 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 76 | 0.17 |
@@ -28,7 +28,7 @@
 | [CSB Bank (CSBBANK)](CSBBANK.md) | 15 | 0.20 |
 | [DCB Bank (DCBBANK)](DCBBANK.md) | 18 | 0.44 |
 | [Equitas Small Finance Bank (EQUITASBNK)](EQUITASBNK.md) | 25 | -0.04 |
-| [IDBI Bank (IDBI)](IDBI.md) | 275 | -0.21 |
+| [IDBI Bank (IDBI)](IDBI.md) | 276 | -0.21 |
 | [Indian Overseas Bank (IOB)](IOB.md) | 17 | 0.53 |
 | [Jammu and Kashmir Bank (J&KBANK)](J_KBANK.md) | 11 | 0.82 |
 | [Karur Vysya Bank (KARURVYSYA)](KARURVYSYA.md) | 30 | 0.43 |
@@ -48,7 +48,7 @@
 | [Life Insurance Corporation (LICI)](LICI.md) | 143 | 0.07 |
 | [One97 Communications (PAYTM)](PAYTM.md) | 208 | 0.14 |
 | [PB Fintech (POLICYBZR)](POLICYBZR.md) | 49 | 0.33 |
-| [Jio Financial Services (JIOFIN)](JIOFIN.md) | 35 | 0.14 |
+| [Jio Financial Services (JIOFIN)](JIOFIN.md) | 36 | 0.14 |
 | [Indian Railway Finance (IRFC)](IRFC.md) | 29 | 0.62 |
 | [Indian Renewable Energy Development Agency (IREDA)](IREDA.md) | 40 | 0.25 |
 | [Power Finance Corporation (PFC)](PFC.md) | 19 | 0.84 |
@@ -224,7 +224,7 @@
 | [Torrent Power (TORNTPOWER)](TORNTPOWER.md) | 14 | 0.57 |
 | [NTPC Green Energy (NTPCGREEN)](NTPCGREEN.md) | 26 | 0.35 |
 | [Suzlon Energy (SUZLON)](SUZLON.md) | 99 | -0.40 |
-| [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 63 | -0.10 |
+| [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 64 | -0.09 |
 | [Premier Energies (PREMIERENE)](PREMIERENE.md) | 28 | 0.32 |
 | [ACME Solar (ACMESOLAR)](ACMESOLAR.md) | 33 | 0.36 |
 | [CESC (CESC)](CESC.md) | 14 | -0.36 |
@@ -235,7 +235,7 @@
 | [Jaiprakash Power Ventures (JPPOWER)](JPPOWER.md) | 2 | -1.50 |
 | [KPI Green Energy (KPIGREEN)](KPIGREEN.md) | 11 | 0.27 |
 | [Nava Ltd (NAVA)](NAVA.md) | 1 | 0.00 |
-| [NLC India (NLCINDIA)](NLCINDIA.md) | 28 | 0.25 |
+| [NLC India (NLCINDIA)](NLCINDIA.md) | 29 | 0.24 |
 | [Reliance Infrastructure (RELINFRA)](RELINFRA.md) | 2 | -0.50 |
 | [Reliance Power (RPOWER)](RPOWER.md) | 6 | -0.17 |
 | [Sterling and Wilson Renewable (SWSOLAR)](SWSOLAR.md) | 4 | 1.00 |
@@ -414,7 +414,7 @@
 | [Berger Paints (BERGEPAINT)](BERGEPAINT.md) | 15 | 0.40 |
 | [Havells India (HAVELLS)](HAVELLS.md) | 23 | 0.09 |
 | [Voltas (VOLTAS)](VOLTAS.md) | 44 | 0.41 |
-| [Dixon Technologies (DIXON)](DIXON.md) | 35 | 0.09 |
+| [Dixon Technologies (DIXON)](DIXON.md) | 37 | 0.08 |
 | [Crompton Greaves Consumer (CROMPTON)](CROMPTON.md) | 14 | 0.14 |
 | [Blue Star (BLUESTARCO)](BLUESTARCO.md) | 25 | 0.64 |
 | [Pidilite Industries (PIDILITIND)](PIDILITIND.md) | 20 | 0.35 |
@@ -479,7 +479,7 @@
 | ACC Ltd (ACC) | 0 | - |
 | [Shree Cement (SHREECEM)](SHREECEM.md) | 19 | -0.11 |
 | [Dalmia Bharat (DALBHARAT)](DALBHARAT.md) | 26 | 0.73 |
-| [JK Cement (JKCEMENT)](JKCEMENT.md) | 11 | 0.91 |
+| [JK Cement (JKCEMENT)](JKCEMENT.md) | 12 | 0.83 |
 | [Ramco Cements (RAMCOCEM)](RAMCOCEM.md) | 6 | 0.00 |
 | [Supreme Industries (SUPREMEIND)](SUPREMEIND.md) | 6 | 1.17 |
 | [Astral (ASTRAL)](ASTRAL.md) | 14 | -0.14 |
@@ -547,7 +547,7 @@
 | [Ircon International (IRCON)](IRCON.md) | 28 | 0.89 |
 | [NBCC India (NBCC)](NBCC.md) | 57 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |
-| [Ashoka Buildcon (ASHOKA)](ASHOKA.md) | 38 | 0.63 |
+| [Ashoka Buildcon (ASHOKA)](ASHOKA.md) | 39 | 0.62 |
 | [Engineers India (ENGINERSIN)](ENGINERSIN.md) | 12 | 0.83 |
 | [G R Infraprojects (GRINFRA)](GRINFRA.md) | 2 | 1.50 |
 | [Hindustan Construction Company (HCC)](HCC.md) | 13 | 1.00 |
@@ -616,7 +616,7 @@
 | [MTAR Technologies (MTARTECH)](MTARTECH.md) | 17 | 1.00 |
 | [Paras Defence (PARAS)](PARAS.md) | 30 | 1.00 |
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
-| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 344 | 0.06 |
+| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 345 | 0.06 |
 | [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 63 | -0.24 |
 | [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 114 | 0.73 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |

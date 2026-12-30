@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 4 | 11 | -0.64 |
+| 2026-12 | 23 | 4 | 11 | -0.61 |
 | 2026-11 | 21 | 4 | 2 | 0.24 |
 | 2026-10 | 20 | 5 | 3 | 0.15 |
 
@@ -31,6 +31,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
 | 2026-12-30 | 1 | [Waaree Energies Board Approves Solar Glass Joint Venture, Data Centre Capex and Semiconductor Unit](https://www.equitybulls.com/news/381356/waaree-energies-board-approves-solar-glass-joint-venture) | equitybulls.com | n24fbfd1a46 |
 | 2026-12-24 | 0 | [Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027](https://www.livemint.com/market/stock-market-news/waaree-energies-vs-vikram-solar-vs-acme-solar-top-solar-stock-to-buy-as-pm-surya-ghar-portal-reopening-on-jan-4-2027-11798089176438.html) | Mint | nf4a2dc2e97 |
 | 2026-12-24 | -1 | [Waaree Energies falls out of favour with investors](https://www.newindianexpress.com/business/2026/Dec/24/waaree-energies-falls-out-of-favour-with-investors) | newindianexpress.com | n5a00adfdd1 |
@@ -90,4 +91,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-14 | 0 | [Suzlon, BHEL, Adani Power, Tata Power, Adani Energy, Waaree shares: Targets, Q2 preview](https://www.businesstoday.in/markets/stocks/story/suzlon-bhel-adani-power-tata-power-adani-energy-waaree-shares-targets-q2-preview-561493-2026-10-14) | Business Today | n091a5fef33 |
 | 2026-10-09 | 0 | [Suzlon, Waaree, Premier, ACME, Clean Max, Emmvee, Vikram: RE stocks to buy ahead of Q2, targets](https://www.businesstoday.in/markets/stocks/story/suzlon-waaree-premier-acme-clean-max-emmvee-vikram-re-stocks-to-buy-ahead-of-q2-targets-560675-2026-10-09) | Business Today | n3c8c16fad9 |
 | 2026-10-08 | -1 | [NTPC, NLC, CESC top stock picks; brokerage sees margin pressure for Waaree, Premier, Vikram Solar, Emmvee](https://www.businesstoday.in/markets/stocks/story/ntpc-nlc-cesc-top-stock-picks-brokerage-sees-margin-pressure-for-waaree-premier-vikram-solar-emmvee-560288-2026-10-08) | Business Today | nfec3bc4857 |
-| 2026-10-07 | 1 | [Suzlon, Waaree, NTPC Green, ACME Solar share price targets; rising power demand may drive Q2](https://www.businesstoday.in/markets/stocks/story/suzlon-waaree-ntpc-green-acme-solar-share-price-targets-rising-power-demand-may-drive-q2-560092-2026-10-07) | Business Today | n891ba5795e |

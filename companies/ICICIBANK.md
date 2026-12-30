@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 47 | 6 | 8 | -0.11 |
+| 2026-12 | 48 | 6 | 8 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Why 91% of ICICI Bank Card Machines Vanished From RBI Data in June 2026](https://trak.in/stories/icici-bank-card-machines-vanished-rbi-data-june-2026/) | trak.in | n8a00c0809e |
 | 2026-12-29 | 0 | [Moneyboxx Finance Strengthens Its Lender Base with the Addition of ICICI Bank](https://www.equitybulls.com/news/381306/moneyboxx-finance-strengthens-lender-base-addition-icici) | equitybulls.com | n2b70e46467 |
 | 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
 | 2026-12-25 | 1 | [Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027](https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html) | Mint | n1c67c3758a |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-26 | 0 | [SC gives HDFC Bank, ICICI Bank, two lenders a week to sanction prosecution](https://www.business-standard.com/industry/banking/sc-gives-hdfc-bank-icici-bank-two-lenders-a-week-to-sanction-prosecution-126112601339_1.html) | Business Standard | n33fcb56a13 |
 | 2026-11-25 | 2 | [ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally](https://www.indiainfoline.com/news/companies/icici-bank-hdfc-bank-reliance-and-airtel-lead-nifty-to-45-rally) | indiainfoline.com | n1a2ee1d425 |
 | 2026-11-25 | 2 | [HDFC Bank, ICICI Bank, Axis Bank shares surge; banking index zooms 18% in a month: What should investors do?](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-icici-bank-axis-bank-shares-surge-banking-index-zooms-18-in-a-month-what-should-investors-do-569340-2026-11-25) | Business Today | n36f7aac137 |
-| 2026-11-25 | 3 | [ICICI Bank Share Price: ICICI Bank rallies 4%, hits all-time high; market cap nears ₹12 trillion](https://www.business-standard.com/markets/news/icici-bank-rallies-4-hits-all-time-high-market-cap-nears-12-trillion-126112500224_1.html) | Business Standard | ne5b2126c7d |

@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 1 | 2 | -0.50 |
+| 2026-12 | 12 | 1 | 2 | -0.42 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -37,6 +37,8 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
+| 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
 | 2026-12-29 | 0 | [How China's machinery export curbs threaten India's smartphone manufacturing ambitions: What it means for Dixon, Lava](https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html) | Mint | n3742e74049 |
 | 2026-12-29 | 0 | [Dixon scraps proposed joint venture with China's HKC, to pursue display manufacturing independently](https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html) | Moneycontrol | ndf64a8db6c |
 | 2026-12-17 | 0 | [Dixon, Syrma SGS, Avalon Tech shares: Why Emkay retains 'Buy' after Chennai plant visits](https://www.businesstoday.in/markets/stocks/story/dixon-syrma-sgs-avalon-tech-shares-why-emkay-retains-buy-after-chennai-plant-visits-573960-2026-12-17) | Business Today | n77542f8f59 |

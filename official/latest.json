@@ -2,6 +2,13 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64284",
+   "day": "2026-12-30",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 29, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
+  },
+  {
    "id": "rbi64283",
    "day": "2026-12-29",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Union Minister for Finance & Corporate Affairs Smt. Nirmala Sitharaman chairs meeting to review performance of Public Sector Banks (PSBs) in Gangtok, Sikkim",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348779&lang=1&reg=20"
-  },
-  {
-   "id": "pib2348278",
-   "day": "2026-12-11",
-   "office": "Ministry of Finance",
-   "title": "Government of India and ADB sign three loan agreements worth over $366 million for development projects in Karnataka, Nagaland and Sikkim",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348278&lang=1&reg=20"
   }
  ]
 }

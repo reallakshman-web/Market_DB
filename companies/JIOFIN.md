@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 2 | 0 | 0.18 |
+| 2026-12 | 12 | 2 | 0 | 0.17 |
 | 2026-11 | 7 | 3 | 0 | 0.71 |
 | 2026-10 | 20 | 4 | 4 | -0.15 |
 | 2026-09 | 2 | 0 | 1 | -1.50 |
@@ -32,6 +32,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
 | 2026-12-30 | 0 | [Jio Financial gets Irdai nod to start general insurance business with Allianz](https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html) | Mint | n6ed621bafe |
 | 2026-12-29 | 0 | [Jio Financial, Allianz get IRDAI nod to launch general insurance business in India](https://www.businesstoday.in/latest/corporate/story/jio-financial-allianz-get-irdai-nod-to-launch-general-insurance-business-in-india-576278-2026-12-29) | Business Today | ndda4cf144d |
 | 2026-12-23 | 1 | [Jio Financial Services shares rise after Allianz JV gets Rs 200 crore capital infusion](https://www.moneycontrol.com/news/business/markets/jio-financial-services-shares-rise-after-allianz-jv-gets-rs-200-crore-capital-infusion-14109988.html) | Moneycontrol | na9b1a3688b |

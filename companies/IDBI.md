@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 0 | 8 | -0.50 |
+| 2026-12 | 23 | 0 | 8 | -0.48 |
 | 2026-11 | 49 | 2 | 21 | -0.51 |
 | 2026-10 | 204 | 28 | 38 | -0.11 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [BT BIG STORY: Can the IDBI Bank sale spark fresh momentum in PSU disinvestments?](https://www.businesstoday.in/latest/economy/story/bt-big-story-can-the-idbi-bank-sale-spark-fresh-momentum-in-psu-disinvestments-576259-2026-12-29) | Business Today | n4eb98b4dec |
 | 2026-12-20 | 0 | [Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal](https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html) | Mint | nb9b6ed1885 |
 | 2026-12-20 | 0 | [RBI Conducts Due Diligence on Fairfax Arm for IDBI Bank's Rs 52,878 Crore Stake Sale](https://dailypioneer.com/business/rbi-begins-due-diligence-on-fairfax-arm-as-idbi-bank-sale-awaits-regulatory-nod) | dailypioneer.com | n5da9da6f82 |
 | 2026-12-20 | 0 | [PSU Divestment Hits 8-Year High At Rs 60,262 Crore With IDBI Bank Deal](https://www.rediff.com/business/report/psu-divestment-hits-8-year-high-at-rs-60262-crore-with-idbi-bank-deal/20261220.htm) | rediff.com | n6bd06a4e6c |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-03 | 0 | [Fairfax's $5.5 bn deal for IDBI Bank faces employee, political opposition](https://www.vccircle.com/fairfaxs-5-5-bn-deal-for-idbi-bank-faces-employee-political-opposition) | vccircle.com | n6958e46bcd |
 | 2026-11-03 | 0 | [Fairfax's $5.5 billion deal for India's IDBI Bank faces employee, political opposition](https://www.moneycontrol.com/news/business/companies/fairfax-s-5-5-billion-deal-for-india-s-idbi-bank-faces-employee-political-opposition-14067705.html) | Moneycontrol | n4e130d2d3f |
 | 2026-11-03 | 0 | [Fairfax May Use IDBI Bank's Excess Capital To Help Fund ₹52,878 Crore Buyout](https://www.deccanchronicle.com/business/fairfax-may-use-idbi-banks-excess-capital-to-help-fund-52878-crore-buyout-2001242) | deccanchronicle.com | nc7ce00ee2e |
-| 2026-11-02 | -3 | [Congress demands JPC probe, halt to proposed IDBI Bank sale](https://ianslive.in/congress-demands-jpc-probe-halt-into-proposed-idbi-bank-sale--20261102222552) | ianslive.in | nd911270707 |
