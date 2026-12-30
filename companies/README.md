@@ -4,7 +4,7 @@
 
 | Company | Stories | Tone |
 |---|---|---|
-| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 447 | 0.14 |
+| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 448 | 0.13 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 194 | 0.16 |
 | [State Bank of India (SBIN)](SBIN.md) | 554 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 116 | 0.51 |
@@ -17,7 +17,7 @@
 | [Indian Bank (INDIANB)](INDIANB.md) | 77 | 0.21 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 80 | 0.00 |
 | [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 81 | -0.86 |
-| [Yes Bank (YESBANK)](YESBANK.md) | 189 | -0.10 |
+| [Yes Bank (YESBANK)](YESBANK.md) | 190 | -0.09 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 67 | 0.22 |

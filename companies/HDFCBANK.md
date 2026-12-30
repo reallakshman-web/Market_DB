@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 129 | 15 | 20 | 0.01 |
+| 2026-12 | 130 | 15 | 21 | 0.00 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [HDFC Bank To Face US Legal Battle As Dutch Fund Named Lead Plaintiff In Securities Lawsuit](https://www.outlookindia.com/international/hdfc-bank-to-face-us-legal-battle-as-dutch-fund-named-lead-plaintiff-in-securities-lawsuit) | outlookindia.com | regulator | n883908f0d5 |
 | 2026-12-30 | 0 | [HDFC Bank US Class Action: Dutch Fund Appointed Lead Plaintiff](https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm) | rediff.com | management | n0d5afbff3a |
 | 2026-12-30 | 0 | [HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed lead plaintiff](https://www.moneycontrol.com/news/business/banks/hdfc-bank-faces-us-investor-class-action-over-alleged-rs-45-crore-msrdc-payments-dutch-fund-appointed-lead-plaintiff-14113606.html) | Moneycontrol | management | n8d74f08613 |
 | 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | regulator | ne8318e3f6f |
@@ -54,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-26 | 2 | [HDFC Bank shares rise 2.5% as board approves key Director re-appointment](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-rise-25-as-board-approves-key-director-re-appointment/article71745377.ece) | BusinessLine | management | n9e0c3e105d |
 | 2026-11-17 | 0 | [HDFC Bank vs Axis Bank: Both shares recover after Q2 sell-off; which banking stock offers higher upside? Check targets](https://www.livemint.com/market/stock-market-news/hdfc-bank-vs-axis-bank-both-shares-recover-after-q2-sell-off-which-banking-stock-offers-higher-upside-check-targets-11794907748296.html) | Mint | results | nbeb43fd07f |
 | 2026-11-13 | 0 | [HDFC Bank's Board okays Rangan's re-appointment as a Whole-time Director for 1 year](https://www.thehindubusinessline.com/money-and-banking/hdfc-banksboard-okays-rangans-re-appointment-as-a-whole-time-director-for-1-year/article71697787.ece) | BusinessLine | management | n0e95333f9b |
-| 2026-11-11 | 0 | [HDFC Bank shares cross ₹811 as shareholders approve Bagchi's appointment](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-cross-811-as-shareholders-approve-bagchis-appointment/article71688704.ece) | BusinessLine | management | nd98233a635 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [HDFC Bank To Face US Legal Battle As Dutch Fund Named Lead Plaintiff In Securities Lawsuit](https://www.outlookindia.com/international/hdfc-bank-to-face-us-legal-battle-as-dutch-fund-named-lead-plaintiff-in-securities-lawsuit) | outlookindia.com | n883908f0d5 |
 | 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
 | 2026-12-30 | 0 | [HDFC Bank Faces US Securities Class Action Over Alleged ₹45 Crore MSRDC Payments](https://www.freepressjournal.in/business/hdfc-bank-faces-us-securities-class-action-over-alleged-45-crore-msrdc-payments) | freepressjournal.in | ned6bac5b8a |
 | 2026-12-30 | 0 | [HDFC Bank US Class Action: Dutch Fund Appointed Lead Plaintiff](https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm) | rediff.com | n0d5afbff3a |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-15 | 0 | [HDFC Bank inducts former World Bank CFO Anshula Kant, two others as independent directors](https://www.moneycontrol.com/banking/hdfc-bank-appoints-anshula-kant-bharat-anand-and-shanti-lal-jain-as-independent-directors-article-14104720.html) | Moneycontrol | nc8ffea051e |
 | 2026-12-15 | 0 | [HDFC Bank appoints Anshula Kant, two others as new independent directors](https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html) | Business Standard | n2943daad23 |
 | 2026-12-15 | 0 | [HDFC Bank independent directors: HDFC Bank names former World Bank CFO Anshula Kant, two others as independent directors](https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-names-former-world-bank-cfo-anshula-kant-two-others-as-independent-directors/articleshow/136762617.cms) | Economic Times | nbc19614c9a |
-| 2026-12-15 | 0 | [HDFC Bank Appoints N Srinivasan As Group Head Of Operations, ATM And Administration Amid Leadership Reshuffle](https://www.freepressjournal.in/business/hdfc-bank-appoints-n-srinivasan-as-group-head-of-operations-atm-and-administration-amid-leadership-reshuffle) | freepressjournal.in | n36266fa700 |

@@ -2,6 +2,100 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nfd444cad7c",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+   "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
+   "site": "Mint",
+   "tone": -2
+  },
+  {
+   "id": "na19b19aa0f",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "RBI Warns Of Asset Quality Risks From Gold Loans Taken Consumption",
+   "url": "https://www.deccanchronicle.com/business/rbi-warns-of-asset-quality-risks-from-gold-loans-taken-consumption-2018750",
+   "site": "deccanchronicle.com",
+   "tone": -2
+  },
+  {
+   "id": "n55d40a5f36",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+   "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n4ba65af57b",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
+   "url": "https://www.livemint.com/politics/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat-11798660227338.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n47af6d61c7",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "Corn and soybean futures dip as dollar firms, crude sags",
+   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n2864e365f9",
+   "at": "2026-12-31T03:00+05:30",
+   "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+   "url": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n7e916d914a",
+   "at": "2026-12-31T02:45+05:30",
+   "title": "Sensex and Nifty fall for second day as bank stocks decline",
+   "url": "https://www.rediff.com/business/report/sensex-and-nifty-fall-for-second-day-as-bank-stocks-decline/20261230.htm",
+   "site": "rediff.com",
+   "tone": -2
+  },
+  {
+   "id": "n883908f0d5",
+   "at": "2026-12-31T02:00+05:30",
+   "title": "HDFC Bank To Face US Legal Battle As Dutch Fund Named Lead Plaintiff In Securities Lawsuit",
+   "url": "https://www.outlookindia.com/international/hdfc-bank-to-face-us-legal-battle-as-dutch-fund-named-lead-plaintiff-in-securities-lawsuit",
+   "site": "outlookindia.com",
+   "companies": [
+    "HDFCBANK"
+   ],
+   "tone": -1
+  },
+  {
+   "id": "nfbfee92c6d",
+   "at": "2026-12-31T01:45+05:30",
+   "title": "Yes Bank-SMBC deal: What investors need to know - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/yes-bank-smbc-deal-what-investors-need-to-know/article71873724.ece",
+   "site": "BusinessLine",
+   "companies": [
+    "YESBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nf9333bd15d",
+   "at": "2026-12-31T01:00+05:30",
+   "title": "Taking a gold loan? 5 things to check before pledging family jewellery, from loan interest rates to repayment rules",
+   "url": "https://www.livemint.com/money/personal-finance/taking-a-gold-loan-5-things-to-check-before-pledging-family-jewellery-from-loan-interest-rates-to-repayment-rules-11798650326111.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n0ce6728f71",
+   "at": "2026-12-31T01:00+05:30",
+   "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+   "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
+   "site": "Mint",
+   "tone": -2
+  },
+  {
    "id": "nf1b9b732b8",
    "at": "2026-12-31T00:00+05:30",
    "title": "Trade Setup for December 31: Top 15 things to know before the opening bell",
@@ -1666,103 +1760,6 @@
    "at": "2026-12-30T16:45+05:30",
    "title": "Tamil Nadu: CM Vijay's government allocates ₹3,000 crore for rural employment under VB-G RAM G scheme",
    "url": "https://www.livemint.com/news/tamil-nadu-cm-vijays-government-allocates-3-000-crore-for-rural-employment-under-vb-g-ram-g-scheme-11798626003886.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "nbcaebb8c1b",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell",
-   "url": "https://www.livemint.com/ai/over-2-lakh-tech-jobs-vanish-globally-amid-ai-disruption-but-indias-it-industry-has-a-surprising-story-to-tell-11798622720252.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "na78a496d90",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
-   "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
-   "site": "Mint",
-   "companies": [
-    "YESBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n93cd39a04d",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Centre sets up panel to review National Mineral Policy",
-   "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
-   "site": "The Hindu",
-   "tone": 0
-  },
-  {
-   "id": "n821c8e2144",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Is ₹1 crore enough for retirement in India? IIT Madras professor explains how inflation can push your needs to ₹4 crore",
-   "url": "https://www.livemint.com/money/personal-finance/is-1-crore-enough-for-retirement-in-india-iit-madras-professor-explains-how-inflation-can-push-your-needs-to-4-crore-11798612600291.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n68e64554bf",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Telangana keeps EVs 100% tax-free till Dec 2027 after 2.33 lakh vehicles enjoyed waiver costing ₹2,577 crore",
-   "url": "https://www.livemint.com/money/telangana-keeps-evs-100-per-cent-tax-free-till-dec-2027-after-2-33-lakh-vehicles-enjoyed-waiver-costing-rs-2-577-crore-11798623517548.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n352725a3de",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake",
-   "url": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html",
-   "site": "Mint",
-   "companies": [
-    "YESBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n335132a4a1",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Brent softens, but OMCs are not out of the woods",
-   "url": "https://www.livemint.com/market/mark-to-market/crude-oil-price-outlook-india-omc-earnings-11798617061444.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n27249b4120",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html",
-   "site": "Mint",
-   "tone": -3
-  },
-  {
-   "id": "n26181f1d78",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027",
-   "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
-   "site": "Mint",
-   "companies": [
-    "SBIN"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n0ae3a882a7",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Small savings scheme interest rates Jan-Mar 2027: Will Finance Ministry announce PPF, SCSS, NSC rates by 31 December?",
-   "url": "https://www.livemint.com/money/personal-finance/small-savings-scheme-interest-rates-jan-mar-2027-will-finance-ministry-announce-ppf-scss-nsc-rates-by-31-december-11798611932498.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n0382e16032",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
-   "url": "https://www.livemint.com/money/personal-finance/sebis-big-mutual-fund-changes-in-2026-new-rules-on-costs-schemes-and-investor-protection-what-could-change-in-2027-11798620033149.html",
    "site": "Mint",
    "tone": 0
   }

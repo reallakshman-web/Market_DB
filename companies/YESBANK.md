@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 50 | 14 | 4 | 0.24 |
+| 2026-12 | 51 | 14 | 4 | 0.24 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Yes Bank-SMBC deal: What investors need to know - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/yes-bank-smbc-deal-what-investors-need-to-know/article71873724.ece) | BusinessLine | nfbfee92c6d |
 | 2026-12-30 | 0 | [Japan's SMBC To Acquire 62% in Yes Bank, In Rs 69928 Crore Deal](https://www.deccanchronicle.com/nation/japans-smbc-to-acquire-62-in-yes-bank-in-rs-69928-crore-deal-2018732) | deccanchronicle.com | nd6b1075369 |
 | 2026-12-30 | 0 | [SMBC to invest $5.7 bn in Yes Bank, take controlling stake](https://www.vccircle.com/smbcto-invest-5-7-bn-in-yes-bank-take-controlling-stake) | vccircle.com | n43154e4bb2 |
 | 2026-12-30 | 1 | [Yes Bank Board approves ₹53,180 crore investment by Japan's SMBC](https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece) | The Hindu | n548a138883 |
@@ -118,4 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-20 | 0 | [Centre moves Supreme Court seeking review of Yes Bank AT-1 bond ruling](https://www.moneycontrol.com/news/business/banks/centre-moves-supreme-court-seeking-review-of-yes-bank-at-1-bond-ruling-14085842.html) | Moneycontrol | n3acf356d8d |
 | 2026-11-20 | 0 | [Centre moves review plea in Supreme Court against Yes Bank AT-1 bond ruling](https://www.livemint.com/companies/news/yes-bank-at-1-bond-supreme-court-ruling-review-plea-rbi-11795178486440.html) | Mint | nd4f1f26ccd |
 | 2026-11-20 | 0 | [Yes Bank bondholders seek clarity from RBI on its plea against SC order](https://www.livemint.com/industry/banking/yes-bank-at-1-bondholders-rbi-letter-supreme-court-order-11795103269964.html) | Mint | n5a646b0a51 |
-| 2026-11-19 | 0 | [Yes Bank's AT-1 bond investors urge RBI to focus on investor protection](https://www.moneycontrol.com/news/business/companies/yes-bank-s-at-1-bond-investors-urge-rbi-to-focus-on-investor-protection-14085146.html) | Moneycontrol | nf165b1541d |
