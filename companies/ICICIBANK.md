@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 48 | 6 | 8 | -0.10 |
+| 2026-12 | 50 | 6 | 9 | -0.12 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | -1 | [₹229 Crore GST Demand Lands On ICICI Bank, Lender To Contest Tax Order & ₹23 Crore Penalty](https://www.freepressjournal.in/business/229-crore-gst-demand-lands-on-icici-bank-lender-to-contest-tax-order-23-crore-penalty) | freepressjournal.in | regulator | n2fc126dae7 |
 | 2026-12-24 | -1 | [ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department](https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece) | The Hindu | results, regulator | na2ac36484f |
 | 2026-12-23 | 0 | [ICICI Bank faces Rs 17.16 crore GST demand over services linked to minimum account balances](https://www.moneycontrol.com/news/business/banks/icici-bank-faces-rs-17-16-crore-gst-demand-over-services-linked-to-minimum-account-balances-14110262.html) | Moneycontrol | regulator | nf505fc2b87 |
 | 2026-12-23 | 0 | [ICICI Bank Hit With ₹17.16 Crore GST Demand, Minimum Balance Services Come Under Tax Scanner](https://www.freepressjournal.in/business/icici-bank-hit-with-1716-crore-gst-demand-minimum-balance-services-come-under-tax-scanner) | freepressjournal.in | regulator | n945d9b38e3 |
@@ -54,12 +55,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-17 | 2 | [ICICI Bank Q2 results: Standalone profit rises 20% to Rs 14,843 crore, NII up 17.7%](https://timesofindia.indiatimes.com/business/india-business/icici-bank-q2-results-standalone-profit-rises-20-to-rs-14843-crore-nii-up-17-7/articleshow/135015586.cms) | Times of India | results | n360dac1350 |
 | 2026-10-17 | 0 | [ICICI Bank sees another margin squeeze in Q3 as FCNR-B costs kick in](https://www.livemint.com/companies/company-results/icici-bank-sees-another-margin-squeeze-in-q3-as-fcnr-b-costs-kick-in-11792238457204.html) | Mint | results | ne64e67994f |
 | 2026-10-17 | 2 | [ICICI Bank Q2 net profit jumps 22% to ₹16,333 cr - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/icici-bank-q2-net-profit-jumps-22-to-16333-cr/article71596090.ece) | BusinessLine | results | n5a116e460e |
-| 2026-10-17 | 0 | [ICICI Bank Q2 net profit rises 20% to ₹14,843 crore; NIM slips to 4.18% as bank flags further pressure in Q3](https://economictimes.indiatimes.com/industry/banking/finance/banking/icici-bank-q2-net-profit-rises-20-to-14843-crore-nim-slips-to-4-18-as-bank-flags-further-pressure-in-q3/articleshow/135013865.cms) | Economic Times | results | n44c5f1ad29 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
+| 2026-12-30 | -1 | [₹229 Crore GST Demand Lands On ICICI Bank, Lender To Contest Tax Order & ₹23 Crore Penalty](https://www.freepressjournal.in/business/229-crore-gst-demand-lands-on-icici-bank-lender-to-contest-tax-order-23-crore-penalty) | freepressjournal.in | n2fc126dae7 |
 | 2026-12-30 | 0 | [Why 91% of ICICI Bank Card Machines Vanished From RBI Data in June 2026](https://trak.in/stories/icici-bank-card-machines-vanished-rbi-data-june-2026/) | trak.in | n8a00c0809e |
 | 2026-12-29 | 0 | [Moneyboxx Finance Strengthens Its Lender Base with the Addition of ICICI Bank](https://www.equitybulls.com/news/381306/moneyboxx-finance-strengthens-lender-base-addition-icici) | equitybulls.com | n2b70e46467 |
 | 2026-12-26 | 0 | [Saturday bank holiday, December 26: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed?](https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms) | Economic Times | n99c07bed2e |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | 0 | [Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy](https://www.livemint.com/market/stock-market-news/banking-stocks-hit-the-accelerator-nifty-bank-index-up-18-in-1-month-hdfc-bank-sbi-icici-bank-9-best-stocks-to-buy-11795758901361.html) | Mint | nea963cddef |
 | 2026-11-27 | 0 | [Bank holiday today: Are SBI, HDFC Bank, ICICI Bank open or closed in your state for Kanakadasa Jayanthi?](https://economictimes.indiatimes.com/wealth/save/bank-holiday-today-are-sbi-hdfc-bank-icici-bank-open-or-closed-in-your-state-for-kanakadasa-jayanthi/articleshow/136191781.cms) | Economic Times | nf7b816ee74 |
 | 2026-11-26 | 0 | [SC gives HDFC Bank, ICICI Bank, two lenders a week to sanction prosecution](https://www.business-standard.com/industry/banking/sc-gives-hdfc-bank-icici-bank-two-lenders-a-week-to-sanction-prosecution-126112601339_1.html) | Business Standard | n33fcb56a13 |
-| 2026-11-25 | 2 | [ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally](https://www.indiainfoline.com/news/companies/icici-bank-hdfc-bank-reliance-and-airtel-lead-nifty-to-45-rally) | indiainfoline.com | n1a2ee1d425 |
-| 2026-11-25 | 2 | [HDFC Bank, ICICI Bank, Axis Bank shares surge; banking index zooms 18% in a month: What should investors do?](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-icici-bank-axis-bank-shares-surge-banking-index-zooms-18-in-a-month-what-should-investors-do-569340-2026-11-25) | Business Today | n36f7aac137 |

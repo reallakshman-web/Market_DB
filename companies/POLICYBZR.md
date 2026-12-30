@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 0 | 2 | -0.29 |
+| 2026-12 | 8 | 0 | 2 | -0.25 |
 | 2026-11 | 24 | 11 | 5 | 0.33 |
 | 2026-10 | 22 | 5 | 3 | 0.05 |
 | 2026-09 | 18 | 3 | 8 | -0.78 |
@@ -44,6 +44,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [70% of Indian travellers now opt for $250,000 medical cover in international travel insurance: Policybazaar](https://www.moneycontrol.com/news/business/personal-finance/70-of-indian-travellers-now-opt-for-250-000-medical-cover-in-international-travel-insurance-policybazaar-14113837.html) | Moneycontrol | n349c779b96 |
 | 2026-12-22 | 0 | [Policybazaar Parent PB Fintech Acquires 430-Bed ManglamPlus Medicity Hospital In Jaipur, Marks Entry Into Rajasthan's Healthcare Sector](https://www.freepressjournal.in/business/policybazaar-parent-pb-fintech-acquires-430-bed-manglamplus-medicity-hospital-in-jaipur-marks-entry-into-rajasthans-healthcare-sector) | freepressjournal.in | n7314e7c137 |
 | 2026-12-18 | 0 | [Insurance awareness fails to translate into ownership: Policybazaar report](https://www.business-standard.com/finance/insurance/insurance-awareness-ownership-gap-health-term-home-insurance-policybazaar-report-126121801065_1.html) | Business Standard | n36612e65c2 |
 | 2026-12-17 | -1 | [Health claims uncertainty, low term awareness hold buyers back, finds Policybazaar survey](https://www.thehindubusinessline.com/news/health-claims-uncertainty-low-term-awareness-hold-buyers-back-finds-policybazaar-survey/article71826214.ece) | BusinessLine | nb6b75f7d96 |
@@ -103,4 +104,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-09-29 | -3 | [PB Fintech sinks 43% in four sessions as IRDAI proposals spark concerns](https://www.business-standard.com/markets/capital-market-news/pb-fintech-sinks-43-in-four-sessions-as-irdai-proposals-spark-concerns-126092900785_1.html) | Business Standard | ne4b5111a77 |
 | 2026-09-29 | -3 | [PB Fintech shares crash 43% in 4 sessions: What is driving the fall?](https://www.thehindubusinessline.com/markets/pb-fintech-shares-crash-43-in-4-sessions-what-is-driving-the-fall/article71523306.ece) | BusinessLine | nb97c4a12b4 |
 | 2026-09-29 | -2 | [PB Fintech, Turtlemint Fintech tank up to 43% in 4 days; hit 52-week lows](https://www.business-standard.com/markets/news/pb-fintech-turtlemint-fintech-tank-up-to-43-in-4-days-hit-52-week-lows-126092900403_1.html) | Business Standard | n88085606e8 |
-| 2026-09-29 | -3 | [PB Fintech shares crash another 6% today, lose 43% in 4 straight sessions as IRDAI proposals continue to weigh](https://www.moneycontrol.com/news/business/markets/pb-fintech-shares-crash-another-6-today-lose-43-in-4-straight-sessions-as-irdai-proposals-continue-to-weigh-14040667.html) | Moneycontrol | n6c35cd0483 |

@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 3 | 1 | 0.13 |
+| 2026-12 | 18 | 3 | 1 | 0.11 |
 | 2026-11 | 7 | 3 | 0 | 0.71 |
 | 2026-10 | 20 | 4 | 4 | -0.15 |
 | 2026-09 | 2 | 0 | 1 | -1.50 |
@@ -32,6 +32,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Jio ⁠Payments Bank unit hit by cyber incident, Jio Financial Services says](https://www.thehindubusinessline.com/money-and-banking/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871702.ece) | BusinessLine | nd27c55071f |
+| 2026-12-30 | 0 | [Jio Financial Services Reports Cyber Incident At Jio Payments Bank](https://www.deccanchronicle.com/business/companies/jio-financial-services-reports-cyber-incident-at-jio-payments-bank-2018639) | deccanchronicle.com | n9605ab1da7 |
 | 2026-12-30 | -2 | [Jio Financial shares hit record low; company issues clarification on JPBL cyber fraud; what analysts say](https://www.businesstoday.in/markets/stocks/story/jio-financial-shares-hit-52-week-low-company-clarifies-on-jpbl-cyber-fraud-576375-2026-12-30) | Business Today | ned9a50ab69 |
 | 2026-12-30 | 0 | [Jio Payments Bank Reports Cybersecurity Incident At Third-Party Vendor System, Jio Financial Services Says No Material Impact](https://www.freepressjournal.in/business/jio-payments-bank-reports-cybersecurity-incident-at-third-party-vendor-system-jio-financial-services-says-no-material-impact) | freepressjournal.in | n99e06db930 |
 | 2026-12-30 | 0 | [Jio Financial Services flags cyber incident at Jio Payments Bank](https://economictimes.indiatimes.com/industry/banking/finance/banking/jio-financial-services-says-cyber-incident-at-jio-payments-bank-has-no-material-impact-on-company/articleshow/137160585.cms) | Economic Times | n8533d57de9 |

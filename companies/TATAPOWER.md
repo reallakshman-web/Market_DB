@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 26 | 1 | 1 | 0.00 |
+| 2026-12 | 28 | 1 | 1 | 0.00 |
 | 2026-11 | 66 | 20 | 8 | 0.42 |
 | 2026-10 | 40 | 10 | 3 | 0.30 |
 | 2026-09 | 2 | 1 | 0 | 1.00 |
@@ -60,6 +60,8 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Tata Power's Strategic Push Into India's Data Centre Market](https://www.rediff.com/business/report/tata-powers-38-gw-data-centre-pipeline-by-2027/20261230.htm) | rediff.com | n1df67b09e8 |
+| 2026-12-30 | 0 | [Tata Power eyes 3.8 GW+ data centre opportunity pipeline for 2027](https://www.thehindubusinessline.com/companies/tata-power-eyes-38-gw-data-centre-opportunity-pipeline-for-2027/article71871806.ece) | BusinessLine | n56bfbb2b20 |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
 | 2026-12-26 | 0 | [Govt extends full-capacity mandate for Tata Power plant till May 2027](https://dailypioneer.com/business/govt-extends-full-capacity-mandate-for-tata-power-plant-till-may-2027) | dailypioneer.com | n665737dae5 |
 | 2026-12-25 | 0 | [Govt extends special operating norms for Tata Power's Mundra till May 2027](https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html) | Business Standard | n57dd48fe1f |
@@ -118,5 +120,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-12 | 0 | [Stake in Singapore arms pledged with lenders: Tata Power](https://timesofindia.indiatimes.com/business/india-business/stake-in-singapore-arms-pledged-with-lenders-tata-power/articleshow/135750795.cms) | Times of India | n83dffb714c |
 | 2026-11-12 | 0 | [Tata Power says no provision needed for $650 million Kleros Award](https://economictimes.indiatimes.com/industry/energy/power/tata-power-says-no-provision-needed-for-650-million-kleros-award/articleshow/135747686.cms) | Economic Times | nd14dd5e1dd |
 | 2026-11-12 | 1 | [Tata Power Approves Rs 11,871 Cr Investment In 1,800 MW Shirwata Storage Project](https://www.businessworld.in/article/tata-power-approves-rs-11-871-cr-investment-in-1-800-mw-shirwata-storage-project-633161) | businessworld.in | n5a0ed3b62a |
-| 2026-11-11 | 0 | [Tata Power appoints renewable energy head Sanjay Banga as next CEO and MD](https://www.moneycontrol.com/news/business/companies/tata-power-appoints-renewable-energy-head-sanjay-banga-as-next-ceo-and-md-14077410.html) | Moneycontrol | n32af3eecb8 |
-| 2026-11-11 | 2 | [Q2 Results 11th Nov Oct Highlights: GRSE & Power Mech's Q2 profit rise, Tata Power, Hindustan Copper, Lalithaa Jewellery, MIDHANI to announce Q2 results](https://www.thehindubusinessline.com/markets/q2-results-today-highlights-tata-power-company-cupid-hindustan-copper-garden-reach-shipbuilders-lalithaa-jewellery-triveni-turbine-tsf-mrf-kalyan-jewellers-company-results-11-november-2026/article71685748.ece) | BusinessLine | n64d6d7cc59 |

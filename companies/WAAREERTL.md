@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 1 | 0 | 0.33 |
 | 2026-11 | 12 | 4 | 0 | 0.83 |
 | 2026-10 | 9 | 2 | 3 | -0.11 |
 
@@ -30,6 +30,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [Waaree Renewable Technologies Announces Board Reshuffle, Madhavan Raghavan Gets Five-Year Director Role Subject To Approval](https://www.freepressjournal.in/business/waaree-renewable-technologies-announces-board-reshuffle-madhavan-raghavan-gets-five-year-director-role-subject-to-approval) | freepressjournal.in | n3b790c1aed |
 | 2026-12-25 | 0 | [Waaree Renewable Technologies Ltd subsidiary receives contracts](https://www.equitybulls.com/news/381205/waaree-renewable-technologies-ltd-subsidiary-receives) | equitybulls.com | n611a9193b2 |
 | 2026-12-04 | 0 | [Rs 5,500 cr order book: CareEdge reaffirms CARE A+ rating for Waaree Renewable, check stock reaction](https://www.businesstoday.in/markets/stocks/story/rs-5500-crore-order-book-careedge-reaffirms-care-a-rating-for-waaree-renewable-check-stock-reaction-571310-2026-12-04) | Business Today | nc52dd7b9b7 |
 | 2026-11-27 | 2 | [Waaree Renewable Technologies shares surge up to 14% after winning 120 MWp EPC order](https://economictimes.indiatimes.com/markets/stocks/news/waaree-renewable-technologies-shares-surge-up-to-14-after-winning-120-mwp-epc-order/articleshow/136209382.cms) | Economic Times | nf53f7887d0 |

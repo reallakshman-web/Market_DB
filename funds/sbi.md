@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 1 | 2 | -0.06 |
+| 2026-12 | 19 | 1 | 2 | -0.05 |
 | 2026-11 | 16 | 9 | 0 | 0.63 |
 | 2026-10 | 16 | 4 | 2 | 0.25 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027](https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html) | Mint | capital | n26181f1d78 |
 | 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | owners | ncee68149f3 |
 | 2026-12-22 | 0 | [SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology](https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html) | Moneycontrol | deal | nbe38e5ae39 |
 | 2026-12-16 | 0 | [Svatantra Microfin raises Rs 631 crore from anchor investors; IFC, SBI MF among buyers](https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ifc-sbi-mf-among-buyers/articleshow/136768235.cms) | Economic Times | capital | ncc82cb5ccf |
@@ -48,6 +49,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027](https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html) | Mint | n26181f1d78 |
 | 2026-12-29 | -3 | [Rupee at 96, gold up 15%, AI crash a key risk: SBI Funds Management's big calls for 2027](https://www.businesstoday.in/latest/economy/story/rupee-at-96-gold-up-15-ai-crash-a-key-risk-sbi-funds-managements-big-calls-for-2027-576282-2026-12-29) | Business Today | n6a7b2237a3 |
 | 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | ncee68149f3 |
 | 2026-12-29 | 0 | [MeitY: SBI Funds International to Manage $200 Million Global South Digital Public Infrastructure Fund, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/sbi-funds-international-to-manage-200-mn-social-impact-fund-for-dpi-adoption-in-global-south/137125910) | Economic Times | ndbc17f2b80 |

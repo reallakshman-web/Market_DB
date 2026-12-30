@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 3 | 3 | 0.08 |
+| 2026-12 | 40 | 3 | 4 | 0.05 |
 | 2026-11 | 40 | 5 | 4 | 0.00 |
 | 2026-10 | 46 | 19 | 2 | 0.59 |
 | 2026-09 | 9 | 1 | 0 | 0.11 |
@@ -60,6 +60,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -1 | [Groww shares fall 2% after F&O debut. Check lot size, position limit, other details to bet on the broker](https://economictimes.indiatimes.com/markets/stocks/news/groww-shares-fall-2-after-fo-debut-check-lot-size-position-limit-other-details-to-bet-on-the-broker/articleshow/137161765.cms) | Economic Times | nc6e97943f8 |
 | 2026-12-30 | 0 | [Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html) | Moneycontrol | nc00418156a |
 | 2026-12-30 | 0 | [NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today](https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-with-lot-size-groww-cupid-lenskart-and-others-join-nses-futures-and-options-segment-from-tod-11798598327403.html) | Mint | n8db6a2a442 |
 | 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | n5434160c57 |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-18 | 0 | [Groww, CDSL, NSE, BSE: Jefferies says impact of likely MTF curbs limited](https://www.businesstoday.in/markets/stocks/story/groww-cdsl-nse-bse-jefferies-says-impact-of-likely-mtf-curbs-limited-568047-2026-11-18) | Business Today | n3e5c56dcd4 |
 | 2026-11-18 | 0 | [GIFT Nifty down 151 pts; HCL Tech, IIFL Finance, Cipla, Groww, RITES, Tatas among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-151-pts-hcl-tech-iifl-finance-cipla-groww-rites-tatas-among-top-stocks-in-focus-568037-2026-11-18) | Business Today | nf4969f315f |
 | 2026-11-18 | 0 | [Stocks in News: Tata Group companies, Bharti Airtel, HCL Tech, Groww, IIFL Finance, ACME Solar](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-companies-bharti-airtel-hcl-tech-groww-iifl-finance-acme-solar/articleshow/135932745.cms) | Economic Times | n15ab6d595a |
-| 2026-11-17 | 0 | [Block Deals: Ribbit Capital sells Groww stake worth Rs 1,905 crore; Happy Forgings promoters offload 1.7% stake](https://www.moneycontrol.com/news/business/markets/block-deals-ribbit-capital-sells-groww-stake-worth-rs-1-905-crore-happy-forgings-promoters-offload-1-7-stake-14082803.html) | Moneycontrol | nd007782188 |

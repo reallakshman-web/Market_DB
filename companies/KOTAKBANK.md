@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 40 | 6 | 2 | 0.13 |
+| 2026-12 | 41 | 6 | 2 | 0.12 |
 | 2026-11 | 18 | 5 | 0 | 0.28 |
 | 2026-10 | 83 | 40 | 4 | 0.75 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
 | 2026-12-29 | 0 | [Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html) | Moneycontrol | nece63085dd |
 | 2026-12-29 | 0 | [Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs](https://www.business-standard.com/industry/banking/kotak-mahindra-bank-gets-rbi-nod-to-elevate-hansraj-kashyap-as-joint-mds-126122801261_1.html) | Business Standard | nfef316936a |
 | 2026-12-28 | 0 | [Kotak Mahindra Bank gets RBI nod to appoint Jaideep Hansraj, Paritosh Kashyap as joint MDs from January 1](https://www.moneycontrol.com/banking/kotak-mahindra-bank-gets-rbi-nod-to-appoint-jaideep-hansraj-paritosh-kashyap-as-joint-mds-from-january-1-article-14112663.html) | Moneycontrol | nf29d78a994 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-02 | 0 | [Diwali picks: HAL, Kotak Bank, TechM, Sona BLW, Auro Pharma among top picks for upto 50% upside](https://www.businesstoday.in/markets/stocks/story/diwali-picks-hal-kotak-bank-techm-sona-blw-auro-pharma-among-top-picks-for-upto-50-upside-565067-2026-11-02) | Business Today | na6424e4295 |
 | 2026-11-02 | 0 | [Trade Spotlight: How should you trade HCL Technologies, Titan Company, Kotak Mahindra Bank, Persistent Systems, Adani Ports, and others on November 2?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hcl-technologies-titan-company-persistent-systems-adani-ports-and-others-on-november-2-14065924.html) | Moneycontrol | nee584734b9 |
 | 2026-10-30 | 0 | [HAL, Kotak Bank, Tech Mahindra, Sona BLW Precision: Top Diwali 2026 Picks by Axis Securities](https://www.businesstoday.in/markets/stocks/story/hal-kotak-bank-tech-mahindra-sona-blw-precision-top-diwali-2026-picks-by-axis-securities-564808-2026-10-30) | Business Today | nc9959084ab |
-| 2026-10-30 | 1 | [Kotak Bank shares gain 30% since April as earnings outlook brightens](https://economictimes.indiatimes.com/markets/stocks/news/kotak-mahindra-bank-shares-soar-to-record-high-amid-improving-growth-prospects-earnings-expectations/articleshow/135336078.cms) | Economic Times | ncc16b6af8f |

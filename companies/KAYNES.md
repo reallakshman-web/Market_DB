@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 2 | -2.00 |
+| 2026-12 | 4 | 0 | 3 | -2.25 |
 | 2026-11 | 26 | 3 | 16 | -1.31 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | -3 | [Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban](https://www.moneycontrol.com/news/business/markets/kaynes-tech-shares-plunge-10-extend-two-day-losses-to-14-after-exit-from-f-o-ban-14113770.html) | Moneycontrol | regulator | n274b19b8f7 |
 | 2026-11-27 | 1 | [Kaynes Semicon plans fourfold capacity expansion through Vishay joint venture](https://economictimes.indiatimes.com/tech/technology/kaynes-semicon-plans-fourfold-expansion-in-osat-capacity-with-vishay-jv/articleshow/136195603.cms) | Economic Times | deal | nef0178049b |
 | 2026-11-17 | -3 | [Kaynes Technology Shares Slide Nearly 16% In Two Sessions, Weak Q2 Earnings Trigger Fresh Selling And Jefferies Target Cut](https://www.freepressjournal.in/business/kaynes-technology-shares-slide-nearly-16-in-two-sessions-weak-q2-earnings-trigger-fresh-selling-and-jefferies-target-cut) | freepressjournal.in | results | n8a977bec55 |
 | 2026-11-17 | -2 | [Kaynes Tech falls 16% in 2 sessions; Jefferies flags margin pressure](https://www.business-standard.com/markets/news/kaynes-tech-falls-16-in-2-sessions-jefferies-flags-margin-pressure-126111700486_1.html) | Business Standard | results | neaf82416dc |
@@ -35,6 +36,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban](https://www.moneycontrol.com/news/business/markets/kaynes-tech-shares-plunge-10-extend-two-day-losses-to-14-after-exit-from-f-o-ban-14113770.html) | Moneycontrol | n274b19b8f7 |
 | 2026-12-30 | -3 | [Kaynes Tech shares hit 52 week low; stock crashes 40% YTD — what's weighing on this EMS play?](https://www.businesstoday.in/markets/stocks/story/kaynes-tech-shares-hit-52-week-low-stock-crashes-40-ytd-whats-weighing-on-this-ems-play-576348-2026-12-30) | Business Today | nb3a969b0a4 |
 | 2026-12-24 | 0 | [Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary](https://www.equitybulls.com/news/381189/kaynes-technology-india-ltd-announces-readiness-commence) | equitybulls.com | nf59a77b64f |
 | 2026-12-04 | -3 | [Midcap, smallcap stocks fall after RBI's 50 bps repo rate hike; Dixon, Kaynes Tech plunge up to 7%](https://www.moneycontrol.com/news/business/markets/midcap-smallcap-stocks-fall-after-rbi-s-50-bps-repo-rate-hike-dixon-kaynes-tech-plunge-up-to-7-why-broader-markets-are-under-pressure-14096016.html) | Moneycontrol | na93f9c5b7d |

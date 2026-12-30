@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 7 | 0 | 0.72 |
+| 2026-12 | 20 | 7 | 2 | 0.35 |
 | 2026-11 | 12 | 2 | 2 | 0.08 |
 | 2026-10 | 23 | 2 | 0 | 0.17 |
 | 2026-09 | 6 | 4 | 0 | 1.17 |
@@ -48,6 +48,8 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [RailTel shares crash 11% to fresh 52-week low, biggest single-day fall since June 2024; railway stock down 45% from peak](https://www.moneycontrol.com/news/business/markets/railtel-shares-crash-11-to-fresh-52-week-low-biggest-single-day-fall-since-june-2024-railway-stock-down-45-from-peak-14113865.html) | Moneycontrol | ncda544322d |
+| 2026-12-30 | -3 | [RailTel Shares Crash Over 10% To 52-Week Low, Stock Records Biggest Single-Day Fall In 30 Months](https://www.freepressjournal.in/business/railtel-shares-crash-over-10-to-52-week-low-stock-records-biggest-single-day-fall-in-30-months) | freepressjournal.in | n7be7ff527d |
 | 2026-12-27 | 0 | [Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus](https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html) | Mint | n974545ea7a |
 | 2026-12-26 | 0 | [RailTel Corporation of India Ltd receives order worth Rs. 40.50 crore](https://www.equitybulls.com/news/381269/railtel-corporation-india-ltd-receives-order-worth-rs) | equitybulls.com | n501f384905 |
 | 2026-12-25 | 1 | [RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details](https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html) | Mint | na1b61674ac |
@@ -106,4 +108,3 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 | 2026-09-30 | 1 | [STL Networks shares jump 5% after emerging as L1 bidder for RailTel contract worth Rs 250 crore](https://economictimes.indiatimes.com/markets/stocks/news/stl-networks-shares-jump-5-after-emerging-as-l1-bidder-for-railtel-contract-worth-rs-250-crore/articleshow/134583391.cms) | Economic Times | n987dc026de |
 | 2026-09-29 | 0 | [STL Networks Emerges as L1 Bidder for ₹249.8 Crore RailTel Cloud Project](https://www.equitybulls.com/category.php?id=375981) | equitybulls.com | nbe4cdbb394 |
 | 2026-09-27 | 0 | [RailTel Corporation of India Ltd receives LoA worth Rs. 21.57 crores](https://www.equitybulls.com/category.php?id=375846) | equitybulls.com | n1913d34677 |
-| 2026-09-26 | 3 | [RailTel bags IT infra services order from Central Mine Planning & Design Institute](https://www.business-standard.com/markets/capital-market-news/railtel-bags-it-infra-services-order-from-central-mine-planning-design-institute-126092600355_1.html) | Business Standard | n649fbbec6b |

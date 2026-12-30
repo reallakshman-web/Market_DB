@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 1 | 6 | -0.89 |
+| 2026-12 | 21 | 2 | 8 | -0.71 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -38,6 +38,9 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -1 | [Dixon shares trade 3.18% lower after HKC venture ends - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece) | BusinessLine | nbb7cc13488 |
+| 2026-12-30 | 3 | [Dixon Tech shares soar 13% from day's low; here's what triggered recovery](https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-soar-13-from-days-low-heres-what-triggered-recovery-576411-2026-12-30) | Business Today | nfa525bcc06 |
+| 2026-12-30 | -1 | [Dixon Technologies To Take Full Ownership Of Display Manufacturing Business After HKC JV Falls Through](https://www.freepressjournal.in/business/dixon-technologies-to-take-full-ownership-of-display-manufacturing-business-after-hkc-jv-falls-through) | freepressjournal.in | ndab39e1216 |
 | 2026-12-30 | -3 | [Dixon Tech shares tumble 12 pc after HKC joint venture deal collapses](https://ianslive.in/dixon-tech-shares-tumble-12-pc-after-hkc-joint-venture-deal-collapses--20261230104005) | ianslive.in | nd1fb6acfa7 |
 | 2026-12-30 | 0 | [Dixon Technologies concall details post calling off JV with HKC Corporation](https://www.businesstoday.in/markets/stocks/story/dixon-technologies-concall-details-post-calling-off-jv-with-hkc-corporation-576320-2026-12-30) | Business Today | nf6b258a5d3 |
 | 2026-12-30 | -2 | [Dixon Tech shares plunged 14% today; here's why](https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-plunged-14-today-heres-why-576306-2026-12-30) | Business Today | nd7af8e76fa |

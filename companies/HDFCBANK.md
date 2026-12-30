@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 125 | 15 | 19 | 0.02 |
+| 2026-12 | 129 | 15 | 20 | 0.01 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [HDFC Bank US Class Action: Dutch Fund Appointed Lead Plaintiff](https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm) | rediff.com | management | n0d5afbff3a |
 | 2026-12-30 | 0 | [HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed lead plaintiff](https://www.moneycontrol.com/news/business/banks/hdfc-bank-faces-us-investor-class-action-over-alleged-rs-45-crore-msrdc-payments-dutch-fund-appointed-lead-plaintiff-14113606.html) | Moneycontrol | management | n8d74f08613 |
 | 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | regulator | ne8318e3f6f |
 | 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | management, regulator | ncb3ef0295c |
@@ -54,12 +55,15 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-17 | 0 | [HDFC Bank vs Axis Bank: Both shares recover after Q2 sell-off; which banking stock offers higher upside? Check targets](https://www.livemint.com/market/stock-market-news/hdfc-bank-vs-axis-bank-both-shares-recover-after-q2-sell-off-which-banking-stock-offers-higher-upside-check-targets-11794907748296.html) | Mint | results | nbeb43fd07f |
 | 2026-11-13 | 0 | [HDFC Bank's Board okays Rangan's re-appointment as a Whole-time Director for 1 year](https://www.thehindubusinessline.com/money-and-banking/hdfc-banksboard-okays-rangans-re-appointment-as-a-whole-time-director-for-1-year/article71697787.ece) | BusinessLine | management | n0e95333f9b |
 | 2026-11-11 | 0 | [HDFC Bank shares cross ₹811 as shareholders approve Bagchi's appointment](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-cross-811-as-shareholders-approve-bagchis-appointment/article71688704.ece) | BusinessLine | management | nd98233a635 |
-| 2026-11-09 | 0 | [Diwali Stock Picks 2026: Tata Steel, BEL, HDFC Bank - 25 brokerages reveal 187 shares to buy in Samvat 2083](https://www.livemint.com/market/stock-market-news/diwali-stock-picks-2026-tata-steel-bel-hdfc-bank-25-brokerages-reveal-187-shares-to-buy-in-samvat-2083-full-list-11794134434530.html) | Mint | target | n59629f0c68 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
+| 2026-12-30 | 0 | [HDFC Bank Faces US Securities Class Action Over Alleged ₹45 Crore MSRDC Payments](https://www.freepressjournal.in/business/hdfc-bank-faces-us-securities-class-action-over-alleged-45-crore-msrdc-payments) | freepressjournal.in | ned6bac5b8a |
+| 2026-12-30 | 0 | [HDFC Bank US Class Action: Dutch Fund Appointed Lead Plaintiff](https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm) | rediff.com | n0d5afbff3a |
+| 2026-12-30 | -1 | [HDFC Bank shares dip around 2% - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece) | BusinessLine | n8c36448953 |
 | 2026-12-30 | 0 | [HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed lead plaintiff](https://www.moneycontrol.com/news/business/banks/hdfc-bank-faces-us-investor-class-action-over-alleged-rs-45-crore-msrdc-payments-dutch-fund-appointed-lead-plaintiff-14113606.html) | Moneycontrol | n8d74f08613 |
 | 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | ne8318e3f6f |
 | 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | ncb3ef0295c |
@@ -116,7 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-15 | 0 | [HDFC Bank appoints Anshula Kant, two others as new independent directors](https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html) | Business Standard | n2943daad23 |
 | 2026-12-15 | 0 | [HDFC Bank independent directors: HDFC Bank names former World Bank CFO Anshula Kant, two others as independent directors](https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-names-former-world-bank-cfo-anshula-kant-two-others-as-independent-directors/articleshow/136762617.cms) | Economic Times | nbc19614c9a |
 | 2026-12-15 | 0 | [HDFC Bank Appoints N Srinivasan As Group Head Of Operations, ATM And Administration Amid Leadership Reshuffle](https://www.freepressjournal.in/business/hdfc-bank-appoints-n-srinivasan-as-group-head-of-operations-atm-and-administration-amid-leadership-reshuffle) | freepressjournal.in | n36266fa700 |
-| 2026-12-15 | 0 | [SBI, ICICI Bank, HDFC Bank, Axis Bank: MFs sold bank stocks, bought RIL, TCS, ITC shares in Nov](https://www.businesstoday.in/markets/stocks/story/icici-bank-hdfc-bank-sbi-axis-bank-mfs-sold-bank-stocks-bought-ril-tcs-itc-shares-in-nov-573425-2026-12-15) | Business Today | n2ebedefd45 |
-| 2026-12-15 | 1 | [HDFC Bank shares edges higher after management reshuffle, ESOP grant](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-edges-higher-after-management-reshuffle-esop-grant/article71816775.ece) | BusinessLine | n837518c585 |
-| 2026-12-15 | 0 | [Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB](https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html) | Mint | ne4e163167f |
-| 2026-12-15 | 0 | [HDFC Bank sees second major leadership change in a week](https://www.moneycontrol.com/news/business/banks/hdfc-bank-sees-second-major-leadership-change-in-a-week-14104073.html) | Moneycontrol | ne46ee5b2b2 |

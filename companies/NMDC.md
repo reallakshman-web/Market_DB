@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 5 | 4 | 0.17 |
+| 2026-12 | 13 | 5 | 4 | 0.15 |
 | 2026-11 | 18 | 2 | 0 | 0.11 |
 | 2026-10 | 15 | 5 | 1 | 0.47 |
 | 2026-09 | 8 | 1 | 0 | 0.13 |
@@ -32,6 +32,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [GIFT City treasury business sees 131% surge; Bosch, AdaniConneX, NMDC join](https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece) | BusinessLine | n2c101b083a |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |
 | 2026-12-18 | 0 | [NMDC yields to youth protests, announces 408 Posts for Bastar](https://www.newindianexpress.com/india/2026/Dec/17/nmdc-yields-to-youth-protests-announces-408-posts-for-bastar) | newindianexpress.com | nf64468dc49 |

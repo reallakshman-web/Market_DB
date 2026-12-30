@@ -6,7 +6,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 1 | 1 | 0.17 |
+| 2026-12 | 7 | 2 | 1 | 0.57 |
 | 2026-11 | 6 | 5 | 0 | 1.67 |
 | 2026-10 | 5 | 1 | 0 | 0.20 |
 | 2026-09 | 2 | 2 | 0 | 2.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 3 | [Solar Industries wins ₹3,400 crore defence export orders: What investors need to know](https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html) | Mint | order | n38cdbc0660 |
 | 2026-12-30 | 0 | [Solar Industries India Ltd receives export orders worth Rs. 3400 crores](https://www.equitybulls.com/news/381331/solar-industries-india-ltd-receives-export-orders-worth) | equitybulls.com | order | n328026985f |
 | 2026-12-29 | 3 | [Solar Industries wins ₹3,400 cr defence export orders - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece) | BusinessLine | order | n6ef1697d65 |
 | 2026-12-05 | 0 | [Saatvik Solar Industries Pvt Ltd receives order for supply to 200 MW project](https://www.equitybulls.com/news/380164/saatvik-solar-industries-pvt-ltd-receives-order-supply) | equitybulls.com | order | n10e6f8ebb3 |
@@ -27,6 +28,7 @@ Listed on NSE. Chemicals. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 3 | [Solar Industries wins ₹3,400 crore defence export orders: What investors need to know](https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html) | Mint | n38cdbc0660 |
 | 2026-12-30 | 0 | [Saatvik Solar Industries Pvt Ltd commissions Solar Cell Manufacturing Facility](https://www.equitybulls.com/news/381345/saatvik-solar-industries-pvt-ltd-commissions-solar-cell) | equitybulls.com | n6e79ee5b28 |
 | 2026-12-30 | 0 | [Solar Industries India Ltd receives export orders worth Rs. 3400 crores](https://www.equitybulls.com/news/381331/solar-industries-india-ltd-receives-export-orders-worth) | equitybulls.com | n328026985f |
 | 2026-12-29 | 3 | [Solar Industries wins ₹3,400 cr defence export orders - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece) | BusinessLine | n6ef1697d65 |

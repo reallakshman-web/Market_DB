@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 20 | 10 | 1 | 0.75 |
+| 2026-12 | 21 | 10 | 1 | 0.71 |
 | 2026-11 | 28 | 9 | 2 | 0.50 |
 | 2026-10 | 25 | 14 | 1 | 0.84 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -45,6 +45,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Retail investors endured market turmoil without returns: Angel One's Dinesh Thakkar sees bigger opportunity in 2027](https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-endured-market-turmoil-without-returns-angel-ones-dinesh-thakkar-sees-bigger-opportunity-in-2027/articleshow/137168473.cms) | Economic Times | n2f0514a4d2 |
 | 2026-12-29 | 2 | [India's options trading rebounds 86% after CAS disruption, says Motilal Oswal; brokerage bullish on NSE, BSE, Angel One](https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html) | Moneycontrol | n1bff6ffffd |
 | 2026-12-29 | 2 | [BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks](https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html) | Mint | n5434160c57 |
 | 2026-12-29 | 0 | [NSE, BSE, Groww, Angel One: Why MOFSL raised targets for stock exchanges, brokers](https://www.businesstoday.in/markets/stocks/story/nse-bse-groww-angel-one-why-mofsl-raised-targets-for-stock-exchanges-brokers-576075-2026-12-29) | Business Today | n2386e1010d |
@@ -104,4 +105,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-18 | 3 | [Stock split, bonus, dividend, buyback record date in 19-25Oct week: Angel One, JSW, IRFC, Tech Mahindra, Modison, others](https://www.livemint.com/market/stock-market-news/stock-split-bonus-dividend-buyback-record-date-in-19-25oct-week-angel-one-jsw-irfc-tech-mahindra-modison-others-11792308900697.html) | Mint | nfce0af42d3 |
 | 2026-10-16 | 2 | [Angel One Reports Q2 FY27 Consolidated Net Profit Surge of 58.2% YoY to ₹3,350 Million; Total User Base Reaches 40 Million](https://www.equitybulls.com/category.php?id=377038) | equitybulls.com | n6d400efbd8 |
 | 2026-10-16 | 1 | [Angel One Dividend 2026: Check amount, record date, yield, history, Q2 results of broking stock](https://www.livemint.com/market/stock-market-news/angel-one-dividend-2026-check-amount-record-date-yield-history-returns-of-broking-stock-11792131987175.html) | Mint | nd349472949 |
-| 2026-10-16 | 2 | [Angel One Net Profit Jumps 58.2% To ₹335 Crore In Q2 FY27; Total Users Reach 4 Crore](https://www.freepressjournal.in/business/angel-one-net-profit-jumps-582-to-335-crore-in-q2-fy27-total-users-reach-4-crore) | freepressjournal.in | nf2a087166e |

@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 37 | 3 | 4 | 0.03 |
+| 2026-12 | 38 | 3 | 5 | -0.05 |
 | 2026-11 | 12 | 0 | 2 | -0.33 |
 | 2026-10 | 22 | 7 | 0 | 0.68 |
 | 2026-09 | 12 | 2 | 0 | 0.17 |
@@ -50,6 +50,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why](https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html) | Moneycontrol | n3671e01a34 |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-22 | 3 | [Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns](https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html) | Mint | n73c09d49ea |
 | 2026-12-16 | 1 | [INOXAP expands SAIL partnership with new gas supply deal for Bhilai plant](https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html) | Business Standard | n2a05416161 |
@@ -109,4 +110,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-24 | 0 | [Norwegian Cruise Line® OPENS FOR SALE Norwegian Bella™ – THE NEWEST SHIP TO SAIL FROM EUROPE BEGINNING MAY 2028](https://aninews.in/news/business/norwegian-cruise-line174-opens-for-sale-norwegian-bella8482-8211-the-newest-ship-to-sail-from-europe-beginning-may-202820261024135158/) | aninews.in | n2c38c3b30e |
 | 2026-10-23 | 0 | [Steel Sector Report - Metals & Mining - Addressing key investor debates; Prefer JSW Steel, ArcelorMittal, and SAIL - Aditya Birla Money Limited](https://www.equitybulls.com/news/377540/steel-sector-report-metals-mining-addressing-key-investor-debates-prefer-jsw-ste) | equitybulls.com | n54032ae18d |
 | 2026-10-12 | 1 | [SAIL, HZL, Jindal Steel, Tata Steel, Nalco, Hindalco shares jump up to 3%; top stock pick](https://www.businesstoday.in/markets/stocks/story/sail-hindustan-zinc-jindal-steel-tata-steel-nalco-hindalco-shares-jump-up-to-3-top-stock-pick-560941-2026-10-12) | Business Today | nca938f547e |
-| 2026-10-10 | 0 | [SEPC inks ₹854 cr-order with SAIL in West Bengal - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sepc-inks-854-cr-order-with-sail-in-west-bengal/article71567802.ece) | BusinessLine | n1a3f6b0547 |

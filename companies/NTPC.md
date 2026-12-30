@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 21 | 2 | 0 | 0.10 |
+| 2026-12 | 22 | 2 | 0 | 0.09 |
 | 2026-11 | 33 | 11 | 0 | 0.55 |
 | 2026-10 | 50 | 18 | 3 | 0.54 |
 | 2026-09 | 8 | 0 | 0 | 0.00 |
@@ -59,6 +59,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [NTPC assessing 10 potential sites for nuclear projects, studies completed at one location in MP: Government](https://news.webindia123.com/news/Articles/Business/20261230/4538538.html) | webindia123.com | n9e5682f22a |
 | 2026-12-25 | 0 | [NTPC Renewable Energy Ltd commissions second part capacity of 6.3 MW Jamjodhpur Wind Energy Project](https://www.equitybulls.com/news/381249/ntpc-renewable-energy-ltd-commissions-second-part-capacity) | equitybulls.com | n99e617f45c |
 | 2026-12-24 | 0 | [Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power](https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html) | Mint | na2ffa650e8 |
 | 2026-12-17 | 0 | [NTPC Bongaigaon commits ₹1.05 crore for Manas biodiversity, livelihoods](https://economictimes.indiatimes.com/news/india/tpc-bongaigaon-commits-1-05-crore-for-manas-biodiversity-livelihoods/articleshow/136829186.cms) | Economic Times | nfca4bbe4e3 |
@@ -118,4 +119,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-31 | 2 | [NTPC Q2 net up 14% to ₹5,320-cr. on higher generation, improved efficiencies](https://www.thehindu.com/business/Industry/ntpc-q2-net-up-14-to-5320-cr-on-higher-generation-improved-efficiencies/article71649492.ece) | The Hindu | n3511a04c18 |
 | 2026-10-31 | 1 | [NTPC Q2 results 2026 brings good news of 1st interim dividend for investors! Check amount, record date, profit details](https://www.livemint.com/market/stock-market-news/ntpc-q2-results-2026-brings-good-news-of-1st-interim-dividend-for-investors-check-amount-record-date-profit-details-11793443410726.html) | Mint | nb9d9f024e4 |
 | 2026-10-31 | 3 | [NTPC Q2 net profit jumps 39% to ₹7,030 crore, revenue rises 21%](https://www.thehindubusinessline.com/companies/ntpc-q2-net-profit-jumps-39-to-7030-crore-revenue-rises-21/article71649152.ece) | BusinessLine | nb66a643aa9 |
-| 2026-10-31 | 3 | [NTPC Q2 net profit jumps 39% to Rs 7,030 crore, revenue rises 21%](https://aninews.in/news/business/ntpc-q2-net-profit-jumps-39-to-rs-7030-crore-revenue-rises-2120261031163418/) | aninews.in | n08ab45e461 |

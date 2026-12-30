@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 165 | 26 | 17 | 0.05 |
+| 2026-12 | 167 | 26 | 17 | 0.05 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027](https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html) | Mint | capital | n26181f1d78 |
 | 2026-12-29 | 0 | [MeitY Ropes In SBI Funds International, India's $25 Million Pledge To Power Global Digital Transformation](https://www.freepressjournal.in/business/meity-ropes-in-sbi-funds-international-indias-25-million-pledge-to-power-global-digital-transformation) | freepressjournal.in | owners | ncee68149f3 |
 | 2026-12-27 | 0 | [SBI, ICICI Prudential MF lead Cholamandalam's Rs 5,000-crore QIP](https://www.newindianexpress.com/business/2026/Dec/27/sbi-icici-prudential-mf-lead-cholamandalams-rs-5000-crore-qip) | newindianexpress.com | capital | nbf6a19007e |
 | 2026-12-25 | 0 | [SBI Raises ₹10,000 Crore Through 10-Year Infra Bonds At 7.86% Coupon Rate](https://www.freepressjournal.in/business/sbi-raises-10000-crore-through-10-year-infra-bonds-at-786-coupon-rate) | freepressjournal.in | capital | nfa2d4d3584 |
@@ -54,12 +55,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-28 | 0 | [Fab City row: Telangana HC brings in CBI over SBI's Rs 500 cr loan](https://www.siasat.com/fab-city-row-telangana-hc-brings-in-cbi-over-sbis-rs-500-cr-loan-3588748/) | siasat.com | regulator | nfe7d60ebff |
 | 2026-11-27 | 0 | [HC impleads CBI for assistance over SBI sanctioning ₹500 crore loan to M/s Sem India Fab](https://www.thehindu.com/news/national/telangana/hc-impleads-cbi-for-assistance-over-sbi-sanctioning-500-crore-loan-to-ms-sem-india-fab/article71751590.ece) | The Hindu | regulator | nc2593f58d2 |
 | 2026-11-25 | 1 | [RBI approves SBI Mutual Fund to acquire up to 9.99% stake in South Indian Bank](https://dailypioneer.com/india/rbi-approves-sbi-mutual-fund-to-acquire-up-to-999-stake-in-south-indian-bank) | dailypioneer.com | deal | n4e094b890d |
-| 2026-11-24 | 0 | [Chandigarh apple trader's Rs 14.64 lakh claim rejected after truck accident over 3.31pm loading time, consumer commission orders SBI General Insurance to pay with 9% interest](https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-apple-traders-rs-14-64-lakh-claim-rejected-after-truck-accident-over-3-31pm-loading-time-consumer-commission-orders-sbi-general-insurance-to-pay-with-9-interest/articleshow/136135097.cms) | Times of India | order | n257f6b2b5b |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [SBI Welcomes 1,501 Probationary Officers, Mega Hiring Drive Targets 17,000 Jobs In FY27](https://www.freepressjournal.in/business/sbi-welcomes-1501-probationary-officers-mega-hiring-drive-targets-17000-jobs-in-fy27) | freepressjournal.in | na89f799e43 |
+| 2026-12-30 | 0 | [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027](https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html) | Mint | n26181f1d78 |
 | 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-30 | -2 | [SBI stock drops 2% as digital banking outage raises concerns](https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms) | Economic Times | n58f5b45c88 |
 | 2026-12-29 | 0 | [SBI recruites 1500 Probationary Officers; plans to hire 17,000 people in FY27](https://www.thehindubusinessline.com/money-and-banking/sbi-recruites-1500-probationary-officers-plans-to-hire-17000-people-in-fy27/article71869830.ece) | BusinessLine | n28f75d8442 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-20 | -3 | [SBI Chief Setty tells public to be vigilant on increasing cyber fraud](https://www.thehindubusinessline.com/money-and-banking/sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cyber-fraud/article71838029.ece) | BusinessLine | n13aa96be66 |
 | 2026-12-20 | 0 | [Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan](https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-up-to-8-70-after-rbi-repo-hike-compare-top-20-banks-including-sbi-hdfc-and-ujjivan-11797767374592.html) | Mint | nbf5550f5d7 |
 | 2026-12-20 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) | Mint | n80fa255b2f |
-| 2026-12-20 | 0 | [Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar](https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html) | Mint | n72b1930711 |
-| 2026-12-19 | 0 | [SBI's ₹10,000 crore infrastructure bonds get AAA ratings from ICRA and CARE](https://www.thehindubusinessline.com/money-and-banking/sbis-10000-crore-infrastructure-bonds-get-aaa-rating-from-icra-care/article71835378.ece) | BusinessLine | naae83a5337 |

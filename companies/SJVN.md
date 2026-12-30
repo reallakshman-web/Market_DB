@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 9 | 0 | 1.23 |
+| 2026-12 | 14 | 9 | 0 | 1.14 |
 | 2026-11 | 7 | 0 | 1 | -0.14 |
 | 2026-10 | 1 | 1 | 0 | 2.00 |
 
@@ -20,6 +20,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Juniper Green Energy inks 300 MW Hybrid PPA with SJVN - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/juniper-green-energy-inks-300-mw-hybrid-ppa-with-sjvn/article71871649.ece) | BusinessLine | n681d446a17 |
 | 2026-12-30 | 1 | [Juniper Green Energy shares jump 5% on 300 MW hybrid power deal with SJVN](https://www.businesstoday.in/markets/stocks/story/juniper-green-energy-shares-rise-300-mw-hybrid-power-deal-with-sjvn-576322-2026-12-30) | Business Today | n64a741134c |
 | 2026-12-30 | 1 | [Juniper Green Energy shares gain 5% after firm signs PPA with SJVN for 300 MW hybrid power project](https://economictimes.indiatimes.com/markets/stocks/news/juniper-green-energy-shares-gain-5-after-firm-signs-ppa-with-sjvn-for-300-mw-hybrid-power-project/articleshow/137159990.cms) | Economic Times | n0709062f84 |
 | 2026-12-30 | 0 | [Juniper Green Energy Crosses 7 GWp of Contracted Capacity with Signing of 300 MW Hybrid PPA with SJVN](https://www.equitybulls.com/news/381354/juniper-green-energy-crosses-7-gwp-contracted-capacity) | equitybulls.com | n3a13830194 |

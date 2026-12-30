@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 2 | 0 | 0.75 |
+| 2026-12 | 5 | 3 | 0 | 1.00 |
 | 2026-11 | 34 | 16 | 4 | 0.68 |
 | 2026-10 | 3 | 1 | 0 | 0.33 |
 
@@ -33,6 +33,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [Ashoka Buildcon shares rally 8% after JV bags major Rs 2,758-crore Jaipur Metro Phase-II projects](https://www.moneycontrol.com/news/business/markets/ashoka-buildcon-shares-rally-8-after-jv-bags-major-rs-2-758-crore-jaipur-metro-phase-ii-projects-14113731.html) | Moneycontrol | n1128d676d5 |
 | 2026-12-30 | 2 | [Ashoka Buildcon shares rally 8% after receiving two Rajasthan Metro projects worth Rs 2,758 crore](https://economictimes.indiatimes.com/markets/stocks/news/ashoka-buildcon-shares-rally-8-after-receiving-two-rajasthan-metro-projects-worth-rs-2758-crore/articleshow/137160121.cms) | Economic Times | na07424c7ce |
 | 2026-12-30 | 1 | [Ashoka Buildcon shares rise 9% in early deals; here's why](https://www.businesstoday.in/markets/stocks/story/ashoka-buildcon-shares-rise-9-in-early-deals-heres-why-576307-2026-12-30) | Business Today | n3961dedc05 |
 | 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
