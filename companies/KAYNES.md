@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 1 | -1.50 |
+| 2026-12 | 3 | 0 | 2 | -2.00 |
 | 2026-11 | 26 | 3 | 16 | -1.31 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 
@@ -35,6 +35,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Kaynes Tech shares hit 52 week low; stock crashes 40% YTD — what's weighing on this EMS play?](https://www.businesstoday.in/markets/stocks/story/kaynes-tech-shares-hit-52-week-low-stock-crashes-40-ytd-whats-weighing-on-this-ems-play-576348-2026-12-30) | Business Today | nb3a969b0a4 |
 | 2026-12-24 | 0 | [Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary](https://www.equitybulls.com/news/381189/kaynes-technology-india-ltd-announces-readiness-commence) | equitybulls.com | nf59a77b64f |
 | 2026-12-04 | -3 | [Midcap, smallcap stocks fall after RBI's 50 bps repo rate hike; Dixon, Kaynes Tech plunge up to 7%](https://www.moneycontrol.com/news/business/markets/midcap-smallcap-stocks-fall-after-rbi-s-50-bps-repo-rate-hike-dixon-kaynes-tech-plunge-up-to-7-why-broader-markets-are-under-pressure-14096016.html) | Moneycontrol | na93f9c5b7d |
 | 2026-11-27 | 1 | [Kaynes Semicon plans fourfold capacity expansion through Vishay joint venture](https://economictimes.indiatimes.com/tech/technology/kaynes-semicon-plans-fourfold-expansion-in-osat-capacity-with-vishay-jv/articleshow/136195603.cms) | Economic Times | nef0178049b |

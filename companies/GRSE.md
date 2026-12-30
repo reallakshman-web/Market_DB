@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 5 | 0 | 1.00 |
+| 2026-12 | 16 | 6 | 0 | 1.00 |
 | 2026-11 | 36 | 21 | 1 | 0.89 |
 | 2026-10 | 7 | 0 | 2 | -0.29 |
 
@@ -49,6 +49,8 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [Defence stocks: HAL, Mazagon, GRSE among 10 shares rally up to 2,400% in five years; should you buy?](https://www.businesstoday.in/markets/trending-stocks/story/defence-stocks-hal-mazagon-grse-among-10-shares-rally-up-to-2400-in-five-years-should-you-buy-576377-2026-12-30) | Business Today | n7c766f2569 |
+| 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-28 | 0 | [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) | Mint | n4f3a5722a7 |
 | 2026-12-24 | 0 | [GRSE emerges as lowest bidder to build 22 interceptor boats for Coast Guard](https://dailypioneer.com/business/grse-emerges-as-lowest-bidder-to-build-22-interceptor-boats-for-coast-guard) | dailypioneer.com | nea3aeb1627 |
 | 2026-12-23 | 0 | [GRSE emerges L1 for delivering 22 interceptor boats to Indian Coast Guard](https://www.thehindubusinessline.com/news/grse-emerges-l1-for-delivering-22-interceptor-boats-to-indian-coast-guard/article71848866.ece) | BusinessLine | nfb772ffec9 |

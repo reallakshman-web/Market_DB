@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 3 | 3 | 0.00 |
+| 2026-12 | 25 | 3 | 3 | 0.00 |
 | 2026-11 | 14 | 2 | 2 | 0.07 |
 | 2026-10 | 20 | 7 | 0 | 0.40 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -15,6 +15,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Cyber warriors are my Person of the Year 2026: HDFC AMC CEO Navneet Munot](https://news.webindia123.com/news/Articles/Business/20261230/4538428.html) | webindia123.com | management | nfa11fbfca5 |
 | 2026-12-09 | 0 | [HDFC MF, ADIA, SBI Life buy 1.47% stake in Shilpa Medicare from promoters](https://www.moneycontrol.com/news/business/markets/hdfc-mf-adia-sbi-life-buy-1-47-stake-in-shilpa-medicare-from-promoters-14099230.html) | Moneycontrol | deal, owners | n359a9c7e94 |
 | 2026-12-08 | 0 | [HDFC MF, Abu Dhabi Investment, SBI Life buy Rs 258 crore stake in Shilpa Medicare as promoters pare holdings](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-mf-abu-dhabi-investment-sbi-life-buy-rs-258-crore-stake-in-shilpa-medicare-as-promoters-pare-holdings/articleshow/136565050.cms) | Economic Times | deal, owners | n09b80e92c1 |
 | 2026-12-03 | -1 | [Debt mutual funds: Align your fund choice with your time horizon as RBI rate hike looms, says Praveen Jain of HDFC AMC](https://www.livemint.com/money/personal-finance/debt-mutual-funds-align-your-fund-choice-with-your-time-horizon-as-rbi-rate-hike-looms-says-praveen-jain-of-hdfc-amc-11796297262143.html) | Mint | capital | n9363cc012e |
@@ -37,6 +38,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Cyber warriors are my Person of the Year 2026: HDFC AMC CEO Navneet Munot](https://news.webindia123.com/news/Articles/Business/20261230/4538428.html) | webindia123.com | nfa11fbfca5 |
 | 2026-12-26 | 0 | ['Indian SIP investors are compounding the Snowball way': HDFC AMC chief on Buffett's wealth mantra](https://www.businesstoday.in/mutual-funds/story/indian-sip-investors-are-compounding-the-snowball-way-hdfc-amc-chief-on-buffetts-wealth-mantra-575734-2026-12-26) | Business Today | n02c26dd5b1 |
 | 2026-12-25 | 0 | [HDFC MF buys 3.8% stake in Symbiotec Pharmalab; Mahogany Singapore sells TVS Supply shares worth Rs 186 crore](https://www.moneycontrol.com/news/business/markets/hdfc-mf-buys-3-8-stake-in-symbiotec-pharmalab-mahogany-singapore-sells-tvs-supply-shares-worth-rs-186-crore-14111155.html) | Moneycontrol | n25f8b5c89d |
 | 2026-12-18 | 0 | [HDFC AMC Structured Credit Fund – I achieves final close at over ₹1,800 crore](https://www.equitybulls.com/news/380876/hdfc-amc-structured-credit-fund-i-achieves-final) | equitybulls.com | n5529b0d564 |
@@ -96,4 +98,3 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 | 2026-10-01 | 0 | [SBI AMC, HDFC AMC in focus: Kotak initiates 'Buy' on SBI, upgrades HDFC; downgrades ABSL](https://www.moneycontrol.com/news/business/stocks/sbi-amc-hdfc-amc-in-focus-kotak-initiates-buy-on-sbi-upgrades-hdfc-downgrades-absl-14042725.html) | Moneycontrol | naceda392c9 |
 | 2026-10-01 | 1 | [Molbio Diagnostics shares jump 5% as HDFC MF buys 1.99% stake via bulk deal](https://www.livemint.com/market/stock-market-news/molbio-diagnostics-shares-jump-5-as-hdfc-mf-buys-1-99-stake-via-bulk-deal-newly-listed-stock-up-71-from-ipo-price-11790828078415.html) | Mint | n149244b663 |
 | 2026-09-30 | 0 | [HDFC Mid Cap and Quant Small Cap among 16 equity mutual funds deliver over 20% XIRR on SIP investments in 7 years](https://economictimes.indiatimes.com/mf/analysis/hdfc-mid-cap-and-quant-small-cap-among-16-equity-mutual-funds-deliver-over-20-xirr-on-sip-investments-in-7-years/articleshow/134588511.cms) | Economic Times | nf18172d779 |
-| 2026-09-29 | 1 | [HDFC Flexi Cap Fund Delivers 18.37% CAGR, Rs 10,000 Monthly SIP Grows To Rs 22.96 Crore](https://www.freepressjournal.in/business/hdfc-flexi-cap-fund-delivers-1837-cagr-rs-10000-monthly-sip-grows-to-rs-2296-crore) | freepressjournal.in | nd6e9712a7a |

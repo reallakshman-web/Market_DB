@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 53 | 19 | 1 | 0.72 |
+| 2026-12 | 55 | 20 | 1 | 0.73 |
 | 2026-11 | 40 | 15 | 5 | 0.55 |
 | 2026-10 | 38 | 10 | 2 | 0.29 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -60,6 +60,8 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [Defence stocks: HAL, Mazagon, GRSE among 10 shares rally up to 2,400% in five years; should you buy?](https://www.businesstoday.in/markets/trending-stocks/story/defence-stocks-hal-mazagon-grse-among-10-shares-rally-up-to-2400-in-five-years-should-you-buy-576377-2026-12-30) | Business Today | n7c766f2569 |
+| 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
 | 2026-12-24 | 0 | [HAL shares: 4 upside catalysts for defence PSU stock in next 3 6 months; target price](https://www.businesstoday.in/markets/stocks/story/hal-shares-4-upside-catalysts-for-defence-psu-stock-in-next-3-6-months-target-price-575425-2026-12-24) | Business Today | n561da82737 |
 | 2026-12-22 | 0 | [Religare's 10 stock picks for 2027: M&M, HAL, PNB among stocks with up to 31% upside. Right time to invest?](https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html) | Mint | nc86760cb38 |
@@ -118,5 +120,3 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-29 | -1 | [HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov; check expected returns, stop loss, target price](https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html) | Mint | nb31d557dd7 |
 | 2026-11-28 | 2 | [Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom](https://www.livemint.com/market/stock-market-news/defence-stocks-set-for-fresh-rally-bel-solar-industries-hal-motilal-oswal-names-3-shares-to-buy-as-big-orders-loom-11795769903953.html) | Mint | na95135d2a9 |
 | 2026-11-27 | 2 | [BEML, Bharat Dynamics, GRSE, and HAL share price display buying interest. What's driving the rally?](https://www.indiainfoline.com/news/companies/beml-bharat-dynamics-grse-and-hal-share-price-display-buying-interest-whats-driving-the-rally) | indiainfoline.com | n3253fe62be |
-| 2026-11-27 | 1 | [Defence shares skyrocket up to 17%; BEML, BDL, HAL lead gains](https://www.moneycontrol.com/news/business/markets/defence-shares-skyrocket-up-to-15-beml-bdl-hal-lead-gains-14090189.html) | Moneycontrol | n8725975bd8 |
-| 2026-11-27 | 1 | [HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks](https://www.businesstoday.in/markets/trending-stocks/story/hal-mazagon-bel-beml-grse-unimech-midhani-defence-stocks-rally-upto-15-today-check-top-picks-569880-2026-11-27) | Business Today | nd5873f6ade |

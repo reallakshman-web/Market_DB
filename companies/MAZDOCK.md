@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 2 | 1 | 0.27 |
+| 2026-12 | 12 | 2 | 1 | 0.25 |
 | 2026-11 | 4 | 2 | 1 | 0.75 |
 | 2026-10 | 14 | 2 | 6 | -0.64 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -34,6 +34,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-28 | 0 | [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) | Mint | n4f3a5722a7 |
 | 2026-12-23 | 0 | [Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers](https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms) | Economic Times | n6110b8cf5a |
 | 2026-12-22 | -1 | [BEL, Mazagon Dock, HAL: Top defence stocks to trade — Key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/bel-mazagon-dock-hal-top-defence-stocks-to-trade-key-levels-price-targets-stop-loss-574862-2026-12-22) | Business Today | naca2ef421e |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 19 | 6 | 0 | 0.53 |
+| 2026-12 | 20 | 6 | 0 | 0.50 |
 | 2026-11 | 29 | 14 | 1 | 0.86 |
 | 2026-10 | 7 | 2 | 1 | 0.14 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Ashok Leyland Completes Merger of Hinduja Leyland Finance with NDL Ventures](https://dailypioneer.com/automobile/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures) | dailypioneer.com | deal | nd5820745fd |
 | 2026-12-30 | 0 | [Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures](https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html) | Mint | deal | n6314cb64ef |
 | 2026-12-30 | 0 | [Ashok Leyland Completes Hinduja Leyland Finance Merger, NDL Ventures Becomes Material Listed Subsidiary](https://www.freepressjournal.in/business/ashok-leyland-completes-hinduja-leyland-finance-merger-ndl-ventures-becomes-material-listed-subsidiary) | freepressjournal.in | deal | n0b1e634227 |
 | 2026-12-01 | 3 | [Ashok Leyland: Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations](https://economictimes.indiatimes.com/news/defence/ashok-leyland-secures-order-for-124-blast-protected-tactical-vehicles-for-counter-insurgency-operations/articleshow/136321021.cms) | Economic Times | order | n706b51fe24 |
@@ -36,6 +37,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Ashok Leyland Completes Merger of Hinduja Leyland Finance with NDL Ventures](https://dailypioneer.com/automobile/ashok-leyland-completes-merger-of-hinduja-leyland-finance-with-ndl-ventures) | dailypioneer.com | nd5820745fd |
 | 2026-12-30 | 0 | [Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures](https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html) | Mint | n6314cb64ef |
 | 2026-12-30 | 0 | [Ashok Leyland Completes Hinduja Leyland Finance Merger, NDL Ventures Becomes Material Listed Subsidiary](https://www.freepressjournal.in/business/ashok-leyland-completes-hinduja-leyland-finance-merger-ndl-ventures-becomes-material-listed-subsidiary) | freepressjournal.in | n0b1e634227 |
 | 2026-12-27 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html) | Mint | n6b255f7bef |

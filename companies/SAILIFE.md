@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 2 | 1 | 0.60 |
+| 2026-12 | 7 | 3 | 1 | 0.71 |
 | 2026-11 | 6 | 4 | 0 | 2.00 |
 | 2026-10 | 2 | 0 | 0 | 0.00 |
 
@@ -23,6 +23,8 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [Sai Life Sciences: New molecules and capacity expansion strengthen growth prospects](https://www.moneycontrol.com/news/business/moneycontrol-research/sai-life-sciences-new-molecules-and-capacity-expansion-strengthen-growth-prospects-14113478.html) | Moneycontrol | n26861e78ed |
+| 2026-12-30 | 0 | [Laurus Labs, Divis Labs, Gland Pharma, Sai Life: Pharma stocks outshine peers in 2026; what's next?](https://www.businesstoday.in/markets/stocks/story/laurus-labs-divis-labs-gland-pharma-sai-life-pharma-stocks-outshine-peers-in-2026-whats-next-576347-2026-12-30) | Business Today | n2b457770e8 |
 | 2026-12-26 | -1 | [Chartist Talk: Will Nifty's 25,000 support come under pressure? Sudeep Shah bets on 2 smallcaps, cautions on Sai Life](https://www.moneycontrol.com/news/business/markets/chartist-talk-will-nifty-s-25-000-support-come-under-pressure-next-week-sudeep-shah-bets-on-2-smallcaps-flags-profit-booking-risk-in-sai-life-sciences-14111499.html) | Moneycontrol | neb8d4515d6 |
 | 2026-12-24 | 1 | [Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD](https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html) | Business Standard | n230e329795 |
 | 2026-12-13 | 0 | [Divi's Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight](https://www.thehindubusinessline.com/portfolio/big-story/divis-labs-laurus-labs-anthem-biosciences-gland-pharma-and-sai-life-sciences-cdmo-sector-in-spotlight/article71805237.ece) | BusinessLine | nd60cf50fd8 |

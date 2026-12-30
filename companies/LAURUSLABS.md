@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 9 | 0 | 2.08 |
+| 2026-12 | 14 | 9 | 1 | 1.57 |
 | 2026-11 | 8 | 2 | 2 | 0.25 |
 | 2026-10 | 24 | 19 | 0 | 1.71 |
 
@@ -42,6 +42,8 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM I; what it means for retail investors](https://www.moneycontrol.com/news/business/markets/laurus-labs-shares-plunge-9-ather-energy-falls-3-after-nse-places-both-under-long-term-asm-i-what-it-means-for-retail-investors-14113703.html) | Moneycontrol | n02a1681577 |
+| 2026-12-30 | 0 | [Laurus Labs, Divis Labs, Gland Pharma, Sai Life: Pharma stocks outshine peers in 2026; what's next?](https://www.businesstoday.in/markets/stocks/story/laurus-labs-divis-labs-gland-pharma-sai-life-pharma-stocks-outshine-peers-in-2026-whats-next-576347-2026-12-30) | Business Today | n2b457770e8 |
 | 2026-12-27 | 3 | [Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what's next in 2027?](https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html) | Mint | n09b8e09679 |
 | 2026-12-24 | 1 | [Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD](https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html) | Business Standard | n230e329795 |
 | 2026-12-22 | 0 | [Broker's call: Laurus Labs (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-laurus-labs-buy/article71845713.ece) | BusinessLine | n214aa87bcc |

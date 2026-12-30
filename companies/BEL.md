@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 52 | 9 | 4 | 0.29 |
+| 2026-12 | 53 | 9 | 4 | 0.28 |
 | 2026-11 | 36 | 12 | 1 | 0.58 |
 | 2026-10 | 44 | 8 | 4 | 0.11 |
 | 2026-09 | 2 | 0 | 1 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-29 | 0 | [BEL, Eicher among 38 Nifty 500 stocks on 6-yr winning run; Pidilite hits 15](https://www.business-standard.com/markets/news/bel-eicher-among-38-nifty-500-stocks-on-6-yr-winning-run-pidilite-hits-15-126122900203_1.html) | Business Standard | n8b78edc490 |
 | 2026-12-29 | -1 | [BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29) | Business Today | nbc727df997 |
 | 2026-12-27 | 2 | [Bharat Electronics eyes growth from strong order pipeline, new products](https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html) | Business Standard | n6a661afeb7 |
@@ -119,4 +120,3 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-27 | -2 | [Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,800; HDFC Bank, BEL slip up to 1%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-27-november-2026/liveblog/136206762.cms) | Economic Times | n30586edcb5 |
 | 2026-11-26 | 0 | [HAL, BEL, Mazagon, GRSE, Cochin Shipyard, Azad, Apollo Micro: Defence stocks to buy; check targets](https://www.businesstoday.in/markets/trending-stocks/story/hal-bel-mazagon-grse-cochin-shipyard-azad-apollo-micro-defence-stocks-to-buy-check-targets-569683-2026-11-26) | Business Today | n4ac37ae756 |
 | 2026-11-26 | 0 | [BEL, HAL SOIL: Three defence stocks to buy post Q2 results; what MOFSL says](https://www.businesstoday.in/markets/stocks/story/bel-hal-soil-three-defence-stocks-to-buy-post-q2-results-what-mofsl-says-569569-2026-11-26) | Business Today | nfcdc247891 |
-| 2026-11-24 | 0 | [Top defence stocks to buy: Apollo Micro Systems, BEL, Data Patterns, GRSE, Zen Technologies - check Choice's top picks](https://www.livemint.com/market/stock-market-news/top-defence-stocks-to-buy-apollo-micro-systems-bel-data-patterns-grse-zen-technologies-check-choices-top-picks-11795507257890.html) | Mint | n0fc820b1c1 |

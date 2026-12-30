@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 40 | 11 | 4 | 0.17 |
+| 2026-12 | 41 | 12 | 4 | 0.24 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 3 | [Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT ₹1,080 cr, zooms 65% Y-o-Y](https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html) | Mint | results | nf63679f189 |
 | 2026-12-29 | 1 | [Yes Bank shares slips after rally on SMFG stake reports - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece) | BusinessLine | deal | n154590d187 |
 | 2026-12-28 | 1 | [Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-jump-6-5-as-japan-s-smbc-eyes-60-62-stake-in-private-lender-14112208.html) | Moneycontrol | deal | n7d0b1d983a |
 | 2026-12-28 | -1 | [Yes Bank board to weigh fundraise options on December 30](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-board-to-weigh-fundraise-options-on-december-30/articleshow/137090168.cms) | Economic Times | capital | n697cf9ab2a |
@@ -53,12 +54,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-14 | 0 | [Yes Bank moves SC seeking review of order quashing Rs 8,415 crore AT-1 bond write-off](https://www.newindianexpress.com/business/2026/Nov/14/yes-bank-moves-sc-seeking-review-of-order-quashing-rs-8415-crore-at-1-bond-write-off) | newindianexpress.com | order | n10649c01d2 |
 | 2026-11-14 | 0 | [Yes Bank moves SC seeking review of order on writing off of Rs 8,415 cr AT-1 bonds](https://economictimes.indiatimes.com/markets/bonds/yes-bank-moves-sc-seeking-review-of-order-on-writing-off-of-rs-8415-cr-at-1-bonds/articleshow/135830873.cms) | Economic Times | order | n7ee2e501ab |
 | 2026-11-14 | 0 | [Yes Bank seeks Supreme Court review of ₹8,415-crore AT-1 bond write-off ruling](https://www.thehindubusinessline.com/money-and-banking/yes-bank-moves-supreme-court-to-review-ruling-on-8415-crore-at-1-bond-write-off/article71699349.ece) | BusinessLine | regulator | nc49f494cf4 |
-| 2026-11-13 | 0 | [Yes Bank files Supreme Court petition seeking review of AT-1 bond order](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-files-supreme-court-petition-seeking-review-of-at-1-bond-order/articleshow/135810272.cms) | Economic Times | order, regulator | n9051b92482 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 3 | [Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT ₹1,080 cr, zooms 65% Y-o-Y](https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html) | Mint | nf63679f189 |
 | 2026-12-29 | 1 | [Yes Bank shares slips after rally on SMFG stake reports - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece) | BusinessLine | n154590d187 |
 | 2026-12-28 | 1 | [Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-jump-6-5-as-japan-s-smbc-eyes-60-62-stake-in-private-lender-14112208.html) | Moneycontrol | n7d0b1d983a |
 | 2026-12-28 | -1 | [Yes Bank board to weigh fundraise options on December 30](https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-board-to-weigh-fundraise-options-on-december-30/articleshow/137090168.cms) | Economic Times | n697cf9ab2a |
@@ -118,4 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-16 | 0 | [Indian central bank seeks review of Supreme Court's Yes Bank AT-1 bonds order](https://www.thehindu.com/business/indian-central-bank-seeks-review-of-supreme-courts-yes-bank-at-1-bonds-order/article71709315.ece) | The Hindu | n95a1560dea |
 | 2026-11-16 | 0 | [RBI moves review plea in Supreme Court against Yes Bank AT-1 bond ruling](https://www.livemint.com/companies/news/rbi-moves-review-plea-in-supreme-court-against-yes-bank-at-1-bond-ruling-11794833245144.html) | Mint | n44b50a67a3 |
 | 2026-11-16 | 0 | [RBI seeks review of Supreme Court's Yes Bank AT-1 bonds order](https://www.moneycontrol.com/banking/rbi-seeks-review-of-supreme-court-s-yes-bank-at-1-bonds-order-article-14081460.html) | Moneycontrol | n2b6b378bf7 |
-| 2026-11-14 | 0 | [Yes Bank moves SC seeking review of order quashing Rs 8,415 crore AT-1 bond write-off](https://www.newindianexpress.com/business/2026/Nov/14/yes-bank-moves-sc-seeking-review-of-order-quashing-rs-8415-crore-at-1-bond-write-off) | newindianexpress.com | n10649c01d2 |

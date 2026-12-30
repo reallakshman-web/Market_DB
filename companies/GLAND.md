@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 2 | 0 | 0.44 |
+| 2026-12 | 10 | 2 | 0 | 0.40 |
 | 2026-11 | 13 | 5 | 0 | 0.85 |
 | 2026-10 | 4 | 1 | 0 | 0.75 |
 | 2026-09 | 5 | 0 | 1 | -0.20 |
@@ -32,6 +32,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Laurus Labs, Divis Labs, Gland Pharma, Sai Life: Pharma stocks outshine peers in 2026; what's next?](https://www.businesstoday.in/markets/stocks/story/laurus-labs-divis-labs-gland-pharma-sai-life-pharma-stocks-outshine-peers-in-2026-whats-next-576347-2026-12-30) | Business Today | n2b457770e8 |
 | 2026-12-29 | 0 | [Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 million](https://www.thehindubusinessline.com/companies/gland-pharma-to-acquire-199-stake-in-singapores-jtw-therapeutics-for-2-million/article71868577.ece) | BusinessLine | n21ec6e010e |
 | 2026-12-27 | 3 | [Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what's next in 2027?](https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html) | Mint | n09b8e09679 |
 | 2026-12-19 | 0 | [Gland Pharma Ltd receives EIR from USFDA for Dundigal Formulation Facility](https://www.equitybulls.com/news/380933/gland-pharma-ltd-receives-eir-usfda-dundigal-formulation) | equitybulls.com | n1daff50c0d |

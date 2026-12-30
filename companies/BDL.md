@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-12 | 4 | 0 | 0 | 0.00 |
 | 2026-11 | 6 | 2 | 2 | -0.17 |
 | 2026-10 | 3 | 2 | 0 | 1.33 |
 
@@ -25,6 +25,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-25 | 0 | [Happy Square Outsourcing Services Ltd receives order extension from Bharat Dynamics Ltd](https://www.equitybulls.com/news/381198/happy-square-outsourcing-services-ltd-receives-order) | equitybulls.com | n662d61925f |
 | 2026-12-07 | 0 | [Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html) | Moneycontrol | nf7030deaad |
 | 2026-12-04 | 0 | [Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html) | Moneycontrol | necb99d7319 |

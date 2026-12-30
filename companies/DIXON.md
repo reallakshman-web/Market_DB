@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 1 | 5 | -0.76 |
+| 2026-12 | 18 | 1 | 6 | -0.89 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | -3 | [Dixon Tech shares tumble 12 pc after HKC joint venture deal collapses](https://ianslive.in/dixon-tech-shares-tumble-12-pc-after-hkc-joint-venture-deal-collapses--20261230104005) | ianslive.in | deal | nd1fb6acfa7 |
 | 2026-12-29 | 0 | [Dixon scraps proposed joint venture with China's HKC, to pursue display manufacturing independently](https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html) | Moneycontrol | deal | ndf64a8db6c |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
 | 2026-12-12 | 0 | [JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more](https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms) | Economic Times | deal | na68170a177 |
@@ -37,6 +38,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Dixon Tech shares tumble 12 pc after HKC joint venture deal collapses](https://ianslive.in/dixon-tech-shares-tumble-12-pc-after-hkc-joint-venture-deal-collapses--20261230104005) | ianslive.in | nd1fb6acfa7 |
 | 2026-12-30 | 0 | [Dixon Technologies concall details post calling off JV with HKC Corporation](https://www.businesstoday.in/markets/stocks/story/dixon-technologies-concall-details-post-calling-off-jv-with-hkc-corporation-576320-2026-12-30) | Business Today | nf6b258a5d3 |
 | 2026-12-30 | -2 | [Dixon Tech shares plunged 14% today; here's why](https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-plunged-14-today-heres-why-576306-2026-12-30) | Business Today | nd7af8e76fa |
 | 2026-12-30 | -3 | [Dixon Tech shares crash 10% after JV termination with China's HKC; firm set to go solo](https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-shares-in-focus-after-terminating-jv-with-hkc-firm-set-to-go-solo/articleshow/137157330.cms) | Economic Times | n9c2fe32ebb |

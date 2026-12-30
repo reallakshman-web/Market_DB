@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 5 | 1 | 0.91 |
+| 2026-12 | 12 | 5 | 2 | 0.58 |
 | 2026-11 | 7 | 1 | 2 | 0.00 |
 | 2026-10 | 27 | 18 | 1 | 1.30 |
 
@@ -43,6 +43,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM I; what it means for retail investors](https://www.moneycontrol.com/news/business/markets/laurus-labs-shares-plunge-9-ather-energy-falls-3-after-nse-places-both-under-long-term-asm-i-what-it-means-for-retail-investors-14113703.html) | Moneycontrol | n02a1681577 |
 | 2026-12-29 | 0 | ['India comes first for now': CEO Tarun Mehta wants to make Ather Energy the country's 'best product brand' in 5 years](https://www.livemint.com/auto-news/india-comes-first-for-now-ceo-tarun-mehta-wants-to-make-ather-energy-the-country-s-best-product-brand-in-5-years-11798546420705.html) | Mint | n5dcc34926d |
 | 2026-12-22 | 0 | [Exclusive: Ather Energy CBO Ravneet Phokela on EV battery life, 10-year warranty, 90% battery health and resale value](https://www.livemint.com/auto-news/exclusive-ather-energy-cbo-ravneet-phokela-on-ev-battery-life-10-year-warranty-90-battery-health-and-resale-value-11797932291818.html) | Mint | n80c2707600 |
 | 2026-12-22 | 3 | [Ather Energy share price target raised at record highs: What will drive next leg of growth?](https://www.businesstoday.in/markets/stocks/story/ather-energy-share-price-target-raised-at-record-highs-what-will-drive-next-leg-of-growth-574901-2026-12-22) | Business Today | nf84c104174 |

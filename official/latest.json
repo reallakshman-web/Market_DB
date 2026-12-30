@@ -2,6 +2,20 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64287",
+   "day": "2026-12-30",
+   "office": "Reserve Bank of India",
+   "title": "Treasury Bills: Full Auction Result",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287"
+  },
+  {
+   "id": "rbi64286",
+   "day": "2026-12-30",
+   "office": "Reserve Bank of India",
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286"
+  },
+  {
    "id": "rbi64285",
    "day": "2026-12-30",
    "office": "Reserve Bank of India",
@@ -406,20 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-Budget Consultation meeting with States and UTs (with Legislature), in New Delhi, today",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349542&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349518",
-   "day": "2026-12-14",
-   "office": "Ministry of Finance",
-   "title": "DFS Launches e-DRT 2.0 to Make Debt Recovery Tribunals More Efficient and Transparent",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349518&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349348",
-   "day": "2026-12-14",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR NOVEMBER, 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349348&lang=1&reg=20"
   }
  ]
 }

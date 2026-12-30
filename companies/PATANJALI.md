@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 41 | 27 | 9 | 1.07 |
+| 2026-12 | 42 | 27 | 10 | 0.98 |
 | 2026-11 | 17 | 4 | 6 | -0.18 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -3 | [Patanjali Foods shares crash news today: Stock down 25% ahead of board meeting on January 4; here are likely reasons](https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html) | Moneycontrol | n7b8638ad80 |
 | 2026-12-21 | -2 | [Patanjali Foods stock hits 52-week low for second straight session](https://ianslive.in/patanjali-foods-stock-hits-52-week-low-for-second-straight-session--20261221132833) | ianslive.in | na4c5d65bef |
 | 2026-12-21 | 1 | [Patanjali Foods shares fall 5% as company revisits ₹965 crore buyback terms](https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html) | Business Standard | ncc2410a4bd |
 | 2026-12-21 | 2 | [Patanjali Foods buyback: Stock slides 5% as board to review terms on January 4](https://www.businesstoday.in/markets/stocks/story/patanjali-foods-buyback-stock-slides-5-as-board-to-review-terms-on-january-4-574665-2026-12-21) | Business Today | ne21719e8ad |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-03 | 0 | [Maharashtra FDA confiscates Patanjali stock, suspends licences](https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-confiscates-patanjali-stock-suspends-licences/article71659514.ece) | The Hindu | n29e6cac1ef |
 | 2026-11-03 | 0 | [Maharashtra FDA Cracks Down: 19 Food Licenses Suspended, Patanjali Distributor Allegedly Adulterating Products, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/maharashtra-fda-suspends-19-food-licences-acts-against-patanjali-distributor-over-adulteration/135479157) | Economic Times | nd2df872250 |
 | 2026-10-29 | 0 | [HiveSchool of Business launches AI marketing programme built by mentors who have led marketing at Zomato, Nestlé, Epigamia and Patanjali](https://aninews.in/news/business/hiveschool-of-business-launches-ai-marketing-programme-built-by-mentors-who-have-led-marketing-at-zomato-nestl233-epigamia-and-patanjali20261029131609/) | aninews.in | n712d27213c |
-| 2026-10-24 | -2 | [MP FDA flags Patanjali's cow ghee batch as unsafe, orders recall](https://ianslive.in/mp-fda-flags-patanjalis-cow-ghee-batch-as-unsafe-orders-recall--20261024151244) | ianslive.in | n2dec3357a5 |

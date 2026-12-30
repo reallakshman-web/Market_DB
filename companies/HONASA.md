@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 5 | 0 | 0.71 |
+| 2026-12 | 19 | 5 | 0 | 0.63 |
 | 2026-11 | 12 | 9 | 0 | 1.50 |
 | 2026-10 | 14 | 8 | 0 | 1.21 |
 | 2026-09 | 5 | 0 | 2 | -0.40 |
@@ -15,6 +15,8 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Honasa Consumer Fang Oral Acquisition: Honasa Consumer to Acquire 51% Stake in Fang Oral for Rs 85 Crore, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/honasa-consumer-to-acquire-26-pc-additional-stake-in-fang-oral-for-rs-85-crore-raise-holding-to-51-pc/137161249) | Economic Times | deal | nf221cc2996 |
+| 2026-12-30 | 0 | [Honasa Consumer to buy majority stake in Fang Oral for ₹85 crore; check stock reaction](https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30) | Business Today | deal | nf6c98067a8 |
 | 2026-12-18 | 0 | [Peak XV, Sequoia sell nearly 10% stake in Mamaearth parent for ₹1,636 cr](https://www.thehindubusinessline.com/markets/peak-xv-sequoia-sell-nearly-10-stake-in-mamaearth-parent-for-1636-cr/article71828515.ece) | BusinessLine | deal | nb98703933c |
 | 2026-12-17 | 0 | [Sequoia Capital, Peak XV Partners offload 9.8% stake in Honasa Consumer; Motilal Oswal picks up 4.49%](https://www.moneycontrol.com/news/business/markets/sequoia-capital-peak-xv-partners-offload-9-8-stake-in-honasa-consumer-motilal-oswal-picks-up-4-49-14106393.html) | Moneycontrol | deal, owners | nf2eb930941 |
 | 2026-12-17 | 3 | [Honasa Consumer shares surge 8% after Rs 1,636-crore block deal; stock doubles in 2026](https://www.moneycontrol.com/news/business/markets/honasa-consumer-shares-surge-8-after-rs-1-636-crore-block-deal-stock-doubles-in-2026-14105816.html) | Moneycontrol | owners | ned7d7de247 |
@@ -48,6 +50,8 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Honasa Consumer Fang Oral Acquisition: Honasa Consumer to Acquire 51% Stake in Fang Oral for Rs 85 Crore, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/honasa-consumer-to-acquire-26-pc-additional-stake-in-fang-oral-for-rs-85-crore-raise-holding-to-51-pc/137161249) | Economic Times | nf221cc2996 |
+| 2026-12-30 | 0 | [Honasa Consumer to buy majority stake in Fang Oral for ₹85 crore; check stock reaction](https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30) | Business Today | nf6c98067a8 |
 | 2026-12-24 | 0 | [Broker's Call: Honasa Consumer (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece) | BusinessLine | ne55b615862 |
 | 2026-12-23 | 2 | [Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside](https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html) | Business Standard | n61df4c6322 |
 | 2026-12-18 | 0 | [Peak XV, Sequoia sell nearly 10% stake in Mamaearth parent for ₹1,636 cr](https://www.thehindubusinessline.com/markets/peak-xv-sequoia-sell-nearly-10-stake-in-mamaearth-parent-for-1636-cr/article71828515.ece) | BusinessLine | nb98703933c |

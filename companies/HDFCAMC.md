@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 0 | 3 | -0.21 |
+| 2026-12 | 15 | 0 | 3 | -0.20 |
 | 2026-11 | 5 | 2 | 0 | 0.60 |
 | 2026-10 | 17 | 6 | 0 | 0.41 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Cyber warriors are my Person of the Year 2026: HDFC AMC CEO Navneet Munot](https://news.webindia123.com/news/Articles/Business/20261230/4538428.html) | webindia123.com | management | nfa11fbfca5 |
 | 2026-12-03 | -1 | [Debt mutual funds: Align your fund choice with your time horizon as RBI rate hike looms, says Praveen Jain of HDFC AMC](https://www.livemint.com/money/personal-finance/debt-mutual-funds-align-your-fund-choice-with-your-time-horizon-as-rbi-rate-hike-looms-says-praveen-jain-of-hdfc-amc-11796297262143.html) | Mint | capital | n9363cc012e |
 | 2026-11-02 | 0 | [Carnelian, HDFC AMC, L&T acquire 2.9% stake in EAAA India Alternatives on debut day](https://www.moneycontrol.com/news/business/markets/carnelian-hdfc-amc-l-t-acquire-2-9-stake-in-eaaa-india-alternatives-on-debut-day-14066708.html) | Moneycontrol | deal | n447c617599 |
 | 2026-10-19 | 0 | [Jio IPO 'very, very big', highlights depth of India's capital markets: HDFC AMC's Navneet Munot](https://www.moneycontrol.com/news/business/ipo/jio-ipo-very-very-big-highlights-depth-of-india-s-capital-markets-hdfc-amc-s-navneet-munot-14055280.html) | Moneycontrol | capital | n9fedfdb062 |
@@ -32,6 +33,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Cyber warriors are my Person of the Year 2026: HDFC AMC CEO Navneet Munot](https://news.webindia123.com/news/Articles/Business/20261230/4538428.html) | webindia123.com | nfa11fbfca5 |
 | 2026-12-26 | 0 | ['Indian SIP investors are compounding the Snowball way': HDFC AMC chief on Buffett's wealth mantra](https://www.businesstoday.in/mutual-funds/story/indian-sip-investors-are-compounding-the-snowball-way-hdfc-amc-chief-on-buffetts-wealth-mantra-575734-2026-12-26) | Business Today | n02c26dd5b1 |
 | 2026-12-18 | 0 | [HDFC AMC Structured Credit Fund – I achieves final close at over ₹1,800 crore](https://www.equitybulls.com/news/380876/hdfc-amc-structured-credit-fund-i-achieves-final) | equitybulls.com | n5529b0d564 |
 | 2026-12-18 | 0 | [Sensex@1,00,000! LG India, BEML, Zen Tech, HUL, Axis Bank HDFC AMC among top picks for 2027](https://www.businesstoday.in/markets/trending-stocks/story/sensex100000-lg-india-beml-zen-tech-hul-axis-bank-hdfc-amc-among-top-picks-for-2027-574352-2026-12-18) | Business Today | n67244c619c |

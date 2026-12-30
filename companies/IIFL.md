@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 35 | 2 | 23 | -1.11 |
+| 2026-12 | 36 | 3 | 23 | -1.06 |
 | 2026-11 | 65 | 13 | 6 | 0.09 |
 | 2026-10 | 10 | 3 | 0 | 0.50 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [IIFL Finance gets interim tax relief, but re-rating triggers remain scarce](https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html) | Mint | n1ed33f1817 |
 | 2026-12-29 | 0 | [Broker's Call: IIFL Finance (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-iifl-finance-buy/article71868715.ece) | BusinessLine | nf465eba444 |
 | 2026-12-29 | -1 | [IIFL Finance stock: Why are brokerages bullish despite Rs 9,292 crore tax penalty risk](https://www.businesstoday.in/markets/stocks/story/iifl-finance-stock-why-are-brokerages-bullish-despite-rs-9292-crore-tax-penalty-risk-576232-2026-12-29) | Business Today | n9afc2ade25 |
 | 2026-12-29 | -2 | [IIFL Finance shares fall 2%; Blackstone commitment cheers brokerages, but tax concerns remain; HSBC sees 66% upside](https://www.moneycontrol.com/news/business/markets/iifl-finance-shares-fall-2-blackstone-commitment-cheers-brokerages-but-tax-concerns-remain-hsbc-sees-66-upside-check-target-prices-14113015.html) | Moneycontrol | ncbb0df38be |
@@ -118,4 +119,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-18 | 2 | [Buzzing Stocks: IIFL Finance rises 6% post block deal; NDR Auto gains 10% on JV with South Korean firm](https://www.moneycontrol.com/news/business/stocks/buzzing-stocks-iifl-finance-rises-6-post-block-deal-ndr-auto-gains-10-on-jv-with-south-korean-firm-14082969.html) | Moneycontrol | n03a04ca935 |
 | 2026-11-18 | 1 | [IIFL Finance share price: NBFC stock jumps 6% after ₹3,454 cr block deal: Why is Fairfax selling entire 13.25% stake?](https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-nbfc-stock-jumps-6-after-rs-3-454-cr-block-deal-why-is-fairfax-selling-entire-13-25-stake-11794973879183.html) | Mint | n6c32b44483 |
 | 2026-11-18 | 0 | [Top stocks to watch today: Ashoka Buildcon, IIFL Finance, Prestige Estates, HCLTech and 5 others in focus](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-ashoka-buildcon-iifl-finance-prestige-estates-hcltech-and-5-others-in-focus-11794966479611.html) | Mint | n252f77b0c5 |
-| 2026-11-18 | 1 | [IIFL Finance shares jump 5% after 13% stake changes hands in block deal, Fairfax likely seller](https://economictimes.indiatimes.com/markets/stocks/news/iifl-finance-shares-jump-5-after-13-stake-changes-hands-in-block-deal-fairfax-likely-seller/articleshow/135948021.cms) | Economic Times | n52dc28a630 |

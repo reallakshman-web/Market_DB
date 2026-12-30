@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 124 | 15 | 19 | 0.02 |
+| 2026-12 | 125 | 15 | 19 | 0.02 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed lead plaintiff](https://www.moneycontrol.com/news/business/banks/hdfc-bank-faces-us-investor-class-action-over-alleged-rs-45-crore-msrdc-payments-dutch-fund-appointed-lead-plaintiff-14113606.html) | Moneycontrol | management | n8d74f08613 |
 | 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | regulator | ne8318e3f6f |
 | 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | management, regulator | ncb3ef0295c |
 | 2026-12-29 | -1 | [Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank](https://www.thehindubusinessline.com/money-and-banking/alleged-extra-payments-to-msrdc-us-court-appoints-dutch-investment-firm-as-the-lead-plaintiff-in-lawsuit-against-hdfc-bank/article71869511.ece) | BusinessLine | management, regulator | n42a912d537 |
@@ -54,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-13 | 0 | [HDFC Bank's Board okays Rangan's re-appointment as a Whole-time Director for 1 year](https://www.thehindubusinessline.com/money-and-banking/hdfc-banksboard-okays-rangans-re-appointment-as-a-whole-time-director-for-1-year/article71697787.ece) | BusinessLine | management | n0e95333f9b |
 | 2026-11-11 | 0 | [HDFC Bank shares cross ₹811 as shareholders approve Bagchi's appointment](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-cross-811-as-shareholders-approve-bagchis-appointment/article71688704.ece) | BusinessLine | management | nd98233a635 |
 | 2026-11-09 | 0 | [Diwali Stock Picks 2026: Tata Steel, BEL, HDFC Bank - 25 brokerages reveal 187 shares to buy in Samvat 2083](https://www.livemint.com/market/stock-market-news/diwali-stock-picks-2026-tata-steel-bel-hdfc-bank-25-brokerages-reveal-187-shares-to-buy-in-samvat-2083-full-list-11794134434530.html) | Mint | target | n59629f0c68 |
-| 2026-11-08 | 0 | [How SBI is steadily catching up with HDFC Bank in the margin race](https://www.livemint.com/companies/news/how-sbi-is-steadily-catching-up-with-hdfc-bank-in-the-margin-race-11793966592420.html) | Mint | results | nd432236057 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [HDFC Bank faces US investor class action over alleged Rs 45-crore MSRDC payments; Dutch fund appointed lead plaintiff](https://www.moneycontrol.com/news/business/banks/hdfc-bank-faces-us-investor-class-action-over-alleged-rs-45-crore-msrdc-payments-dutch-fund-appointed-lead-plaintiff-14113606.html) | Moneycontrol | n8d74f08613 |
 | 2026-12-29 | -1 | [HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?](https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html) | Mint | ne8318e3f6f |
 | 2026-12-29 | 0 | [US Court Appoints Dutch Firm in Class Action Suit Against HDFC Bank](https://www.deccanchronicle.com/business/us-court-appoints-dutch-firm-in-class-action-suit-against-hdfc-bank-2018465) | deccanchronicle.com | ncb3ef0295c |
 | 2026-12-29 | -1 | [Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank](https://www.thehindubusinessline.com/money-and-banking/alleged-extra-payments-to-msrdc-us-court-appoints-dutch-investment-firm-as-the-lead-plaintiff-in-lawsuit-against-hdfc-bank/article71869511.ece) | BusinessLine | n42a912d537 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-15 | 1 | [HDFC Bank shares edges higher after management reshuffle, ESOP grant](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-edges-higher-after-management-reshuffle-esop-grant/article71816775.ece) | BusinessLine | n837518c585 |
 | 2026-12-15 | 0 | [Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB](https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html) | Mint | ne4e163167f |
 | 2026-12-15 | 0 | [HDFC Bank sees second major leadership change in a week](https://www.moneycontrol.com/news/business/banks/hdfc-bank-sees-second-major-leadership-change-in-a-week-14104073.html) | Moneycontrol | ne46ee5b2b2 |
-| 2026-12-14 | 1 | [HDFC Bank shares holds flat after early gains fade - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-holds-flat-after-early-gains-fade/article71813043.ece) | BusinessLine | ne1e3bf0982 |
