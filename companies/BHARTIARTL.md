@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 40 | 6 | 4 | 0.07 |
+| 2026-12 | 41 | 6 | 4 | 0.07 |
 | 2026-11 | 104 | 35 | 6 | 0.64 |
 | 2026-10 | 140 | 36 | 7 | 0.25 |
 | 2026-09 | 15 | 5 | 1 | 0.27 |
@@ -60,6 +60,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Airtel ₹29 vs ₹201 prepaid plan: Which recharge offers better value for money? Compare benefits](https://www.livemint.com/industry/telecom/airtel-29-vs-201-prepaid-plan-which-recharge-offers-better-value-for-money-compare-benefits-11798636130194.html) | Mint | n93cac1e039 |
 | 2026-12-28 | 0 | [Airtel and Vodafone Idea Add Active Subscribers in November as Jio Growth Slows: Jefferies, ETTelecom](https://telecom.economictimes.indiatimes.com/news/industry/bharti-airtel-vodafone-idea-add-active-subscribers-in-november-2026-jefferies/137104752) | Economic Times | nc5d3da277f |
 | 2026-12-28 | 0 | [Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data](https://www.businesstoday.in/markets/stocks/story/vodafone-idea-bharti-airtel-jio-platforms-shares-jefferies-shares-targets-post-november-subscriber-data-575854-2026-12-28) | Business Today | na835731fea |
 | 2026-12-25 | 0 | [GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites](https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece) | BusinessLine | nda079c4def |
@@ -119,4 +120,3 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-23 | 2 | [Stock Radar: Bharti Airtel rallies 14% in a month; multi-month triangle breakout signals further upside](https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-bharti-airtel-rallies-14-in-a-month-multi-month-triangle-breakout-signals-further-upside/articleshow/136071921.cms) | Economic Times | n25ba5caf9f |
 | 2026-11-20 | 0 | [Airtel overtakes HDFC Bank to become India's most valuable brand: Report](https://www.business-standard.com/companies/news/airtel-overtakes-hdfc-bank-to-become-india-s-most-valuable-brand-kantar-126111901500_1.html) | Business Standard | n71674356a1 |
 | 2026-11-19 | 0 | [Airtel ranked as India's Most Valuable Brand : Kantar BrandZ India 2026](https://www.thehindubusinessline.com/info-tech/airtel-ranked-as-indias-most-valuable-brand-kantar-brandz-india-2026/article71720624.ece) | BusinessLine | n1e92bad70b |
-| 2026-11-19 | 1 | [Kantar BrandZ 2026 Ranking: Airtel tops India's most valuable brand rankings as top 100 brands lose 12% in 2026 Kantar ranking](https://economictimes.indiatimes.com/news/company/corporate-trends/airtel-tops-indias-most-valuable-brand-rankings-as-top-100-brands-lose-12-in-2026-kantar-ranking/articleshow/135989983.cms) | Economic Times | n1a0e5e0002 |

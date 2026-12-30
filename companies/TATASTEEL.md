@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 95 | 14 | 10 | 0.12 |
+| 2026-12 | 96 | 14 | 10 | 0.11 |
 | 2026-11 | 248 | 43 | 58 | -0.15 |
 | 2026-10 | 30 | 8 | 2 | 0.23 |
 | 2026-09 | 8 | 1 | 1 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-29 | 0 | [Tata Steel, VAML, Hindalco, JSW, Jindal Steel shares: Top metal picks, targets](https://www.businesstoday.in/markets/stocks/story/tata-steel-vaml-hindalco-jsw-jindal-steel-shares-top-metal-picks-targets-576085-2026-12-29) | Business Today | ndb8dd2ff8d |
 | 2026-12-27 | 0 | [Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself](https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html) | Mint | n6b6922291b |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-02 | 0 | [Tata Steel Cancels Rs 28,000 Crore Business Transfer Deal With APL Apollo After Investor Backlash](https://trak.in/stories/tata-steel-cancels-rs-28000-crore-business-transfer-deal-with-apl-apollo-after-investor-backlash/) | trak.in | na85887b75a |
 | 2026-12-02 | 0 | ['Our intent was to do the right thing…': Tata Steel CFO Koushik Chatterjee on why the APL Apollo Tubes deal was revisited](https://www.businesstoday.in/latest/corporate/story/our-intent-was-to-do-the-right-thing-tata-steel-cfo-koushik-chatterjee-on-why-the-apl-apollo-tubes-deal-was-revisited-570681-2026-12-02) | Business Today | ne567329f45 |
 | 2026-12-02 | 0 | [Tata Steel scraps ₹28,000 crore Colors and Tubes sale to APL Apollo](https://www.thehindubusinessline.com/companies/tata-steel-scraps-28000-crore-colors-and-tubes-sale-to-apl-apollo/article71767910.ece) | BusinessLine | n00a68e84de |
-| 2026-12-02 | 2 | [APL Apollo Share Price: APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock?](https://www.business-standard.com/markets/news/apl-apollo-share-price-zooms-5-as-tata-steel-revises-deal-what-s-driving-the-stock-126120200197_1.html) | Business Standard | nd48eea83a5 |

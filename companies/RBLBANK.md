@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-12 | 4 | 0 | 1 | -0.25 |
 | 2026-11 | 4 | 0 | 1 | -0.75 |
 | 2026-10 | 39 | 18 | 5 | 0.46 |
 | 2026-09 | 3 | 0 | 2 | -0.67 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | -1 | [RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026](https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html) | Mint | regulator | ne85030710c |
 | 2026-12-01 | 0 | [RBI defers merger of Emirates NBD India branches with RBL Bank to April 1, 2027](https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-defers-merger-of-emirates-nbd-india-branches-with-rbl-bank-to-april-1-2027/articleshow/136304255.cms) | Economic Times | deal | n858ed19790 |
 | 2026-11-30 | 0 | [RBI defers Emirates NBD India branch merger with RBL Bank to April 2027](https://www.thehindubusinessline.com/money-and-banking/rbi-defers-emirates-nbd-india-branch-merger-with-rbl-bank-to-april-2027/article71761843.ece) | BusinessLine | deal | n380fdb4821 |
 | 2026-11-30 | 0 | [RBI defers merger of Emirates NBD's India branches with RBL Bank to April 1 next year](https://www.moneycontrol.com/news/business/banks/rbi-defers-merger-of-emirates-nbd-s-india-branches-with-rbl-bank-to-april-1-2027-14092098.html) | Moneycontrol | deal | n4d6380a901 |
@@ -52,6 +53,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -1 | [RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026](https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html) | Mint | ne85030710c |
 | 2026-12-01 | 0 | [GIFT Nifty down 71 pts; IGI, Tata firms, Dr Reddys, Power Grid, RBL Bank among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-71-pts-igi-tata-firms-dr-reddys-power-grid-rbl-bank-among-top-stocks-in-focus-570380-2026-12-01) | Business Today | n123783a44c |
 | 2026-12-01 | 0 | [Stocks in news: Tata Group, HDFC Bank, Tech Mahindra, RBL Bank, Delta Corp and NCC](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-hdfc-bank-tech-mahindra-rbl-bank-delta-corp-and-ncc/articleshow/136310459.cms) | Economic Times | n95fae8546b |
 | 2026-12-01 | 0 | [RBI defers merger of Emirates NBD India branches with RBL Bank to April 1, 2027](https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-defers-merger-of-emirates-nbd-india-branches-with-rbl-bank-to-april-1-2027/articleshow/136304255.cms) | Economic Times | n858ed19790 |

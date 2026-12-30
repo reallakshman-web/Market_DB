@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 18 | 4 | 0.79 |
+| 2026-12 | 40 | 18 | 4 | 0.78 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 20 | 9 | 5 | 0.35 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -56,6 +56,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-30 | -1 | [Vedanta Aluminium and Oil & Gas CFOs Arpit Mundra and Anup Agarwal Resign](https://www.rediff.com/business/report/vedanta-aluminium-and-oil--gas-cfos-arpit-mundra-and-anup-agarwal-resign/20261230.htm) | rediff.com | nf3d6a1cea8 |
 | 2026-12-29 | -3 | [Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html) | Mint | ne808186197 |
 | 2026-12-29 | 0 | [Who is Rahul Arora? All about Vedanta Aluminium's new interim CFO with over 18 years of experience in finance](https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html) | Mint | nd988dbe896 |
@@ -115,4 +116,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-16 | -1 | [Vedanta Aluminium, Nalco, Hindalco shares: Aluminium price falls but Emkay sees up to 53% upside](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-nalco-hindalco-shares-aluminium-price-falls-but-emkay-sees-up-to-53-upside-561954-2026-10-16) | Business Today | n1c2409f570 |
 | 2026-10-06 | 1 | [Vedanta Aluminium Q2 Production Rises 5 Percent To 6.49 Lakh Tonnes, Hits Record Quarterly Output](https://www.freepressjournal.in/business/vedanta-aluminium-q2-production-rises-5-per-cent-to-649-lakh-tonnes-hits-record-quarterly-output) | freepressjournal.in | n70e71e9b21 |
 | 2026-10-06 | 0 | [Vedanta vs Vedanta Iron and Steel vs Vedanta Aluminium Metal vs Hindustan Zinc: Which stock to buy and why](https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-iron-and-steel-vs-vedanta-aluminium-metal-vs-hindustan-zinc-which-stock-to-buy-and-why-target-sl-11791258741513.html) | Mint | n7357e92afd |
-| 2026-10-05 | -1 | [Vedanta Aluminium shares: CLSA sees muted medium term impact from Odisha HC order](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-shares-clsa-sees-muted-medium-term-impact-from-odisha-hc-order-559443-2026-10-05) | Business Today | n0bd6dd63e5 |

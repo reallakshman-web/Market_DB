@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 51 | 15 | 2 | 0.37 |
+| 2026-12 | 52 | 16 | 2 | 0.38 |
 | 2026-11 | 87 | 25 | 15 | 0.10 |
 | 2026-10 | 79 | 19 | 3 | 0.29 |
 | 2026-09 | 12 | 0 | 3 | -0.25 |
@@ -60,6 +60,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [Desi cos in fast lane in 2026: Tata Motors, Mahindra drive growth in India's passenger vehicle market](https://www.moneycontrol.com/automobile/desi-cos-in-fast-lane-in-2026-tata-motors-mahindra-drive-growth-in-india-s-passenger-vehicle-market-article-14113990.html) | Moneycontrol | ne9bdaded63 |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
 | 2026-12-26 | 0 | [Why is Tata Motors planning separate dealerships for premium cars and Avinya? What buyers need to know](https://www.livemint.com/auto-news/why-is-tata-motors-planning-separate-dealerships-for-premium-cars-and-avinya-what-buyers-need-to-know-11798219833483.html) | Mint | na18cbf77fb |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | 0 | [Tata Power, Tata Steel, Tata Motors, Tata Chemicals: Tata stocks in focus as Tata Trusts sues Tata Sons](https://www.businesstoday.in/markets/stocks/story/tata-power-tata-steel-tata-motors-tata-chemicals-tata-stocks-in-focus-as-tata-trusts-sue-tata-sons-569795-2026-11-27) | Business Today | ndaa17fc74b |
 | 2026-11-27 | 0 | [Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-nse-tata-group-texmaco-rail-tata-motors-shares-in-focus-on-friday-27-november-full-list-11795742921342.html) | Mint | ncfca814638 |
 | 2026-11-25 | 0 | [NSE, Milky Mist, Tata Motors PV: Top stocks to see fresh brokerage initiations with upto 67% upside](https://www.businesstoday.in/markets/trending-stocks/story/nse-milky-mist-tata-motors-pv-top-stocks-to-see-fresh-brokerage-initiations-with-upto-67-upside-569323-2026-11-25) | Business Today | nf394100f88 |
-| 2026-11-25 | 0 | [Tata Motors, Hyundai Motor India to raise prices; check stock reaction](https://www.businesstoday.in/markets/stocks/story/tata-motors-hyundai-motor-india-to-raise-prices-check-stock-reaction-569279-2026-11-25) | Business Today | n003890ee91 |

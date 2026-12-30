@@ -26,7 +26,7 @@ Stories and average tone cover the 90 days up to 2026-12-30.
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |
 | [Jio BlackRock Mutual Fund](jio-blackrock.md) | 23 | 0.00 |
 | JM Financial Mutual Fund | 0 | - |
-| [Kotak Mutual Fund](kotak.md) | 28 | 0.14 |
+| [Kotak Mutual Fund](kotak.md) | 29 | 0.21 |
 | [LIC Mutual Fund](lic.md) | 0 | - |
 | [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 6 | 0.00 |
 | [Mirae Asset Mutual Fund](mirae-asset.md) | 41 | -0.02 |

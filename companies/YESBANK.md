@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 46 | 13 | 4 | 0.24 |
+| 2026-12 | 48 | 14 | 4 | 0.25 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Yes Bank stake: SMBC to acquire 62 pc stake for Rs 53,180 cr](https://www.deccanherald.com/business/companies/smbc-to-become-yes-bank-promoter-by-acquiring-62-stake-to-infuse-rs-53180-cr-4272353) | deccanherald.com | deal | na2196c60d7 |
 | 2026-12-30 | 0 | [Japan's SMBC to invest Rs 53,180 crore in Yes Bank, eyes 62% stake and management control](https://www.businesstoday.in/industry/banks/story/japans-smbc-to-invest-rs-53180-crore-in-yes-bank-eyes-62-stake-and-management-control-576434-2026-12-30) | Business Today | deal | n351bad92ac |
 | 2026-12-30 | 1 | [Yes Bank Board Approves ₹53,180 Crore SMBC Capital Infusion, Open Offer Price Fixed At ₹22.10](https://www.freepressjournal.in/business/yes-bank-board-approves-53180-crore-smbc-capital-infusion-open-offer-price-fixed-at-2210) | freepressjournal.in | deal | n2920068b8f |
 | 2026-12-30 | 0 | [Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%](https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html) | Mint | deal | na78a496d90 |
@@ -53,12 +54,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-20 | 0 | [Centre moves review plea in Supreme Court against Yes Bank AT-1 bond ruling](https://www.livemint.com/companies/news/yes-bank-at-1-bond-supreme-court-ruling-review-plea-rbi-11795178486440.html) | Mint | regulator | nd4f1f26ccd |
 | 2026-11-20 | 0 | [Yes Bank bondholders seek clarity from RBI on its plea against SC order](https://www.livemint.com/industry/banking/yes-bank-at-1-bondholders-rbi-letter-supreme-court-order-11795103269964.html) | Mint | order | n5a646b0a51 |
 | 2026-11-17 | 0 | [RBI Moves Supreme Court For Review Of Yes Bank ₹8,415 Crore AT-1 Bond Write-Off Ruling](https://www.freepressjournal.in/business/rbi-moves-supreme-court-for-review-of-yes-bank-8415-crore-at-1-bond-write-off-ruling) | freepressjournal.in | regulator | n02c9b86541 |
-| 2026-11-16 | 0 | [Indian central bank seeks review of Supreme Court's Yes Bank AT-1 bonds order](https://www.thehindu.com/business/indian-central-bank-seeks-review-of-supreme-courts-yes-bank-at-1-bonds-order/article71709315.ece) | The Hindu | order, regulator | n95a1560dea |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [Yes Bank Board approves ₹53,180 crore investment by Japan's SMBC](https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece) | The Hindu | n548a138883 |
+| 2026-12-30 | 0 | [Yes Bank stake: SMBC to acquire 62 pc stake for Rs 53,180 cr](https://www.deccanherald.com/business/companies/smbc-to-become-yes-bank-promoter-by-acquiring-62-stake-to-infuse-rs-53180-cr-4272353) | deccanherald.com | na2196c60d7 |
 | 2026-12-30 | 0 | [Japan's SMBC to invest Rs 53,180 crore in Yes Bank, eyes 62% stake and management control](https://www.businesstoday.in/industry/banks/story/japans-smbc-to-invest-rs-53180-crore-in-yes-bank-eyes-62-stake-and-management-control-576434-2026-12-30) | Business Today | n351bad92ac |
 | 2026-12-30 | 1 | [Yes Bank Board Approves ₹53,180 Crore SMBC Capital Infusion, Open Offer Price Fixed At ₹22.10](https://www.freepressjournal.in/business/yes-bank-board-approves-53180-crore-smbc-capital-infusion-open-offer-price-fixed-at-2210) | freepressjournal.in | n2920068b8f |
 | 2026-12-30 | 0 | [Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%](https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html) | Mint | na78a496d90 |
@@ -117,5 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-19 | 0 | [Yes Bank's AT-1 bond investors urge RBI to focus on investor protection](https://www.moneycontrol.com/news/business/companies/yes-bank-s-at-1-bond-investors-urge-rbi-to-focus-on-investor-protection-14085146.html) | Moneycontrol | nf165b1541d |
 | 2026-11-19 | 0 | [Explain "public interest" behind decision to go for SC judgement review: Yes Bank AT-1 bondholders to RBI](https://www.thehindubusinessline.com/money-and-banking/explain-public-interest-behind-decision-to-go-for-sc-judgement-review-yes-bank-at-1-bondholders-to-rbi/article71720689.ece) | BusinessLine | n028453e3e8 |
 | 2026-11-19 | 0 | [Yes Bank AT-1 bondholders urge RBI to prioritise investor protection](https://www.business-standard.com/economy/news/yes-bank-at-1-bondholders-urge-rbi-to-prioritise-investor-protection-126111900920_1.html) | Business Standard | n0c82e014a4 |
-| 2026-11-18 | -1 | [RBI warns Yes Bank AT1 bond write-off reversal could undermine rescue rules](https://www.thehindubusinessline.com/money-and-banking/rbi-warns-yes-bank-at1-bond-write-off-reversal-could-undermine-rescue-rules/article71715997.ece) | BusinessLine | n82f7e311d7 |
-| 2026-11-18 | -1 | [RBI warns Yes Bank AT1 bond ruling could weaken future bank rescue framework](https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-warns-yes-bank-at1-bond-ruling-could-weaken-future-bank-rescue-framework/articleshow/135963509.cms) | Economic Times | n51ce612b8d |

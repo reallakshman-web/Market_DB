@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 5 | 0 | 0.55 |
+| 2026-12 | 12 | 5 | 0 | 0.50 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
 
@@ -20,6 +20,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal](https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html) | Mint | nfeb7afd4ab |
 | 2026-12-29 | 0 | [Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages](https://www.equitybulls.com/news/381307/tejas-networks-pratap-technocrats-partner-deliver-three) | equitybulls.com | nfb2c6d03d7 |
 | 2026-12-28 | 1 | [Tejas Networks Wins BharatNet Phase III Router Deal for Rajasthan, Haryana and Assam, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/bharatnet-phase-3-tejas-partners-with-pratap-technocrats-to-supply-routers-for-multiple-packages/137109504) | Economic Times | n6c620f29c4 |
 | 2026-12-28 | 0 | [Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages](https://news.webindia123.com/news/Articles/Business/20261228/4537579.html) | webindia123.com | n0935524501 |

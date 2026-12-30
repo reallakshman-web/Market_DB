@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 45 | 27 | 13 | 0.73 |
+| 2026-12 | 46 | 27 | 14 | 0.67 |
 | 2026-11 | 17 | 4 | 6 | -0.18 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -2 | [Market Sell-Off: 57 BSE 500 Stocks Hit 52-Week Lows; Patanjali Foods Plummets 26%](https://dailypioneer.com/business/57-bse-500-stocks-hit-52-week-lows-as-market-sell-off-deepens-patanjali-foods-crashes-26) | dailypioneer.com | n82cf22869c |
 | 2026-12-30 | -3 | [Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this dip?](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-tank-20-after-nearly-3-crore-shares-worth-rs-780-crore-change-hands-buy-this-dip/articleshow/137162202.cms) | Economic Times | n8ca4e38aef |
 | 2026-12-30 | -3 | [Patanjali Foods Shares Crash Over 23% To Hit 52-Week Low, Know What's Behind The Record Fall?](https://www.freepressjournal.in/business/patanjali-foods-shares-crash-over-23-to-hit-52-week-low-know-whats-behind-the-record-fall) | freepressjournal.in | n85453a8c3f |
 | 2026-12-30 | -2 | [Patanjali Foods shares plunge 26% as buyback uncertainty weighs on investor sentiment](https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30) | Business Today | n61b615c2b9 |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-14 | -1 | [Patanjali Foods Q2 Results: Net profit falls 19% YoY to Rs 420 crore, revenue rises 16%](https://economictimes.indiatimes.com/markets/stocks/earnings/patanjali-foods-q2-results-net-profit-falls-19-yoy-to-rs-420-crore-revenue-rises-16/articleshow/135829006.cms) | Economic Times | nbcefa251b6 |
 | 2026-11-04 | 0 | [Megamont Sells 250 MT of Soyabean Oil Worth Rs. 3.64 Crores to Patanjali Foods](https://www.equitybulls.com/news/378508/megamont-sells-250-mt-of-soyabean-oil-worth-rs-3-64-crores-to-patanjali-foods) | equitybulls.com | nc45bd6bba3 |
 | 2026-11-04 | 0 | [Patanjali Foods Under Scrutiny as FDA Tests Cow Ghee Samples, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/fda-collects-samples-of-patanjali-cow-ghee-for-laboratory-testing/135519022) | Economic Times | ncee83bd31a |
-| 2026-11-03 | 0 | [Patanjali Foods Says Maharashtra FDA Action On Cow Ghee Was Directed At Distributor](https://www.businessworld.in/article/patanjali-foods-says-maharashtra-fda-action-on-cow-ghee-was-directed-at-distributor-631910) | businessworld.in | nd243cd53c7 |

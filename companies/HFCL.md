@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 9 | 1 | 0.82 |
+| 2026-12 | 18 | 9 | 2 | 0.72 |
 | 2026-11 | 26 | 13 | 8 | 0.46 |
 | 2026-10 | 29 | 20 | 1 | 1.66 |
 
@@ -58,6 +58,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -1 | [Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term](https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html) | Mint | n3597419762 |
 | 2026-12-24 | 0 | [HFCL demerger news: Promoter group entity buys more shares ahead of spin-off, check latest shareholding](https://www.livemint.com/market/stock-market-news/hfcl-demerger-news-promoter-group-entity-buys-more-shares-ahead-of-spin-off-check-latest-shareholding-11798083227627.html) | Mint | nd345a3c4b7 |
 | 2026-12-16 | 0 | [HFCL demerger: What changes for the company and its shareholders](https://www.livemint.com/market/stock-market-news/hfcl-demerger-impact-shareholders-share-price-11797335536369.html) | Mint | nc59c6f1773 |
 | 2026-12-15 | 3 | [HFCL demerger: Multibagger stock a buy, hold or sell after 157% rally in 2026?](https://www.businesstoday.in/markets/stocks/story/hfcl-demerger-multibagger-stock-a-buy-hold-or-sell-after-157-rally-in-2026-573258-2026-12-15) | Business Today | nea830d118c |
@@ -117,4 +118,3 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-19 | 3 | [HFCL Q2 earnings: Net profit rises five times, shares hit upper circuit](https://www.businesstoday.in/markets/stocks/story/hfcl-q2-earnings-net-profit-rises-five-times-shares-hit-upper-circuit-562405-2026-10-19) | Business Today | nfa4bee4a51 |
 | 2026-10-19 | 3 | [Q2 Results 2026 LIVE: HFCL net profit rises 434% to Rs 363 crore, shares rise 3%](https://www.moneycontrol.com/news/business/earnings/q2-results-2026-live-updates-bajaj-finance-ultratech-hindustan-znic-union-bank-hfcl-l-tjust-dial-q2-earnings-oct-19-liveblog-14055222.html) | Moneycontrol | n5d89cc93ed |
 | 2026-10-19 | 3 | [HFCL Q2 Results: Profit zooms 448% YoY to Rs 394 crore; stock hits 5% upper circuit](https://economictimes.indiatimes.com/markets/stocks/earnings/hfcl-q2-results-profit-zooms-448-yoy-to-rs-394-crore-stock-hits-5-upper-circuit/articleshow/135042693.cms) | Economic Times | nfd451b71d9 |
-| 2026-10-19 | 0 | [Stocks in news: Vedanta, HDFC Bank, ICICI Bank, Axis Bank, HFCL, IREDA, Zen Tech and Oil India](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-vedanta-hdfc-bank-icici-bank-axis-bank-hfcl-ireda-zen-tech-and-oil-india/articleshow/135037012.cms) | Economic Times | n2a835e0784 |

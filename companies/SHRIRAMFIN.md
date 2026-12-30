@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 19 | 2 | 1 | 0.05 |
+| 2026-12 | 20 | 2 | 1 | 0.05 |
 | 2026-11 | 17 | 4 | 4 | 0.00 |
 | 2026-10 | 34 | 12 | 9 | 0.18 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -34,6 +34,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stock Market Highlights, Dec 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece) | BusinessLine | n04514d9292 |
 | 2026-12-29 | 0 | [Bajaj Finance, Shriram Finance, CIFC, MMFS shares: Stick to quality names, says InCred Equities](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-shriram-finance-cifc-mmfs-shares-stick-to-quality-names-says-incred-equities-576206-2026-12-29) | Business Today | ndd5907beda |
 | 2026-12-24 | -1 | [BT Opening Bell: Sensex falls 200 pts, Nifty below 25,450; IndiGo, PowerGrid, Shriram Finance, BEL top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25450-indigo-powergrid-shriram-finance-bel-top-losers-575430-2026-12-24) | Business Today | n6ade1f3c63 |
 | 2026-12-21 | 0 | [Shriram Finance enters Sensex club - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/shriram-finance-enters-sensex-club/article71840970.ece) | BusinessLine | nf756c0462c |
@@ -93,4 +94,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-23 | 0 | [Stocks in news: Swiggy, Infosys, HPCL, eMudhra, Adani Power, Shriram Finance, Tata Motors and NLC India](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-swiggy-infosys-hpcl-emudhra-adani-power-shriram-finance-tata-motors-and-nlc-india/articleshow/135123918.cms) | Economic Times | nfdffea6420 |
 | 2026-10-15 | 0 | [IDBI Bank stake sale to Fairfax: Are IIFL Finance and Shriram Finance next for foreign investment? What we know](https://www.livemint.com/companies/news/idbi-bank-stake-sale-to-fairfax-are-iifl-finance-shriram-finance-next-in-line-for-foreign-investment-what-we-know-11792031622056.html) | Mint | n89332fb709 |
 | 2026-10-14 | 1 | [Technical view: Chandan Taparia bullish on HAL, Shriram Finance & 1 more](https://www.business-standard.com/markets/news/technical-view-chandan-taparia-bullish-on-hal-shriram-finance-1-more-126101400112_1.html) | Business Standard | n310315a0b4 |
-| 2026-10-13 | 2 | [Shriram Finance shares rise 6% as report says MUFG looking to gain majority control of NBFC](https://www.moneycontrol.com/news/business/markets/shriram-finance-shares-rise-6-as-report-says-mufg-looking-to-gain-majority-control-of-nbfc-14051156.html) | Moneycontrol | n707a72809c |

@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 3 | 1 | 0.21 |
+| 2026-12 | 15 | 4 | 1 | 0.33 |
 | 2026-11 | 9 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 2 | 0.20 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -27,6 +27,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [India's growth to remain resilient near 8% in FY27, soften slightly in FY28 amid elevated inflation: Kotak Mahindra AMC's Nilesh Shah](https://news.webindia123.com/news/Articles/Business/20261230/4538652.html) | webindia123.com | n91650c6ae8 |
 | 2026-12-21 | 0 | [Stock market in 2027: Kotak AMC's Harsha Upadhyaya on 4 big investment themes and the smallcap trap](https://economictimes.indiatimes.com/markets/expert-view/stock-market-in-2027-kotak-amcs-harsha-upadhyaya-on-4-big-investment-themes-and-the-smallcap-trap/articleshow/136905136.cms) | Economic Times | n5c95ee3cc5 |
 | 2026-12-18 | 0 | [Bulk deals: Fidelity Funds buys Atomberg stake; Kotak MF picks up Rs 187-crore stake in Parag Milk Foods](https://www.moneycontrol.com/news/business/markets/bulk-deals-fidelity-funds-buys-atomberg-stake-kotak-mf-picks-up-rs-187-crore-stake-in-parag-milk-foods-14107330.html) | Moneycontrol | nc9f7fa50c2 |
 | 2026-12-15 | 0 | [Markets await finer details of India-US trade deal: Nilesh Shah, Kotak AMC](https://www.business-standard.com/markets/news/markets-await-finer-details-of-india-us-trade-deal-nilesh-shah-kotak-amc-126121500454_1.html) | Business Standard | n3ccace497d |

@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 53 | 12 | 6 | 0.17 |
+| 2026-12 | 54 | 12 | 6 | 0.17 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -60,6 +60,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | n7a75147064 |
 | 2026-12-29 | -1 | [Vedanta Group CFOs Resign on Same Day; Rahul Arora Appointed Interim CFO](https://dailypioneer.com/business/two-vedanta-group-cfos-resign-in-a-day-rahul-arora-named-interim-cfo) | dailypioneer.com | ne60399faf7 |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
@@ -119,4 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-29 | 2 | [Vedanta Resources profit jumps nearly four fold to $2,139 million in Apr-Sep period](https://www.moneycontrol.com/news/business/companies/vedanta-resources-profit-jumps-nearly-four-fold-to-2-139-million-in-apr-sep-period-14091186.html) | Moneycontrol | n245786421b |
 | 2026-11-28 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://www.business-standard.com/content/press-releases-ani/p-v-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon-126112800008_1.html) | Business Standard | ne6a3979db9 |
 | 2026-11-27 | 0 | [Vedanta chief Anil Agarwal hails ₹11,000 crore heavy equipment scheme. Here's what he said](https://www.businesstoday.in/india/story/vedanta-chief-anil-agarwal-hails-rs11000-crore-heavy-equipment-scheme-heres-what-he-said-570042-2026-11-27) | Business Today | n3513b919c1 |
-| 2026-11-27 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://aninews.in/news/business/pv-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon20261127165015/) | aninews.in | n62fd983a32 |
