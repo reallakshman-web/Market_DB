@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 21 | 7 | 0 | 0.86 |
+| 2026-12 | 22 | 7 | 0 | 0.82 |
 | 2026-11 | 3 | 2 | 1 | 1.00 |
 | 2026-10 | 6 | 4 | 0 | 1.50 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -26,6 +26,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Paras Defence & Space Technologies Ltd enters into MoU with BITS Pilani, Hyderabad Campus](https://www.equitybulls.com/news/381378/paras-defence-space-technologies-ltd-enters-into-mou) | equitybulls.com | nbd45d365bc |
 | 2026-12-23 | 0 | [Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html) | Moneycontrol | nc4ea792a91 |
 | 2026-12-22 | 0 | [HAL, Paras Defence, Data Patterns, Engineers India, Azad Engineering shares: Expert identifies key support, target levels](https://www.businesstoday.in/markets/stocks/story/hal-paras-defence-data-patterns-engineers-india-azad-engineering-shares-expert-identifies-key-support-target-levels-574966-2026-12-22) | Business Today | na5103d0ce9 |
 | 2026-12-21 | 2 | [Nifty India Defence index hits record; Paras Defence, Midhani, HAL, ZEN, Mazagon, GRSE shares rally](https://www.businesstoday.in/markets/stocks/story/nifty-india-defence-index-hits-record-paras-defence-midhani-hal-zen-mazagon-grse-shares-rally-574693-2026-12-21) | Business Today | n88460de646 |

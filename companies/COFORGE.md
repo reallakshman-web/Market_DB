@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 12 | 4 | 0.41 |
+| 2026-12 | 40 | 12 | 4 | 0.40 |
 | 2026-11 | 36 | 9 | 0 | 0.42 |
 | 2026-10 | 34 | 13 | 3 | 0.53 |
 | 2026-09 | 15 | 4 | 0 | 0.27 |
@@ -59,6 +59,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Coforge combines NEXA and Nuuron to speed up AI-powered insurance product launches- Here's how](https://www.livemint.com/ai/coforge-combines-nexa-and-nuuron-to-speed-up-ai-powered-insurance-product-launches-here-s-how-11798639974069.html) | Mint | n0e722bea7a |
 | 2026-12-30 | 0 | [Coforge Launches Agentic State and Product Rollout to Help Insurers Turn New Markets into Revenue Faster](https://www.equitybulls.com/news/381326/coforge-launches-agentic-state-product-rollout-help) | equitybulls.com | n7fb75c4059 |
 | 2026-12-24 | -1 | [Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally](https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html) | Moneycontrol | neae9e5a458 |
 | 2026-12-24 | 0 | [Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies](https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html) | Business Standard | n7dcc5fb0f2 |
@@ -118,4 +119,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-11-12 | 0 | [MSCI November rejig: LIC, Adani Green, Coforge and Meesho added; PI Industries excluded](https://www.moneycontrol.com/news/business/msci-november-rejig-lic-adani-green-coforge-and-meesho-added-pi-industries-excluded-14077462.html) | Moneycontrol | nb136d41934 |
 | 2026-11-11 | 0 | [MSCI Rejig: Adani Green, LIC, Coforge, Meesho shares set to enter India Standard Index; ICICI Life, PI Industries out?](https://www.livemint.com/market/stock-market-news/msci-rejig-adani-green-lic-coforge-meesho-shares-set-to-enter-india-standard-index-icici-life-pi-industries-out-11794390119879.html) | Mint | na2ca2d0d09 |
 | 2026-11-11 | 0 | [MSCI November rejig: Coforge, LIC, Adani Green and Meesho stocks likely to be added](https://www.thehindubusinessline.com/markets/msci-november-rejig-coforge-lic-adani-green-and-meesho-stocks-likely-to-be-added/article71688448.ece) | BusinessLine | na5690fadf8 |
-| 2026-11-09 | 0 | [BHEL, Coforge, JSW Infra, Meesho among top funda stock picks; check price targets & more](https://www.businesstoday.in/markets/trending-stocks/story/bhel-coforge-jsw-infra-meesho-among-top-funda-stock-picks-check-price-targets-more-566407-2026-11-09) | Business Today | n341d084d40 |

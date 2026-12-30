@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 2 | 1 | 0 | 0.50 |
 | 2026-10 | 3 | 2 | 0 | 1.33 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Gallantt Ispat Ltd selected by Ministry of Coal under Financial Incentive Scheme](https://www.equitybulls.com/news/381405/gallantt-ispat-ltd-selected-ministry-coal-under-financial) | equitybulls.com | na55ca580bc |
 | 2026-12-01 | 0 | [Gallantt Ispat Commences Commercial Operations of Expanded Capacities at Gorakhpur Unit](https://www.equitybulls.com/news/379958/gallantt-ispat-commences-commercial-operations-expanded) | equitybulls.com | n819b2bd586 |
 | 2026-11-20 | 0 | [TPG-backed Newquest sells Rs 115-crore Shadowfax stake; Gallantt Ispat promoter offloads 0.66%](https://www.moneycontrol.com/news/business/markets/tpg-backed-newquest-sells-rs-115-crore-shadowfax-stake-gallantt-ispat-promoter-offloads-0-66-14085871.html) | Moneycontrol | nbbbb5f431e |
 | 2026-11-17 | 1 | [Alkem Laboratories, Gallantt Ispat promoters sell shares; investors raise stake in Green Asia Impex](https://www.moneycontrol.com/news/business/markets/alkem-laboratories-gallantt-ispat-promoters-sell-shares-investors-raise-stake-in-green-asia-impex-14082833.html) | Moneycontrol | na07229fea0 |

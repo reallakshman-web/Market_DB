@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 34 | 8 | 6 | 0.15 |
+| 2026-12 | 35 | 8 | 6 | 0.14 |
 | 2026-11 | 37 | 13 | 2 | 0.70 |
 | 2026-10 | 41 | 15 | 5 | 0.49 |
 | 2026-09 | 7 | 2 | 1 | 0.29 |
@@ -15,6 +15,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [After Adani Enterprises, Adani Power faces nearly Rs 17 crore GST demand](https://www.businesstoday.in/latest/corporate/story/after-adani-enterprises-adani-power-faces-nearly-rs-17-crore-gst-demand-576506-2026-12-30) | Business Today | regulator | n9b9a4559c4 |
 | 2026-12-24 | -2 | [Adani Power: Up 50% from 52 week low, Nuvama initiates coverage; says this](https://www.businesstoday.in/markets/stocks/story/adani-power-up-from-52-week-low-nuvama-initiates-coverage-says-this-575436-2026-12-24) | Business Today | target | ne7a3aab234 |
 | 2026-12-23 | 1 | [Ion Exchange shares gain 5% after securing ₹199 crore order from Adani Power](https://www.businesstoday.in/markets/stocks/story/ion-exchange-shares-gain-5-after-securing-rs199-crore-adani-power-order-575249-2026-12-23) | Business Today | order | nb284d7006b |
 | 2026-12-22 | 0 | [Ion Exchange India Ltd awarded order confirmation by Adani Power](https://www.equitybulls.com/news/381084/ion-exchange-india-ltd-awarded-order-confirmation-adani) | equitybulls.com | order | n78a2768565 |
@@ -54,12 +55,12 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-23 | -1 | [Adani Power, Tata Motors, IndusInd Bank, JSW Steel, Jindal Steel shares fall up to 5% ahead of Q2 results](https://www.businesstoday.in/markets/stocks/story/adani-power-tata-motors-indusind-bank-jsw-steel-jindal-steel-shares-fall-up-to-5-ahead-of-q2-results-preview-563225-2026-10-23) | Business Today | results | n653625208e |
 | 2026-10-23 | 1 | [Q2 Results Today Live: Infosys, Tata Motors, Adani Power, JSW Steel, Shriram Finance, BPCL in focus; Steel Strips Wheels declares dividend](https://www.thehindubusinessline.com/companies/q2-results-today-live-updates-infosys-adani-power-jsw-steel-tata-motors-shiram-fin-torrent-pharma-cg-power-bpcl-dr-reddys-lab-company-results-23-october-2026/article71611542.ece) | BusinessLine | results, payout | n590afcfba0 |
 | 2026-10-23 | 0 | [Q2 results today: Infosys, Tata Motors, Adani Power among 75 firms on Oct 23](https://www.business-standard.com/companies/quarterly-results/q2-results-infosys-tata-motors-adani-power-among-75-firms-on-oct-23-126102300433_1.html) | Business Standard | results | n04ac968c45 |
-| 2026-10-21 | 0 | [Adani Power vs Adani Total Gas vs Adani Energy: Best Adani stock to buy ahead of Q2 results 2026? Know from experts](https://www.livemint.com/market/stock-market-news/adani-power-vs-adani-total-gas-vs-adani-energy-best-adani-stock-to-buy-ahead-of-q2-results-2026-know-from-experts-11792587146942.html) | Mint | results | ne67a99ebd5 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [After Adani Enterprises, Adani Power faces nearly Rs 17 crore GST demand](https://www.businesstoday.in/latest/corporate/story/after-adani-enterprises-adani-power-faces-nearly-rs-17-crore-gst-demand-576506-2026-12-30) | Business Today | n9b9a4559c4 |
 | 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
 | 2026-12-24 | 0 | [Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts](https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html) | Mint | n98af67dbbf |
 | 2026-12-24 | -2 | [Adani Power: Up 50% from 52 week low, Nuvama initiates coverage; says this](https://www.businesstoday.in/markets/stocks/story/adani-power-up-from-52-week-low-nuvama-initiates-coverage-says-this-575436-2026-12-24) | Business Today | ne7a3aab234 |
@@ -119,4 +120,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-05 | 0 | [Stocks to watch: Titan, Airtel, BSE, Nykaa, Dabur India, Adani Power, Cupid](https://www.business-standard.com/markets/news/stocks-to-watch-titan-airtel-bse-nykaa-dabur-india-adani-power-cupid-126110500092_1.html) | Business Standard | nde8eb8bfe1 |
 | 2026-11-05 | 0 | [Stocks to Watch Today: Adani Power, Cupid, Aurobindo Pharma, BSE, Apollo Hospitals, Lenskart, Nykaa, Dabur, Entero Healthcare, Shipping Corporation in focus on 5 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-adani-power-cupid-aurobindo-pharma-bse-apollo-hospitals-lenskart-nykaa-dabur-entero-healthcare-shipping-corporation-in-focus-on-5-november-14070409.html) | Moneycontrol | n4cfc0b18d6 |
 | 2026-11-04 | 0 | [BHEL bags projects worth up to ₹28,000 cr from Adani Power](https://www.thehindubusinessline.com/companies/bhel-bags-projects-worth-up-to-28000-cr-from-adani-power/article71664671.ece) | BusinessLine | n3ddbea976a |
-| 2026-11-04 | 1 | [BHEL Share Price Jumps 5% on securing ₹28,000 crore Orders from Adani Power](https://www.indiainfoline.com/news/companies/bhel-share-price-jumps-5-on-securing-28000-crore-orders-from-adani-power) | indiainfoline.com | n02b3304f2a |

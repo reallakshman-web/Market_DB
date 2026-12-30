@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 96 | 12 | 29 | -0.32 |
+| 2026-12 | 97 | 12 | 29 | -0.32 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026](https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html) | Mint | n7a1b8abb84 |
 | 2026-12-30 | 0 | [A billion-dollar cybersecurity business takes shape at Infosys](https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html) | Mint | n2073b0bc02 |
 | 2026-12-30 | 0 | [Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in](https://www.businesstoday.in/markets/stocks/story/infosys-share-price-target-capital-allocation-policy-ceo-transition-ai-deflation-what-fy27-guidance-factors-in-576300-2026-12-30) | Business Today | n46cc3aea7f |
 | 2026-12-29 | 0 | [Infosys salary hike may be 4 6% for FY27, employees could get 9 months' arrears: Report](https://www.businesstoday.in/india/story/infosys-salary-hike-may-be-4-6-for-fy27-employees-could-get-9-months-arrears-report-576207-2026-12-29) | Business Today | n66eb1484a0 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | 0 | [Infosys Tightens Hybrid Work Rules, Employees To Clock At Least Six Hours In Office From January 1](https://www.freepressjournal.in/business/infosys-tightens-hybrid-work-rules-employees-to-clock-at-least-six-hours-in-office-from-january-1) | freepressjournal.in | nc9f51f659d |
 | 2026-12-16 | 0 | [Infosys work from office mandate: Infosys tightens work from office mandate, raises minimum hours](https://economictimes.indiatimes.com/tech/information-tech/infosys-tightens-work-from-office-mandate-raises-minimum-hours/articleshow/136778899.cms) | Economic Times | n3e384dafac |
 | 2026-12-16 | -3 | [Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags](https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html) | Mint | n973ba8b37e |
-| 2026-12-16 | 0 | [Infosys raises minimum daily office attendance requirement to six hours](https://www.thehindubusinessline.com/info-tech/infosys-raises-daily-office-attendance-requirement-to-six-hours-from-january-1/article71820937.ece) | BusinessLine | n6dd39cf5ca |

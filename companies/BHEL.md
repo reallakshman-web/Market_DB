@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 5 | 0 | 0.64 |
+| 2026-12 | 23 | 5 | 0 | 0.61 |
 | 2026-11 | 31 | 11 | 3 | 0.68 |
 | 2026-10 | 38 | 16 | 9 | 0.63 |
 | 2026-09 | 3 | 3 | 0 | 2.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [BHEL receives order from Odisha Power Generation Corporation Ltd](https://www.equitybulls.com/news/381391/bhel-receives-order-odisha-power-generation-corporation-ltd) | equitybulls.com | order | nfee8fd1eba |
 | 2026-12-30 | 3 | [BHEL Secures ₹150 Crore Preliminary Order, Eyes ₹10,000 Crore Odisha Thermal Power Project](https://www.freepressjournal.in/business/bhel-secures-150-crore-preliminary-order-eyes-10000-crore-odisha-thermal-power-project) | freepressjournal.in | order | n641d4fd60a |
 | 2026-12-14 | 2 | [BHEL shares react to Rs 2,000 2,500 crore gas turbine order win from Nigeria](https://www.businesstoday.in/markets/stocks/story/bhel-shares-rise-after-securing-rs-2000-2500-crore-gas-turbine-order-from-nigeria-573011-2026-12-14) | Business Today | order | n065a0c6969 |
 | 2026-12-11 | 0 | [BHEL signs contract with Dangote Projects Free Zone Enterprise](https://www.equitybulls.com/news/380515/bhel-signs-contract-dangote-projects-free-zone-enterprise) | equitybulls.com | order | n341dc5f548 |
@@ -54,12 +55,12 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 | 2026-10-14 | 0 | [Q2 2026 quarterly results today LIVE updates: BHEL, Groww, Canara Bank, CEAT, RIIL, MRPL, Tata Tech, HDB Fin, others](https://www.livemint.com/market/q2-2026-quarterly-results-today-live-updates-bhel-groww-canara-bank-ceat-riil-mrpl-tata-tech-hdb-fin-others-11791904196232.html) | Mint | results | n66a2cbfd14 |
 | 2026-10-14 | 0 | [Q2 results today: BHEL, Canara Bank, Groww, 24 others to report earnings](https://www.business-standard.com/companies/quarterly-results/q2-results-today-bhel-canara-bank-groww-24-others-to-report-earnings-126101400177_1.html) | Business Standard | results | nbb413a253a |
 | 2026-10-13 | 1 | [Azad Engineering shares rise 2% on Rs 53 crore BHEL contract; stock up 84% in 2026](https://www.businesstoday.in/markets/stocks/story/azad-engineering-shares-rise-on-rs-53-crore-bhel-contract-stock-up-84-in-2026-561160-2026-10-13) | Business Today | order | n3269408982 |
-| 2026-10-12 | 3 | [Azad Engineering Secures Two-Year Long-Term Rate Contract Worth ₹52.68 Crore from BHEL](https://www.equitybulls.com/category.php?id=376799) | equitybulls.com | order | n7f68007b58 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [BHEL receives order from Odisha Power Generation Corporation Ltd](https://www.equitybulls.com/news/381391/bhel-receives-order-odisha-power-generation-corporation-ltd) | equitybulls.com | nfee8fd1eba |
 | 2026-12-30 | 3 | [BHEL Secures ₹150 Crore Preliminary Order, Eyes ₹10,000 Crore Odisha Thermal Power Project](https://www.freepressjournal.in/business/bhel-secures-150-crore-preliminary-order-eyes-10000-crore-odisha-thermal-power-project) | freepressjournal.in | n641d4fd60a |
 | 2026-12-29 | 0 | [BHEL, Diamond Power, Thermax: Top capital goods stocks to buy; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/bhel-diamond-power-thermax-top-capital-goods-stocks-to-buy-check-price-targets-576067-2026-12-29) | Business Today | nb8edf796e6 |
 | 2026-12-26 | 0 | [BHEL clears key testing milestone for propulsion systems of 80 Vande Bharat trains](https://www.livemint.com/companies/news/bhel-clears-key-testing-milestone-for-propulsion-systems-of-80-vande-bharat-trains-key-details-11798269750012.html) | Mint | nb672669c3b |
@@ -119,4 +120,3 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 | 2026-10-16 | 3 | [Panchmahal Steel Secures ₹25.25 Crore Purchase Order from BHEL Ranipet for Stainless Steel Wires](https://www.equitybulls.com/category.php?id=377094) | equitybulls.com | na48b603f2e |
 | 2026-10-15 | -1 | [For BHEL, a muted order inflow upset the apple cart](https://www.livemint.com/market/mark-to-market/bhel-share-price-order-inflows-q2fy27-11792050789670.html) | Mint | n1742ec8965 |
 | 2026-10-15 | -1 | [BHEL target price: Stock falls 6% even as brokerage ups estimates; should you buy, sell or hold?](https://www.businesstoday.in/markets/stocks/story/bhel-target-price-stock-falls-6-even-as-brokerage-ups-estimates-should-you-buy-sell-or-hold-561824-2026-10-15) | Business Today | n69904cd4c1 |
-| 2026-10-15 | -1 | [BHEL shares fall 4% despite Q2 profit jumping 119% YoY. Should you buy, sell or hold?](https://economictimes.indiatimes.com/markets/stocks/news/bhel-shares-fall-4-despite-q2-profit-jumping-119-yoy-should-you-buy-sell-or-hold/articleshow/134957918.cms) | Economic Times | nef064af333 |

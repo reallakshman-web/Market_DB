@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 3 | 5 | -0.05 |
+| 2026-12 | 40 | 3 | 5 | -0.05 |
 | 2026-11 | 12 | 0 | 2 | -0.33 |
 | 2026-10 | 22 | 7 | 0 | 0.68 |
 | 2026-09 | 12 | 2 | 0 | 0.17 |
@@ -50,6 +50,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India](https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html) | Mint | n0954a5caaf |
 | 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-30 | -3 | [Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why](https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html) | Moneycontrol | n3671e01a34 |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
@@ -109,4 +110,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-27 | 3 | [SAIL Q2 net profit surges 315% to Rs 1,774 crore, revenue rises 20%](https://www.moneycontrol.com/news/business/earnings/sail-q2-net-profit-surges-315-to-rs-1-774-crore-revenue-rises-20-14061599.html) | Moneycontrol | n5b175698b9 |
 | 2026-10-27 | 2 | [Best steel stocks to buy: JSW Steel, SAIL - Why Aditya Birla Capital is betting on capacity growth and margin recovery](https://www.livemint.com/market/stock-market-news/best-steel-stocks-to-buy-jsw-steel-sail-why-aditya-birla-capital-is-betting-on-capacity-growth-and-margin-recovery-11793090058300.html) | Mint | n9d211db266 |
 | 2026-10-24 | 0 | [Norwegian Cruise Line® OPENS FOR SALE Norwegian Bella™ – THE NEWEST SHIP TO SAIL FROM EUROPE BEGINNING MAY 2028](https://aninews.in/news/business/norwegian-cruise-line174-opens-for-sale-norwegian-bella8482-8211-the-newest-ship-to-sail-from-europe-beginning-may-202820261024135158/) | aninews.in | n2c38c3b30e |
-| 2026-10-23 | 0 | [Steel Sector Report - Metals & Mining - Addressing key investor debates; Prefer JSW Steel, ArcelorMittal, and SAIL - Aditya Birla Money Limited](https://www.equitybulls.com/news/377540/steel-sector-report-metals-mining-addressing-key-investor-debates-prefer-jsw-ste) | equitybulls.com | n54032ae18d |

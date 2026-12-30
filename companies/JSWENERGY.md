@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 1 | 0 | 0.40 |
+| 2026-12 | 6 | 1 | 0 | 0.33 |
 | 2026-11 | 4 | 0 | 0 | 0.00 |
 | 2026-10 | 12 | 6 | 0 | 1.00 |
 | 2026-09 | 4 | 1 | 0 | 0.75 |
@@ -33,6 +33,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Karnataka signs Rs 19,200-crore JV deal with JSW Energy for 1,600 MW thermal power plant in Chhattisgarh](https://www.moneycontrol.com/news/business/karnataka-signs-rs-19-200-crore-jv-deal-with-jsw-energy-for-1-600-mw-thermal-power-plant-in-chhattisgarh-14114076.html) | Moneycontrol | n3bd5aca57e |
 | 2026-12-12 | 0 | [Ashish Kacholia sells 0.54% stake in Faze Three; GQG halves holding in JSW Energy](https://www.moneycontrol.com/news/business/markets/ashish-kacholia-sells-0-54-stake-in-faze-three-gqg-halves-holding-in-jsw-energy-14102076.html) | Moneycontrol | nfff678637b |
 | 2026-12-11 | 0 | [GQG Partners pares stake in JSW Energy by 1% for Rs 713 crore](https://www.moneycontrol.com/news/business/gqg-partners-pares-stake-in-jsw-energy-by-1-for-rs-713-crore-14102039.html) | Moneycontrol | ncc6a7915c5 |
 | 2026-12-11 | 0 | [GQG Partners pares 1% stake in JSW Energy for Rs 713 crore](https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms) | Economic Times | n91c22f1f2d |

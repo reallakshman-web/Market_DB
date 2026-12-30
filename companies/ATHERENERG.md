@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 5 | 2 | 0.54 |
+| 2026-12 | 15 | 5 | 2 | 0.47 |
 | 2026-11 | 7 | 1 | 2 | 0.00 |
 | 2026-10 | 27 | 18 | 1 | 1.30 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [Ather Energy starts trial production at Maharashtra plant, targets 11.4 lakh units annual capacity by Q2 FY28](https://www.moneycontrol.com/news/india/ather-energy-starts-trial-production-at-maharashtra-plant-targets-11-4-lakh-units-annual-capacity-by-q2-fy28-14114104.html) | Moneycontrol | results | n61247c36df |
 | 2026-12-29 | 0 | ['India comes first for now': CEO Tarun Mehta wants to make Ather Energy the country's 'best product brand' in 5 years](https://www.livemint.com/auto-news/india-comes-first-for-now-ceo-tarun-mehta-wants-to-make-ather-energy-the-country-s-best-product-brand-in-5-years-11798546420705.html) | Mint | management | n5dcc34926d |
 | 2026-12-22 | 3 | [Ather Energy share price target raised at record highs: What will drive next leg of growth?](https://www.businesstoday.in/markets/stocks/story/ather-energy-share-price-target-raised-at-record-highs-what-will-drive-next-leg-of-growth-574901-2026-12-22) | Business Today | target | nf84c104174 |
 | 2026-12-18 | 2 | [Ather Energy hits record high for third day, overbought on charts; here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/ather-energy-hits-record-high-for-third-day-overbought-on-charts-heres-what-brokerages-say-574285-2026-12-18) | Business Today | target | n31d21fcf63 |
@@ -43,6 +44,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Ather Energy starts trial production at Maharashtra plant, targets 11.4 lakh units annual capacity by Q2 FY28](https://www.moneycontrol.com/news/india/ather-energy-starts-trial-production-at-maharashtra-plant-targets-11-4-lakh-units-annual-capacity-by-q2-fy28-14114104.html) | Moneycontrol | n61247c36df |
+| 2026-12-30 | 0 | [Ather Energy commences trial production at its AURIC factory in Maharashtra](https://www.equitybulls.com/news/381390/ather-energy-commences-trial-production-auric-factory) | equitybulls.com | n9ea05a5cbe |
 | 2026-12-30 | 0 | [Ather Energy begins trial runs at Maharashtra plant; first Konarc scooter rolls off new factory](https://www.businesstoday.in/markets/stocks/story/ather-energy-begins-trial-runs-at-maharashtra-plant-first-konarc-scooter-rolls-off-new-factory-576473-2026-12-30) | Business Today | n9c2dfcdd2b |
 | 2026-12-30 | -3 | [Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM I; what it means for retail investors](https://www.moneycontrol.com/news/business/markets/laurus-labs-shares-plunge-9-ather-energy-falls-3-after-nse-places-both-under-long-term-asm-i-what-it-means-for-retail-investors-14113703.html) | Moneycontrol | n02a1681577 |
 | 2026-12-29 | 0 | ['India comes first for now': CEO Tarun Mehta wants to make Ather Energy the country's 'best product brand' in 5 years](https://www.livemint.com/auto-news/india-comes-first-for-now-ceo-tarun-mehta-wants-to-make-ather-energy-the-country-s-best-product-brand-in-5-years-11798546420705.html) | Mint | n5dcc34926d |
