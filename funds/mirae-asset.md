@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 1 | 0 | 0.07 |
+| 2026-12 | 15 | 1 | 0 | 0.07 |
 | 2026-11 | 7 | 1 | 1 | -0.14 |
 | 2026-10 | 19 | 3 | 5 | -0.05 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -21,6 +21,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [India in 2027: The history of bull markets is the history of broadening participation, says Mirae Asset CEO](https://www.moneycontrol.com/news/business/personal-finance/beyond-the-stock-market-index-how-broad-based-economic-growth-could-shape-india-s-investment-story-in-2027-14108624.html) | Moneycontrol | nccc4a4ce61 |
 | 2026-12-28 | 1 | [8th Pay Commission: 8th CPC can be meaningful boost for consumption in India, claims Mirae Asset Sharekhan report](https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-8th-cpc-can-be-meaningful-boost-for-consumption-in-india-claims-mirae-asset-sharekhan-report/articleshow/137076787.cms) | Economic Times | n545f7a4eef |
 | 2026-12-28 | 0 | [FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana](https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html) | Mint | ndf5ce8f534 |
 | 2026-12-24 | 0 | [Stock market outlook 2027: Mirae Asset Sharekhan picks top 15 stocks; do you own any](https://www.businesstoday.in/markets/trending-stocks/story/stock-market-outlook-2027-mirae-asset-sharekhan-picks-top-15-stocks-do-you-own-any-575481-2026-12-24) | Business Today | n9deaa42e1f |

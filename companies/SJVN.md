@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 7 | 0 | 1.27 |
+| 2026-12 | 12 | 8 | 0 | 1.25 |
 | 2026-11 | 7 | 0 | 1 | -0.14 |
 | 2026-10 | 1 | 1 | 0 | 2.00 |
 
@@ -20,6 +20,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [Juniper Green Energy shares gain 5% after firm signs PPA with SJVN for 300 MW hybrid power project](https://economictimes.indiatimes.com/markets/stocks/news/juniper-green-energy-shares-gain-5-after-firm-signs-ppa-with-sjvn-for-300-mw-hybrid-power-project/articleshow/137159990.cms) | Economic Times | n0709062f84 |
 | 2026-12-30 | 0 | [Juniper Green Energy Crosses 7 GWp of Contracted Capacity with Signing of 300 MW Hybrid PPA with SJVN](https://www.equitybulls.com/news/381354/juniper-green-energy-crosses-7-gwp-contracted-capacity) | equitybulls.com | n3a13830194 |
 | 2026-12-24 | 0 | [IREDA, Bank of Maharashtra, SJVN: Top stocks to trade — Check key levels, supports & resistance](https://www.businesstoday.in/markets/trending-stocks/story/ireda-bank-of-maharashtra-sjvn-top-stocks-to-trade-check-key-levels-supports-resistance-575413-2026-12-24) | Business Today | ne05eeb101f |
 | 2026-12-23 | 2 | [SJVN shares rocket 30% in just two trading sessions! What's triggering the stellar surge?](https://economictimes.indiatimes.com/markets/stocks/news/sjvn-shares-rocket-30-in-just-two-trading-sessions-whats-triggering-the-stellar-surge/articleshow/136970414.cms) | Economic Times | n86805e99b4 |

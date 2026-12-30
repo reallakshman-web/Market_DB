@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 2 | 0 | 1.00 |
+| 2026-12 | 5 | 4 | 0 | 1.00 |
 | 2026-11 | 16 | 8 | 0 | 1.06 |
 | 2026-10 | 2 | 1 | 0 | 0.50 |
 
@@ -29,6 +29,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [BT Opening Bell: Sensex rises 700 pts, Nifty breaches 25,450; Bajaj Finserv, IndiGo, HCL Tech top gainers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-breaches-25450-bajaj-finserv-indigo-hcl-tech-top-gainers-576312-2026-12-30) | Business Today | n3b1c43c84f |
+| 2026-12-30 | 1 | [Stock Market Today Live, December 30: Sensex rises nearly 700 pts, Nifty up 200 pts in early trade; Trent, Bajaj Finserv top gainers](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece) | BusinessLine | n68d4405174 |
 | 2026-12-15 | 0 | [Bajaj Finserv Intelligence Backs Vaani AI Research With $1 Million, Bets On Voice AI Across Over 22 Indian Languages](https://www.freepressjournal.in/business/bajaj-finserv-intelligence-backs-vaani-ai-research-with-1-million-bets-on-voice-ai-across-over-22-indian-languages) | freepressjournal.in | na82b123230 |
 | 2026-12-10 | 2 | [Bajaj Finserv's insurance arms report strong November business growth, check stock reaction](https://www.businesstoday.in/markets/stocks/story/bajaj-finservs-insurance-arms-report-strong-november-business-growth-check-stock-reaction-572277-2026-12-10) | Business Today | n66d91445de |
 | 2026-12-07 | 1 | [Opening up banking to high-quality industrialists will aid India's growth: Sanjiv Bajaj, Chairman, Bajaj Finserv](https://economictimes.indiatimes.com/industry/banking/finance/opening-up-banking-to-high-quality-industrialists-will-aid-indias-growth-sanjiv-bajaj-chairman-bajaj-finserv/articleshow/136507698.cms) | Economic Times | nd40fd1fa63 |

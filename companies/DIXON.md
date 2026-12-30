@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 1 | 2 | -0.42 |
+| 2026-12 | 17 | 1 | 5 | -0.76 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -37,6 +37,11 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Dixon Technologies concall details post calling off JV with HKC Corporation](https://www.businesstoday.in/markets/stocks/story/dixon-technologies-concall-details-post-calling-off-jv-with-hkc-corporation-576320-2026-12-30) | Business Today | nf6b258a5d3 |
+| 2026-12-30 | -2 | [Dixon Tech shares plunged 14% today; here's why](https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-plunged-14-today-heres-why-576306-2026-12-30) | Business Today | nd7af8e76fa |
+| 2026-12-30 | -3 | [Dixon Tech shares crash 10% after JV termination with China's HKC; firm set to go solo](https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-shares-in-focus-after-terminating-jv-with-hkc-firm-set-to-go-solo/articleshow/137157330.cms) | Economic Times | n9c2fe32ebb |
+| 2026-12-30 | -3 | [Dixon Technologies shares hit 10% lower circuit after display module JV called off; analysts flag execution risks](https://www.moneycontrol.com/news/business/markets/dixon-technologies-shares-hit-10-lower-circuit-after-display-module-jv-called-off-analysts-flag-execution-risks-14113483.html) | Moneycontrol | n6823c8f05a |
+| 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
 | 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
 | 2026-12-29 | 0 | [How China's machinery export curbs threaten India's smartphone manufacturing ambitions: What it means for Dixon, Lava](https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html) | Mint | n3742e74049 |

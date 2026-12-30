@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 2 | 0 | 0.75 |
+| 2026-12 | 5 | 2 | 0 | 0.60 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
 
@@ -20,6 +20,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html) | Moneycontrol | nc00418156a |
 | 2026-12-18 | 0 | [Stock Radar: Endurance Technologies stock records a breakout above the upper trendline of a symmetrical triangle; time to buy?](https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-endurance-technologies-stock-records-a-breakout-above-the-upper-trendline-of-a-symmetrical-triangle-time-to-buy/articleshow/136825186.cms) | Economic Times | nc85a2370c5 |
 | 2026-12-14 | 0 | [Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html) | Moneycontrol | n646c2f7fff |
 | 2026-12-11 | 2 | [Endurance Technologies Approves ₹43 Crore Expansion to Double Front Fork Assembly Capacity at Its Kolar Plant](https://www.equitybulls.com/news/380477/endurance-technologies-approves-43-crore-expansion-double) | equitybulls.com | nc0bedd8b27 |

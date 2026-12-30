@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 148 | 14 | 38 | -0.16 |
+| 2026-12 | 150 | 16 | 38 | -0.15 |
 | 2026-11 | 97 | 26 | 10 | 0.24 |
 | 2026-10 | 100 | 27 | 14 | 0.23 |
 | 2026-09 | 9 | 0 | 3 | -0.33 |
@@ -60,6 +60,8 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [BT Opening Bell: Sensex rises 700 pts, Nifty breaches 25,450; Bajaj Finserv, IndiGo, HCL Tech top gainers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-breaches-25450-bajaj-finserv-indigo-hcl-tech-top-gainers-576312-2026-12-30) | Business Today | n3b1c43c84f |
+| 2026-12-30 | 1 | [IndiGo shares rise nearly 3% as crude oil prices fall; airline announces international flights from Navi Mumbai](https://www.moneycontrol.com/news/business/markets/indigo-shares-rise-nearly-3-as-crude-oil-prices-fall-airline-announces-international-flights-from-navi-mumbai-14113548.html) | Moneycontrol | n6418a2e4e5 |
 | 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
 | 2026-12-30 | 0 | [IndiGo to start overseas flights from Navi Mumbai from February 15](https://www.thehindubusinessline.com/economy/logistics/indigo-to-start-overseas-flights-from-navi-mumbai-from-february-15/article71869518.ece) | BusinessLine | n7cb1eca1e4 |
 | 2026-12-29 | 0 | [Kathmandu, Fujairah, Ras Al Khaimah: IndiGo to begin overseas flights from Navi Mumbai on February 15](https://www.businesstoday.in/industry/story/kathmandu-fujairah-ras-al-khaimah-indigo-to-begin-overseas-flights-from-navi-mumbai-on-february-15-576266-2026-12-29) | Business Today | nfb9af5ec9a |
@@ -118,5 +120,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-12-18 | 0 | [GIFT Nifty up 35 pts; IndiGo, OYO, Tata Steel, BSE, Atomberg, TMPV, Paytm among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-35-pts-indigo-oyo-tata-steel-bse-atomberg-tmpv-paytm-among-top-stocks-in-focus-574149-2026-12-18) | Business Today | nc29eb658f6 |
 | 2026-12-18 | 0 | [Adani Group in talks with IndiGo co-founder Gangwal over airline venture](https://www.business-standard.com/companies/news/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-126121800082_1.html) | Business Standard | n38ccf08836 |
 | 2026-12-18 | 0 | [Adani Group: Talks with IndiGo co-founder Gangwal for new airline venture](https://www.deccanherald.com/business/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say-4258846) | deccanherald.com | n407caf3781 |
-| 2026-12-18 | 0 | [Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say](https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece) | The Hindu | n82966ade45 |
-| 2026-12-17 | 0 | [Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say](https://www.thehindubusinessline.com/economy/logistics/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828096.ece) | BusinessLine | n143009ba97 |

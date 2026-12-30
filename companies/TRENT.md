@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 14 | 2 | 1 | 0.07 |
+| 2026-12 | 17 | 5 | 1 | 0.24 |
 | 2026-11 | 17 | 5 | 2 | 0.29 |
 | 2026-10 | 69 | 40 | 6 | 1.12 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -60,6 +60,9 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst](https://www.livemint.com/market/stock-market-news/trent-share-price-tata-group-stock-jumps-3-trades-above-all-key-moving-averages-signals-fresh-breakout-says-analyst-11798607911909.html) | Mint | n8c9da9961b |
+| 2026-12-30 | 1 | [Sensex up 533 points as Trent leads gains - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/sensex-up-533-points-as-trent-leads-gains/article71871262.ece) | BusinessLine | n81391a80df |
+| 2026-12-30 | 1 | [Stock Market Today Live, December 30: Sensex rises nearly 700 pts, Nifty up 200 pts in early trade; Trent, Bajaj Finserv top gainers](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece) | BusinessLine | n68d4405174 |
 | 2026-12-23 | 0 | [Trent reinvents Westside after nearly three decades with Westside Edit](https://www.livemint.com/companies/trent-reinvents-westside-after-nearly-three-decades-with-westside-edit-11797948147707.html) | Mint | nb0a578f284 |
 | 2026-12-22 | 1 | [Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels](https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html) | Business Standard | ne26aef9418 |
 | 2026-12-21 | 0 | [Trent's P. Venkatesalu built a retail empire through unconventional choices](https://www.businesstoday.in/magazine/profile/story/trents-p-venkatesalu-built-a-retail-empire-through-unconventional-choices-574853-2026-12-21) | Business Today | n50a8049f41 |
@@ -117,6 +120,3 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-10-30 | 0 | [Noel Tata Steps Down as Trent Chairman After 29 Years; Bahram Vakil Takes Over, ETRetail](https://retail.economictimes.indiatimes.com/news/apparel-fashion/noel-tata-to-step-down-as-trent-chairman-after-29-years-on-november-11-bahram-vakil-set-to-succeed-him/135338272) | Economic Times | n16f4832d27 |
 | 2026-10-30 | 0 | [Stocks in news: RIL, Jio, Trent, Suzlon Energy, IndiGo, Vedanta Power and RVNL](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-ril-jio-trent-suzlon-energy-indigo-vedanta-power-and-rvnl/articleshow/135324704.cms) | Economic Times | nd12f3ec99f |
 | 2026-10-30 | 0 | [Noel picks top lawyer, friend as Trent successor](https://timesofindia.indiatimes.com/business/india-business/noel-picks-top-lawyer-friend-as-trent-successor/articleshow/135335901.cms) | Times of India | nc9a3d2f8d0 |
-| 2026-10-30 | 2 | [Trent Q2 profit rises 25% as Zudio, Star grow; Noel Tata to step down](https://www.thehindubusinessline.com/companies/trent-q2-profit-rises-25-as-zudio-star-grow-noel-tata-to-step-down/article71641040.ece) | BusinessLine | n41a42a3796 |
-| 2026-10-29 | 2 | [Trent Q2 results: Profit up 25% to Rs 468 crore, Zudio opens 1,000th store](https://dailypioneer.com/business/trent-q2-fy27-net-profit-up-25-to-rs-468-crore-zudio-opens-1000th-store) | dailypioneer.com | n5857ea941c |
-| 2026-10-29 | 0 | [Noel Tata retires from Trent, to step down from other key group cos on Nov 12](https://www.thehindubusinessline.com/news/noel-tata-retires-from-trent-to-step-down-from-other-key-group-cos-on-nov-12/article71641158.ece) | BusinessLine | n6992a406f1 |

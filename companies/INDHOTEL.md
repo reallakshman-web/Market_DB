@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 6 | 1 | 1.00 |
+| 2026-12 | 10 | 6 | 1 | 0.90 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 24 | 7 | 1 | 0.50 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -28,6 +28,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Divis Labs, Indian Hotels, Acutaas: Top stocks to trade — Check key levels, targets & more](https://www.businesstoday.in/markets/trending-stocks/story/divis-labs-indian-hotels-acutaas-top-stocks-to-trade-check-key-levels-targets-more-576298-2026-12-30) | Business Today | na86303b0a1 |
 | 2026-12-22 | 1 | [Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels](https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html) | Business Standard | ne26aef9418 |
 | 2026-12-22 | 1 | [Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree](https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html) | Business Standard | n1577a9538e |
 | 2026-12-18 | 1 | [Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside](https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html) | Mint | n6a575fb275 |

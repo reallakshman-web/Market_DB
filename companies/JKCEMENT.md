@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 0 | 0 | 0.00 |
+| 2026-12 | 6 | 1 | 0 | 0.17 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 6 | 4 | 0 | 1.67 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [JK Cement shares rise 2% after emerging preferred bidder for limestone block in Assam](https://www.businesstoday.in/markets/stocks/story/jk-cement-shares-rise-2-after-emerging-preferred-bidder-for-limestone-block-in-assam-576315-2026-12-30) | Business Today | nc7f0f1b076 |
 | 2026-12-30 | 0 | [Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html) | Moneycontrol | nf156b11e54 |
 | 2026-12-17 | 0 | [JK Cement launches its first JK Build Store in Jodhpur, forays into multi category construction materials retail](https://www.business-standard.com/content/press-releases-ani/jk-cement-launches-its-first-jk-build-store-in-jodhpur-forays-into-multi-category-construction-materials-retail-126121700004_1.html) | Business Standard | n75408aecbc |
 | 2026-12-16 | 0 | [JK Cement launches its first JK Build Store in Jodhpur, forays into multi category construction materials retail](https://news.webindia123.com/news/Articles/Business/20261216/4533645.html) | webindia123.com | n1ec34e1f07 |

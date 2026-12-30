@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 94 | 12 | 29 | -0.33 |
+| 2026-12 | 95 | 12 | 29 | -0.33 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -15,6 +15,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in](https://www.businesstoday.in/markets/stocks/story/infosys-share-price-target-capital-allocation-policy-ceo-transition-ai-deflation-what-fy27-guidance-factors-in-576300-2026-12-30) | Business Today | target, management | n46cc3aea7f |
 | 2026-12-24 | -1 | [Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms) | Economic Times | results | na5b845296e |
 | 2026-12-24 | 0 | [Infosys merger: Tech major combines three step-down units to cut red tape](https://www.deccanherald.com/business/infosys-arm-to-merge-three-group-entities-into-optimum-healthcare-it-4265690) | deccanherald.com | deal | n9dc2f26ef8 |
 | 2026-12-23 | 0 | [Infosys to merge three US subsidiaries into recently acquired Optimum Healthcare IT](https://www.thehindubusinessline.com/info-tech/infosys-to-merge-three-us-subsidiaries-into-recently-acquiredoptimum-healthcare-it/article71848222.ece) | BusinessLine | deal | n12dd21d677 |
@@ -54,12 +55,12 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-26 | -2 | [Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin pressure](https://www.moneycontrol.com/news/business/markets/infosys-stock-falls-nearly-3-after-q2-earnings-miss-guidance-cut-brokerages-see-margin-pressure-14059873.html) | Moneycontrol | results, target | n1eafaaa666 |
 | 2026-10-26 | -3 | [Infosys shares crash 4% - Should investors buy, sell, hold this IT stock after Q2 results? Experts decode](https://www.livemint.com/market/stock-market-news/infosys-shares-crash-4-should-investors-buy-sell-hold-this-it-stock-after-q2-results-experts-decode-target-price-11792990538154.html) | Mint | results | nd200ff7c32 |
 | 2026-10-26 | 0 | [Infosys Shares Fall 4% After Q2 Results, Revenue Growth Guidance Cut To 1-2%](https://www.freepressjournal.in/business/infosys-shares-fall-4-after-q2-results-revenue-growth-guidance-cut-to-1-2) | freepressjournal.in | results | nb92ebe3e63 |
-| 2026-10-26 | -1 | [Infosys shares drop 4% on Q2, guidance miss; here's what analysts recommend](https://www.business-standard.com/markets/news/infosys-shares-drop-4-on-q2-guidance-miss-check-what-analysts-recommend-126102600141_1.html) | Business Standard | results | nc3eed37d60 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in](https://www.businesstoday.in/markets/stocks/story/infosys-share-price-target-capital-allocation-policy-ceo-transition-ai-deflation-what-fy27-guidance-factors-in-576300-2026-12-30) | Business Today | n46cc3aea7f |
 | 2026-12-29 | 0 | [Infosys salary hike may be 4 6% for FY27, employees could get 9 months' arrears: Report](https://www.businesstoday.in/india/story/infosys-salary-hike-may-be-4-6-for-fy27-employees-could-get-9-months-arrears-report-576207-2026-12-29) | Business Today | n66eb1484a0 |
 | 2026-12-29 | -1 | [BT Opening Bell: Sensex falls 200 pts, Nifty below 25,300; BEL, PowerGrid, Infosys top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-200-pts-nifty-below-25300-bel-powergrid-infosys-top-losers-576078-2026-12-29) | Business Today | nbc727df997 |
 | 2026-12-28 | 0 | [Infosys salary hike 2027: Employees may get 4-6% increments and nine months' arrears with January salary](https://www.livemint.com/money/infosys-salary-hike-2027-employees-may-get-4-6-increments-and-nine-months-arrears-with-january-salary-11798451571187.html) | Mint | ne0ece2809c |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | -3 | [Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags](https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html) | Mint | n973ba8b37e |
 | 2026-12-16 | 0 | [Infosys raises minimum daily office attendance requirement to six hours](https://www.thehindubusinessline.com/info-tech/infosys-raises-daily-office-attendance-requirement-to-six-hours-from-january-1/article71820937.ece) | BusinessLine | n6dd39cf5ca |
 | 2026-12-16 | 0 | [Infosys tightens hybrid work rules, raises minimum office hours from 3.5 to 6, retains 10-day mandate](https://www.moneycontrol.com/news/business/information-technology/infosys-tightens-hybrid-work-rules-raises-minimum-office-hours-from-3-5-to-6-retains-10-day-mandate-14104852.html) | Moneycontrol | n167c376fb5 |
-| 2026-12-15 | 0 | [Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD](https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html) | Mint | n4e23b6c7e3 |

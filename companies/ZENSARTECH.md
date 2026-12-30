@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 3 | 0 | 1 | -0.33 |
 | 2026-10 | 8 | 6 | 0 | 1.25 |
 
@@ -23,6 +23,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Welspun Corp, Zensar Tech, KEI, Archean among top stocks picks for 2027; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/welspun-corp-zensar-tech-kei-archean-among-top-stocks-picks-for-2027-check-price-targets-576304-2026-12-30) | Business Today | nb9ce5fcbc0 |
 | 2026-12-07 | 0 | [Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html) | Moneycontrol | nf7030deaad |
 | 2026-11-08 | 0 | [Muhurat Stock spotlight: Zensar Technologies - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/muhurat-stock-spotlight-zensar-technologies/article71678226.ece) | BusinessLine | n51aece04d2 |
 | 2026-11-07 | -1 | [Diwali 2026 Muhurat Trading Stocks: HDFC Sec lists BPCL, HCL Tech, Zensar, and more to buy for Nov 8- targets, stop loss](https://www.livemint.com/market/stock-market-news/diwali-2026-muhurat-trading-stocks-hdfc-sec-lists-bpcl-hcl-tech-zensar-and-more-to-buy-for-nov-8-targets-stop-loss-11794042906368.html) | Mint | n15f66c1ab4 |

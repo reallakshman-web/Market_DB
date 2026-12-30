@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 2 | 2 | 0.06 |
+| 2026-12 | 17 | 2 | 2 | 0.06 |
 | 2026-11 | 3 | 2 | 0 | 2.00 |
 | 2026-10 | 19 | 10 | 2 | 0.79 |
 | 2026-09 | 4 | 1 | 0 | 0.50 |
@@ -41,6 +41,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stock to buy today: Tata Capital (₹343.15) - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-tata-capital34315/article71868643.ece) | BusinessLine | n78c9b12720 |
 | 2026-12-25 | 0 | [Bag brand Zouk raises Rs 135 cr funding round led by Tata Capital](https://theshillongtimes.com/2026/12/25/bag-brand-zouk-raises-rs-135-cr-funding-round-led-by-tata-capital/) | theshillongtimes.com | n57b64ff2ca |
 | 2026-12-25 | 0 | [Zouk raises Rs 135 crore from Tata Capital-led funding round, targets 100 outlets](https://www.thehindubusinessline.com/companies/zouk-raises-rs-135-crore-led-by-tata-capital-to-expand-offline-retail/article71855433.ece) | BusinessLine | n976cc919d0 |
 | 2026-12-25 | 1 | [Tata Capital Growth Fund leads Series C funding in D2C brand Zouk](https://www.vccircle.com/tatacapital-growth-fund-leads-series-c-funding-in-d2c-brand-zouk) | vccircle.com | nd170415d23 |

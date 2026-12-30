@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 62 | 12 | 3 | 0.27 |
+| 2026-12 | 65 | 13 | 3 | 0.28 |
 | 2026-11 | 76 | 28 | 6 | 0.66 |
 | 2026-10 | 23 | 4 | 3 | 0.17 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -60,6 +60,9 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
+| 2026-12-30 | 0 | [ONGC raises equity subscription in US subsidiary OVL USA to $50,000](https://www.thehindubusinessline.com/companies/ongc-steps-up-investment-in-us-subsidiary-ovl-usa-to-50000/article71871220.ece) | BusinessLine | n15e46262ab |
+| 2026-12-30 | 1 | [ONGC subsidiary approves up to USD 50,000 equity subscription in US arm, raises capital commitment](https://news.webindia123.com/news/Articles/Business/20261230/4538320.html) | webindia123.com | ndb90b096f0 |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
 | 2026-12-24 | 0 | [ONGC Finds Commercial Oil in Assam, Gas in Tripura Basin](https://www.sentinelassam.com/breakingnews/ongc-discovers-commercial-oil-in-assam-natural-gas-in-tripura) | sentinelassam.com | n8bdc3eb1d4 |
 | 2026-12-24 | 0 | [ONGC Unveils Major Oil and Gas Discoveries in Assam and Tripura](https://www.sentinelassam.com/topheadlines/ongc-unveils-major-oil-and-gas-discoveries-in-assam-and-tripura) | sentinelassam.com | nc4b132f20e |
@@ -117,6 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-07 | 0 | [Sunil Kumar takes charge as ONGC chairman, to focus on exploration, production and operational efficiency](https://aninews.in/news/business/sunil-kumar-takes-charge-as-ongc-chairman-to-focus-on-exploration-production-and-operational-efficiency20261207114940/) | aninews.in | n7f819976f4 |
 | 2026-12-07 | 0 | [ONGC Appoints Sunil Kumar As Chairman, Mehsana Asset Chief Takes The Helm](https://www.freepressjournal.in/business/ongc-appoints-sunil-kumar-as-chairman-mehsana-asset-chief-takes-the-helm) | freepressjournal.in | nff2737aa28 |
 | 2026-12-07 | 0 | [ONGC gets new Chairman as Arun Kumar Singh's tenure ends - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ongc-gets-new-chairman-as-arun-kumar-singhs-tenure-ends/article71785885.ece) | BusinessLine | n045ad72b4c |
-| 2026-12-07 | 0 | [ONGC names veteran Sunil Kumar chairman for three-year term](https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-names-insider-sunil-kumar-as-chairman-for-three-year-term/articleshow/136515360.cms) | Economic Times | n12629b3957 |
-| 2026-12-06 | 2 | [Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend](https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html) | Mint | n3462ff80a3 |
-| 2026-12-05 | 1 | [ONGC aims to unlock ₹250 cr annual gains by pooling petrochem marketing ops](https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-aims-to-unlock-250-cr-annual-gains-by-pooling-petrochem-marketing-ops/articleshow/136464417.cms) | Economic Times | n31b1971968 |

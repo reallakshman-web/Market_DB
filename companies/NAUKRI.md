@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 1 | 3 | -0.25 |
+| 2026-12 | 13 | 1 | 3 | -0.23 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 35 | 14 | 3 | 0.63 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -50,6 +50,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-29 | -1 | [Cyberattack: CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity incidents; here's what companies said](https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html) | Moneycontrol | nf136893331 |
 | 2026-12-29 | 0 | [Info Edge, Bandhan Bank, CreditAccess Grameen shares in focus after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/info-edge-bandhan-bank-creditaccess-grameen-shares-in-focus-after-cybersecurity-incidents-576070-2026-12-29) | Business Today | ncdf396952a |
 | 2026-12-29 | 0 | [Info Edge discloses cybersecurity incidents at Jeevansathi, Zwayam; Naukri unaffected](https://www.businesstoday.in/technology/story/info-edge-discloses-cybersecurity-incidents-at-jeevansathi-zwayam-naukri-unaffected-576061-2026-12-29) | Business Today | nc884aee2db |

@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 0 | 3 | -0.38 |
+| 2026-12 | 17 | 0 | 3 | -0.35 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 33 | 8 | 7 | 0.24 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -42,6 +42,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback?](https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html) | Mint | n8aba9cbe9b |
 | 2026-12-25 | 0 | [Avenue Supermarts Ltd opens new store at Mira Road, Thane](https://www.equitybulls.com/news/381242/avenue-supermarts-ltd-opens-new-store-mira-road) | equitybulls.com | n1e614a07de |
 | 2026-12-24 | 0 | [FSSAI action against India Gate basmati rice maker KRBL, DMart raises questions about gaps in food safety testing](https://www.moneycontrol.com/news/business/fssai-action-against-india-gate-basmati-rice-maker-krbl-dmart-raises-questions-about-gaps-in-food-safety-testing-14110779.html) | Moneycontrol | n71e18cd2ce |
 | 2026-12-24 | 0 | [Avenue Supermarts Ltd opens new store at Arcot, Ranipet](https://www.equitybulls.com/news/381159/avenue-supermarts-ltd-opens-new-store-arcot-ranipet) | equitybulls.com | n1c90ab667a |

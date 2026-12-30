@@ -29,7 +29,7 @@ Stories and average tone cover the 90 days up to 2026-12-30.
 | [Kotak Mutual Fund](kotak.md) | 28 | 0.14 |
 | [LIC Mutual Fund](lic.md) | 0 | - |
 | [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 6 | 0.00 |
-| [Mirae Asset Mutual Fund](mirae-asset.md) | 40 | -0.03 |
+| [Mirae Asset Mutual Fund](mirae-asset.md) | 41 | -0.02 |
 | [Motilal Oswal Mutual Fund](motilal-oswal.md) | 9 | 0.22 |
 | Navi Mutual Fund | 0 | - |
 | [Nippon India Mutual Fund](nippon-india.md) | 29 | 0.07 |

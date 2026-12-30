@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 3 | 0 | 0.89 |
+| 2026-12 | 10 | 3 | 0 | 0.80 |
 | 2026-11 | 12 | 2 | 0 | 0.33 |
 | 2026-10 | 3 | 0 | 0 | 0.00 |
 
@@ -32,6 +32,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html) | Moneycontrol | nc00418156a |
 | 2026-12-24 | 0 | [Chalet Hotels Acquisition Of Six Senses Vana: Chalet Hotels to Acquire Six Senses Vana Dehradun for ₹478.5 Crore, ETRealty](https://realty.economictimes.indiatimes.com/news/hospitality/chalet-hotels-to-acquire-six-senses-vana-in-dehradun-for-478-5-crore/137013214) | Economic Times | nb388918289 |
 | 2026-12-24 | 0 | [Chalet Hotels to Acquire Six Senses Vana in Dehradun for ₹478.5 Crore](https://www.equitybulls.com/news/381175/chalet-hotels-acquire-six-senses-vana-dehradun-478) | equitybulls.com | na1a1002144 |
 | 2026-12-24 | 0 | [Chalet Hotels to acquire Six Senses Vana in Dehradun for ₹479 crore](https://www.thehindubusinessline.com/news/real-estate/chalet-hotels-to-acquire-six-senses-vana-in-dehradun-for-479-crore/article71851746.ece) | BusinessLine | naadea54813 |

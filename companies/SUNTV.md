@@ -6,6 +6,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2026-12 | 1 | 1 | 0 | 2.00 |
 | 2026-10 | 4 | 0 | 1 | -0.50 |
 | 2026-09 | 3 | 3 | 0 | 1.67 |
 
@@ -21,6 +22,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 2 | [Sun TV Network share price surges 7%; stock still down 15% in a month   Can bulls regain control? What lies ahead?](https://www.livemint.com/market/stock-market-news/sun-tv-network-share-price-surges-7-stock-still-down-15-in-a-month-can-bulls-regain-control-what-lies-ahead-11798610462505.html) | Mint | na081a1fb05 |
 | 2026-10-30 | 0 | [Sun TV reports 3% increase in consolidated PAT in Q2'27 - The HinduBusinessLine](https://www.thehindubusinessline.com/info-tech/sun-tv-reports-3-increase-in-consolidated-pat-in-q227/article71644802.ece) | BusinessLine | n3c7147cb8e |
 | 2026-10-17 | 0 | [What is Kavya Maran's net worth, educational qualifications? Sun TV heiress set to marry Anirudh Ravichander](https://economictimes.indiatimes.com/magazines/panache/what-is-kavya-marans-net-worth-educational-qualifications-sun-tv-heiress-set-to-marry-anirudh-ravichander/articleshow/135007370.cms) | Economic Times | nf62a07c23f |
 | 2026-10-08 | -2 | [Sun TV Network shares snap 3-day run to fall over 2% amid profit booking; Elara sees 45% upside](https://www.moneycontrol.com/news/business/markets/sun-tv-network-shares-snap-3-day-run-to-fall-over-2-amid-profit-booking-elara-sees-45-upside-14047476.html) | Moneycontrol | nd4416d4eab |

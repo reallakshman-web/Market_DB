@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 17 | 6 | 0 | 0.59 |
+| 2026-12 | 19 | 6 | 0 | 0.53 |
 | 2026-11 | 29 | 14 | 1 | 0.86 |
 | 2026-10 | 7 | 2 | 1 | 0.14 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 0 | [Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures](https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html) | Mint | deal | n6314cb64ef |
+| 2026-12-30 | 0 | [Ashok Leyland Completes Hinduja Leyland Finance Merger, NDL Ventures Becomes Material Listed Subsidiary](https://www.freepressjournal.in/business/ashok-leyland-completes-hinduja-leyland-finance-merger-ndl-ventures-becomes-material-listed-subsidiary) | freepressjournal.in | deal | n0b1e634227 |
 | 2026-12-01 | 3 | [Ashok Leyland: Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations](https://economictimes.indiatimes.com/news/defence/ashok-leyland-secures-order-for-124-blast-protected-tactical-vehicles-for-counter-insurgency-operations/articleshow/136321021.cms) | Economic Times | order | n706b51fe24 |
 | 2026-12-01 | 3 | [Ashok Leyland bags order for 124 blast-protected armoured vehicles](https://www.business-standard.com/companies/news/ashok-leyland-bags-order-for-124-blast-protected-armoured-vehicles-126120100437_1.html) | Business Standard | order | nc925dd4cdd |
 | 2026-11-19 | 2 | [Dividend alert! Last day to buy Oil India, Ashok Leyland among 17 stocks for dividend rewards. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/dividend-alert-last-day-to-buy-oil-india-ashok-leyland-among-17-stocks-for-dividend-rewards-do-you-own-any/articleshow/135975225.cms) | Economic Times | payout | n2a511cd135 |
@@ -34,6 +36,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures](https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html) | Mint | n6314cb64ef |
+| 2026-12-30 | 0 | [Ashok Leyland Completes Hinduja Leyland Finance Merger, NDL Ventures Becomes Material Listed Subsidiary](https://www.freepressjournal.in/business/ashok-leyland-completes-hinduja-leyland-finance-merger-ndl-ventures-becomes-material-listed-subsidiary) | freepressjournal.in | n0b1e634227 |
 | 2026-12-27 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html) | Mint | n6b255f7bef |
 | 2026-12-22 | 1 | [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece) | BusinessLine | ndf34167c01 |
 | 2026-12-20 | 1 | [Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia](https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html) | Mint | n2bfe0c72a0 |

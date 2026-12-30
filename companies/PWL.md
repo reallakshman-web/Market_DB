@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 2 | 1 | 0.10 |
+| 2026-12 | 11 | 3 | 1 | 0.18 |
 | 2026-11 | 15 | 10 | 0 | 1.67 |
 | 2026-10 | 8 | 3 | 0 | 0.38 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-30 | 1 | [PhysicsWallah shares jump 5% as edtech firm announces to acquire 65.85% stake in SmartSchool Education](https://www.moneycontrol.com/news/business/markets/physicswallah-shares-jump-5-as-edtech-firm-announces-to-acquire-65-85-stake-in-smartschool-education-14113587.html) | Moneycontrol | deal | n1e2f40e673 |
 | 2026-12-11 | 0 | [Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO](https://www.livemint.com/companies/people/who-is-puneet-kala-physicswallah-appoints-former-atlassian-swiggy-executive-as-cto-11796968492838.html) | Mint | management | n7386f4dcd1 |
 | 2026-12-09 | 0 | [PhysicsWallah appoints former Atlassian executive Puneet Kala as CTO](https://economictimes.indiatimes.com/tech/startups/physicswallah-appoints-former-atlassian-executive-puneet-kala-as-cto/articleshow/136596338.cms) | Economic Times | management | nebcf9944b5 |
 | 2026-12-02 | 0 | [PhysicsWallah to acquire College Vidya, TeamLease EdTech in Rs 134-crore deal](https://www.moneycontrol.com/news/business/startup/physicswallah-to-acquire-college-vidya-teamlease-edtech-in-rs-134-crore-deal-14093316.html) | Moneycontrol | deal | ne8775437b8 |
@@ -33,6 +34,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 1 | [PhysicsWallah shares jump 5% as edtech firm announces to acquire 65.85% stake in SmartSchool Education](https://www.moneycontrol.com/news/business/markets/physicswallah-shares-jump-5-as-edtech-firm-announces-to-acquire-65-85-stake-in-smartschool-education-14113587.html) | Moneycontrol | n1e2f40e673 |
 | 2026-12-11 | 0 | [Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO](https://www.livemint.com/companies/people/who-is-puneet-kala-physicswallah-appoints-former-atlassian-swiggy-executive-as-cto-11796968492838.html) | Mint | n7386f4dcd1 |
 | 2026-12-11 | 0 | [PhysicsWallah cuts AI tutor cost to Rs 10 an hour, aims for Rs 3 to 4: Alakh Pandey](https://dailypioneer.com/business/physicswallah-cuts-ai-tutor-cost-to-rs-10-an-hour-aims-for-rs-3-to-4-alakh-pandey) | dailypioneer.com | n11067f6b50 |
 | 2026-12-10 | 0 | [PhysicsWallah AI tutor: Edtech slashes coaching costs, pitches for government schools](https://www.deccanherald.com/business/companies/physicswallah-cuts-ai-tutor-cost-to-rs-10-an-hour-aims-for-rs-3-4-alakh-pandey-4249511) | deccanherald.com | n760cc49325 |

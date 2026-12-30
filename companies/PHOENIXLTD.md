@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 8 | 0 | 1 | -0.13 |
 | 2026-10 | 1 | 1 | 0 | 1.00 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks to buy today for short term: Sudeep Shah recommends 360 ONE WAM, Phoenix Mills; check targets](https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-for-short-term-sudeep-shah-recommends-360-one-wam-phoenix-mills-check-targets-11798600755400.html) | Mint | na95bd36cbc |
 | 2026-12-07 | 0 | [Broker's Call: Phoenix Mills (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-phoenix-mills-buy/article71786750.ece) | BusinessLine | nde8f55e671 |
 | 2026-11-27 | 0 | [Realty shares snap 5-day rally amid profit booking; Godrej Properties, Phoenix Mills, Prestige Estates fall up to 3%](https://www.moneycontrol.com/news/business/markets/realty-shares-snap-5-day-rally-amid-profit-booking-godrej-properties-phoenix-mills-prestige-estates-fall-up-to-3-14090429.html) | Moneycontrol | nb1d3da1252 |
 | 2026-11-26 | 0 | [Transforming Kurla: The Phoenix Mills Redefines Workplace Experience, ETRealty](https://realty.economictimes.indiatimes.com/news/brand-connect-initiative/the-phoenix-mills-elevates-its-kurla-office-district-through-a-comprehensive-campus-transformation/136194169) | Economic Times | n507fc265d0 |

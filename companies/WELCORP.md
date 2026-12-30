@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 4 | 2 | 0.69 |
+| 2026-12 | 14 | 4 | 2 | 0.64 |
 | 2026-11 | 6 | 4 | 1 | 1.50 |
 | 2026-10 | 13 | 10 | 0 | 1.92 |
 
@@ -38,6 +38,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Welspun Corp, Zensar Tech, KEI, Archean among top stocks picks for 2027; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/welspun-corp-zensar-tech-kei-archean-among-top-stocks-picks-for-2027-check-price-targets-576304-2026-12-30) | Business Today | nb9ce5fcbc0 |
 | 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | n2ed66f35be |
 | 2026-12-29 | 2 | [Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-meesho-welspun-corp-tmcv-to-enter-fo-segment-stocks-rally-up-to-190-in-2026-576087-2026-12-29) | Business Today | n6658d51539 |
 | 2026-12-22 | -1 | [Welspun Living, Welspun Corp shares fall up to 5% after cybersecurity incident](https://www.businesstoday.in/markets/stocks/story/welspun-living-welspun-corp-shares-fall-up-to-5-after-cybersecurity-incident-575029-2026-12-22) | Business Today | n7d0424fb80 |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 164 | 26 | 17 | 0.05 |
+| 2026-12 | 165 | 26 | 17 | 0.05 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-30 | -2 | [SBI stock drops 2% as digital banking outage raises concerns](https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms) | Economic Times | n58f5b45c88 |
 | 2026-12-29 | 0 | [SBI recruites 1500 Probationary Officers; plans to hire 17,000 people in FY27](https://www.thehindubusinessline.com/money-and-banking/sbi-recruites-1500-probationary-officers-plans-to-hire-17000-people-in-fy27/article71869830.ece) | BusinessLine | n28f75d8442 |
 | 2026-12-29 | 0 | [India's exports shown significant resilience: SBI Chief Economic Advisor Ghosh](https://www.thehindubusinessline.com/news/indias-exports-shown-significant-resilience-sbi-chief-economic-advisor-ghosh/article71868569.ece) | BusinessLine | n6a16b52503 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-20 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) | Mint | n80fa255b2f |
 | 2026-12-20 | 0 | [Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar](https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html) | Mint | n72b1930711 |
 | 2026-12-19 | 0 | [SBI's ₹10,000 crore infrastructure bonds get AAA ratings from ICRA and CARE](https://www.thehindubusinessline.com/money-and-banking/sbis-10000-crore-infrastructure-bonds-get-aaa-rating-from-icra-care/article71835378.ece) | BusinessLine | naae83a5337 |
-| 2026-12-19 | 1 | [₹57,557 Crore Lifeline For Maharashtra Farmers, SBI Projects Marginal Rise In Fiscal Deficit](https://www.freepressjournal.in/business/57557-crore-lifeline-for-maharashtra-farmers-sbi-projects-marginal-rise-in-fiscal-deficit) | freepressjournal.in | nbcb29e0342 |

@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 2 | 2 | 0.00 |
+| 2026-12 | 7 | 2 | 2 | 0.00 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 2 | 0 | 1.20 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | 0 | [Divis Labs, Indian Hotels, Acutaas: Top stocks to trade — Check key levels, targets & more](https://www.businesstoday.in/markets/trending-stocks/story/divis-labs-indian-hotels-acutaas-top-stocks-to-trade-check-key-levels-targets-more-576298-2026-12-30) | Business Today | na86303b0a1 |
 | 2026-12-23 | 0 | [Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html) | Moneycontrol | nc4ea792a91 |
 | 2026-12-23 | 1 | [Divi's Labs, Acutaas, Data Patterns: Chadan Taparia is bullish on 3 stocks](https://www.business-standard.com/markets/news/divi-s-labs-acutaas-data-patterns-chadan-taparia-is-bullish-on-3-stocks-126122300095_1.html) | Business Standard | nbc55a1bd86 |
 | 2026-12-23 | -1 | [Divis Labs, Acutaas, Data Patterns: Top stocks to trade — Check key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/divis-labs-acutaas-data-patterns-top-stocks-to-trade-check-key-levels-targets-stop-loss-575171-2026-12-23) | Business Today | nfa7f9097a8 |
