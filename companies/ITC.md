@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 47 | 21 | 5 | 0.57 |
+| 2026-12 | 48 | 21 | 6 | 0.54 |
 | 2026-11 | 86 | 27 | 17 | 0.17 |
 | 2026-10 | 67 | 17 | 17 | -0.13 |
 | 2026-09 | 18 | 4 | 2 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-30 | -1 | [Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps](https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html) | Mint | n740e1dd58f |
 | 2026-12-27 | -2 | [Ambuja Cements to Challenge Rs 102 Crore GST Demands Over Alleged ITC Irregularities](https://dailypioneer.com/business/ambuja-cements-faces-over-rs-102-crore-in-gst-demands-plans-appeal) | dailypioneer.com | n665adc21e2 |
 | 2026-12-25 | 0 | [GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites](https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece) | BusinessLine | nda079c4def |
 | 2026-12-24 | 1 | [ITC shares down 25% YTD: Will market share gains lift stock in 2027? Target price](https://www.businesstoday.in/markets/stocks/story/itc-shares-down-25-ytd-will-market-share-gains-lift-stock-in-2027-target-price-575473-2026-12-24) | Business Today | ned2b401fac |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-25 | 0 | [ITC stock closes at six month high, overbought on charts; what's next?](https://www.businesstoday.in/markets/stocks/story/itc-stock-closes-at-six-month-high-overbought-on-charts-whats-next-569442-2026-11-25) | Business Today | nbb70976e69 |
 | 2026-11-25 | 2 | [Nifty FMCG hits over three-month high as HUL, Tata Consumer, ITC rally 2-4%; FII buying lifts market sentiment](https://www.moneycontrol.com/news/business/markets/nifty-fmcg-hits-over-three-month-high-as-hul-tata-consumer-itc-rally-2-4-fii-buying-lifts-market-sentiment-14088659.html) | Moneycontrol | nd3df150823 |
 | 2026-11-25 | -1 | [Shriram Finance, Nestle, Tata Steel, ITC: HDFC Securities' portfolio rejigs, risks post Q2 earnings](https://www.businesstoday.in/markets/trending-stocks/story/shriram-finance-nestle-tata-steel-itc-hdfc-securities-portfolio-rejigs-key-risks-post-q2-earnings-569335-2026-11-25) | Business Today | n86aae3ca7d |
-| 2026-11-23 | 0 | [What are mutual funds buying? ITC, BSE, Max Healthcare among top stocks bought by fund managers in October 2026](https://www.livemint.com/money/personal-finance/what-are-mutual-funds-buying-itc-bse-max-healthcare-among-top-stocks-bought-by-fund-managers-in-october-2026-11795445636567.html) | Mint | n85d54a1b11 |

@@ -2,6 +2,113 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nca2856329c",
+   "at": "2026-12-30T06:30+05:30",
+   "title": "Trade, finance and space to top agenda for Luxembourg Grand Duke's India visit",
+   "url": "https://www.thehindubusinessline.com/news/luxembourg-royal-couple-to-visit-india-with-100-member-delegation-in-january/article71870431.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n2b17590ec8",
+   "at": "2026-12-30T06:00+05:30",
+   "title": "Stock market today: Live updates",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "site": "cnbc.com",
+   "tone": 0
+  },
+  {
+   "id": "nf42d634588",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "US stocks end lower as AI concerns and rising Treasury yields weigh",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-lower-as-ai-concerns-and-rising-treasury-yields-weigh/articleshow/137152102.cms",
+   "site": "Economic Times",
+   "tone": -2
+  },
+  {
+   "id": "ne698ba2575",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "Dollar reaches 22-month high as Fed minutes loom",
+   "url": "https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "ne2bfa8db2d",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "gold IRA contribution limit for age 50 and older: Gold IRA contribution limit 2027: How much can you invest tax-free? IRS sets $7,500 cap, but older Americans can contribute $8,600",
+   "url": "https://economictimes.indiatimes.com/world/money/gold-ira-contribution-limit-2027-how-much-can-you-invest-tax-free-irs-sets-7500-cap-but-older-americans-can-contribute-8600/articleshow/137145251.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "nca72969b5f",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "Anthony Davis trade: Golden State Warriors get 10-time All-Star, Washington Wizards receive Draymond Green, Moses Moody, Kristaps Porzingis",
+   "url": "https://economictimes.indiatimes.com/world/us/anthony-davis-trade-golden-state-warriors-get-10-time-all-star-washington-wizards-receive-draymond-green-moses-moody-kristaps-porzingis/articleshow/137151872.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n740e1dd58f",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps",
+   "url": "https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html",
+   "site": "Mint",
+   "companies": [
+    "ITC"
+   ],
+   "tone": -1
+  },
+  {
+   "id": "n59a3ef30a0",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "FedNow vs CBDC explained: Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. What changes for US banks and customers?",
+   "url": "https://economictimes.indiatimes.com/world/business/is-the-federal-reserve-launching-a-cbdc-or-digital-dollar-fednow-cross-border-payments-begin-january-4-what-changes-for-us-banks-and-customers/articleshow/137151866.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n59291f639d",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "India ultra-luxury housing market: ET Graphics: High-end homes remain in top demand in 2026",
+   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/et-graphics-high-end-homes-remain-in-top-demand-in-2026/articleshow/137151676.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n201bfdd963",
+   "at": "2026-12-30T03:45+05:30",
+   "title": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
+   "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n8042428907",
+   "at": "2026-12-30T03:15+05:30",
+   "title": "Japan business leaders more bullish on economic growth than 3 months ago: poll",
+   "url": "https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll",
+   "site": "asia.nikkei.com",
+   "tone": 2
+  },
+  {
+   "id": "n7a395f1e89",
+   "at": "2026-12-30T03:15+05:30",
+   "title": "Japan's paper industry fears repeat of steel crisis as China imports surge",
+   "url": "https://asia.nikkei.com/business/materials/japan-s-paper-industry-fears-repeat-of-steel-crisis-as-china-imports-surge",
+   "site": "asia.nikkei.com",
+   "tone": -1
+  },
+  {
+   "id": "n03bd053b19",
+   "at": "2026-12-30T03:15+05:30",
+   "title": "India Inflation Outlook 2027: Food Prices and RBI Rate Hike Expectations",
+   "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
+   "site": "rediff.com",
+   "tone": -1
+  },
+  {
    "id": "n7cb1eca1e4",
    "at": "2026-12-30T01:45+05:30",
    "title": "IndiGo to start overseas flights from Navi Mumbai from February 15",
@@ -1649,116 +1756,6 @@
    "url": "https://www.freepressjournal.in/business/indias-ftas-drive-export-growth-shipments-to-australia-more-than-double-uae-exports-rise-33-as-tariff-benefits-expand",
    "site": "freepressjournal.in",
    "tone": 3
-  },
-  {
-   "id": "n17b08c9a21",
-   "at": "2026-12-29T17:45+05:30",
-   "title": "India Office Stock 2027: India Office Stock to Reach 985.4 Million Sq Ft in 2027 as Leasing Hits Record High, ETRealty",
-   "url": "https://realty.economictimes.indiatimes.com/news/commercial/indias-office-stock-likely-to-reach-985-million-sq-ft-in-2027-savills/137136706",
-   "site": "Economic Times",
-   "tone": 2
-  },
-  {
-   "id": "n07d0859c1d",
-   "at": "2026-12-29T17:45+05:30",
-   "title": "RBI extends forex transaction disclosure norms to all authorised entities, sets January 15 deadline",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538116.html",
-   "site": "webindia123.com",
-   "tone": 0
-  },
-  {
-   "id": "ne6a47d2a1b",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "No state-wise data on overdue gold loans or jewellery auctions, Centre tells Parliament",
-   "url": "https://www.moneycontrol.com/news/business/personal-finance/no-state-wise-data-on-overdue-gold-loans-or-jewellery-auctions-centre-tells-parliament-14113174.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "n8603955366",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "Flashback 2026: Most active seed-stage investors in India",
-   "url": "https://www.vccircle.com/flashback2026-most-active-seed-stage-investors-in-india",
-   "site": "vccircle.com",
-   "tone": 0
-  },
-  {
-   "id": "n6a0c8ddffc",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "Gold rises 0.75% after holiday-thinned selloff; Fed minutes, yields and 2027 strategy",
-   "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rises-after-holiday-thinned-selloff-fed-minutes-yields-and-2027-strategy-14113110.html",
-   "site": "Moneycontrol",
-   "tone": -1
-  },
-  {
-   "id": "n614c52e936",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "India's electronics exports surge nearly 30% to Rs 4.24 lakh crore in FY26 as manufacturing expands",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538108.html",
-   "site": "webindia123.com",
-   "tone": 3
-  },
-  {
-   "id": "n4cb003931d",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "Rejected Shark Tank deal, built Rs 400-crore business: How six college friends turned a peanut butter idea into Alpino",
-   "url": "https://www.moneycontrol.com/news/business/markets/rejected-shark-tank-deal-built-rs-400-crore-business-how-six-college-friends-turned-a-peanut-butter-idea-into-alpino-14113115.html",
-   "site": "Moneycontrol",
-   "tone": -2
-  },
-  {
-   "id": "n422b907cc0",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "Five Investment Instruments Indian Investors Should Watch in 2027",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538114.html",
-   "site": "webindia123.com",
-   "tone": 0
-  },
-  {
-   "id": "n1bff6ffffd",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "India's options trading rebounds 86% after CAS disruption, says Motilal Oswal; brokerage bullish on NSE, BSE, Angel One",
-   "url": "https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "ANGELONE"
-   ],
-   "tone": 2
-  },
-  {
-   "id": "n1a9beaa911",
-   "at": "2026-12-29T17:15+05:30",
-   "title": "Rice, wheat stocks 152% above buffer norms despite lower Kharif output, Rabi sowing: Govt tells Parliament",
-   "url": "https://www.moneycontrol.com/news/business/economy/rice-wheat-stocks-152-above-buffer-norms-despite-lower-kharif-output-rabi-sowing-govt-tells-parliament-14113104.html",
-   "site": "Moneycontrol",
-   "tone": -1
-  },
-  {
-   "id": "nfcb4e4b41f",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "PC Jeweller shares rise 2% as Rs 480 crore QIP opens, second in less than a month",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-rise-2-as-rs-480-crore-qip-opens-second-in-less-than-a-month/articleshow/137129376.cms",
-   "site": "Economic Times",
-   "companies": [
-    "PCJEWELLER"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "nf2e51070f5",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Centre's Debt Breaches ₹201 Lakh Crore, Falling Debt-To-GDP Ratio Offers Fiscal Relief",
-   "url": "https://www.freepressjournal.in/business/centres-debt-breaches-201-lakh-crore-falling-debt-to-gdp-ratio-offers-fiscal-relief",
-   "site": "freepressjournal.in",
-   "tone": 0
-  },
-  {
-   "id": "nf01dc3d71a",
-   "at": "2026-12-29T17:00+05:30",
-   "title": "Markets fall amid rising crude oil prices; Sensex dips 337 points, Nifty ends below 25,300",
-   "url": "https://www.deccanherald.com/business/markets-fall-amid-rising-crude-oil-prices-sensex-dips-337-points-nifty-ends-below-25300-4271183",
-   "site": "deccanherald.com",
-   "tone": -1
   }
  ]
 }

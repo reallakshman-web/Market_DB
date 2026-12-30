@@ -377,7 +377,7 @@
 | [Rainbow Children's Medicare (RAINBOW)](RAINBOW.md) | 3 | 1.33 |
 | [Thyrocare (THYROCARE)](THYROCARE.md) | 5 | 0.40 |
 | [Vijaya Diagnostic (VIJAYA)](VIJAYA.md) | 5 | 0.20 |
-| [ITC (ITC)](ITC.md) | 198 | 0.17 |
+| [ITC (ITC)](ITC.md) | 199 | 0.16 |
 | [Hindustan Unilever (HINDUNILVR)](HINDUNILVR.md) | 74 | 0.84 |
 | [Nestle India (NESTLEIND)](NESTLEIND.md) | 70 | -0.04 |
 | [Britannia Industries (BRITANNIA)](BRITANNIA.md) | 46 | 0.35 |
