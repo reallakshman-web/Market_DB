@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 2 | 2 | -0.33 |
+| 2026-12 | 7 | 2 | 2 | -0.29 |
 | 2026-11 | 14 | 8 | 3 | 1.00 |
 | 2026-10 | 8 | 0 | 6 | -1.50 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -27,6 +27,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge](https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html) | Mint | n9ba8a04af7 |
 | 2026-12-31 | 0 | [Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html) | Moneycontrol | nd74b08d5c1 |
 | 2026-12-24 | 1 | [Hitachi Energy, Sterlite lead ET 500 wealth creators with stellar gains](https://economictimes.indiatimes.com/markets/stocks/news/money-makers-and-losers/articleshow/137000845.cms) | Economic Times | n7670eab5fa |
 | 2026-12-15 | 0 | [Gopalan Workspace: Gopalan Workspace leases 3 lakh sq ft to Hitachi Energy, Arrow Electronics and five other firms](https://economictimes.indiatimes.com/industry/services/property-/-cstruction/gopalan-workspace-leases-3-lakh-sq-ft-to-hitachi-energy-arrow-electronics-and-five-other-firms/articleshow/136753145.cms) | Economic Times | n3389ca5c62 |

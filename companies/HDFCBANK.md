@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 130 | 15 | 21 | 0.00 |
+| 2026-12 | 132 | 16 | 22 | 0.00 |
 | 2026-11 | 117 | 37 | 9 | 0.44 |
 | 2026-10 | 243 | 45 | 35 | 0.06 |
 | 2026-09 | 20 | 1 | 7 | -0.55 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14%](https://www.businesstoday.in/markets/stocks/story/hdfc-bank-shares-log-first-annual-loss-since-2013-stock-ends-2026-down-over-14-576664-2026-12-31) | Business Today | n4aff3f9f0f |
+| 2026-12-31 | 1 | [HDFC Bank shares gain on year's last day - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece) | BusinessLine | n2f5b2c6510 |
 | 2026-12-31 | -1 | [HDFC Bank To Face US Legal Battle As Dutch Fund Named Lead Plaintiff In Securities Lawsuit](https://www.outlookindia.com/international/hdfc-bank-to-face-us-legal-battle-as-dutch-fund-named-lead-plaintiff-in-securities-lawsuit) | outlookindia.com | n883908f0d5 |
 | 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
 | 2026-12-30 | 0 | [HDFC Bank Faces US Securities Class Action Over Alleged ₹45 Crore MSRDC Payments](https://www.freepressjournal.in/business/hdfc-bank-faces-us-securities-class-action-over-alleged-45-crore-msrdc-payments) | freepressjournal.in | ned6bac5b8a |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-15 | 0 | [HDFC Bank board reshuffle: Former World Bank CFO Anshula Kant, two others appointed as independent directors](https://www.businesstoday.in/latest/corporate/story/hdfc-bank-board-reshuffle-former-world-bank-cfo-anshula-kant-two-others-appointed-as-independent-directors-573571-2026-12-15) | Business Today | ndbb4d65fb2 |
 | 2026-12-15 | 0 | [Bharat Anand, Anshula Kant and Shanti Lal Jain appointed Independent Directors of HDFC Bank](https://www.thehindubusinessline.com/money-and-banking/bharat-anand-anshula-kant-and-shanti-lal-jain-appointed-independent-directors-of-hdfc-bank/article71818847.ece) | BusinessLine | n761d5e8b66 |
 | 2026-12-15 | 0 | [HDFC Bank inducts former World Bank CFO Anshula Kant, two others as independent directors](https://www.moneycontrol.com/banking/hdfc-bank-appoints-anshula-kant-bharat-anand-and-shanti-lal-jain-as-independent-directors-article-14104720.html) | Moneycontrol | nc8ffea051e |
-| 2026-12-15 | 0 | [HDFC Bank appoints Anshula Kant, two others as new independent directors](https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html) | Business Standard | n2943daad23 |
-| 2026-12-15 | 0 | [HDFC Bank independent directors: HDFC Bank names former World Bank CFO Anshula Kant, two others as independent directors](https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-names-former-world-bank-cfo-anshula-kant-two-others-as-independent-directors/articleshow/136762617.cms) | Economic Times | nbc19614c9a |

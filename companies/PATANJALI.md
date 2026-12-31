@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 48 | 27 | 16 | 0.56 |
+| 2026-12 | 49 | 27 | 16 | 0.55 |
 | 2026-11 | 17 | 4 | 6 | -0.18 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?](https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html) | Mint | nc73ac1d0cd |
 | 2026-12-31 | -3 | [Patanjali Foods shares: ₹7,459 crore market cap wiped out as stock crashes 23% in one day](https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html) | Mint | nbba63df347 |
 | 2026-12-31 | -1 | [Patanjali Foods stock sinks 23% amid concerns over buyback](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-stock-sinks-23-amid-concerns-over-buyback/articleshow/137185792.cms) | Economic Times | nc4d644e69a |
 | 2026-12-30 | -2 | [Market Sell-Off: 57 BSE 500 Stocks Hit 52-Week Lows; Patanjali Foods Plummets 26%](https://dailypioneer.com/business/57-bse-500-stocks-hit-52-week-lows-as-market-sell-off-deepens-patanjali-foods-crashes-26) | dailypioneer.com | n82cf22869c |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-14 | 0 | [Patanjali Foods reports muted rural demand amid inflation, banks on wedding season and winter demand for H2 growth](https://economictimes.indiatimes.com/industry/cons-products/fmcg/patanjali-foods-reports-muted-rural-demand-amid-inflation-banks-on-wedding-season-and-winter-demand-for-h2-growth/articleshow/135829940.cms) | Economic Times | nec16e46d96 |
 | 2026-11-14 | -2 | [Patanjali Foods Q2 profit down 19% to ₹420 cr, revenue up at ₹11,406 cr](https://www.thehindubusinessline.com/companies/patanjali-foods-q2-profit-down-19-to-420-cr-revenue-up-at-11406-cr/article71701517.ece) | BusinessLine | na586428eb5 |
 | 2026-11-14 | -2 | [Patanjali Foods Q2 profit tanks 19 pc to Rs 420 crore](https://ianslive.in/patanjali-foods-q2-profit-falls-188-pc-to-rs-420-crore--20261114153411) | ianslive.in | n7bb18fcb0d |
-| 2026-11-14 | -1 | [Patanjali Foods Q2 Results: Net profit falls 19% YoY to Rs 420 crore, revenue rises 16%](https://economictimes.indiatimes.com/markets/stocks/earnings/patanjali-foods-q2-results-net-profit-falls-19-yoy-to-rs-420-crore-revenue-rises-16/articleshow/135829006.cms) | Economic Times | nbcefa251b6 |

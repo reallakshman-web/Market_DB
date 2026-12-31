@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 100 | 12 | 29 | -0.31 |
+| 2026-12 | 101 | 12 | 29 | -0.31 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?](https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31) | Business Today | n5d7c8bf6fd |
 | 2026-12-31 | 0 | [New Infosys Gratuity Policy from Jan 1, 2027: How employees benefits will change? All details here](https://www.livemint.com/companies/news/new-infosys-gratuity-policy-from-jan-1-2027-how-employees-benefits-will-change-all-details-here-11798697106186.html) | Mint | n6f63ebe6b0 |
 | 2026-12-31 | 0 | [Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know](https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html) | Mint | na778937123 |
 | 2026-12-31 | 0 | [From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia](https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html) | Mint | n6e90c7aadf |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | 0 | [Infosys raises minimum office hours to six under hybrid work policy](https://www.thehindubusinessline.com/info-tech/infosys-raises-minimum-office-hours-to-six-under-hybrid-work-policy/article71822301.ece) | BusinessLine | n4b64755e65 |
 | 2026-12-16 | 0 | [Infosys office rules: IT major tightens return-to-office mandate](https://www.deccanherald.com/business/companies/infosys-raises-minimum-daily-office-hours-from-35-to-6-from-january-2027-memo-shows-4256151) | deccanherald.com | nfe93302714 |
 | 2026-12-16 | 0 | ['At least 6 hours in office': Infosys tightens hybrid work rules, here's how employees' office routine will change](https://www.businesstoday.in/latest/corporate/story/at-least-6-hours-in-office-infosys-tightens-hybrid-work-rules-heres-how-employees-office-routine-will-change-573625-2026-12-16) | Business Today | nb827cf82dd |
-| 2026-12-16 | -1 | [Infosys, HCL Tech, LTM shares: 3 reasons why IT stocks are falling today](https://www.businesstoday.in/markets/stocks/story/infosys-hcl-tech-ltm-shares-3-reasons-why-it-stocks-are-falling-today-573617-2026-12-16) | Business Today | n69008619f3 |

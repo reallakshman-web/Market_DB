@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 0 | 2 | -0.29 |
+| 2026-12 | 8 | 1 | 2 | -0.13 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 7 | 2 | 0 | 0.71 |
 
@@ -24,6 +24,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [RBI approves reappointment of BK Divakara as CSB Bank Executive Director](https://www.thehindubusinessline.com/money-and-banking/rbi-clears-b-k-divakaras-three-year-reappointment-at-csb-bank/article71875407.ece) | BusinessLine | n7aa98e773b |
 | 2026-12-28 | -1 | [Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28) | Business Today | n7a044acd0a |
 | 2026-12-27 | 0 | [What Should Investors Do After CSB Bank's 50-per cent Slide?](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-after-csb-banks-50-per-cent-slide/article71856271.ece) | BusinessLine | n875e83c4f6 |
 | 2026-12-25 | 0 | [CSB Bank Ltd updates on cyber incident](https://www.equitybulls.com/news/381237/csb-bank-ltd-updates-cyber-incident) | equitybulls.com | n401c5944d2 |

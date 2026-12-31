@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 80 | 11 | 9 | 0.03 |
+| 2026-12 | 83 | 11 | 9 | 0.02 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
 | 2026-09 | 14 | 0 | 2 | -0.21 |
@@ -60,6 +60,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Axis Bank extends Axis Max Life listing deadline by a year to April 2028](https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms) | Economic Times | n671e9203b9 |
+| 2026-12-31 | 0 | [ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages](https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm) | rediff.com | n98364099ac |
+| 2026-12-31 | 0 | [Capex is back, but it is not broad-based, Axis Bank's Vijay Mudbagal](https://www.thehindubusinessline.com/money-and-banking/capex-is-back-but-it-is-not-broad-based-axis-banks-vijay-mudbagal/article71876109.ece) | BusinessLine | n01b2ee04e4 |
 | 2026-12-31 | -1 | [Rupee, liquidity key risks in 2027; see case for RBI buy-sell swaps: Axis Bank's Neeraj Gambhir](https://www.moneycontrol.com/news/business/banks/rupee-liquidity-key-risks-in-2027-see-case-for-rbi-buy-sell-swaps-axis-bank-s-neeraj-gambhir-14114361.html) | Moneycontrol | n07e1bb7e5d |
 | 2026-12-29 | 0 | [Axis Bank reports cybersecurity incident, says no impact on operations](https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-reports-cybersecurity-incident-says-no-impact-on-operations/articleshow/137125020.cms) | Economic Times | n2ad59205b9 |
 | 2026-12-29 | 0 | [HDFC Bank Glitches, Axis Bank Cyber Attack Impact Financial Services](https://www.rediff.com/business/report/hdfc-bank-glitch-axis-bank-cyber-attack-core-services-safe/20261228.htm) | rediff.com | n4919cb565e |
@@ -117,6 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-07 | 0 | [Morgan Stanley raises Axis Bank share price target by 11% with Overweight rating. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-axis-bank-share-price-target-by-11-with-overweight-rating-heres-why/articleshow/136514076.cms) | Economic Times | n4814ad9824 |
 | 2026-12-06 | 0 | [8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html) | Mint | nbd61cf0f53 |
 | 2026-12-05 | 0 | [Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia   Target, stop-loss, Nifty, Bank Nifty outlook](https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html) | Mint | n0f0fea0cb1 |
-| 2026-12-05 | 0 | [IDP Education and Axis Bank Partner to Make Study Abroad Financing More Accessible for Students](https://news.webindia123.com/news/Articles/Business/20261205/4528789.html) | webindia123.com | n0ca99a9b97 |
-| 2026-12-05 | 0 | [8th Pay Commission: How much could your salary increase under Axis Bank's fitment factor estimates of 1.83, 2 and 2.2?](https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-could-your-salary-increase-under-axis-banks-fitment-factor-estimates-of-1-83-2-and-22-11796436644376.html) | Mint | nc06110d543 |
-| 2026-12-05 | 0 | [8th Pay Commission: Axis Bank, JPMorgan & MOFSL estimate salary hikes; What fitment factor could central employees get?](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-jpmorgan-mofsl-estimate-salary-hikes-what-fitment-factor-could-central-employees-g-11796433348133.html) | Mint | n8f92b03a6c |

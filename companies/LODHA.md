@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 10 | 3 | 2 | -0.10 |
+| 2026-12 | 11 | 3 | 2 | -0.09 |
 | 2026-11 | 30 | 2 | 1 | 0.07 |
 | 2026-10 | 14 | 5 | 1 | 0.50 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [Lodha Developers raises ₹200 cr through debentures - The HinduBusinessLine](https://www.thehindubusinessline.com/news/real-estate/lodha-developers-raises-200-cr-through-debentures/article71876151.ece) | BusinessLine | capital | n04bfc085a3 |
 | 2026-12-30 | -1 | [Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti](https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html) | Mint | target | n91b49937d3 |
 | 2026-12-04 | 0 | [Lodha Developers Secures ₹350 Crore Through Private Placement of NCDs, ETRealty](https://realty.economictimes.indiatimes.com/news/industry/lodha-developers-raises-350-crore-via-private-placement-of-secured-ncds/136444171) | Economic Times | capital | n55acc45907 |
 | 2026-12-04 | 0 | [Lodha Developers raises ₹350 cr via debentures - The HinduBusinessLine](https://www.thehindubusinessline.com/news/real-estate/lodha-developers-raises-350-cr-via-debentures/article71775912.ece) | BusinessLine | capital | nd7eb588bfb |
@@ -38,6 +39,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Lodha Developers raises ₹200 cr through debentures - The HinduBusinessLine](https://www.thehindubusinessline.com/news/real-estate/lodha-developers-raises-200-cr-through-debentures/article71876151.ece) | BusinessLine | n04bfc085a3 |
 | 2026-12-30 | -1 | [Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti](https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html) | Mint | n91b49937d3 |
 | 2026-12-18 | 0 | [Taarini Lodha looks to build on her FEI WDC silver with eyes on Junior Nationals](https://ianslive.in/taarini-lodha-looks-to-build-on-her-fei-wdc-silver-with-eyes-on-junior-nationals--20261218143921) | ianslive.in | n644bbcc437 |
 | 2026-12-08 | 1 | [Lodha Group Contributes Rs 2 Crore to Maharashtra Drought Relief](https://www.deccanchronicle.com/business/lodha-group-contributes-rs-2-crore-to-maharashtra-drought-relief-2012049) | deccanchronicle.com | nfc58416a66 |

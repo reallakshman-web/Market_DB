@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 169 | 26 | 18 | 0.04 |
+| 2026-12 | 171 | 26 | 18 | 0.04 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages](https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm) | rediff.com | n98364099ac |
+| 2026-12-31 | 0 | [SBI's Digital Banking Faces Year-End Turbulence, Customers Flag Login Failures & Transaction Glitches](https://www.freepressjournal.in/business/sbis-digital-banking-faces-year-end-turbulence-customers-flag-login-failures-transaction-glitches) | freepressjournal.in | nd0ce507dd9 |
 | 2026-12-31 | -1 | [Global Money May Shift From Wall Street To India In 2027, SBI Funds Bets On Weaker Dollar & Cooling AI Trade](https://www.freepressjournal.in/business/global-money-may-shift-from-wall-street-to-india-in-2027-sbi-funds-bets-on-weaker-dollar-cooling-ai-trade) | freepressjournal.in | n7cc64e35b7 |
 | 2026-12-31 | 0 | [Are SBI, HDFC and ICICI banks open or closed today on New Year's Eve, 31 December? Check January 2027 bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-and-icici-banks-open-or-closed-today-on-new-years-eve-31-december-check-january-2027-bank-holiday-list-11798681952907.html) | Mint | nfa069d5519 |
 | 2026-12-30 | 0 | [SBI Welcomes 1,501 Probationary Officers, Mega Hiring Drive Targets 17,000 Jobs In FY27](https://www.freepressjournal.in/business/sbi-welcomes-1501-probationary-officers-mega-hiring-drive-targets-17000-jobs-in-fy27) | freepressjournal.in | na89f799e43 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-21 | 0 | [SBI plans to discontinue YONO Lite: How users can migrate to YONO](https://www.business-standard.com/finance/personal-finance/sbi-plans-to-discontinue-yono-lite-how-users-can-migrate-to-yono-126122100229_1.html) | Business Standard | n37ad63735b |
 | 2026-12-21 | 0 | [Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html) | Mint | n05c9a252d6 |
 | 2026-12-21 | 1 | [BT Big Story   Kotak to SBI: Why Indian banks are under growing cyber threat](https://www.businesstoday.in/industry/banks/story/bt-big-story-kotak-to-sbi-why-indian-banks-are-under-growing-cyber-threat-574590-2026-12-21) | Business Today | n29ce3c3d5d |
-| 2026-12-20 | 2 | [Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?](https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html) | Mint | n6779589fd2 |
-| 2026-12-20 | -3 | [SBI Chief Setty tells public to be vigilant on increasing cyber fraud](https://www.thehindubusinessline.com/money-and-banking/sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cyber-fraud/article71838029.ece) | BusinessLine | n13aa96be66 |

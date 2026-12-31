@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 1 | 2 | 0.25 |
+| 2026-12 | 5 | 1 | 2 | 0.20 |
 | 2026-11 | 7 | 3 | 2 | 0.29 |
 | 2026-10 | 15 | 5 | 5 | 0.13 |
 | 2026-09 | 2 | 1 | 0 | 0.50 |
@@ -28,6 +28,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge](https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html) | Mint | n9ba8a04af7 |
 | 2026-12-30 | -1 | [Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term](https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html) | Mint | n3597419762 |
 | 2026-12-18 | 3 | [AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?](https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html) | Mint | nbb2c822dd2 |
 | 2026-12-14 | 0 | [Stocks to buy today: Ashok Leyland, Kwality Wall's, Netweb Technologies, JK Tyre top picks](https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-ashok-leyland-kwality-walls-netweb-technologies-jk-tyre-top-picks-11797217996983.html) | Mint | n24aba431fe |

@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 3 | 0 | 0 | 0.00 |
+| 2026-12 | 4 | 0 | 0 | 0.00 |
 | 2026-11 | 8 | 0 | 2 | -0.25 |
 | 2026-10 | 23 | 2 | 5 | -0.22 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -36,6 +36,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge](https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html) | Mint | n9ba8a04af7 |
 | 2026-12-19 | 0 | [Quant Mid Cap Fund exits Cochin Shipyard and Persistent Systems, adds Mahanadi Coalfields and 1 more in November](https://economictimes.indiatimes.com/mf/analysis/quant-mid-cap-fund-exits-cochin-shipyard-and-persistent-systems-adds-mahanadi-coalfields-and-1-more-in-november/articleshow/136871942.cms) | Economic Times | n0916d58b0c |
 | 2026-12-13 | 0 | [Tech Query: Godrej Agrovet, Kansai Nerolac Paints, R R Kabel, Persistent Systems - What is the outlook? Where are these stocks headed?](https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-godrej-agrovet-kansai-nerolac-paints-r-r-kabel-persistent-systems-what-is-the-outlook-where-are-these-stocks-headed/article71804282.ece) | BusinessLine | n82dd9baa97 |
 | 2026-12-01 | 0 | [Infosys, TCS, HCL Tech, Wipro, Coforge, Mphasis, Persistent Systems shares: Target prices](https://www.businesstoday.in/markets/stocks/story/infosys-tcs-hcl-tech-wipro-coforge-mphasis-persistent-systems-shares-target-prices-570511-2026-12-01) | Business Today | n6e0be8028f |

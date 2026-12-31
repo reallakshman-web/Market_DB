@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 66 | 13 | 3 | 0.27 |
+| 2026-12 | 67 | 13 | 3 | 0.27 |
 | 2026-11 | 76 | 28 | 6 | 0.66 |
 | 2026-10 | 23 | 4 | 3 | 0.17 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -60,6 +60,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ONGC explores sale/lease of 51-MW Hazira gas power plant - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ongc-explores-salelease-of-51-mw-hazira-gas-power-plant/article71875718.ece) | BusinessLine | n33f30efa7c |
 | 2026-12-31 | 0 | [ONGC Explores Sale or Lease of 51-MW Hazira Power Plant in Gujarat](https://dailypioneer.com/business/ongc-explores-sale-or-lease-of-51-mw-hazira-power-plant-in-gujarat) | dailypioneer.com | n58fe623c5e |
 | 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-30 | 0 | [ONGC raises equity subscription in US subsidiary OVL USA to $50,000](https://www.thehindubusinessline.com/companies/ongc-steps-up-investment-in-us-subsidiary-ovl-usa-to-50000/article71871220.ece) | BusinessLine | n15e46262ab |
@@ -119,4 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-07 | 0 | [Sunil Kumar assumes charge as new ONGC Chairman](https://www.thehindu.com/business/Industry/sunil-kumar-assumes-charge-as-new-ongc-chairman/article71786305.ece) | The Hindu | n9abed85b83 |
 | 2026-12-07 | 0 | [Sunil Kumar takes charge as ONGC chairman](https://www.moneycontrol.com/news/business/sunil-kumar-takes-charge-as-ongc-chairman-14097816.html) | Moneycontrol | n2ce04f7d20 |
 | 2026-12-07 | 0 | [Sunil Kumar takes charge as ONGC chairman, to focus on exploration, production and operational efficiency](https://aninews.in/news/business/sunil-kumar-takes-charge-as-ongc-chairman-to-focus-on-exploration-production-and-operational-efficiency20261207114940/) | aninews.in | n7f819976f4 |
-| 2026-12-07 | 0 | [ONGC Appoints Sunil Kumar As Chairman, Mehsana Asset Chief Takes The Helm](https://www.freepressjournal.in/business/ongc-appoints-sunil-kumar-as-chairman-mehsana-asset-chief-takes-the-helm) | freepressjournal.in | nff2737aa28 |

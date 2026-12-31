@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 83 | 14 | 4 | 0.29 |
+| 2026-12 | 84 | 15 | 4 | 0.32 |
 | 2026-11 | 8 | 1 | 0 | 0.13 |
 | 2026-10 | 12 | 0 | 0 | 0.00 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 3 | [OYO shares surge 8%, stock up 31% from IPO listing price – What's driving the recent rally?](https://www.moneycontrol.com/news/business/markets/oyo-shares-surge-8-stock-up-31-from-ipo-listing-price-what-s-driving-the-recent-rally-14114545.html) | Moneycontrol | capital | n4553e09285 |
 | 2026-12-28 | 3 | [OYO shares rally 7%, extend gains to 43% above IPO price. What's driving the surge?](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-rally-7-extend-gains-to-43-above-ipo-price-whats-driving-the-surge/articleshow/137097034.cms) | Economic Times | capital | n4f2727b9e9 |
 | 2026-12-28 | 3 | [OYO share price jumps 11% to a fresh high, gains 47% from IPO price   Can the rally continue? What investors should know](https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html) | Mint | capital | n9194f42be0 |
 | 2026-12-24 | 2 | [OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?](https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html) | Mint | capital | n6ae51052f1 |
@@ -53,12 +54,12 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-12-11 | 0 | [OYO IPO subscribed 16% on Day 1 so far; retail portion booked 28%, employee quota fully subscribed](https://www.moneycontrol.com/news/business/ipo/oyo-ipo-subscribed-16-on-day-1-so-far-retail-portion-booked-28-employee-quota-fully-subscribed-14101620.html) | Moneycontrol | capital | n2c5fa75c86 |
 | 2026-12-11 | 0 | [Oravel Stays IPO: Should investors check into OYO?](https://www.moneycontrol.com/news/business/moneycontrol-research/oravel-stays-ipo-should-investors-check-into-oyo-14101383.html) | Moneycontrol | capital | nf03686c508 |
 | 2026-12-11 | 0 | [OYO parent raises Rs 1,507 crore from anchor investors; LIC, Singapore govt, Khazanah among buyers](https://www.moneycontrol.com/news/business/startup/oyo-parent-raises-rs-1-507-crore-from-anchor-investors-lic-singapore-govt-khazanah-among-buyers-14101382.html) | Moneycontrol | capital | nb7c165e0d9 |
-| 2026-12-11 | 0 | [OYO IPO: Rs 3,350-crore issue opens shortly for subscription; should you apply? 5 key factors to know](https://www.moneycontrol.com/news/business/ipo/oyo-ipo-rs-3-350-crore-issue-opens-shortly-for-subscription-should-you-apply-5-key-factors-to-know-14100999.html) | Moneycontrol | capital | n14e5215ffc |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 3 | [OYO shares surge 8%, stock up 31% from IPO listing price – What's driving the recent rally?](https://www.moneycontrol.com/news/business/markets/oyo-shares-surge-8-stock-up-31-from-ipo-listing-price-what-s-driving-the-recent-rally-14114545.html) | Moneycontrol | n4553e09285 |
 | 2026-12-28 | 3 | [OYO shares rally 7%, extend gains to 43% above IPO price. What's driving the surge?](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-rally-7-extend-gains-to-43-above-ipo-price-whats-driving-the-surge/articleshow/137097034.cms) | Economic Times | n4f2727b9e9 |
 | 2026-12-28 | 3 | [OYO share price jumps 11% to a fresh high, gains 47% from IPO price   Can the rally continue? What investors should know](https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html) | Mint | n9194f42be0 |
 | 2026-12-24 | 3 | [OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms) | Economic Times | ncf4e029d65 |
@@ -118,4 +119,3 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-12-10 | 0 | [OYO parent PRISM raises Rs 1,507 crore from Singapore's GIC, Malaysia's Khazanah, LIC in anchor round](https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-raises-rs-1-507-crore-from-singapore-s-gic-malaysia-s-khazanah-lic-in-anchor-round-14101202.html) | Moneycontrol | n11855d6b36 |
 | 2026-12-10 | 0 | [Oyo parent Prism is set to check into D-Street. Should investors stay?](https://www.livemint.com/market/ipo/oyo-ipo-prism-ipo-stock-market-investors-hotel-industry-india-11796882537365.html) | Mint | n06862ce198 |
 | 2026-12-10 | 0 | [OYO earns 80% of revenue outside India: What does a big global bet mean for investors?](https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-earns-80-of-revenue-outside-india-what-does-a-big-global-bet-mean-for-investors/articleshow/136612169.cms) | Economic Times | n3e1afbd1d1 |
-| 2026-12-09 | -1 | [OYO IPO: Key Risks, Opportunities and Investment Outlook](https://www.moneycontrol.com/mc-buzz/oyo-ipo-key-risks-opportunities-and-investment-outlook-article-14099970.html) | Moneycontrol | n7ce9565497 |

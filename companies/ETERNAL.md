@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 61 | 19 | 2 | 0.64 |
+| 2026-12 | 62 | 20 | 2 | 0.66 |
 | 2026-11 | 92 | 11 | 1 | 0.23 |
 | 2026-10 | 143 | 38 | 13 | 0.31 |
 | 2026-09 | 7 | 1 | 1 | 0.14 |
@@ -60,6 +60,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 2 | [BSE, Eternal, Adani Ports among 5 Nifty winners of 2026: Will the rally run out of steam?](https://www.businesstoday.in/markets/stocks/story/bse-eternal-adani-ports-among-5-nifty-winners-of-2026-will-the-rally-run-out-of-steam-576635-2026-12-31) | Business Today | n39cbef32ad |
 | 2026-12-31 | 0 | [Bengaluru resident bought 3,797 protein bars, Noida customer placed 2,922 orders: Blinkit reveals what India ordered in 2026](https://www.hindustantimes.com/trending/bengaluru-resident-bought-3-797-protein-bars-noida-customer-placed-2-922-orders-blinkit-reveals-what-india-ordered-in-2026-101798686268329.html) | Hindustan Times | nbd54a55f47 |
 | 2026-12-27 | 0 | [Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas](https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html) | Mint | n4411588fc0 |
 | 2026-12-27 | 0 | [Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms](https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece) | BusinessLine | nbe79c83d74 |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-02 | 0 | [Eternal opens enterprise AI platform Ether for external businesses](https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece) | BusinessLine | n458b6ee1fe |
 | 2026-12-02 | 0 | [Eternal opens in-house AI app-building platform Ether to enterprises](https://www.moneycontrol.com/news/business/startup/eternal-opens-in-house-ai-app-building-platform-ether-to-enterprises-14094386.html) | Moneycontrol | nf9acda07fb |
 | 2026-12-02 | 0 | [Eternal launches enterprise AI platform Ether for external businesses](https://economictimes.indiatimes.com/tech/artificial-intelligence/eternal-launches-enterprise-ai-platform-ether-for-external-businesses/articleshow/136381549.cms) | Economic Times | n95010c3969 |
-| 2026-12-02 | 1 | [Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for bluechip companies?](https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms) | Economic Times | n988ef7de5f |

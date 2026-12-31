@@ -6,13 +6,14 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 0 | 3 | -0.38 |
+| 2026-12 | 9 | 0 | 3 | -0.33 |
 | 2026-10 | 8 | 2 | 0 | 0.25 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [CreditAccess Grameen completes loan portfolio transactions worth Rs 455.82 crore in Q3 FY27](https://news.webindia123.com/news/Articles/Business/20261231/4538970.html) | webindia123.com | results | n6f58988887 |
 | 2026-12-16 | -1 | [CreditAccess Grameen shares drop 4% after interim Q3 business update. What went wrong in its Maharashtra market?](https://economictimes.indiatimes.com/markets/stocks/news/creditaccess-grameen-shares-drop-4-after-interim-q3-business-update-what-went-wrong-in-its-maharashtra-market/articleshow/136777575.cms) | Economic Times | results | nfc827d68aa |
 | 2026-10-26 | 1 | [CreditAccess Grameen: Q2 profit beats estimates, but Nomura flags asset quality risks](https://www.moneycontrol.com/news/business/stocks/creditaccess-grameen-q2-profit-beats-estimates-but-nomura-flags-asset-quality-risks-14060344.html) | Moneycontrol | results | n70d5796ecc |
 | 2026-10-23 | 0 | [CreditAccess Grameen Limited – Second Quarter FY26-27 Results](https://aninews.in/news/business/creditaccess-grameen-limited-8211-second-quarter-fy26-27-results20261023105533/) | aninews.in | results | nb0bd88a4a1 |
@@ -24,6 +25,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [CreditAccess Grameen completes loan portfolio transactions worth Rs 455.82 crore in Q3 FY27](https://news.webindia123.com/news/Articles/Business/20261231/4538970.html) | webindia123.com | n6f58988887 |
 | 2026-12-29 | 0 | [CreditAccess Grameen Ltd updates on Cyber Security Incident](https://www.equitybulls.com/news/381317/creditaccess-grameen-ltd-updates-cyber-security-incident) | equitybulls.com | n2031684132 |
 | 2026-12-29 | 0 | [CreditAccess Grameen shares in focus as lender flags cybersecurity incident amid a fresh wave of attacks](https://economictimes.indiatimes.com/markets/stocks/news/creditaccess-grameen-shares-in-focus-as-lender-flags-cybersecurity-incident-amid-a-fresh-wave-of-attacks/articleshow/137127119.cms) | Economic Times | nc5107b75c2 |
 | 2026-12-29 | -1 | [Cyberattack: CreditAccess Grameen, Bandhan Bank, Info Edge shares under pressure after flagging cybersecurity incidents; here's what companies said](https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html) | Moneycontrol | nf136893331 |

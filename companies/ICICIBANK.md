@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 52 | 6 | 9 | -0.12 |
+| 2026-12 | 56 | 6 | 9 | -0.11 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -60,6 +60,10 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ICICI Bank mobile app, internet banking face disruption amid spate of bank outages](https://www.moneycontrol.com/banking/icici-bank-mobile-app-internet-banking-face-disruption-amid-spate-of-bank-outages-article-14114663.html) | Moneycontrol | n7522aff4af |
+| 2026-12-31 | 0 | [ICICI Bank services down: app and login issues reported](https://dailypioneer.com/business/icici-bank-services-down-customers-report-app-and-login-problems) | dailypioneer.com | n8802f28687 |
+| 2026-12-31 | 0 | [ICICI Bank Hit by Outage as Internet Banking, Mobile App Go Down](https://www.deccanchronicle.com/business/companies/icici-bank-hit-by-outage-as-internet-banking-mobile-app-go-down-2018896) | deccanchronicle.com | n6883bffe41 |
+| 2026-12-31 | 0 | [ICICI Bank outage today: Customers report iMobile app issues- What happened on December 31?](https://www.livemint.com/industry/banking/icici-bank-outage-today-customers-report-imobile-app-issues-what-happened-on-december-31-11798712523652.html) | Mint | n2f839e8df6 |
 | 2026-12-31 | 0 | [ICICI Bank app down: Thousands of users say unable to login; share screenshot with message 'DDOS Attack Detected from …'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-thousands-of-users-say-unable-to-login-share-screenshot-with-message-ddos-attack-detected-from-/articleshow/137192747.cms) | Times of India | nf601c560d4 |
 | 2026-12-31 | 0 | [ICICI Bank customers report iMobile app, net banking issues amid fresh banking service disruption](https://www.businesstoday.in/latest/corporate/story/icici-bank-customers-report-imobile-app-net-banking-issues-amid-fresh-banking-service-disruption-576591-2026-12-31) | Business Today | n77a0bdbab9 |
 | 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
@@ -116,7 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-30 | 0 | [Zaggle Prepaid Ocean Services Ltd enters into agreement with ICICI Bank](https://www.equitybulls.com/news/379842/zaggle-prepaid-ocean-services-ltd-enters-into-agreement) | equitybulls.com | na77a8be27f |
 | 2026-11-30 | 1 | [ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings](https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-axis-bank-lead-bank-nifty-higher-ahead-of-rbi-fed-policy-meetings/article71759768.ece) | BusinessLine | na063a50372 |
 | 2026-11-29 | 0 | [Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets](https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html) | Mint | n71b4257978 |
-| 2026-11-28 | 0 | [December 2026 financial deadlines and rule changes: SBI, HDFC Bank, ICICI Bank credit card changes, NPS rules, ITR deadlines](https://economictimes.indiatimes.com/wealth/invest/december-2026-financial-deadlines-and-rule-changes-sbi-hdfc-bank-icici-bank-credit-card-changes-nps-rules-itr-deadlines/articleshow/136237769.cms) | Economic Times | n538d211b30 |
-| 2026-11-27 | -3 | [What is subvention scheme fraud? Why has SC directed HDFC Bank, ICICI Bank to sanction prosecution of officials](https://www.livemint.com/news/india/what-is-subvention-scheme-fraud-why-has-sc-directed-hdfc-bank-icici-bank-to-sanction-prosecution-of-officials-11795768632878.html) | Mint | nb89088fe3b |
-| 2026-11-27 | -3 | [Supreme Court Directs HDFC, ICICI Bank to Sanction Prosecution in Home Loan Subvention Fraud Case](https://www.rediff.com/business/report/supreme-court-directs-hdfc-icici-bank-to-sanction-prosecution-in-home-loan-subvention-fraud-case/20261127.htm) | rediff.com | n1a24023b7d |
-| 2026-11-27 | 0 | [Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy](https://www.livemint.com/market/stock-market-news/banking-stocks-hit-the-accelerator-nifty-bank-index-up-18-in-1-month-hdfc-bank-sbi-icici-bank-9-best-stocks-to-buy-11795758901361.html) | Mint | nea963cddef |

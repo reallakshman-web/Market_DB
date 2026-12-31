@@ -6,7 +6,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 1 | 0 | 2.00 |
+| 2026-12 | 2 | 1 | 0 | 1.00 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 9 | 2 | 0 | 0.33 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Property. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge](https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html) | Mint | n9ba8a04af7 |
 | 2026-12-10 | 2 | [AI data centre, power capex stocks Anant Raj, Hitachi Energy, others rally up to 5%. What's behind this?](https://economictimes.indiatimes.com/markets/stocks/news/ai-data-centre-power-capex-stocks-anant-raj-hitachi-energy-others-rally-up-to-5-whats-behind-this/articleshow/136611555.cms) | Economic Times | n61c13e3a8b |
 | 2026-11-13 | 1 | [ETMarkets Management Talk   From real estate to digital infrastructure: Anant Raj's 357 MW data centre growth roadmap](https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/etmarkets-management-talk-from-real-estate-to-digital-infrastructure-anant-rajs-357-mw-data-centre-growth-roadmap/articleshow/135789007.cms) | Economic Times | n5640ef00ca |
 | 2026-10-29 | 2 | [Anant Raj Reports 14% Q2FY27 Net Profit Growth to ₹156.49 Crore Amid Expansion Plans, ETTelecom](https://telecom.economictimes.indiatimes.com/news/internet/anant-raj-posts-14-rise-in-q2fy27-consolidated-net-profit-to-156-49-crore/135292199) | Economic Times | n09f1c341ce |

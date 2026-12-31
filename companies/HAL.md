@@ -6,7 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 55 | 20 | 1 | 0.73 |
+| 2026-12 | 56 | 21 | 1 | 0.75 |
 | 2026-11 | 40 | 15 | 5 | 0.55 |
 | 2026-10 | 38 | 10 | 2 | 0.29 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 2 | [India to get Super Sukhoi soon? Russia confirms talks to upgrade entire Su-30MKI fleet, how HAL plans to make frontline fighter deadlier](https://economictimes.indiatimes.com/news/defence/india-to-get-super-sukhoi-soon-russia-confirms-talks-to-upgrade-entire-su-30mki-fleet-how-hal-plans-to-make-frontline-fighter-deadlier/articleshow/137197748.cms) | Economic Times | target | n63ee96534a |
 | 2026-12-24 | 0 | [HAL shares: 4 upside catalysts for defence PSU stock in next 3 6 months; target price](https://www.businesstoday.in/markets/stocks/story/hal-shares-4-upside-catalysts-for-defence-psu-stock-in-next-3-6-months-target-price-575425-2026-12-24) | Business Today | target | n561da82737 |
 | 2026-12-22 | 0 | [Kotak Neo raises HAL target price; 'Buy' rating on Alivus Life; here's why](https://www.business-standard.com/markets/news/kotak-neo-raises-hal-target-price-buy-rating-on-alivus-life-here-s-why-126122200094_1.html) | Business Standard | target | nd5fadb265a |
 | 2026-12-21 | 3 | [Higher pace of aircraft deliveries to drive further upgrades for HAL](https://www.business-standard.com/markets/news/higher-pace-of-aircraft-deliveries-to-drive-further-upgrades-for-hal-126122101170_1.html) | Business Standard | target | n7cded85c2a |
@@ -54,12 +55,12 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-15 | 0 | [HDFC Defence Fund increase stake in HAL, Mazagon Dock, Bharat Electronics and 7 others in September](https://economictimes.indiatimes.com/mf/analysis/hdfc-defence-fund-increase-stake-in-hal-mazagon-dock-bharat-electronics-and-7-others-in-september/articleshow/134959691.cms) | Economic Times | deal | n46c996baa3 |
 | 2026-10-13 | -1 | [Top stocks to buy for short term: Experts bet on Netweb Tech, Motherson, HAL, 3 others - Target price, stop loss](https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-for-short-term-experts-bet-on-netweb-tech-motherson-hal-3-others-target-price-stop-loss-11791852623324.html) | Mint | target | n0bb72e21f9 |
 | 2026-10-12 | 0 | [BHEL, Cummins, HAL, Solar, BEL, Hitachi, L&T, BEML: Check fresh pric targets & Q2 previews](https://www.businesstoday.in/markets/stocks/story/bhel-cummins-hal-solar-industries-bel-hitachi-lt-ge-vernova-check-fresh-pric-targets-q2-previews-560981-2026-10-12) | Business Today | results | n0d5fc80087 |
-| 2026-10-11 | 0 | [Best defence stocks to buy: HAL, BEL, Azad among ICICI Securities' top picks ahead of Q2 2026 results](https://www.livemint.com/market/stock-market-news/best-defence-stocks-to-buy-hal-bel-azad-among-icici-securities-top-picks-ahead-of-q2-2026-results-11791696675731.html) | Mint | results | nc29edb1861 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 2 | [India to get Super Sukhoi soon? Russia confirms talks to upgrade entire Su-30MKI fleet, how HAL plans to make frontline fighter deadlier](https://economictimes.indiatimes.com/news/defence/india-to-get-super-sukhoi-soon-russia-confirms-talks-to-upgrade-entire-su-30mki-fleet-how-hal-plans-to-make-frontline-fighter-deadlier/articleshow/137197748.cms) | Economic Times | n63ee96534a |
 | 2026-12-30 | 2 | [Defence stocks: HAL, Mazagon, GRSE among 10 shares rally up to 2,400% in five years; should you buy?](https://www.businesstoday.in/markets/trending-stocks/story/defence-stocks-hal-mazagon-grse-among-10-shares-rally-up-to-2400-in-five-years-should-you-buy-576377-2026-12-30) | Business Today | n7c766f2569 |
 | 2026-12-30 | 0 | [HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL](https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html) | Mint | n48243e4a46 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
@@ -119,4 +120,3 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-30 | 2 | [Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs](https://www.business-standard.com/markets/news/defence-index-surges-5-in-two-days-hal-dynamatic-tech-hit-52-week-highs-126113000261_1.html) | Business Standard | n07186af9d5 |
 | 2026-11-29 | -1 | [HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov; check expected returns, stop loss, target price](https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html) | Mint | nb31d557dd7 |
 | 2026-11-28 | 2 | [Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom](https://www.livemint.com/market/stock-market-news/defence-stocks-set-for-fresh-rally-bel-solar-industries-hal-motilal-oswal-names-3-shares-to-buy-as-big-orders-loom-11795769903953.html) | Mint | na95135d2a9 |
-| 2026-11-27 | 2 | [BEML, Bharat Dynamics, GRSE, and HAL share price display buying interest. What's driving the rally?](https://www.indiainfoline.com/news/companies/beml-bharat-dynamics-grse-and-hal-share-price-display-buying-interest-whats-driving-the-rally) | indiainfoline.com | n3253fe62be |

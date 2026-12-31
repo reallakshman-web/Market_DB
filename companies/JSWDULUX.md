@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 1 | -0.50 |
 | 2026-11 | 13 | 3 | 5 | 0.00 |
 | 2026-10 | 6 | 3 | 0 | 1.17 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [JSW Dulux Sees ₹23.13 Crore Cut In GST Demand, Tax Dispute Remains Unresolved](https://www.freepressjournal.in/business/jsw-dulux-sees-2313-crore-cut-in-gst-demand-tax-dispute-remains-unresolved) | freepressjournal.in | regulator | nb9c37b2faf |
 | 2026-12-16 | 0 | [JSW Dulux CFO Appointment: JSW Dulux Appoints Ritesh Bhansali as CFO and Rahul Mahajan as Chief Business Officer, ETRetail](https://retail.economictimes.indiatimes.com/news/home-and-decor/paints/jsw-dulux-appoints-ritesh-bhansali-as-cfo/136786210) | Economic Times | management | n6b588204d1 |
 | 2026-11-29 | 0 | [JSW Dulux Penalised Rs 5.8 Lakh For Sebi Board Norms Violation](https://www.businessworld.in/article/jsw-dulux-penalised-rs-5-8-lakh-for-sebi-board-norms-violation-635744) | businessworld.in | regulator | n5c01f37e20 |
 | 2026-11-29 | -1 | [BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules](https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece) | BusinessLine | regulator | n8f29ac03b2 |
@@ -33,6 +34,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [JSW Dulux Sees ₹23.13 Crore Cut In GST Demand, Tax Dispute Remains Unresolved](https://www.freepressjournal.in/business/jsw-dulux-sees-2313-crore-cut-in-gst-demand-tax-dispute-remains-unresolved) | freepressjournal.in | nb9c37b2faf |
 | 2026-12-16 | 0 | [JSW Dulux CFO Appointment: JSW Dulux Appoints Ritesh Bhansali as CFO and Rahul Mahajan as Chief Business Officer, ETRetail](https://retail.economictimes.indiatimes.com/news/home-and-decor/paints/jsw-dulux-appoints-ritesh-bhansali-as-cfo/136786210) | Economic Times | n6b588204d1 |
 | 2026-11-29 | 0 | [JSW Dulux Penalised Rs 5.8 Lakh For Sebi Board Norms Violation](https://www.businessworld.in/article/jsw-dulux-penalised-rs-5-8-lakh-for-sebi-board-norms-violation-635744) | businessworld.in | n5c01f37e20 |
 | 2026-11-29 | -1 | [BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules](https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece) | BusinessLine | n8f29ac03b2 |

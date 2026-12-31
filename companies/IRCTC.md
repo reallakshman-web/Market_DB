@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 28 | 9 | 0 | 0.43 |
+| 2026-12 | 29 | 9 | 0 | 0.41 |
 | 2026-11 | 21 | 1 | 10 | -0.62 |
 | 2026-10 | 16 | 2 | 5 | -0.81 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -55,6 +55,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [3 Dhams, 11 Jyotirlingas, 10,000 km in 19 days: Inside IRCTC's ₹1.5 lakh pilgrimage package](https://www.businesstoday.in/india/story/3-dhams-11-jyotirlingas-10000-km-in-19-days-inside-irctcs-rs1-5-lakh-pilgrimage-package-576618-2026-12-31) | Business Today | nc3b0b9fbc3 |
 | 2026-12-31 | 0 | [IRCTC Announces Bharat Gaurav Trains Spiritual Odyssey, Offering Journey Covering 3 Dhams and 11 Jyotirlingas](https://news.webindia123.com/news/Articles/Business/20261231/4538849.html) | webindia123.com | n9895d8a1c1 |
 | 2026-12-31 | 1 | [IRCTC dividend alert! Last chance to buy railway stock for extra money   Check amount, record date, yield, returns](https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html) | Mint | n42f595c552 |
 | 2026-12-29 | 1 | [Indian Railway Catering and Tourism Corporation Ltd declares interim dividend of Rs. 6](https://www.equitybulls.com/news/381319/indian-railway-catering-tourism-corporation-ltd-declares) | equitybulls.com | ne9d339b15a |
@@ -114,4 +115,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-10-16 | 0 | [Man books IRCTC railway room for Rs 333, finds Indian toilet instead of Western; gets Rs 20,000 compensation](https://economictimes.indiatimes.com/news/new-updates/man-books-irctc-railway-room-for-rs-333-finds-indian-toilet-instead-of-western-gets-rs-20000-compensation/articleshow/134988407.cms) | Economic Times | nc8477c7dda |
 | 2026-10-16 | 0 | [IRCTC told to deposit Rs 50 crore for not passing on GST benefit](https://www.siasat.com/irctc-told-to-deposit-rs-50-crore-for-not-passing-on-gst-benefit-3559050/) | siasat.com | n577838b218 |
 | 2026-10-05 | 0 | [Delhi HC stays trial court order framing charges against Sujata Hotel in IRCTC-linked money laundering case](https://aninews.in/news/national/general-news/delhi-hc-stays-trial-court-order-framing-charges-against-sujata-hotel-in-irctc-linked-money-laundering-case20261005143225/) | aninews.in | n7ccdabad35 |
-| 2026-10-04 | 0 | [IRCTC money laundering case: Delhi court to announce charges against Lalu Prasad Yadav, others on Oct 30](https://www.hindustantimes.com/india-news/irctc-money-laundering-case-delhi-court-to-announce-charges-against-lalu-prasad-yadav-others-on-oct-30-101791076903807.html) | Hindustan Times | n3062e037d5 |

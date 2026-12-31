@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 111 | 20 | 2 | 0.38 |
+| 2026-12 | 112 | 21 | 2 | 0.38 |
 | 2026-11 | 43 | 23 | 2 | 1.14 |
 | 2026-10 | 76 | 43 | 1 | 1.29 |
 | 2026-09 | 8 | 4 | 0 | 1.25 |
@@ -15,6 +15,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [How SN Subrahmanyan grew L&T's overseas order book fivefold in five years](https://www.moneycontrol.com/news/business/how-sn-subrahmanyan-grew-l-t-s-overseas-order-book-fivefold-in-five-years-14114528.html) | Moneycontrol | order | n10c43c9864 |
 | 2026-12-22 | 0 | [L&T to Acquire Remaining 49% Stakes in L&T-MHI Boilers and Turbine Generators for ₹661.50 Crore](https://www.equitybulls.com/news/381079/l-t-acquire-remaining-49-stakes-l-t) | equitybulls.com | deal | n7e797d0312 |
 | 2026-12-17 | 0 | ['A great boss, teacher and mentor': L&T chairman SN Subrahmanyan recalls AM Naik's work ethic, discipline](https://www.businesstoday.in/latest/corporate/story/a-great-boss-teacher-and-mentor-lt-chairman-sn-subrahmanyan-recalls-am-naiks-work-ethic-discipline-573906-2026-12-17) | Business Today | management | na6f836209e |
 | 2026-12-17 | 0 | [Telangana Takes Over Hyderabad Metro Phase I, Assumes ₹13,600 Crore Debt from L&T, ETRealty](https://realty.economictimes.indiatimes.com/news/infrastructure/hyderabad-metro-phase-i-takeover-telangana-assumes-13600-crore-debt-state-manages-future-expansion/136807893) | Economic Times | capital | n0efe6e236b |
@@ -54,12 +55,12 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 | 2026-12-02 | 3 | [L&T wins major order for Bengaluru airport expansion; check stock reaction](https://www.businesstoday.in/markets/stocks/story/lt-wins-major-order-for-bengaluru-airport-expansion-check-stock-reaction-570702-2026-12-02) | Business Today | order | n75b3d876b7 |
 | 2026-12-01 | 3 | [In a pvt-public partnership, L&T wins order for building 2 corvettes from defence PSU GRSE for Navy](https://timesofindia.indiatimes.com/defence/news/in-a-pvt-public-partnership-lt-wins-order-for-building-2-corvettes-from-defence-psu-grse-for-navy/articleshow/136341552.cms) | Times of India | order | n2188c9d82c |
 | 2026-12-01 | 3 | [L&T bags up to ₹15,000 crore order to build 2 next-gen Navy corvettes](https://www.hindustantimes.com/india-news/lt-bags-up-to-15-000-crore-order-to-build-2-next-gen-navy-corvettes-101796129017241.html) | Hindustan Times | order | n199b3cc6af |
-| 2026-12-01 | 3 | [L&T wins mega GRSE orders for two Navy corvettes; Bernstein sees 13% upside](https://www.businesstoday.in/markets/stocks/story/lt-wins-mega-grse-orders-for-two-navy-corvettes-bernstein-sees-13-upside-570456-2026-12-01) | Business Today | order | n9c80f6dd46 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [How SN Subrahmanyan grew L&T's overseas order book fivefold in five years](https://www.moneycontrol.com/news/business/how-sn-subrahmanyan-grew-l-t-s-overseas-order-book-fivefold-in-five-years-14114528.html) | Moneycontrol | n10c43c9864 |
 | 2026-12-29 | 0 | [L&T's Vyoma.AI unveils LTN Compute with NVIDIA](https://www.equitybulls.com/news/381295/l-t-s-vyoma-ai-unveils-ltn-compute) | equitybulls.com | n927f5e9e29 |
 | 2026-12-29 | 0 | [How L&T And NVIDIA Are Building India's AI Computing Future](https://www.rediff.com/business/report/lt-arm-unveils-nvidia-backed-ai-platform-plans-ai-factory/20261228.htm) | rediff.com | nb8d66c56ef |
 | 2026-12-28 | 0 | [L&T, NVIDIA join hands to build gigawatt-scale AI factory in India](https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece) | The Hindu | na7102ece6e |
@@ -119,4 +120,3 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 | 2026-12-16 | 0 | [L&T's chairman emeritus AM Naik dies aged 84](https://www.moneycontrol.com/news/business/companies/l-t-s-chairman-emeritus-am-naik-dies-aged-84-14105456.html) | Moneycontrol | n9cc7bde134 |
 | 2026-12-16 | 1 | [Hope AI investments will improve profits going forward: L&T CMD](https://www.business-standard.com/industry/news/hope-ai-investments-will-improve-profits-going-forward-l-t-cmd-126121600869_1.html) | Business Standard | nf0c5aee6a9 |
 | 2026-12-16 | 0 | [Larsen & Toubro's AI Strategy: Boosting Profits And Efficiency](https://www.rediff.com/business/report/lt-cmd-hopes-ai-investments-will-improve-profits/20261216.htm) | rediff.com | n991aff6178 |
-| 2026-12-16 | 0 | [Telangana govt completes Rs 1,461-crore takeover of Hyderabad Metro from L&T](https://www.moneycontrol.com/news/india/telangana-govt-completes-rs-1-461-crore-takeover-of-hyderabad-metro-from-l-t-14105246.html) | Moneycontrol | n5b8befa1f5 |

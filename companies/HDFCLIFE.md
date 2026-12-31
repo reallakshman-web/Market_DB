@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 1 | 1 | 0.00 |
+| 2026-12 | 10 | 1 | 1 | 0.00 |
 | 2026-11 | 13 | 5 | 1 | 0.46 |
 | 2026-10 | 13 | 7 | 0 | 0.69 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [HDFC Life Faces ₹254.87 Crore GST Demand, Insurer To Challenge Tax Order Before Appellate Authority](https://www.freepressjournal.in/business/hdfc-life-faces-25487-crore-gst-demand-insurer-to-challenge-tax-order-before-appellate-authority) | freepressjournal.in | regulator | nbf7615b4c6 |
 | 2026-12-15 | -1 | [Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/sun-pharma-eicher-motors-hdfc-life-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11797333618902.html) | Mint | target | ne532054588 |
 | 2026-12-07 | 0 | [Remembering Kaku Nakhate: A Leader, Mentor and Friend by HDFC Life Insurance MD and CEO Vibha Padalkar](https://www.thehindubusinessline.com/money-and-banking/remembering-kaku-nakhate-a-leader-mentor-and-friend-by-hdfc-life-insurance-md-ceo-vibha-padalkar/article71784245.ece) | BusinessLine | management | nb22f7736c4 |
 | 2026-11-16 | 1 | [HDFC Life Approves Rs 500 Cr Fundraise Through Subordinated NCD Issue](https://www.businessworld.in/article/hdfc-life-approves-rs-500-cr-fundraise-through-subordinated-ncd-issue-633882) | businessworld.in | capital | n1c1aba3c38 |
@@ -29,6 +30,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [HDFC Life Faces ₹254.87 Crore GST Demand, Insurer To Challenge Tax Order Before Appellate Authority](https://www.freepressjournal.in/business/hdfc-life-faces-25487-crore-gst-demand-insurer-to-challenge-tax-order-before-appellate-authority) | freepressjournal.in | nbf7615b4c6 |
 | 2026-12-16 | 0 | [Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html) | Moneycontrol | n12ad0539db |
 | 2026-12-15 | -1 | [Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar](https://www.livemint.com/market/stock-market-news/sun-pharma-eicher-motors-hdfc-life-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11797333618902.html) | Mint | ne532054588 |
 | 2026-12-14 | 0 | [GIFT Nifty up 71 points; Wipro, Cupid, BHEL, HDFC Life, Welspun Corp among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-71-points-wipro-cupid-bhel-hdfc-life-welspun-corp-among-top-stocks-in-focus-572989-2026-12-14) | Business Today | nc82e89f4c9 |

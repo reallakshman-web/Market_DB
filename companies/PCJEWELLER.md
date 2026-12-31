@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 24 | 12 | 4 | 0.54 |
+| 2026-12 | 25 | 12 | 5 | 0.40 |
 | 2026-11 | 7 | 1 | 6 | -1.14 |
 | 2026-10 | 37 | 27 | 3 | 1.68 |
 | 2026-09 | 8 | 7 | 0 | 2.13 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -3 | [Cupid crash rattles TFCI, PC Jeweller, V2 Retail and Baazar Style as stocks tumble up to 37% in 2 days. What's the Halwasiya link?](https://economictimes.indiatimes.com/markets/stocks/news/cupid-crash-rattles-tfci-pc-jeweller-v2-retail-and-baazar-style-as-stocks-tumble-up-to-37-in-2-days-whats-the-halwasiya-link/articleshow/137189244.cms) | Economic Times | n6c1a48d005 |
 | 2026-12-29 | 1 | [PC Jeweller shares rise 2% as Rs 480 crore QIP opens, second in less than a month](https://economictimes.indiatimes.com/markets/stocks/news/pc-jeweller-shares-rise-2-as-rs-480-crore-qip-opens-second-in-less-than-a-month/articleshow/137129376.cms) | Economic Times | nfcb4e4b41f |
 | 2026-12-29 | 1 | [PC Jeweller shares gain 2% as QIP issue opens; key details](https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-gain-2-after-qip-issue-opens-at-rs13-41-floor-price-key-details-576089-2026-12-29) | Business Today | n92e9220e20 |
 | 2026-12-29 | 1 | [PC Jeweller shares rise over 2% as company launches Rs 480-crore QIP at Rs 13.41 floor price](https://www.moneycontrol.com/news/business/markets/pc-jeweller-shares-rise-over-2-as-company-launches-rs-480-crore-qip-at-rs-13-41-floor-price-14112794.html) | Moneycontrol | n7973a4f005 |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-10-16 | 1 | [PC Jeweller stock jumps 11% after Cupid promoter Halwasiya buys shares worth ₹70 cr](https://www.thehindubusinessline.com/markets/stock-markets/pc-jeweller-stock-jumps-11-after-cupid-promoter-halwasiya-buys-shares-worth-70-cr/article71592389.ece) | BusinessLine | n109dd0ee82 |
 | 2026-10-16 | 0 | [Aditya Kumar Halwasiya Acquires PC Jeweller Shares Worth Rs 73.59 Crore, ETRetail](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/aditya-kumar-halwasiya-acquires-5-10-crore-pc-jeweller-shares-for-rs-73-59-crore/134990317) | Economic Times | n5fb2a02c1c |
 | 2026-10-16 | 3 | [PC Jeweller shares hit 52 week high; stock jumps 75% YTD; what analysts say](https://www.businesstoday.in/markets/stocks/story/pc-jeweller-shares-hit-52-week-high-stock-jumps-75-ytd-what-analysts-say-562142-2026-10-16) | Business Today | na304fb0fe7 |
-| 2026-10-16 | 2 | [PC Jeweller, Shanti Gold & other jewellery stocks rally up to 10%. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/shanti-gold-pc-jeweller-other-jewellery-stocks-rally-up-to-10-as-gold-etf-fof-subscriptions-face-curbs/articleshow/134983846.cms) | Economic Times | n21edafbeaa |

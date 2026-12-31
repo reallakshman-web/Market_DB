@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 70 | 14 | 15 | -0.04 |
+| 2026-12 | 71 | 15 | 15 | -0.03 |
 | 2026-11 | 65 | 19 | 11 | 0.17 |
 | 2026-10 | 74 | 24 | 11 | 0.30 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock](https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html) | Mint | results | nf3ef61477f |
 | 2026-12-24 | 0 | [Nuclear fusion startup Pranos in early talks with Premji Invest, Paytm founder's family office to raise ₹100 crore](https://www.livemint.com/companies/start-ups/nuclear-fusion-startup-pranos-in-early-talks-with-premji-invest-vss-family-office-to-raise-100-crore-11798099577241.html) | Mint | capital | n548e68b39e |
 | 2026-12-21 | 0 | [NCLT rejects Paytm's insolvency plea against WinZO](https://www.medianama.com/2026/12/223-nclt-rejects-paytm-insolvency-plea-against-winzo/) | medianama.com | regulator | n89e3174ae7 |
 | 2026-12-19 | -3 | [NCLT dismisses Paytm's Rs 3.62-crore insolvency plea against WinZO over pre-existing dispute](https://www.moneycontrol.com/news/business/nclt-dismisses-paytm-s-rs-3-62-crore-insolvency-plea-against-winzo-over-pre-existing-dispute-14107667.html) | Moneycontrol | regulator | n801f21605f |
@@ -54,12 +55,12 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-12-01 | 1 | [Paytm block deal: Vijay Shekhar Sharma-linked Resilient likely to sell 2% stake worth Rs 2,222 crore](https://www.moneycontrol.com/technology/paytm-block-deal-vijay-shekhar-sharma-linked-resilient-likely-to-sell-2-stake-worth-rs-2-222-crore-floor-price-set-at-3-5-percent-discount-article-14093225.html) | Moneycontrol | deal, owners | n267a6b5271 |
 | 2026-12-01 | 0 | [Global tech curbs cannot stop countries from developing technology, says Paytm CEO Vijay Shekhar Sharma](https://aninews.in/news/business/global-tech-curbs-cannot-stop-countries-from-developing-technology-says-paytm-ceo-vijay-shekhar-sharma20261201142152/) | aninews.in | management | ncc7dc5aed9 |
 | 2026-11-27 | -1 | [Uncertainty over initial investment choices drives demat inactivity: Paytm Money CEO](https://aninews.in/news/business/uncertainty-over-initial-investment-choices-drives-demat-inactivity-paytm-money-ceo20261127140813/) | aninews.in | management | n71c8f0e7d8 |
-| 2026-11-20 | 1 | [Paytm To Acquire 19.1% Stake In Singapore's CardUp To Expand Global Payments Business](https://www.freepressjournal.in/business/paytm-to-acquire-191-stake-in-singapores-cardup-to-expand-global-payments-business) | freepressjournal.in | deal | naf4eb20ca1 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock](https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html) | Mint | nf3ef61477f |
 | 2026-12-31 | 0 | [F&O Radar: Long Call Butterfly Spread strategy for Paytm shares this week](https://economictimes.indiatimes.com/markets/options/fo-radar-long-call-butterfly-spread-strategy-for-paytm-shares-this-week/articleshow/137190724.cms) | Economic Times | ne3c5d30b36 |
 | 2026-12-25 | 0 | [PhonePe, Google Pay, Paytm dominate UPI: Can banks win back customers with in app rewards in 2027?](https://www.businesstoday.in/personal-finance/story/phonepe-google-pay-paytm-dominate-upi-can-banks-win-back-customers-with-in-app-rewards-in-2027-575157-2026-12-22) | Business Today | n3cdfebd3d7 |
 | 2026-12-24 | 0 | [PhonePe vs Paytm: Why the next fintech battle could be fought over lending rather than payments](https://www.businesstoday.in/industry/story/phonepe-vs-paytm-why-the-next-fintech-battle-could-be-fought-over-lending-rather-than-payments-575591-2026-12-24) | Business Today | nde2e19d252 |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-12-02 | 0 | [Paytm, Meesho, Lenskart shares see Rs 5,965 crore worth block deals; seller details](https://www.businesstoday.in/markets/stocks/story/paytm-meesho-lenskart-shares-see-rs-5965-crore-worth-block-deals-seller-details-570634-2026-12-02) | Business Today | n8318bc45f9 |
 | 2026-12-02 | 0 | [Warren Buffett passes away   From Ajit Jain to Paytm investment: A look at the billionaire investor's India connect](https://www.businesstoday.in/latest/corporate/story/warren-buffett-passes-away-from-ajit-jain-to-paytm-investment-a-look-at-the-billionaire-investors-india-connect-570629-2026-12-02) | Business Today | n4681090ae6 |
 | 2026-12-02 | 0 | [Price Action: Paytm shares fall 3% on block deal; Steamhouse India gains 5% on contract win](https://www.moneycontrol.com/news/business/stocks/price-action-paytm-shares-down-3-on-block-deal-steamhouse-india-rises-5-on-contract-win-14093391.html) | Moneycontrol | nc92878b417 |
-| 2026-12-02 | 0 | [Warren Buffett saw huge opportunities in India. Why did Berkshire Hathaway largely stay away, barring Paytm?](https://www.moneycontrol.com/news/business/markets/warren-buffett-saw-huge-opportunities-in-india-why-did-berkshire-hathaway-largely-stay-away-barring-paytm-14093490.html) | Moneycontrol | nc21513cd0a |

@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 27 | 7 | 0 | 0.37 |
+| 2026-12 | 28 | 7 | 0 | 0.36 |
 | 2026-11 | 42 | 5 | 12 | -0.19 |
 | 2026-10 | 38 | 7 | 0 | 0.29 |
 | 2026-09 | 6 | 3 | 0 | 0.67 |
@@ -57,6 +57,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Vodafone Idea: Telcos Get 26.9 Lakh Spam Complaints in 7 Months; 67,561 Resources Disconnected, ETTelecom](https://telecom.economictimes.indiatimes.com/news/policy/telcos-receive-26-9-lakh-spam-complaints-in-seven-months-over-67500-resources-disconnected-pemmasani/137189335) | Economic Times | ncada52e463 |
 | 2026-12-28 | 0 | [Airtel and Vodafone Idea Add Active Subscribers in November as Jio Growth Slows: Jefferies, ETTelecom](https://telecom.economictimes.indiatimes.com/news/industry/bharti-airtel-vodafone-idea-add-active-subscribers-in-november-2026-jefferies/137104752) | Economic Times | nc5d3da277f |
 | 2026-12-28 | 0 | [Vodafone Idea, Bharti Airtel, Jio Platforms shares: Jefferies shares targets post November subscriber data](https://www.businesstoday.in/markets/stocks/story/vodafone-idea-bharti-airtel-jio-platforms-shares-jefferies-shares-targets-post-november-subscriber-data-575854-2026-12-28) | Business Today | na835731fea |
 | 2026-12-20 | 0 | [Jio, Airtel and Vi eye 20% tariff hikes: Will unlimited 5G come to an end in 2027? What users should know](https://www.livemint.com/industry/telecom/jio-airtel-and-vi-eye-20-tariff-hikes-will-unlimited-5g-come-to-an-end-in-2027-what-users-should-know-11797703138146.html) | Mint | n362b681eac |
@@ -116,4 +117,3 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-12 | 3 | [Vi bets on network expansion as subscriber gains improve, capex picks up](https://economictimes.indiatimes.com/industry/telecom/telecom-news/vi-bets-on-network-expansion-as-subscriber-gains-improve-capex-picks-up/articleshow/135772143.cms) | Economic Times | n1dac39a733 |
 | 2026-11-12 | -1 | [Vodafone Idea Q2 loss widens 8% YoY to Rs 5,975 crore; revenue rises 6.2% to Rs 11,884 crore](https://www.moneycontrol.com/news/business/vodafone-idea-q2-loss-widens-8-yoy-to-rs-5-975-crore-revenue-rises-6-2-to-rs-11-884-crore-14078471.html) | Moneycontrol | na581de4f64 |
 | 2026-11-12 | 0 | [Vodafone Idea Q2 results: Earnings preview, consensus target, what to watch](https://www.businesstoday.in/markets/stocks/story/vodafone-idea-q2-results-earnings-preview-consensus-target-what-to-watch-567023-2026-11-12) | Business Today | n86624a2a9e |
-| 2026-11-12 | 0 | [Q2 Results LIVE: HAL, Vodafone Idea, Ola Electric among key firms to declare their September quarter earnings today](https://www.moneycontrol.com/news/business/earnings/q2-results-2026-live-updates-vodafone-idea-hal-rvnl-irctc-hitachi-india-alkem-labs-oil-india-nmdc-q2-earnings-nov-12-liveblog-14078051.html) | Moneycontrol | ne72eae6f07 |

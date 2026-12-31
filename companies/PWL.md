@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 4 | 1 | 0.25 |
+| 2026-12 | 13 | 4 | 1 | 0.23 |
 | 2026-11 | 15 | 10 | 0 | 1.67 |
 | 2026-10 | 8 | 3 | 0 | 0.38 |
 
@@ -34,6 +34,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [PhysicsWallah to buy up to 65.85% of SmartSchool](https://www.medianama.com/2026/12/223-physicswallah-smartschool-expand-k-12/) | medianama.com | n097dae1964 |
 | 2026-12-30 | 1 | [What is PhysicsWallah building in Noida on a 19 acre plot? Inside its ₹330 crore UP government-backed expansion](https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html) | Mint | nb5723fc8ec |
 | 2026-12-30 | 1 | [PhysicsWallah shares jump 5% as edtech firm announces to acquire 65.85% stake in SmartSchool Education](https://www.moneycontrol.com/news/business/markets/physicswallah-shares-jump-5-as-edtech-firm-announces-to-acquire-65-85-stake-in-smartschool-education-14113587.html) | Moneycontrol | n1e2f40e673 |
 | 2026-12-11 | 0 | [Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO](https://www.livemint.com/companies/people/who-is-puneet-kala-physicswallah-appoints-former-atlassian-swiggy-executive-as-cto-11796968492838.html) | Mint | n7386f4dcd1 |
