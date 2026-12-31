@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 51 | 14 | 4 | 0.24 |
+| 2026-12 | 53 | 14 | 4 | 0.23 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [SMBC to become Yes Bank's promoter with 62% stake](https://dailypioneer.com/business/smbc-to-become-yes-banks-promoter-with-62-stake) | dailypioneer.com | deal, owners | naa08b8b617 |
 | 2026-12-30 | 0 | [Japan's SMBC To Acquire 62% in Yes Bank, In Rs 69928 Crore Deal](https://www.deccanchronicle.com/nation/japans-smbc-to-acquire-62-in-yes-bank-in-rs-69928-crore-deal-2018732) | deccanchronicle.com | deal | nd6b1075369 |
 | 2026-12-30 | 0 | [SMBC to invest $5.7 bn in Yes Bank, take controlling stake](https://www.vccircle.com/smbcto-invest-5-7-bn-in-yes-bank-take-controlling-stake) | vccircle.com | deal | n43154e4bb2 |
 | 2026-12-30 | 0 | [Yes Bank stake: SMBC to acquire 62 pc stake for Rs 53,180 cr](https://www.deccanherald.com/business/companies/smbc-to-become-yes-bank-promoter-by-acquiring-62-stake-to-infuse-rs-53180-cr-4272353) | deccanherald.com | deal | na2196c60d7 |
@@ -53,12 +54,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-09 | 0 | [Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027](https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html) | Moneycontrol | regulator | n3e59d8d74b |
 | 2026-11-21 | 0 | [Centre Moves Supreme Court Seeking Review Of Yes Bank's ₹8,415 Crore AT-1 Bond Write-Off Verdict](https://www.freepressjournal.in/business/centre-moves-supreme-court-seeking-review-of-yes-banks-8415-crore-at-1-bond-write-off-verdict) | freepressjournal.in | regulator | nd525d4d858 |
 | 2026-11-20 | 0 | [Centre moves Supreme Court seeking review of Yes Bank AT-1 bond ruling](https://www.moneycontrol.com/news/business/banks/centre-moves-supreme-court-seeking-review-of-yes-bank-at-1-bond-ruling-14085842.html) | Moneycontrol | regulator | n3acf356d8d |
-| 2026-11-20 | 0 | [Centre moves review plea in Supreme Court against Yes Bank AT-1 bond ruling](https://www.livemint.com/companies/news/yes-bank-at-1-bond-supreme-court-ruling-review-plea-rbi-11795178486440.html) | Mint | regulator | nd4f1f26ccd |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html) | Mint | n05bc87f68d |
+| 2026-12-31 | 0 | [SMBC to become Yes Bank's promoter with 62% stake](https://dailypioneer.com/business/smbc-to-become-yes-banks-promoter-with-62-stake) | dailypioneer.com | naa08b8b617 |
 | 2026-12-31 | 0 | [Yes Bank-SMBC deal: What investors need to know - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/yes-bank-smbc-deal-what-investors-need-to-know/article71873724.ece) | BusinessLine | nfbfee92c6d |
 | 2026-12-30 | 0 | [Japan's SMBC To Acquire 62% in Yes Bank, In Rs 69928 Crore Deal](https://www.deccanchronicle.com/nation/japans-smbc-to-acquire-62-in-yes-bank-in-rs-69928-crore-deal-2018732) | deccanchronicle.com | nd6b1075369 |
 | 2026-12-30 | 0 | [SMBC to invest $5.7 bn in Yes Bank, take controlling stake](https://www.vccircle.com/smbcto-invest-5-7-bn-in-yes-bank-take-controlling-stake) | vccircle.com | n43154e4bb2 |
@@ -117,5 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-21 | 0 | [YES BANK and novio launch Dual Credit Card, bringing Mastercard and RuPay on a single shared credit limit](https://aninews.in/news/business/yes-bank-and-novio-launch-dual-credit-card-bringing-mastercard-and-rupay-on-a-single-shared-credit-limit20261121121746/) | aninews.in | n331fc03c9d |
 | 2026-11-21 | 0 | [Finance ministry seeks review of SC's Yes Bank AT-1 bond ruling](https://economictimes.indiatimes.com/industry/banking/finance/banking/finance-ministry-seeks-review-of-scs-yes-bank-at-1-bond-ruling/articleshow/136038138.cms) | Economic Times | n6b553f8446 |
 | 2026-11-20 | 0 | [Centre moves Supreme Court seeking review of Yes Bank AT-1 bond ruling](https://www.moneycontrol.com/news/business/banks/centre-moves-supreme-court-seeking-review-of-yes-bank-at-1-bond-ruling-14085842.html) | Moneycontrol | n3acf356d8d |
-| 2026-11-20 | 0 | [Centre moves review plea in Supreme Court against Yes Bank AT-1 bond ruling](https://www.livemint.com/companies/news/yes-bank-at-1-bond-supreme-court-ruling-review-plea-rbi-11795178486440.html) | Mint | nd4f1f26ccd |
-| 2026-11-20 | 0 | [Yes Bank bondholders seek clarity from RBI on its plea against SC order](https://www.livemint.com/industry/banking/yes-bank-at-1-bondholders-rbi-letter-supreme-court-order-11795103269964.html) | Mint | n5a646b0a51 |

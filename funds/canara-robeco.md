@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 1 | -1.00 |
+| 2026-12 | 2 | 0 | 1 | -0.50 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 4 | 2 | 0 | 0.50 |
 
@@ -14,6 +14,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Daily Voice: Canara Robeco AMC's CIO bets on large private banks, new-age firms for 2027](https://www.moneycontrol.com/news/business/markets/daily-voice-canara-robeco-amc-s-cio-bets-on-large-private-banks-new-age-firms-and-export-oriented-specialised-manufacturing-for-2027-14114134.html) | Moneycontrol | n4ae86443ac |
 | 2026-12-11 | -1 | [Canara Robeco Infrastructure Fund turns ₹10,000 monthly SIP into ₹1.31 crore in 21 years: Returns, risks explained](https://www.livemint.com/money/personal-finance/canara-robeco-infrastructure-fund-turns-10-000-monthly-sip-into-1-31-crore-in-21-years-returns-risks-explained-11797000906900.html) | Mint | n5a02712e7e |
 | 2026-11-30 | 0 | [Canara Robeco Mutual Fund opens NFO for new hedged arbitrage fund. Check deadline & details](https://www.businesstoday.in/personal-finance/investment/story/canara-robeco-mutual-fund-opens-nfo-for-new-hedged-arbitrage-fund-check-deadline-details-570270-2026-11-30) | Business Today | ne70c4bce78 |
 | 2026-11-30 | 0 | [NFO Alert: Canara Robeco Mutual Fund launches arbitrage fund](https://economictimes.indiatimes.com/mf/mf-news/nfo-alert-canara-robeco-mutual-fund-launches-arbitrage-fund/articleshow/136289521.cms) | Economic Times | n771eccf11e |

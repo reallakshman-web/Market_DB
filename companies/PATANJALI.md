@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 46 | 27 | 14 | 0.67 |
+| 2026-12 | 47 | 27 | 15 | 0.64 |
 | 2026-11 | 17 | 4 | 6 | -0.18 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [Patanjali Foods stock sinks 23% amid concerns over buyback](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-stock-sinks-23-amid-concerns-over-buyback/articleshow/137185792.cms) | Economic Times | payout | nc4d644e69a |
 | 2026-12-30 | -2 | [Patanjali Foods shares plunge 26% as buyback uncertainty weighs on investor sentiment](https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30) | Business Today | payout | n61b615c2b9 |
 | 2026-12-21 | 1 | [Patanjali Foods shares fall 5% as company revisits ₹965 crore buyback terms](https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html) | Business Standard | payout | ncc2410a4bd |
 | 2026-12-21 | 2 | [Patanjali Foods buyback: Stock slides 5% as board to review terms on January 4](https://www.businesstoday.in/markets/stocks/story/patanjali-foods-buyback-stock-slides-5-as-board-to-review-terms-on-january-4-574665-2026-12-21) | Business Today | payout | ne21719e8ad |
@@ -54,12 +55,12 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-12-04 | -2 | [Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch](https://www.thehindubusinessline.com/companies/patanjali-foods-vanaspati-sample-found-unsafe-in-kolkata-fssai-bans-sale-of-one-batch/article71776927.ece) | BusinessLine | regulator | ne531378d48 |
 | 2026-11-26 | 1 | [Patanjali Foods Declares Second Interim Dividend of Rs. 1.25 Per Share for FY 2026-27](https://www.equitybulls.com/news/379695/patanjali-foods-declares-second-interim-dividend-rs-1) | equitybulls.com | payout | ne5417032d9 |
 | 2026-11-26 | 1 | [Patanjali Foods declares second interim dividend of Rs 1.25 per share; sets Dec 11 as record date](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-declares-second-interim-dividend-of-rs-1-25-per-share-sets-dec-11-as-record-date/articleshow/136190643.cms) | Economic Times | payout | n1f84f8f873 |
-| 2026-11-21 | -2 | [Patanjali Foods faces fresh cow ghee safety action as Madhya Pradesh bans sale of one batch. Details inside](https://www.livemint.com/companies/news/patanjali-foods-faces-fresh-cow-ghee-safety-action-as-madhya-pradesh-bans-sale-of-one-batch-details-inside-11795268582196.html) | Mint | regulator | n67a04c8f26 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Patanjali Foods stock sinks 23% amid concerns over buyback](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-stock-sinks-23-amid-concerns-over-buyback/articleshow/137185792.cms) | Economic Times | nc4d644e69a |
 | 2026-12-30 | -2 | [Market Sell-Off: 57 BSE 500 Stocks Hit 52-Week Lows; Patanjali Foods Plummets 26%](https://dailypioneer.com/business/57-bse-500-stocks-hit-52-week-lows-as-market-sell-off-deepens-patanjali-foods-crashes-26) | dailypioneer.com | n82cf22869c |
 | 2026-12-30 | -3 | [Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this dip?](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-tank-20-after-nearly-3-crore-shares-worth-rs-780-crore-change-hands-buy-this-dip/articleshow/137162202.cms) | Economic Times | n8ca4e38aef |
 | 2026-12-30 | -3 | [Patanjali Foods Shares Crash Over 23% To Hit 52-Week Low, Know What's Behind The Record Fall?](https://www.freepressjournal.in/business/patanjali-foods-shares-crash-over-23-to-hit-52-week-low-know-whats-behind-the-record-fall) | freepressjournal.in | n85453a8c3f |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-14 | -2 | [Patanjali Foods Q2 profit tanks 19 pc to Rs 420 crore](https://ianslive.in/patanjali-foods-q2-profit-falls-188-pc-to-rs-420-crore--20261114153411) | ianslive.in | n7bb18fcb0d |
 | 2026-11-14 | -1 | [Patanjali Foods Q2 Results: Net profit falls 19% YoY to Rs 420 crore, revenue rises 16%](https://economictimes.indiatimes.com/markets/stocks/earnings/patanjali-foods-q2-results-net-profit-falls-19-yoy-to-rs-420-crore-revenue-rises-16/articleshow/135829006.cms) | Economic Times | nbcefa251b6 |
 | 2026-11-04 | 0 | [Megamont Sells 250 MT of Soyabean Oil Worth Rs. 3.64 Crores to Patanjali Foods](https://www.equitybulls.com/news/378508/megamont-sells-250-mt-of-soyabean-oil-worth-rs-3-64-crores-to-patanjali-foods) | equitybulls.com | nc45bd6bba3 |
-| 2026-11-04 | 0 | [Patanjali Foods Under Scrutiny as FDA Tests Cow Ghee Samples, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/fda-collects-samples-of-patanjali-cow-ghee-for-laboratory-testing/135519022) | Economic Times | ncee83bd31a |

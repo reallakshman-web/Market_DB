@@ -12,7 +12,7 @@ Stories and average tone cover the 90 days up to 2026-12-31.
 | [Bandhan Mutual Fund](bandhan.md) | 5 | -0.20 |
 | [Bank of India Mutual Fund](bank-of-india.md) | 1 | 0.00 |
 | [Baroda BNP Paribas Mutual Fund](baroda-bnp-paribas.md) | 7 | -0.29 |
-| [Canara Robeco Mutual Fund](canara-robeco.md) | 7 | 0.14 |
+| [Canara Robeco Mutual Fund](canara-robeco.md) | 8 | 0.13 |
 | [Capitalmind Mutual Fund](capitalmind.md) | 1 | 2.00 |
 | [DSP Mutual Fund](dsp.md) | 13 | 0.00 |
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |

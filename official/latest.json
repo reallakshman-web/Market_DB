@@ -2,6 +2,13 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64289",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Money Market Operations as on December 30, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
+  },
+  {
    "id": "rbi64288",
    "day": "2026-12-30",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Ministry of Finance",
    "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349878&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349810",
-   "day": "2026-12-15",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "PRESS NOTE ON PERIODIC LABOUR FORCE SURVEY (PLFS) MONTHLY BULLETIN NOVEMBER, 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349810&lang=1&reg=20"
   }
  ]
 }

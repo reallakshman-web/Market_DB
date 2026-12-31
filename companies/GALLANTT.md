@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 0 | 0.00 |
 | 2026-11 | 2 | 1 | 0 | 0.50 |
 | 2026-10 | 3 | 2 | 0 | 1.33 |
 
@@ -23,6 +23,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
 | 2026-12-30 | 0 | [Gallantt Ispat Ltd selected by Ministry of Coal under Financial Incentive Scheme](https://www.equitybulls.com/news/381405/gallantt-ispat-ltd-selected-ministry-coal-under-financial) | equitybulls.com | na55ca580bc |
 | 2026-12-01 | 0 | [Gallantt Ispat Commences Commercial Operations of Expanded Capacities at Gorakhpur Unit](https://www.equitybulls.com/news/379958/gallantt-ispat-commences-commercial-operations-expanded) | equitybulls.com | n819b2bd586 |
 | 2026-11-20 | 0 | [TPG-backed Newquest sells Rs 115-crore Shadowfax stake; Gallantt Ispat promoter offloads 0.66%](https://www.moneycontrol.com/news/business/markets/tpg-backed-newquest-sells-rs-115-crore-shadowfax-stake-gallantt-ispat-promoter-offloads-0-66-14085871.html) | Moneycontrol | nbbbb5f431e |

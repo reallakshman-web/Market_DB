@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 4 | 0 | 0.45 |
+| 2026-12 | 13 | 4 | 0 | 0.38 |
 | 2026-11 | 8 | 2 | 2 | 0.13 |
 | 2026-10 | 14 | 9 | 1 | 0.86 |
 | 2026-09 | 6 | 0 | 1 | -0.17 |
@@ -33,6 +33,8 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
+| 2026-12-31 | 0 | [Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html) | Mint | n05bc87f68d |
 | 2026-12-30 | 0 | [IRFC Signs Loan Agreements Worth ₹8,000 Crore with NTPC Mining Limited and Sinnar Thermal Power Limited](https://www.equitybulls.com/news/381401/irfc-signs-loan-agreements-worth-8-000-crore) | equitybulls.com | n8142109a39 |
 | 2026-12-30 | 0 | [Govt exploring possibility of Railways InvIT in Budget; IRFC may be co-sponsor](https://www.moneycontrol.com/news/business/economy/govt-exploring-possibility-of-railways-invit-in-budget-irfc-may-be-co-sponsor-14113723.html) | Moneycontrol | n62aeeba6e7 |
 | 2026-12-30 | 0 | [Govt likely to announce Railways InvIT in Budget; IRFC to be co-sponsor](https://www.moneycontrol.com/news/business/economy/govt-likely-to-announce-railways-invit-in-budget-irfc-to-be-co-sponsor-14113723.html) | Moneycontrol | n44fc2f4628 |

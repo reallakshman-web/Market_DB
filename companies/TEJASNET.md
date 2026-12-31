@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 13 | 5 | 0 | 0.46 |
+| 2026-12 | 14 | 5 | 0 | 0.43 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
 
@@ -21,6 +21,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
 | 2026-12-30 | 0 | [Tejas Networks Ltd receives order worth $77 Mn](https://www.equitybulls.com/news/381399/tejas-networks-ltd-receives-order-worth-77-mn) | equitybulls.com | n083d876c3c |
 | 2026-12-30 | 0 | [Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal](https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html) | Mint | nfeb7afd4ab |
 | 2026-12-29 | 0 | [Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages](https://www.equitybulls.com/news/381307/tejas-networks-pratap-technocrats-partner-deliver-three) | equitybulls.com | nfb2c6d03d7 |

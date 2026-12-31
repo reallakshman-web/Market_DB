@@ -17,7 +17,7 @@
 | [Indian Bank (INDIANB)](INDIANB.md) | 77 | 0.21 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 80 | 0.00 |
 | [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 81 | -0.86 |
-| [Yes Bank (YESBANK)](YESBANK.md) | 190 | -0.09 |
+| [Yes Bank (YESBANK)](YESBANK.md) | 192 | -0.09 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 45 | 0.42 |
 | [AU Small Finance Bank (AUBANK)](AUBANK.md) | 67 | 0.22 |
@@ -49,7 +49,7 @@
 | [One97 Communications (PAYTM)](PAYTM.md) | 208 | 0.14 |
 | [PB Fintech (POLICYBZR)](POLICYBZR.md) | 49 | 0.37 |
 | [Jio Financial Services (JIOFIN)](JIOFIN.md) | 41 | 0.12 |
-| [Indian Railway Finance (IRFC)](IRFC.md) | 31 | 0.65 |
+| [Indian Railway Finance (IRFC)](IRFC.md) | 33 | 0.61 |
 | [Indian Renewable Energy Development Agency (IREDA)](IREDA.md) | 39 | 0.28 |
 | [Power Finance Corporation (PFC)](PFC.md) | 19 | 0.84 |
 | [REC (RECLTD)](RECLTD.md) | 28 | 0.54 |
@@ -186,7 +186,7 @@
 | [ITI Ltd (ITI)](ITI.md) | 2 | 1.50 |
 | [RailTel Corporation (RAILTEL)](RAILTEL.md) | 55 | 0.22 |
 | [Sterlite Technologies (STLTECH)](STLTECH.md) | 17 | 0.47 |
-| [Tejas Networks (TEJASNET)](TEJASNET.md) | 19 | 0.47 |
+| [Tejas Networks (TEJASNET)](TEJASNET.md) | 20 | 0.45 |
 | [Tata Teleservices Maharashtra (TTML)](TTML.md) | 2 | 1.50 |
 | [Zee Entertainment (ZEEL)](ZEEL.md) | 43 | 0.51 |
 | [Sun TV Network (SUNTV)](SUNTV.md) | 5 | 0.00 |
@@ -217,8 +217,8 @@
 | [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 113 | 0.45 |
 | [Adani Energy Solutions (ADANIENSOL)](ADANIENSOL.md) | 32 | 0.81 |
 | [Adani Total Gas (ATGL)](ATGL.md) | 15 | 1.13 |
-| [Tata Power (TATAPOWER)](TATAPOWER.md) | 134 | 0.30 |
-| [JSW Energy (JSWENERGY)](JSWENERGY.md) | 21 | 0.62 |
+| [Tata Power (TATAPOWER)](TATAPOWER.md) | 135 | 0.30 |
+| [JSW Energy (JSWENERGY)](JSWENERGY.md) | 22 | 0.59 |
 | [NHPC (NHPC)](NHPC.md) | 23 | 0.17 |
 | [SJVN (SJVN)](SJVN.md) | 22 | 0.77 |
 | [Torrent Power (TORNTPOWER)](TORNTPOWER.md) | 14 | 0.57 |
@@ -245,7 +245,7 @@
 | [Tata Steel (TATASTEEL)](TATASTEEL.md) | 372 | -0.05 |
 | [JSW Steel (JSWSTEEL)](JSWSTEEL.md) | 65 | 0.66 |
 | [Hindalco Industries (HINDALCO)](HINDALCO.md) | 73 | 0.34 |
-| [Vedanta (VEDL)](VEDL.md) | 207 | 0.38 |
+| [Vedanta (VEDL)](VEDL.md) | 208 | 0.38 |
 | [Hindustan Zinc (HINDZINC)](HINDZINC.md) | 75 | 0.44 |
 | [NMDC (NMDC)](NMDC.md) | 42 | 0.14 |
 | [Steel Authority of India (SAIL)](SAIL.md) | 74 | 0.12 |
@@ -253,7 +253,7 @@
 | [National Aluminium (NATIONALUM)](NATIONALUM.md) | 43 | 0.35 |
 | [Hindustan Copper (HINDCOPPER)](HINDCOPPER.md) | 19 | 0.68 |
 | [APL Apollo Tubes (APLAPOLLO)](APLAPOLLO.md) | 64 | -0.44 |
-| [Gallantt Ispat (GALLANTT)](GALLANTT.md) | 7 | 0.71 |
+| [Gallantt Ispat (GALLANTT)](GALLANTT.md) | 8 | 0.63 |
 | [Gujarat Mineral Development Corporation (GMDCLTD)](GMDCLTD.md) | 17 | 0.88 |
 | [Godawari Power (GPIL)](GPIL.md) | 8 | 0.25 |
 | [Gravita India (GRAVITA)](GRAVITA.md) | 5 | 0.60 |
@@ -325,7 +325,7 @@
 | [Lupin (LUPIN)](LUPIN.md) | 77 | 0.17 |
 | [Aurobindo Pharma (AUROPHARMA)](AUROPHARMA.md) | 35 | 0.26 |
 | [Torrent Pharmaceuticals (TORNTPHARM)](TORNTPHARM.md) | 12 | -0.67 |
-| [Zydus Lifesciences (ZYDUSLIFE)](ZYDUSLIFE.md) | 102 | 0.10 |
+| [Zydus Lifesciences (ZYDUSLIFE)](ZYDUSLIFE.md) | 103 | 0.10 |
 | [Mankind Pharma (MANKIND)](MANKIND.md) | 39 | 0.44 |
 | [Alkem Laboratories (ALKEM)](ALKEM.md) | 21 | -0.38 |
 | [Biocon (BIOCON)](BIOCON.md) | 37 | 0.00 |
@@ -390,7 +390,7 @@
 | [United Spirits (UNITDSPR)](UNITDSPR.md) | 30 | -0.40 |
 | [United Breweries (UBL)](UBL.md) | 17 | 0.88 |
 | [Radico Khaitan (RADICO)](RADICO.md) | 28 | 0.36 |
-| [Patanjali Foods (PATANJALI)](PATANJALI.md) | 65 | 0.40 |
+| [Patanjali Foods (PATANJALI)](PATANJALI.md) | 66 | 0.38 |
 | [Avanti Feeds (AVANTIFEED)](AVANTIFEED.md) | 9 | 1.00 |
 | [AWL Agri Business (AWL)](AWL.md) | 9 | 0.78 |
 | [Balrampur Chini (BALRAMCHIN)](BALRAMCHIN.md) | 11 | 0.09 |
@@ -563,7 +563,7 @@
 | [ABB India (ABB)](ABB.md) | 30 | 0.57 |
 | [Cummins India (CUMMINSIND)](CUMMINSIND.md) | 13 | -0.77 |
 | [CG Power (CGPOWER)](CGPOWER.md) | 9 | 0.78 |
-| [Bharat Heavy Electricals (BHEL)](BHEL.md) | 92 | 0.64 |
+| [Bharat Heavy Electricals (BHEL)](BHEL.md) | 94 | 0.63 |
 | [Polycab India (POLYCAB)](POLYCAB.md) | 36 | -0.81 |
 | [KEI Industries (KEI)](KEI.md) | 10 | -0.70 |
 | [Kaynes Technology (KAYNES)](KAYNES.md) | 32 | -1.41 |

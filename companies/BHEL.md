@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 5 | 0 | 0.61 |
+| 2026-12 | 25 | 5 | 0 | 0.56 |
 | 2026-11 | 31 | 11 | 3 | 0.68 |
 | 2026-10 | 38 | 16 | 9 | 0.63 |
 | 2026-09 | 3 | 3 | 0 | 2.33 |
@@ -60,6 +60,8 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
+| 2026-12-31 | 0 | [Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html) | Mint | n05bc87f68d |
 | 2026-12-30 | 0 | [BHEL receives order from Odisha Power Generation Corporation Ltd](https://www.equitybulls.com/news/381391/bhel-receives-order-odisha-power-generation-corporation-ltd) | equitybulls.com | nfee8fd1eba |
 | 2026-12-30 | 3 | [BHEL Secures ₹150 Crore Preliminary Order, Eyes ₹10,000 Crore Odisha Thermal Power Project](https://www.freepressjournal.in/business/bhel-secures-150-crore-preliminary-order-eyes-10000-crore-odisha-thermal-power-project) | freepressjournal.in | n641d4fd60a |
 | 2026-12-29 | 0 | [BHEL, Diamond Power, Thermax: Top capital goods stocks to buy; check price targets](https://www.businesstoday.in/markets/trending-stocks/story/bhel-diamond-power-thermax-top-capital-goods-stocks-to-buy-check-price-targets-576067-2026-12-29) | Business Today | nb8edf796e6 |
@@ -118,5 +120,3 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 | 2026-10-25 | 0 | [BHEL Announces Senior Management Reshuffle, Rajeeva Srivastava & Amit Gupta Take Charge Of Key Divisions](https://www.freepressjournal.in/business/bhel-announces-senior-management-reshuffle-rajeeva-srivastava-amit-gupta-take-charge-of-key-divisions) | freepressjournal.in | n72dc954454 |
 | 2026-10-22 | 0 | [Coal India-BHEL's Rs 25,000-crore coal gasification project enters construction phase](https://www.moneycontrol.com/news/business/coal-india-bhel-s-rs-25-000-crore-coal-gasification-project-enters-construction-phase-14057855.html) | Moneycontrol | nbbe2af6982 |
 | 2026-10-16 | 3 | [Panchmahal Steel Secures ₹25.25 Crore Purchase Order from BHEL Ranipet for Stainless Steel Wires](https://www.equitybulls.com/category.php?id=377094) | equitybulls.com | na48b603f2e |
-| 2026-10-15 | -1 | [For BHEL, a muted order inflow upset the apple cart](https://www.livemint.com/market/mark-to-market/bhel-share-price-order-inflows-q2fy27-11792050789670.html) | Mint | n1742ec8965 |
-| 2026-10-15 | -1 | [BHEL target price: Stock falls 6% even as brokerage ups estimates; should you buy, sell or hold?](https://www.businesstoday.in/markets/stocks/story/bhel-target-price-stock-falls-6-even-as-brokerage-ups-estimates-should-you-buy-sell-or-hold-561824-2026-10-15) | Business Today | n69904cd4c1 |

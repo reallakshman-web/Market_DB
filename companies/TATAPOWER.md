@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 28 | 1 | 1 | 0.00 |
+| 2026-12 | 29 | 1 | 1 | 0.00 |
 | 2026-11 | 66 | 20 | 8 | 0.42 |
 | 2026-10 | 40 | 10 | 3 | 0.30 |
 | 2026-09 | 2 | 1 | 0 | 1.00 |
@@ -60,6 +60,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Where Will Tata Power stock be in the next five years?](https://www.livemint.com/market/stock-market-news/tata-power-share-price-tata-power-stock-analysis-11798634203499.html) | Mint | n07cb5d2ce3 |
 | 2026-12-30 | 0 | [Tata Power's Strategic Push Into India's Data Centre Market](https://www.rediff.com/business/report/tata-powers-38-gw-data-centre-pipeline-by-2027/20261230.htm) | rediff.com | n1df67b09e8 |
 | 2026-12-30 | 0 | [Tata Power eyes 3.8 GW+ data centre opportunity pipeline for 2027](https://www.thehindubusinessline.com/companies/tata-power-eyes-38-gw-data-centre-opportunity-pipeline-for-2027/article71871806.ece) | BusinessLine | n56bfbb2b20 |
 | 2026-12-28 | 0 | [Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power](https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html) | Business Standard | n3f55ef7def |
@@ -119,4 +120,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-12 | 0 | [Stocks in news: Tata Power, Cupid, Garden Reach, ITC, Aurobindo Pharma and Vodafone Idea](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-power-cupid-garden-reach-itc-aurobindo-pharma-and-vodafone-idea/articleshow/135744904.cms) | Economic Times | n96def9f254 |
 | 2026-11-12 | 0 | [Stake in Singapore arms pledged with lenders: Tata Power](https://timesofindia.indiatimes.com/business/india-business/stake-in-singapore-arms-pledged-with-lenders-tata-power/articleshow/135750795.cms) | Times of India | n83dffb714c |
 | 2026-11-12 | 0 | [Tata Power says no provision needed for $650 million Kleros Award](https://economictimes.indiatimes.com/industry/energy/power/tata-power-says-no-provision-needed-for-650-million-kleros-award/articleshow/135747686.cms) | Economic Times | nd14dd5e1dd |
-| 2026-11-12 | 1 | [Tata Power Approves Rs 11,871 Cr Investment In 1,800 MW Shirwata Storage Project](https://www.businessworld.in/article/tata-power-approves-rs-11-871-cr-investment-in-1-800-mw-shirwata-storage-project-633161) | businessworld.in | n5a0ed3b62a |
