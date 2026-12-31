@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 8 | 1 | 0.21 |
+| 2026-12 | 40 | 8 | 1 | 0.20 |
 | 2026-11 | 35 | 19 | 1 | 1.06 |
 | 2026-10 | 24 | 7 | 1 | 0.58 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html) | Moneycontrol | nd74b08d5c1 |
 | 2026-12-29 | 0 | [Nykaa shares in focus after revising agreement with Dot & Key founders; check details](https://www.businesstoday.in/markets/stocks/story/nykaa-shares-in-focus-after-revising-agreement-with-dot-key-founders-check-details-576073-2026-12-29) | Business Today | nb238af5118 |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-29 | 0 | [Stocks to Watch Today: Rail Vikas Nigam, Nykaa, Vedanta Oil, Power and Instrumentation, PC Jeweller, CreditAccess, Sundaram Clayton in focus on 29 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-rail-vikas-nigam-nykaa-vedanta-oil-power-and-instrumentation-pc-jeweller-creditaccess-sundaram-clayton-in-focus-on-29-december-14112715.html) | Moneycontrol | n84e0a2be52 |
@@ -118,4 +119,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-05 | 1 | [Nykaa shares gain 3% as Nomura, Jefferies hike target prices after strong Q2. Should you buy despite valuation concerns?](https://economictimes.indiatimes.com/markets/stocks/news/nykaa-shares-in-focus-as-nomura-jefferies-hike-target-prices-after-strong-q2-earnings-should-you-buy-despite-valuation-concerns/articleshow/135557974.cms) | Economic Times | nf1ed426174 |
 | 2026-11-05 | 2 | [Nykaa Q2 profit grows over three-fold to ₹101 crore - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/nykaa-q2-grows-over-three-fold-to-101-crore/article71668471.ece) | BusinessLine | n8eed933f9d |
 | 2026-11-05 | 0 | [GIFT Nifty up 313 pts; Adani Power, BSE, Lenskart, Nykaa, Auro Pharma among stop stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-313-pts-adani-power-bse-lenskart-nykaa-auro-pharma-among-stop-stocks-in-focus-565785-2026-11-05) | Business Today | n43e0d3d944 |
-| 2026-11-05 | 0 | [Stocks to watch: Titan, Airtel, BSE, Nykaa, Dabur India, Adani Power, Cupid](https://www.business-standard.com/markets/news/stocks-to-watch-titan-airtel-bse-nykaa-dabur-india-adani-power-cupid-126110500092_1.html) | Business Standard | nde8eb8bfe1 |

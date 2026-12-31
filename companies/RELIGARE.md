@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 1 | -0.33 |
 | 2026-11 | 6 | 1 | 0 | 0.17 |
 | 2026-10 | 6 | 0 | 0 | 0.00 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss](https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html) | Mint | target | na7aaada2f0 |
 | 2026-11-13 | 0 | [Religare Enterprises reports steady Q2 and H1 FY27 results](https://www.equitybulls.com/news/378887/religare-enterprises-reports-steady-q2-and-h1-fy27-results) | equitybulls.com | results | nda5f348e9c |
 | 2026-11-09 | 0 | [Tata Power: Net profit CAGR of 25%, debt likely to rise; what else Religare Broking says](https://www.businesstoday.in/markets/stocks/story/tata-power-net-profit-cagr-of-25-debt-likely-to-rise-what-else-religare-broking-says-566492-2026-11-09) | Business Today | results, capital | n77706ee9bb |
 | 2026-11-03 | 0 | [Buy Suzlon Energy for 65% upside, says Religare Broking; rising order book and risks ahead](https://www.businesstoday.in/markets/stocks/story/buy-suzlon-energy-for-65-upside-says-religare-broking-rising-order-book-and-risks-ahead-565429-2026-11-03) | Business Today | order | ne18f11f467 |
@@ -28,6 +29,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss](https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html) | Mint | na7aaada2f0 |
 | 2026-12-22 | 0 | [Religare's 10 stock picks for 2027: M&M, HAL, PNB among stocks with up to 31% upside. Right time to invest?](https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html) | Mint | nc86760cb38 |
 | 2026-12-22 | 0 | [M&M, GAIL, CDSL shares among Religare's top 10 stock picks for 2027 across five themes](https://www.businesstoday.in/markets/stocks/story/mm-gail-cdsl-shares-among-religares-top-10-stock-picks-for-2027-across-five-themes-574881-2026-12-22) | Business Today | n2871d94dca |
 | 2026-11-13 | 0 | [Religare Enterprises reports steady Q2 and H1 FY27 results](https://www.equitybulls.com/news/378887/religare-enterprises-reports-steady-q2-and-h1-fy27-results) | equitybulls.com | nda5f348e9c |

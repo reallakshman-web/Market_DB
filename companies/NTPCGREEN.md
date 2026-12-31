@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 1 | 0 | 0.11 |
+| 2026-12 | 10 | 1 | 0 | 0.10 |
 | 2026-11 | 3 | 2 | 0 | 1.33 |
 | 2026-10 | 14 | 4 | 2 | 0.29 |
 | 2026-09 | 4 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [NTPC Green Energy plans second debt sale for FY27 in January, bankers say](https://www.thehindubusinessline.com/companies/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/article71875231.ece) | BusinessLine | capital | n4a38666f17 |
 | 2026-11-16 | 3 | [Pace Digitek Wins ₹2,691.30 Crore BESS Order From NTPC Green Energy for Khavda Solar Plant](https://www.equitybulls.com/news/379062/pace-digitek-wins-2-691-30-crore-bess) | equitybulls.com | order | nb59e409c57 |
 | 2026-11-11 | 0 | [Suzlon, Waaree Energies, NTPC Green, ACME Solar shares: Targets post Q2 results](https://www.businesstoday.in/markets/stocks/story/suzlon-waaree-energies-ntpc-green-acme-solar-shares-targets-post-q2-results-566777-2026-11-11) | Business Today | results | nf8b64a61b3 |
 | 2026-10-31 | 2 | [NTPC vs NTPC Green Energy Q2 results 2026 compared: Which PSU wins on Q2 profit, revenue, EBITDA, dividend? Details](https://www.livemint.com/market/stock-market-news/ntpc-vs-ntpc-green-energy-q2-results-2026-compared-which-psu-wins-on-q2-profit-revenue-ebitda-dividend-details-11793422791057.html) | Mint | results, payout | ne2a2849379 |
@@ -28,6 +29,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [NTPC Green Energy plans second debt sale for FY27 in January, bankers say](https://www.thehindubusinessline.com/companies/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/article71875231.ece) | BusinessLine | n4a38666f17 |
 | 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
 | 2026-12-14 | 0 | [Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box](https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html) | Business Standard | n58ecf6ee61 |
 | 2026-12-12 | 0 | [NTPC Green Energy Ltd commissions fifth part capacity of 6.3 MW](https://www.equitybulls.com/news/380546/ntpc-green-energy-ltd-commissions-fifth-part-capacity) | equitybulls.com | nef7cac48ce |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 1 | 0 | 0.40 |
+| 2026-12 | 7 | 1 | 0 | 0.29 |
 | 2026-11 | 1 | 1 | 0 | 2.00 |
 | 2026-10 | 4 | 2 | 0 | 0.50 |
 
@@ -21,6 +21,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Stock to buy today: Gabriel India (₹1,530) – BUY - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-gabriel-india-1530-buy/article71872566.ece) | BusinessLine | na7bfbf2deb |
+| 2026-12-31 | 0 | [Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html) | Moneycontrol | nd74b08d5c1 |
 | 2026-12-28 | 2 | [Auto ancillary stocks Lumax, Sharda Motor, Gabriel India rally up to 9%](https://www.business-standard.com/markets/news/auto-ancillary-stocks-lumax-sharda-motor-gabriel-india-rally-up-to-9-126122800494_1.html) | Business Standard | n24ff37a16a |
 | 2026-12-22 | 0 | [Gabriel India Ltd Update on Fire incident at Company's Plant situated at Sanand, Gujarat](https://www.equitybulls.com/news/381085/gabriel-india-ltd-update-fire-incident-company-s) | equitybulls.com | n5dede7e85b |
 | 2026-12-18 | 0 | [Gabriel India Ltd invests in JV company](https://www.equitybulls.com/news/380870/gabriel-india-ltd-invests-jv-company) | equitybulls.com | na63f9aaf0a |

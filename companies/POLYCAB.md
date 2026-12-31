@@ -6,6 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2026-12 | 3 | 3 | 0 | 2.33 |
 | 2026-11 | 4 | 0 | 2 | -1.25 |
 | 2026-10 | 32 | 7 | 14 | -0.75 |
 
@@ -13,6 +14,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | results | n45a39fbc28 |
 | 2026-11-20 | -2 | [Polycab India faces near-term volume, margin pressure as metal prices fall](https://www.business-standard.com/companies/news/polycab-india-faces-near-term-volume-margin-pressure-as-metal-prices-fall-126112001025_1.html) | Business Standard | results | n0630915b6d |
 | 2026-10-30 | -3 | [NCLAT scraps insolvency proceedings against Polycab over ₹2.78 crore claim](https://www.livemint.com/news/nclat-scraps-insolvency-proceedings-against-polycab-over-2-78-crore-claim-11793351118535.html) | Mint | regulator | n0abc1048de |
 | 2026-10-30 | -3 | [NCLAT sets aside Polycab's insolvency proceedings, allows company to function independently through Board of Directors](https://aninews.in/news/national/general-news/nclat-sets-aside-polycab8217s-insolvency-proceedings-allows-company-to-function-independently-through-board-of-directors20261030142727/) | aninews.in | regulator | nf08d8ff77e |
@@ -35,6 +37,9 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 3 | [Polycab shares jump 10% as Trump's tariff move sends copper price soaring](https://economictimes.indiatimes.com/markets/stocks/news/polycab-shares-jump-10-as-trumps-tariff-move-sends-copper-price-soaring/articleshow/137189086.cms) | Economic Times | n838bf1ddf3 |
+| 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | n45a39fbc28 |
+| 2026-12-31 | 1 | [Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why](https://www.businesstoday.in/markets/stocks/story/polycab-india-hindustan-copper-kei-industries-rr-kabel-shares-rise-up-to-10-heres-why-576536-2026-12-31) | Business Today | n3897672b78 |
 | 2026-11-23 | 0 | [Broker's Call: Polycab India (Add) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-polycab-india-add/article71734138.ece) | BusinessLine | ne77639be71 |
 | 2026-11-20 | -2 | [Polycab India faces near-term volume, margin pressure as metal prices fall](https://www.business-standard.com/companies/news/polycab-india-faces-near-term-volume-margin-pressure-as-metal-prices-fall-126112001025_1.html) | Business Standard | n0630915b6d |
 | 2026-11-20 | 0 | [Buy Polycab India; target of Rs 10,000: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-polycab-india-target-of-rs-10-000-motilal-oswal-14085614.html) | Moneycontrol | nc1b63a9111 |

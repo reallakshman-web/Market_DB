@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 22 | 2 | 8 | -0.68 |
+| 2026-12 | 23 | 2 | 8 | -0.65 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -38,6 +38,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Dixon Technologies News: Dixon-HKC Display JV Called Off After China Approvals Stall; Dixon to Own 100% of India Business, ETTelecom](https://telecom.economictimes.indiatimes.com/news/devices/dixon-hkc-electronic-display-jv-scrapped-as-china-dilly-dallies-on-approvals/137186441) | Economic Times | nf74b97ad60 |
 | 2026-12-30 | 0 | [Dixon terminates display unit JV pact with Chinese firm HKC Overseas](https://www.thehindubusinessline.com/companies/dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-overseas/article71872396.ece) | BusinessLine | na6aeadbb21 |
 | 2026-12-30 | -1 | [Dixon shares trade 3.18% lower after HKC venture ends - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece) | BusinessLine | nbb7cc13488 |
 | 2026-12-30 | 3 | [Dixon Tech shares soar 13% from day's low; here's what triggered recovery](https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-soar-13-from-days-low-heres-what-triggered-recovery-576411-2026-12-30) | Business Today | nfa525bcc06 |

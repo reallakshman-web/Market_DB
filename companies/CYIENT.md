@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 29 | 7 | 11 | -0.28 |
+| 2026-12 | 30 | 7 | 11 | -0.27 |
 | 2026-11 | 12 | 1 | 0 | 0.08 |
 | 2026-10 | 29 | 10 | 4 | 0.24 |
 | 2026-09 | 3 | 1 | 1 | 0.00 |
@@ -48,6 +48,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Buzzing Stocks: Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal](https://www.moneycontrol.com/news/business/stocks/cyient-dlm-falls-2-after-macquarie-maintains-underperform-tejas-networks-gains-3-on-77-million-deal-14110524.html) | Moneycontrol | n1753d20fc3 |
 | 2026-12-29 | -3 | [Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.](https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html) | Mint | n881bfd28af |
 | 2026-12-29 | -2 | [Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why](https://www.business-standard.com/markets/news/cyient-dlm-share-price-plunges-35-in-2-days-hits-5-month-low-here-s-why-126122900395_1.html) | Business Standard | n9759da816e |
 | 2026-12-29 | -2 | [Cyient DLM shares tumble 36% in three sessions after company cuts Q3 FY27 outlook](https://www.businesstoday.in/markets/stocks/story/cyient-dlm-shares-tumble-36-in-three-sessions-after-company-cuts-q3-fy27-outlook-576126-2026-12-29) | Business Today | n6ebfc77a8b |
@@ -107,4 +108,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-16 | 0 | [Buy Cyient DLM; target of Rs 1320: Motilal Oswal](https://www.moneycontrol.com/news/business/earnings/buy-cyient-dlm-target-of-rs-1320-motilal-oswal-14053758.html) | Moneycontrol | n4e7bbeadbc |
 | 2026-10-16 | -3 | [Cyient DLM share price crashes 19% after Q2 results but up 213% from 52-week low: Should you buy? Check target prices](https://www.livemint.com/market/stock-market-news/cyient-dlm-share-price-crashes-19-after-q2-results-but-up-213-from-52-week-low-should-you-buy-check-target-prices-11792129034830.html) | Mint | na1021f90ca |
 | 2026-10-16 | -1 | [Cyient DLM shares crash 19% despite Q2 profit rise - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/cyient-dlm-shares-crash-19-despite-q2-profit-rise/article71591134.ece) | BusinessLine | n862a3fc24e |
-| 2026-10-16 | -2 | [Cyient DLM tanks 19% on huge volumes post Q2 results; here's why](https://www.business-standard.com/markets/news/cyient-dlm-tanks-19-on-huge-volumes-post-q2-results-here-s-why-126101600187_1.html) | Business Standard | n40c325f2b0 |

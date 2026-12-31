@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 2 | 1 | 0.17 |
+| 2026-12 | 7 | 3 | 1 | 0.29 |
 | 2026-11 | 2 | 1 | 1 | 0.00 |
 | 2026-10 | 3 | 1 | 1 | 0.00 |
 
@@ -21,6 +21,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why](https://www.businesstoday.in/markets/stocks/story/polycab-india-hindustan-copper-kei-industries-rr-kabel-shares-rise-up-to-10-heres-why-576536-2026-12-31) | Business Today | n3897672b78 |
 | 2026-12-25 | -1 | [RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price](https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html) | Mint | n24218f270b |
 | 2026-12-22 | 0 | [Buy R R Kabel; target of Rs 2415: Choice Institutional Equities](https://www.moneycontrol.com/news/business/stocks/buy-r-r-kabel-target-of-rs-2415-choice-institutional-equities-14109034.html) | Moneycontrol | n835f6b9358 |
 | 2026-12-18 | 0 | [Buy R R Kabel; target of Rs 2280: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-r-r-kabel-target-of-rs-2280-motilal-oswal-14106902.html) | Moneycontrol | nbbb16f5773 |

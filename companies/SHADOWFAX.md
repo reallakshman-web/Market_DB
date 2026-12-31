@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 4 | 2 | 1 | 0.75 |
+| 2026-12 | 5 | 2 | 2 | 0.20 |
 | 2026-11 | 9 | 3 | 0 | 0.44 |
 | 2026-10 | 9 | 3 | 0 | 0.67 |
 | 2026-09 | 1 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | owners | n0c1e9b4963 |
 | 2026-12-17 | -3 | [Shadowfax Technologies Disputes ₹5.91 Crore Insolvency Claim by Vivriti Capital](https://www.equitybulls.com/news/380793/shadowfax-technologies-disputes-5-91-crore-insolvency-claim) | equitybulls.com | regulator | n6267c7bcd6 |
 | 2026-12-11 | 3 | [Buzzing Stocks: Shadowfax Technologies shares jump 4% on block deal; Patel Engineering gains 9% on order win](https://www.moneycontrol.com/news/business/markets/buzzing-stocks-shadowfax-technologies-shares-jump-4-on-block-deal-patel-engineering-gains-9-on-order-win-14101288.html) | Moneycontrol | order, owners | na803ddd2b7 |
 | 2026-12-01 | 0 | [BlackRock buys 0.67% stake in Shadowfax for ₹123 crore via NSE bulk deal](https://www.business-standard.com/companies/news/blackrock-buys-0-67-stake-in-shadowfax-for-123-crore-via-nse-bulk-deal-126120100392_1.html) | Business Standard | deal, owners | nd208702c97 |
@@ -38,6 +39,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | n0c1e9b4963 |
 | 2026-12-17 | -3 | [Shadowfax Technologies Disputes ₹5.91 Crore Insolvency Claim by Vivriti Capital](https://www.equitybulls.com/news/380793/shadowfax-technologies-disputes-5-91-crore-insolvency-claim) | equitybulls.com | n6267c7bcd6 |
 | 2026-12-11 | 3 | [Shadowfax Technologies surges 5% on heavy huge volume; zooms 231% since Feb](https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231-since-feb-126121100409_1.html) | Business Standard | n3c357af72a |
 | 2026-12-11 | 3 | [Buzzing Stocks: Shadowfax Technologies shares jump 4% on block deal; Patel Engineering gains 9% on order win](https://www.moneycontrol.com/news/business/markets/buzzing-stocks-shadowfax-technologies-shares-jump-4-on-block-deal-patel-engineering-gains-9-on-order-win-14101288.html) | Moneycontrol | na803ddd2b7 |

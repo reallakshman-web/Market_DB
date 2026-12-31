@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 39 | 5 | 0 | 0.23 |
+| 2026-12 | 40 | 6 | 0 | 0.25 |
 | 2026-11 | 37 | 3 | 5 | -0.19 |
 | 2026-10 | 29 | 5 | 2 | 0.28 |
 | 2026-09 | 9 | 2 | 0 | 0.44 |
@@ -59,6 +59,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat](https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece) | BusinessLine | n8eea53a875 |
 | 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
 | 2026-12-29 | 0 | [Zydus Lifesciences settles US generic pharmaceuticals pricing antitrust litigation](https://www.thehindubusinessline.com/companies/zydus-lifesciences-settles-us-antitrust-litigation-involving-generic-drug-pricing/article71868019.ece) | BusinessLine | nd980259b11 |
 | 2026-12-24 | 0 | [A giant leap in Paediatric and Neonatal care at Zydus Hospital, Ahmedabad](https://www.business-standard.com/content/press-releases-ani/a-giant-leap-in-paediatric-and-neonatal-care-at-zydus-hospital-ahmedabad-126122400384_1.html) | Business Standard | n792ef4731c |
@@ -118,4 +119,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-25 | 0 | [Zydus receives EIR from the USFDA for its API Unit – 2 manufacturing plant at Ankleshwar](https://www.equitybulls.com/news/379611/zydus-receives-eir-usfda-api-unit-2-manufacturing) | equitybulls.com | na21e47c181 |
 | 2026-11-25 | 0 | [Zydus Hospital, Ahmedabad, Awarded 'Best Hospital in Ahmedabad' for the 8th Consecutive Year](https://www.thehindubusinessline.com/brandhub/pr-release/zydus-hospital-ahmedabad-awarded-best-hospital-in-ahmedabad-for-the-8th-consecutive-year/article71741144.ece) | BusinessLine | n8b2a792ac0 |
 | 2026-11-25 | 0 | [Zydus Lifesciences incorporates wholly owned subsidiary in Australia](https://www.thehindubusinessline.com/companies/zydus-lifesciences-sets-up-wholly-owned-subsidiary-in-australia/article71740210.ece) | BusinessLine | n1bbbb0bd5e |
-| 2026-11-22 | 0 | [Zydus Lifesciences: KYC and KYB: Zydus Lifesciences – From the chemist's counter to US pharmacies. Part 1 of 3](https://economictimes.indiatimes.com/prime/kyc-and-kyb-zydus-lifesciences-from-the-chemists-counter-to-us-pharmacies-part-1-of-3/primearticleshow/136068075.cms) | Economic Times | n279c47afe0 |

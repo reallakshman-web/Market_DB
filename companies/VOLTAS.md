@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 11 | 5 | 1 | 0.45 |
+| 2026-12 | 12 | 5 | 2 | 0.33 |
 | 2026-11 | 31 | 7 | 3 | 0.29 |
 | 2026-10 | 2 | 2 | 0 | 2.00 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | results | n5ecd27c874 |
 | 2026-12-17 | 1 | [Competitive pressures may limit margin gains for Voltas despite price hikes](https://www.business-standard.com/markets/news/competitive-pressures-may-limit-margin-gains-for-voltas-despite-price-hikes-126121700969_1.html) | Business Standard | results | n47a949f696 |
 | 2026-12-16 | 0 | [Voltas turned up the heat on competition amid margin pressures](https://www.livemint.com/market/mark-to-market/voltas-market-share-room-air-conditioners-india-11797400280739.html) | Mint | results | n05987d3b6c |
 | 2026-12-03 | 3 | [Voltas, Blue Star shares rally up to 5% intraday; AC makers eye further price hikes, margin recovery](https://www.moneycontrol.com/news/business/markets/voltas-blue-star-shares-rally-up-to-5-intraday-ac-makers-eye-further-price-hikes-margin-recovery-14094839.html) | Moneycontrol | results | n174453a507 |
@@ -40,6 +41,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | n5ecd27c874 |
 | 2026-12-22 | 1 | [Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers](https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html) | Mint | ndc1f89ea2a |
 | 2026-12-22 | 1 | [Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels](https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html) | Business Standard | ne26aef9418 |
 | 2026-12-21 | -2 | [LG Electronics, Blue Star, Voltas shares tumble up to 8.5%](https://www.moneycontrol.com/news/business/markets/lg-electronics-blue-star-voltas-shares-tumble-up-to-8-5-why-are-ac-stocks-falling-today-14108382.html) | Moneycontrol | n2f4699a0da |

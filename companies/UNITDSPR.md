@@ -6,7 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 3 | 2 | -0.22 |
+| 2026-12 | 10 | 4 | 2 | -0.10 |
 | 2026-11 | 5 | 1 | 2 | 0.20 |
 | 2026-10 | 16 | 2 | 8 | -0.69 |
 
@@ -31,6 +31,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [United Spirits shares rise as govt slashes import duties on UK alcohol from Jan 1](https://www.moneycontrol.com/news/business/markets/united-spirits-piccadily-agro-shares-gain-as-govt-slashes-import-duties-on-uk-alcohol-from-jan-1-14114340.html) | Moneycontrol | n8b6407a1c9 |
 | 2026-12-24 | -3 | [Liquor stock United Spirits tanks 8%, trades near 52-week low; here's why](https://www.business-standard.com/markets/news/liquor-stock-united-spirits-tanks-8-trades-near-52-week-low-here-s-why-126122400212_1.html) | Business Standard | n8c433a5566 |
 | 2026-12-24 | -2 | [Stock Market LIVE: Sensex drops 500 pts, Nifty near 25,300; United Spirits, Paytm lead SmallCap loss](https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html) | Business Standard | n27e18e0c0c |
 | 2026-12-18 | 1 | [United Spirits shares rise 3% on completion of stake sale in RCB](https://www.businesstoday.in/markets/stocks/story/united-spirits-shares-rise-on-completion-of-stake-sale-in-rcb-574299-2026-12-18) | Business Today | n10250297f7 |

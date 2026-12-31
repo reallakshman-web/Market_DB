@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 1 | -0.50 |
+| 2026-12 | 3 | 0 | 2 | -0.67 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 9 | 2 | 0 | 0.44 |
 | 2026-09 | 7 | 4 | 0 | 0.57 |
@@ -28,6 +28,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [JSW Cement says GST authorities drop ₹229.85 crore demand](https://www.thehindubusinessline.com/companies/jsw-cement-says-gst-authorities-drop-22985-crore-demand/article71875070.ece) | BusinessLine | n63453451a6 |
 | 2026-12-10 | -1 | [UltraTech Cement Faces ₹14.95 Crore GST Demand; JSW Cement Proceedings Dropped, ETRealty](https://realty.economictimes.indiatimes.com/news/cement/ultratech-cement-faces-14-95-crore-gst-demand-18-62-crore-demand-against-jsw-cement-dropped/136619911) | Economic Times | n99597aaa29 |
 | 2026-12-08 | 0 | [Big win for JSW Cement: Delhi High Court rejects Ambuja Cements' interim plea over 'Jal Kavach' trademark](https://www.livemint.com/companies/news/big-win-for-jsw-cement-delhi-high-court-rejects-ambuja-cements-interim-plea-over-jal-kavach-trademark-11796712890197.html) | Mint | nef4b3aeb4f |
 | 2026-11-23 | 1 | [Choice Broking's Sachin Gupta is bullish on JSW Cement & 2 other stocks](https://www.business-standard.com/markets/news/stocks-to-buy-today-choice-broking-s-sachin-gupta-is-bullish-on-jsw-cement-2-other-stocks-126112300086_1.html) | Business Standard | n055430c57f |

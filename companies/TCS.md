@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 84 | 19 | 16 | -0.04 |
+| 2026-12 | 85 | 19 | 16 | -0.04 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
 | 2026-09 | 13 | 3 | 3 | 0.00 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [TCS: Indian IT Firms Spend $7 Billion on 2026 Acquisitions as AI Reshapes M&A Strategy, ETTelecom](https://telecom.economictimes.indiatimes.com/news/enterprise-services/indian-it-companies-spend-7-billion-on-acquisitions-in-2026-as-ai-reshapes-deal-strategies/137185775) | Economic Times | n78f4612816 |
 | 2026-12-29 | -3 | [Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events](https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html) | Mint | n6ae091cea6 |
 | 2026-12-29 | -2 | [Tata Group's market cap falls Rs 3 lakh crore in 2026; TCS accounts for 88% of decline](https://www.moneycontrol.com/news/business/markets/tata-group-s-market-cap-falls-rs-3-lakh-crore-in-2026-tcs-accounts-for-88-of-decline-14112587.html) | Moneycontrol | nc3859740f5 |
 | 2026-12-28 | -2 | [H-1B registrations plunge up to 95% at TCS, Infosys amid US visa curbs](https://www.business-standard.com/immigration/h-1b-registrations-plunge-up-to-95-at-tcs-infosys-amid-us-visa-curbs-126122800293_1.html) | Business Standard | n3d27a12b13 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-09 | 0 | [TCS, Infosys, HCLTech shares climb; what's driving buying interest in IT stocks?](https://www.businesstoday.in/markets/stocks/story/tcs-infosys-hcltech-shares-climb-whats-driving-buying-interest-in-it-stocks-572151-2026-12-09) | Business Today | ne63fe348f2 |
 | 2026-12-09 | 0 | [TCS bags deal to modernise BIS portal - The HinduBusinessLine](https://www.thehindubusinessline.com/info-tech/tcs-bags-deal-to-modernise-bis-portal/article71794423.ece) | BusinessLine | n09af8b5db1 |
 | 2026-12-09 | 0 | [BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform](https://www.thehindu.com/business/bis-onboards-tcs-to-strengthen-its-portal-manakonline-as-an-ai-powered-digital-platform/article71794436.ece) | The Hindu | n0e43ddbcb1 |
-| 2026-12-09 | 1 | [TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities](https://www.businesstoday.in/markets/stocks/story/tcs-wins-bis-manakonline-modernisation-mandate-jm-financial-flags-ai-cybersecurity-opportunities-572084-2026-12-09) | Business Today | n86ef0c522c |

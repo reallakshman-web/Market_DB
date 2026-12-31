@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 1 | 0 | 0.50 |
+| 2026-12 | 6 | 5 | 0 | 1.83 |
 | 2026-11 | 14 | 8 | 2 | 0.93 |
 | 2026-10 | 3 | 1 | 1 | -0.33 |
 
@@ -26,6 +26,10 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 3 | [Hindustan Copper Shares Surge 10%, Hindalco Gains 5% As Donald Trump Announces 15% Tariff On Refined Copper Imports](https://www.freepressjournal.in/business/hindustan-copper-shares-surge-10-hindalco-gains-5-as-donald-trump-announces-15-tariff-on-refined-copper-imports) | freepressjournal.in | nb05a4b3fce |
+| 2026-12-31 | 3 | [Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump's tariffs send copper prices soaring](https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html) | Moneycontrol | n0b9ae4247c |
+| 2026-12-31 | 3 | [Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper imports](https://economictimes.indiatimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms) | Economic Times | nb21db034ee |
+| 2026-12-31 | 1 | [Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why](https://www.businesstoday.in/markets/stocks/story/polycab-india-hindustan-copper-kei-industries-rr-kabel-shares-rise-up-to-10-heres-why-576536-2026-12-31) | Business Today | n3897672b78 |
 | 2026-12-04 | 1 | [Hindustan Copper shares slip 47% from record high, time to buy?](https://www.businesstoday.in/markets/stocks/story/hindustan-copper-shares-slip-from-record-high-time-to-buy-571239-2026-12-04) | Business Today | n2c8453e84e |
 | 2026-12-01 | 0 | [Hindustan Copper shares move in line global metal rates, down 21% in three months; what's next?](https://www.businesstoday.in/markets/stocks/story/hindustan-copper-shares-move-in-line-global-metal-rates-down-21-in-three-months-whats-next-570529-2026-12-01) | Business Today | n52d1a58ad2 |
 | 2026-11-30 | 1 | [AIIMS Bhopal & Hindustan Copper Join Hands To Boost Tribal Healthcare In MP's Balaghat; Monthly Health Camps, Copper Exposure Study Proposed](https://www.freepressjournal.in/bhopal/aiims-bhopal-hindustan-copper-join-hands-to-boost-tribal-healthcare-in-mps-balaghat-monthly-health-camps-copper-exposure-study-proposed) | freepressjournal.in | ncf701e2803 |

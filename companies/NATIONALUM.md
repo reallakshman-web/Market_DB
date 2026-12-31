@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 7 | 4 | 1 | 0.43 |
+| 2026-12 | 8 | 5 | 1 | 0.50 |
 | 2026-11 | 30 | 10 | 3 | 0.40 |
 | 2026-10 | 6 | 2 | 2 | 0.00 |
 | 2026-09 | 6 | 3 | 0 | 0.50 |
@@ -31,6 +31,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why](https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html) | Mint | n1125de2a1e |
 | 2026-12-30 | -3 | [Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why](https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html) | Moneycontrol | n3671e01a34 |
 | 2026-12-28 | 1 | [Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML](https://www.business-standard.com/markets/news/aluminium-prices-nearing-bottom-ab-capital-sees-upside-in-nalco-vaml-126122800263_1.html) | Business Standard | n5b1fb846f2 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | n571f24fd5a |

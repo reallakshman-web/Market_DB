@@ -2,6 +2,34 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64293",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293"
+  },
+  {
+   "id": "rbi64292",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292"
+  },
+  {
+   "id": "rbi64291",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291"
+  },
+  {
+   "id": "rbi64290",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290"
+  },
+  {
    "id": "rbi64289",
    "day": "2026-12-31",
    "office": "Reserve Bank of India",
@@ -392,34 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Department of Expenditure Year End Review 2026:",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351009&lang=1&reg=20"
-  },
-  {
-   "id": "pib2350489",
-   "day": "2026-12-16",
-   "office": "Ministry of Statistics and Programme Implementation",
-   "title": "Data Users’ Conference on National Household Travel Survey and Domestic Tourism Expenditure Survey",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350489&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349931",
-   "day": "2026-12-15",
-   "office": "Ministry of Finance",
-   "title": "Government of India and ADB sign loans worth $516.83 million to improve rural roads in Karnataka and provide affordable clean electricity in Tripura",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349931&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349907",
-   "day": "2026-12-15",
-   "office": "Ministry of Finance",
-   "title": "India–Canada CEPA to Boost Financial Services Cooperation, Digital Payments and FinTech Collaboration",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349907&lang=1&reg=20"
-  },
-  {
-   "id": "pib2349878",
-   "day": "2026-12-15",
-   "office": "Ministry of Finance",
-   "title": "India and Qatar convene second meeting of Joint Task Force on Investment (JTFI) in New Delhi, today",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349878&lang=1&reg=20"
   }
  ]
 }

@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 8 | 4 | 2 | 0.38 |
+| 2026-12 | 9 | 4 | 3 | 0.22 |
 | 2026-11 | 9 | 4 | 1 | 0.67 |
 | 2026-10 | 8 | 5 | 0 | 0.88 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | results | n5ecd27c874 |
 | 2026-12-24 | -2 | [New Blue Star Restaurant in Borabanda faces action after raid](https://www.siasat.com/new-blue-star-restaurant-in-borabanda-faces-action-after-raid-3607103/) | siasat.com | regulator | n885f9e5540 |
 | 2026-12-03 | 3 | [Voltas, Blue Star shares rally up to 5% intraday; AC makers eye further price hikes, margin recovery](https://www.moneycontrol.com/news/business/markets/voltas-blue-star-shares-rally-up-to-5-intraday-ac-makers-eye-further-price-hikes-margin-recovery-14094839.html) | Moneycontrol | results | n174453a507 |
 | 2026-10-30 | 1 | [Blue Star Ltd Reports 21% Revenue Surge Amid Margins Pressure and New Leadership Appointments, ETRetail](https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/blue-star-strengthens-leadership-as-q2-revenue-jumps-21-margins-tighten/135338021) | Economic Times | results, management | n59ddd6dac5 |
@@ -25,6 +26,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | n5ecd27c874 |
 | 2026-12-24 | -2 | [New Blue Star Restaurant in Borabanda faces action after raid](https://www.siasat.com/new-blue-star-restaurant-in-borabanda-faces-action-after-raid-3607103/) | siasat.com | n885f9e5540 |
 | 2026-12-22 | 1 | [Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers](https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html) | Mint | ndc1f89ea2a |
 | 2026-12-21 | -2 | [LG Electronics, Blue Star, Voltas shares tumble up to 8.5%](https://www.moneycontrol.com/news/business/markets/lg-electronics-blue-star-voltas-shares-tumble-up-to-8-5-why-are-ac-stocks-falling-today-14108382.html) | Moneycontrol | n2f4699a0da |

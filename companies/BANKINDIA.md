@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 44 | 5 | 7 | -0.09 |
+| 2026-12 | 45 | 5 | 8 | -0.16 |
 | 2026-11 | 18 | 2 | 2 | 0.06 |
 | 2026-10 | 18 | 6 | 4 | 0.17 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -29,6 +29,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -3 | [Cyber fraud: ₹5.22 crore drained from 67 Bank of India accounts via unauthorised debits](https://www.businesstoday.in/india/story/cyber-fraud-rs5-22-crore-drained-from-67-bank-of-india-accounts-via-unauthorised-debits-576518-2026-12-31) | Business Today | na14a0f8d21 |
 | 2026-12-28 | -1 | [Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?](https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-up-to-5-after-cybersecurity-incident-should-you-buy-sell-or-hold-14112537.html) | Moneycontrol | n26131bba66 |
 | 2026-12-28 | -1 | [Bank of India shares fall 5% after cyber incident after likely data breach](https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html) | Business Standard | n26c71133d3 |
 | 2026-12-28 | -1 | [Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?](https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html) | Mint | n877c660e37 |
@@ -88,4 +89,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-03 | 0 | [Bank of India revises FD rates, launches 500-day deposit; ICICI Bank offers up to 7.20 percent interest](https://www.moneycontrol.com/news/business/personal-finance/bank-of-india-revises-fd-rates-launches-500-day-deposit-icici-bank-offers-up-to-7-20-percent-interest-14067488.html) | Moneycontrol | n3c83734981 |
 | 2026-11-03 | -1 | [A month after RBI's rate hike, banks start raising deposit rates as liquidity shrinks, Bank of India the latest to move](https://economictimes.indiatimes.com/industry/banking/finance/banking/a-month-after-rbis-rate-hike-banks-start-raising-deposit-rates-as-liquidity-shrinks-bank-of-india-the-latest-to-move/articleshow/135472353.cms) | Economic Times | n0029858ced |
 | 2026-11-02 | 0 | [Bank of India Announces 100% Processing Charge Waiver on Eligible Home and Four-Wheeler Loans](https://www.equitybulls.com/news/378322/bank-of-india-announces-100-processing-charge-waiver-on-eligible-home-and-four-w) | equitybulls.com | n6742514579 |
-| 2026-11-02 | -1 | [Bank of India hikes Rates on its Medium & Long Term Fixed Deposit](https://www.equitybulls.com/news/378296/bank-of-india-hikes-rates-on-its-medium-long-term-fixed-deposit) | equitybulls.com | nae025f057c |

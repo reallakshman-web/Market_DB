@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 53 | 14 | 4 | 0.23 |
+| 2026-12 | 61 | 14 | 8 | 0.10 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -14,6 +14,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -1 | [Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html) | Moneycontrol | results | n28723eeded |
+| 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | owners | n0c1e9b4963 |
 | 2026-12-31 | 0 | [SMBC to become Yes Bank's promoter with 62% stake](https://dailypioneer.com/business/smbc-to-become-yes-banks-promoter-with-62-stake) | dailypioneer.com | deal, owners | naa08b8b617 |
 | 2026-12-30 | 0 | [Japan's SMBC To Acquire 62% in Yes Bank, In Rs 69928 Crore Deal](https://www.deccanchronicle.com/nation/japans-smbc-to-acquire-62-in-yes-bank-in-rs-69928-crore-deal-2018732) | deccanchronicle.com | deal | nd6b1075369 |
 | 2026-12-30 | 0 | [SMBC to invest $5.7 bn in Yes Bank, take controlling stake](https://www.vccircle.com/smbcto-invest-5-7-bn-in-yes-bank-take-controlling-stake) | vccircle.com | deal | n43154e4bb2 |
@@ -52,13 +54,19 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-22 | 1 | [Japan's SMFG Open To Raising Stake In Yes Bank Beyond 25%, Eyes Expansion Of Indian Financial Services Business](https://www.freepressjournal.in/business/japans-smfg-open-to-raising-stake-in-yes-bank-beyond-25-eyes-expansion-of-indian-financial-services-business) | freepressjournal.in | deal | n376570eddf |
 | 2026-12-22 | 0 | ['We don't necessarily see 25% as the upper limit': Sumitomo Mitsui CEO on Yes Bank stake](https://www.moneycontrol.com/news/business/we-don-t-necessarily-see-25-as-the-upper-limit-sumitomo-mitsui-ceo-on-yes-bank-stake-14109003.html) | Moneycontrol | deal, management | n765a4e2040 |
 | 2026-12-09 | 0 | [Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027](https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html) | Moneycontrol | regulator | n3e59d8d74b |
-| 2026-11-21 | 0 | [Centre Moves Supreme Court Seeking Review Of Yes Bank's ₹8,415 Crore AT-1 Bond Write-Off Verdict](https://www.freepressjournal.in/business/centre-moves-supreme-court-seeking-review-of-yes-banks-8415-crore-at-1-bond-write-off-verdict) | freepressjournal.in | regulator | nd525d4d858 |
-| 2026-11-20 | 0 | [Centre moves Supreme Court seeking review of Yes Bank AT-1 bond ruling](https://www.moneycontrol.com/news/business/banks/centre-moves-supreme-court-seeking-review-of-yes-bank-at-1-bond-ruling-14085842.html) | Moneycontrol | regulator | n3acf356d8d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Yes Bank's shares drop 8% after SMBC control-deal announcement](https://www.vccircle.com/yesbank-s-shares-drop-8-after-smbc-control-deal-announcement) | vccircle.com | n0fceba0e51 |
+| 2026-12-31 | -2 | [Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons](https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html) | Mint | n0dcea95d88 |
+| 2026-12-31 | 0 | [Yes Bank Shares Fall 6% After Board Approves SMBC's ₹53,180 Crore Capital Infusion Plan](https://www.freepressjournal.in/business/yes-bank-shares-fall-6-after-board-approves-smbcs-53180-crore-capital-infusion-plan) | freepressjournal.in | n745f2e1627 |
+| 2026-12-31 | 0 | [Japan's SMFG group to infuse ₹53,180 crore in Yes Bank, take control](https://www.hindustantimes.com/business/japan-smfg-group-to-infuse-53180-crore-in-yes-bank-take-control-101798687802457.html) | Hindustan Times | nc07133d115 |
+| 2026-12-31 | 0 | [Japanese lender SMBC to take 62% in Yes Bank](https://www.newindianexpress.com/business/2026/Dec/31/japanese-lender-smbc-to-take-62-in-yes-bank) | newindianexpress.com | n1d2b9d32f4 |
+| 2026-12-31 | -1 | [Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html) | Moneycontrol | n28723eeded |
+| 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | n0c1e9b4963 |
+| 2026-12-31 | 0 | [Is the SMBC deal the beginning of a new chapter for Yes Bank stakeholders?](https://www.moneycontrol.com/news/business/moneycontrol-research/is-the-smbc-deal-the-beginning-of-a-new-chapter-for-yes-bank-stakeholders-14114251.html) | Moneycontrol | n04c927f84a |
 | 2026-12-31 | 0 | [Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html) | Mint | n05bc87f68d |
 | 2026-12-31 | 0 | [SMBC to become Yes Bank's promoter with 62% stake](https://dailypioneer.com/business/smbc-to-become-yes-banks-promoter-with-62-stake) | dailypioneer.com | naa08b8b617 |
 | 2026-12-31 | 0 | [Yes Bank-SMBC deal: What investors need to know - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/yes-bank-smbc-deal-what-investors-need-to-know/article71873724.ece) | BusinessLine | nfbfee92c6d |
@@ -111,11 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-09 | 0 | [Yes Bank ₹8,415 Crore AT1 Bonds Case: SC Defers Contempt Petition Hearing To January](https://www.freepressjournal.in/business/yes-bank-8415-crore-at1-bonds-case-sc-defers-contempt-petition-hearing-to-january) | freepressjournal.in | n4ce2e447a2 |
 | 2026-12-09 | 0 | [Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027](https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html) | Moneycontrol | n3e59d8d74b |
 | 2026-12-08 | 0 | [Axis Trustee Services seeks contempt proceedings against Yes Bank over AT-1 bond write-down](https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-trustee-services-seeks-contempt-proceedings-against-yes-bank-over-at-1-bond-write-down/articleshow/136569256.cms) | Economic Times | n65d24242d9 |
-| 2026-12-02 | -1 | [RBI Repo Rate Hike Of 25 Bps On The Cards, Yes Bank Makes Case For 50 Bps As Inflation Bites](https://www.freepressjournal.in/business/rbi-repo-rate-hike-of-25-bps-on-the-cards-yes-bank-makes-case-for-50-bps-as-inflation-bites) | freepressjournal.in | n0cc3231aba |
-| 2026-11-30 | -1 | [Yes Bank AT-1 bondholders await dues as lender weighs SC verdict](https://www.livemint.com/news/yes-bank-at-1-bondholders-await-dues-as-lender-weighs-sc-verdict-11796052335840.html) | Mint | nac69da6685 |
-| 2026-11-29 | 0 | [S&P Assigns BB+rxg Rating to Yes Bank Excluding Government Support](https://www.equitybulls.com/news/379797/s-p-assigns-bb-rxg-rating-yes-bank) | equitybulls.com | nb18062cc19 |
-| 2026-11-26 | 0 | [Yes Bank AT1 bond verdict: 60 lakh retail shareholders face ₹8,415-crore bill](https://www.thehindu.com/business/yes-bank-at1-bond-verdict-60-lakh-retail-shareholders-face-8415-crore-bill/article71746924.ece) | The Hindu | n66fae67a9a |
-| 2026-11-21 | 0 | [Centre Moves Supreme Court Seeking Review Of Yes Bank's ₹8,415 Crore AT-1 Bond Write-Off Verdict](https://www.freepressjournal.in/business/centre-moves-supreme-court-seeking-review-of-yes-banks-8415-crore-at-1-bond-write-off-verdict) | freepressjournal.in | nd525d4d858 |
-| 2026-11-21 | 0 | [YES BANK and novio launch Dual Credit Card, bringing Mastercard and RuPay on a single shared credit limit](https://aninews.in/news/business/yes-bank-and-novio-launch-dual-credit-card-bringing-mastercard-and-rupay-on-a-single-shared-credit-limit20261121121746/) | aninews.in | n331fc03c9d |
-| 2026-11-21 | 0 | [Finance ministry seeks review of SC's Yes Bank AT-1 bond ruling](https://economictimes.indiatimes.com/industry/banking/finance/banking/finance-ministry-seeks-review-of-scs-yes-bank-at-1-bond-ruling/articleshow/136038138.cms) | Economic Times | n6b553f8446 |
-| 2026-11-20 | 0 | [Centre moves Supreme Court seeking review of Yes Bank AT-1 bond ruling](https://www.moneycontrol.com/news/business/banks/centre-moves-supreme-court-seeking-review-of-yes-bank-at-1-bond-ruling-14085842.html) | Moneycontrol | n3acf356d8d |

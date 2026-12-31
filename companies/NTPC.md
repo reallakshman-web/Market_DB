@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 2 | 0 | 0.09 |
+| 2026-12 | 25 | 2 | 0 | 0.08 |
 | 2026-11 | 33 | 11 | 0 | 0.55 |
 | 2026-10 | 50 | 18 | 3 | 0.54 |
 | 2026-09 | 8 | 0 | 0 | 0.00 |
@@ -59,6 +59,8 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [IRFC signs ₹8,000-cr loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.thehindubusinessline.com/money-and-banking/irfc-signs-8000-cr-loan-agreements-with-ntpc-mining-sinnar-thermal-power/article71875069.ece) | BusinessLine | n559b1f2b22 |
+| 2026-12-31 | 0 | [IRFC stock in focus after signing ₹8,000 crore loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.businesstoday.in/markets/stocks/story/irfc-stock-in-focus-after-signing-rs8000-crore-loan-agreements-with-ntpc-mining-sinnar-thermal-power-576529-2026-12-31) | Business Today | nb2f914420c |
 | 2026-12-30 | 0 | [IRFC Signs Loan Agreements Worth ₹8,000 Crore with NTPC Mining Limited and Sinnar Thermal Power Limited](https://www.equitybulls.com/news/381401/irfc-signs-loan-agreements-worth-8-000-crore) | equitybulls.com | n8142109a39 |
 | 2026-12-30 | 0 | [NTPC assessing 10 potential sites for nuclear projects, studies completed at one location in MP: Government](https://news.webindia123.com/news/Articles/Business/20261230/4538538.html) | webindia123.com | n9e5682f22a |
 | 2026-12-25 | 0 | [NTPC Renewable Energy Ltd commissions second part capacity of 6.3 MW Jamjodhpur Wind Energy Project](https://www.equitybulls.com/news/381249/ntpc-renewable-energy-ltd-commissions-second-part-capacity) | equitybulls.com | n99e617f45c |
@@ -117,5 +119,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-02 | 0 | [Stocks in news: Reliance Industries, Jio Platforms, M&M, CDSL, ITC, NTPC, IOCL and Hero MotoCorp](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-reliance-industries-jio-platforms-mm-cdsl-itc-ntpc-iocl-and-hero-motocorp/articleshow/135432220.cms) | Economic Times | n34c82f80f4 |
 | 2026-10-31 | 0 | [NTPC posts net profit of ₹7,351 Cr in Q2 FY27 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ntpc-posts-net-profit-of-7351-cr-in-q2-fy27/article71649635.ece) | BusinessLine | nfe793a1da5 |
 | 2026-10-31 | 2 | [NTPC vs NTPC Green Energy Q2 results 2026 compared: Which PSU wins on Q2 profit, revenue, EBITDA, dividend? Details](https://www.livemint.com/market/stock-market-news/ntpc-vs-ntpc-green-energy-q2-results-2026-compared-which-psu-wins-on-q2-profit-revenue-ebitda-dividend-details-11793422791057.html) | Mint | ne2a2849379 |
-| 2026-10-31 | 2 | [NTPC Q2 net up 14% to ₹5,320-cr. on higher generation, improved efficiencies](https://www.thehindu.com/business/Industry/ntpc-q2-net-up-14-to-5320-cr-on-higher-generation-improved-efficiencies/article71649492.ece) | The Hindu | n3511a04c18 |
-| 2026-10-31 | 1 | [NTPC Q2 results 2026 brings good news of 1st interim dividend for investors! Check amount, record date, profit details](https://www.livemint.com/market/stock-market-news/ntpc-q2-results-2026-brings-good-news-of-1st-interim-dividend-for-investors-check-amount-record-date-profit-details-11793443410726.html) | Mint | nb9d9f024e4 |

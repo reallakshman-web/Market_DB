@@ -6,7 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 26 | 8 | 0 | 0.42 |
+| 2026-12 | 28 | 9 | 0 | 0.43 |
 | 2026-11 | 21 | 1 | 10 | -0.62 |
 | 2026-10 | 16 | 2 | 5 | -0.81 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [IRCTC dividend alert! Last chance to buy railway stock for extra money   Check amount, record date, yield, returns](https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html) | Mint | payout | n42f595c552 |
 | 2026-12-29 | 1 | [Indian Railway Catering and Tourism Corporation Ltd declares interim dividend of Rs. 6](https://www.equitybulls.com/news/381319/indian-railway-catering-tourism-corporation-ltd-declares) | equitybulls.com | payout | ne9d339b15a |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | payout | n35156c037d |
 | 2026-12-29 | 2 | [IRCTC dividend: Record date on January 1; highest interim dividend since 2021](https://www.moneycontrol.com/news/business/markets/irctc-dividend-record-date-on-january-1-highest-interim-dividend-since-2021-14113228.html) | Moneycontrol | payout | nee48d37162 |
@@ -54,6 +55,8 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [IRCTC Announces Bharat Gaurav Trains Spiritual Odyssey, Offering Journey Covering 3 Dhams and 11 Jyotirlingas](https://news.webindia123.com/news/Articles/Business/20261231/4538849.html) | webindia123.com | n9895d8a1c1 |
+| 2026-12-31 | 1 | [IRCTC dividend alert! Last chance to buy railway stock for extra money   Check amount, record date, yield, returns](https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html) | Mint | n42f595c552 |
 | 2026-12-29 | 1 | [Indian Railway Catering and Tourism Corporation Ltd declares interim dividend of Rs. 6](https://www.equitybulls.com/news/381319/indian-railway-catering-tourism-corporation-ltd-declares) | equitybulls.com | ne9d339b15a |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | n35156c037d |
 | 2026-12-29 | 2 | [IRCTC dividend: Record date on January 1; highest interim dividend since 2021](https://www.moneycontrol.com/news/business/markets/irctc-dividend-record-date-on-january-1-highest-interim-dividend-since-2021-14113228.html) | Moneycontrol | nee48d37162 |
@@ -112,5 +115,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-10-16 | 0 | [IRCTC told to deposit Rs 50 crore for not passing on GST benefit](https://www.siasat.com/irctc-told-to-deposit-rs-50-crore-for-not-passing-on-gst-benefit-3559050/) | siasat.com | n577838b218 |
 | 2026-10-05 | 0 | [Delhi HC stays trial court order framing charges against Sujata Hotel in IRCTC-linked money laundering case](https://aninews.in/news/national/general-news/delhi-hc-stays-trial-court-order-framing-charges-against-sujata-hotel-in-irctc-linked-money-laundering-case20261005143225/) | aninews.in | n7ccdabad35 |
 | 2026-10-04 | 0 | [IRCTC money laundering case: Delhi court to announce charges against Lalu Prasad Yadav, others on Oct 30](https://www.hindustantimes.com/india-news/irctc-money-laundering-case-delhi-court-to-announce-charges-against-lalu-prasad-yadav-others-on-oct-30-101791076903807.html) | Hindustan Times | n3062e037d5 |
-| 2026-10-04 | -3 | [IRCTC hotel scam case: Court defers framing of charges against Lalu Yadav, Rabri, Tejashvi](https://www.tribuneindia.com/news/delhi/irctc-hotel-scam-case-court-defers-framing-of-charges-against-lalu-yadav-rabri-tejashvi/) | tribuneindia.com | na539d00aeb |
-| 2026-10-03 | 0 | [Man books retiring room through IRCTC by paying Rs 333 for western bathroom, ends up with Indian toilet in the room; court orders Rs 20,000 compensation](https://economictimes.indiatimes.com/news/new-updates/man-books-retiring-room-through-irctc-by-paying-rs-333-for-western-bathroom-ends-up-with-indian-in-the-room-court-orders-rs-20000-compensation/articleshow/134661126.cms) | Economic Times | ndf63dfec4d |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 167 | 26 | 17 | 0.05 |
+| 2026-12 | 169 | 26 | 18 | 0.04 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -1 | [Global Money May Shift From Wall Street To India In 2027, SBI Funds Bets On Weaker Dollar & Cooling AI Trade](https://www.freepressjournal.in/business/global-money-may-shift-from-wall-street-to-india-in-2027-sbi-funds-bets-on-weaker-dollar-cooling-ai-trade) | freepressjournal.in | n7cc64e35b7 |
+| 2026-12-31 | 0 | [Are SBI, HDFC and ICICI banks open or closed today on New Year's Eve, 31 December? Check January 2027 bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-and-icici-banks-open-or-closed-today-on-new-years-eve-31-december-check-january-2027-bank-holiday-list-11798681952907.html) | Mint | nfa069d5519 |
 | 2026-12-30 | 0 | [SBI Welcomes 1,501 Probationary Officers, Mega Hiring Drive Targets 17,000 Jobs In FY27](https://www.freepressjournal.in/business/sbi-welcomes-1501-probationary-officers-mega-hiring-drive-targets-17000-jobs-in-fy27) | freepressjournal.in | na89f799e43 |
 | 2026-12-30 | 0 | [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027](https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html) | Mint | n26181f1d78 |
 | 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-21 | 1 | [BT Big Story   Kotak to SBI: Why Indian banks are under growing cyber threat](https://www.businesstoday.in/industry/banks/story/bt-big-story-kotak-to-sbi-why-indian-banks-are-under-growing-cyber-threat-574590-2026-12-21) | Business Today | n29ce3c3d5d |
 | 2026-12-20 | 2 | [Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?](https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html) | Mint | n6779589fd2 |
 | 2026-12-20 | -3 | [SBI Chief Setty tells public to be vigilant on increasing cyber fraud](https://www.thehindubusinessline.com/money-and-banking/sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cyber-fraud/article71838029.ece) | BusinessLine | n13aa96be66 |
-| 2026-12-20 | 0 | [Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan](https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-up-to-8-70-after-rbi-repo-hike-compare-top-20-banks-including-sbi-hdfc-and-ujjivan-11797767374592.html) | Mint | nbf5550f5d7 |
-| 2026-12-20 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html) | Mint | n80fa255b2f |

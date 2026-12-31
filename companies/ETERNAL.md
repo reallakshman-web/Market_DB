@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 60 | 19 | 2 | 0.65 |
+| 2026-12 | 61 | 19 | 2 | 0.64 |
 | 2026-11 | 92 | 11 | 1 | 0.23 |
 | 2026-10 | 143 | 38 | 13 | 0.31 |
 | 2026-09 | 7 | 1 | 1 | 0.14 |
@@ -15,6 +15,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [Bengaluru resident bought 3,797 protein bars, Noida customer placed 2,922 orders: Blinkit reveals what India ordered in 2026](https://www.hindustantimes.com/trending/bengaluru-resident-bought-3-797-protein-bars-noida-customer-placed-2-922-orders-blinkit-reveals-what-india-ordered-in-2026-101798686268329.html) | Hindustan Times | order | nbd54a55f47 |
 | 2026-12-27 | 0 | [Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas](https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html) | Mint | order | n4411588fc0 |
 | 2026-12-27 | 0 | [Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms](https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece) | BusinessLine | order | nbe79c83d74 |
 | 2026-12-25 | 0 | [Zomato parent Eternal faces Rs 98.51 crore GST demand](https://ianslive.in/zomato-parent-eternal-faces-rs-9851-crore-gst-demand--20261225170558) | ianslive.in | regulator | ndfce145548 |
@@ -54,12 +55,12 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-06 | 0 | [Temple run: Eternal CEO in face-off with doctors over wearable device](https://ianslive.in/temple-run-eternal-ceo-in-face-off-with-doctors-over-wearable-device--20261106124431) | ianslive.in | management | n51c1f93f6c |
 | 2026-11-05 | 0 | [Diwali stock picks 2026: Reliance Industries, ICICI Bank, Tata Steel, Eternal among 30 stocks to buy for Samvat 2083; brokerages see up to 38% upside](https://www.moneycontrol.com/news/business/markets/diwali-stock-picks-2026-reliance-industries-icici-bank-tata-steel-eternal-among-30-stocks-to-buy-for-samvat-2083-brokerages-see-up-to-38-upside-14071428.html) | Moneycontrol | target | n85569af53e |
 | 2026-11-04 | 1 | [Sharma Ji Ki Chai sees seven-fold rise in annual orders after onboarding on Zomato](https://dailypioneer.com/india/sharma-ji-ki-chai-sees-seven-fold-rise-in-annual-orders-after-onboarding-on-zomato) | dailypioneer.com | order | n07d9371e19 |
-| 2026-11-03 | 0 | [Dhanteras 2026: Buying gold and silver coins on Blinkit, Zepto or Instamart? 5 things to check before placing an order](https://www.livemint.com/money/personal-finance/dhanteras-2026-buying-gold-and-silver-coins-on-blinkit-zepto-or-instamart-5-things-to-check-before-placing-an-order-11793705064434.html) | Mint | order | n45defba453 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Bengaluru resident bought 3,797 protein bars, Noida customer placed 2,922 orders: Blinkit reveals what India ordered in 2026](https://www.hindustantimes.com/trending/bengaluru-resident-bought-3-797-protein-bars-noida-customer-placed-2-922-orders-blinkit-reveals-what-india-ordered-in-2026-101798686268329.html) | Hindustan Times | nbd54a55f47 |
 | 2026-12-27 | 0 | [Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas](https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html) | Mint | n4411588fc0 |
 | 2026-12-27 | 0 | [Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms](https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece) | BusinessLine | nbe79c83d74 |
 | 2026-12-25 | 0 | [Zomato parent Eternal faces Rs 98.51 crore GST demand](https://ianslive.in/zomato-parent-eternal-faces-rs-9851-crore-gst-demand--20261225170558) | ianslive.in | ndfce145548 |
@@ -119,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-02 | 0 | [Eternal opens in-house AI app-building platform Ether to enterprises](https://www.moneycontrol.com/news/business/startup/eternal-opens-in-house-ai-app-building-platform-ether-to-enterprises-14094386.html) | Moneycontrol | nf9acda07fb |
 | 2026-12-02 | 0 | [Eternal launches enterprise AI platform Ether for external businesses](https://economictimes.indiatimes.com/tech/artificial-intelligence/eternal-launches-enterprise-ai-platform-ether-for-external-businesses/articleshow/136381549.cms) | Economic Times | n95010c3969 |
 | 2026-12-02 | 1 | [Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for bluechip companies?](https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms) | Economic Times | n988ef7de5f |
-| 2026-12-01 | 1 | [Rising costs, commissions squeeze restaurant margins; Sita Ram Diwan Chand exits Zomato](https://www.livemint.com/companies/news/rising-costs-commissions-squeeze-restaurant-margins-sita-ram-diwan-chand-exits-zomato-11796106419571.html) | Mint | nf7416ba972 |

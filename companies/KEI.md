@@ -6,12 +6,14 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2026-12 | 2 | 2 | 0 | 2.00 |
 | 2026-10 | 10 | 2 | 5 | -0.70 |
 
 ## Company events
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | results | n45a39fbc28 |
 | 2026-10-22 | -3 | [KEI Industries shares fall up to 11% as September quarter results miss estimates; here's what brokerages say](https://www.moneycontrol.com/news/business/markets/kei-industries-shares-fall-up-to-11-as-september-quarter-results-miss-estimates-here-s-what-brokerages-say-14057515.html) | Moneycontrol | results, target | n7d927fb3d2 |
 | 2026-10-22 | -1 | [KEI Industries shares tumble 8% despite Q2 profit rising 29%, revenue up 39%](https://economictimes.indiatimes.com/markets/stocks/news/kei-industries-shares-tumble-8-despite-q2-profit-rising-29-revenue-up-39/articleshow/135108071.cms) | Economic Times | results | nd4eaa156fe |
 | 2026-10-22 | 2 | [Buzzing Stocks: M&M Financial Services, KEI Industries fall 6-9% post Q2 results; PC Jeweller gains as profit surges](https://www.moneycontrol.com/news/business/markets/buzzing-stocks-m-m-financial-services-kei-industries-fall-6-9-post-q2-results-pc-jeweller-gains-as-profit-surges-14057152.html) | Moneycontrol | results | n56887f0c37 |
@@ -21,6 +23,8 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | n45a39fbc28 |
+| 2026-12-31 | 1 | [Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why](https://www.businesstoday.in/markets/stocks/story/polycab-india-hindustan-copper-kei-industries-rr-kabel-shares-rise-up-to-10-heres-why-576536-2026-12-31) | Business Today | n3897672b78 |
 | 2026-10-31 | -1 | [KEI Industries: Valuations Rewired For Risks and Rewards - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/kei-industries-valuations-rewired-for-risks-and-rewards/article71646136.ece) | BusinessLine | n34b2c3d968 |
 | 2026-10-29 | 0 | [Buy KEI Industries; target of Rs 4500: Geojit Financial Services](https://www.moneycontrol.com/news/business/stocks/buy-kei-industries-target-of-rs-4500-geojit-financial-services-14063335.html) | Moneycontrol | na174a8a04a |
 | 2026-10-25 | -2 | [Midcaps post steepest fall in 2 years; Swiggy, KEI Industries, Motilal Oswal Financial among top drags](https://www.moneycontrol.com/news/business/markets/midcaps-post-steepest-fall-in-2-years-swiggy-kei-industries-motilal-oswal-financial-among-top-drags-14059384.html) | Moneycontrol | n1e6fcd2e48 |

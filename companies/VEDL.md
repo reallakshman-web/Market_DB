@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 55 | 12 | 6 | 0.16 |
+| 2026-12 | 57 | 13 | 6 | 0.18 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
 | 2026-09 | 11 | 1 | 0 | 0.09 |
@@ -15,6 +15,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html) | Mint | results | nd54298e209 |
 | 2026-12-31 | 0 | [Vedanta targets $50 billion revenue and $20 billion profit in two years](https://dailypioneer.com/india/vedanta-targets-50-billion-revenue-and-20-billion-profit-in-two-years) | dailypioneer.com | results | n1d65f84aea |
 | 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | management | n7a75147064 |
 | 2026-12-29 | -1 | [Vedanta Group CFOs Resign on Same Day; Rahul Arora Appointed Interim CFO](https://dailypioneer.com/business/two-vedanta-group-cfos-resign-in-a-day-rahul-arora-named-interim-cfo) | dailypioneer.com | management | ne60399faf7 |
@@ -54,12 +55,13 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-30 | 1 | [Vedanta's metals and oil businesses post strong Q2, steel and power lag](https://www.livemint.com/companies/vedantas-metals-and-oil-businesses-post-strong-q2-steel-and-power-lag-11793283371470.html) | Mint | results | neb56cacc44 |
 | 2026-10-29 | 0 | [Vedanta investment: Vedanta lines up USD 25 bn investment over 3 years for organic growth; eyes USD 50 bn revenue](https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-lines-up-usd-25-bn-investment-over-3-years-for-organic-growth-eyes-usd-50-bn-revenue/articleshow/135325557.cms) | Economic Times | results | n310af720b3 |
 | 2026-10-29 | 0 | [Vedanta lines up $ 25 bn investment over 3 years for organic growth; eyes $50 bn revenue](https://www.moneycontrol.com/news/business/vedanta-lines-up-25-bn-investment-over-3-years-for-organic-growth-eyes-50-bn-revenue-14063778.html) | Moneycontrol | results | n3a7ef78b1d |
-| 2026-10-29 | 1 | [Vedanta Oil And Gas Q2 Results, Company Swings To ₹746 Crore Profit From ₹92 Crore Loss; Revenue Rises 6%](https://www.freepressjournal.in/business/vedanta-oil-and-gas-q2-results-company-swings-to-746-crore-profit-from-92-crore-loss-revenue-rises-6) | freepressjournal.in | results | na0756825b4 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html) | Mint | nd54298e209 |
+| 2026-12-31 | 0 | [SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss](https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html) | Mint | n66d85165ec |
 | 2026-12-31 | 0 | [Vedanta targets $50 billion revenue and $20 billion profit in two years](https://dailypioneer.com/india/vedanta-targets-50-billion-revenue-and-20-billion-profit-in-two-years) | dailypioneer.com | n1d65f84aea |
 | 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | n7a75147064 |
@@ -118,5 +120,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-29 | 1 | [Vedanta Resources Cuts Debt By $1.7 Bn, H1 Profit Reaches $2.14 Bn](https://www.businessworld.in/article/vedanta-resources-cuts-debt-by-1-7-bn-h1-profit-reaches-2-14-bn-635742) | businessworld.in | nd5854fb85e |
 | 2026-11-29 | 2 | [Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period](https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece) | BusinessLine | nb80e19785f |
 | 2026-11-29 | 2 | [Vedanta Resources profit jumps four fold to $2,139 mn in Apr-Sep period](https://www.business-standard.com/companies/news/vedanta-resources-profit-jumps-four-fold-to-2-139-mn-in-apr-sep-period-126112900293_1.html) | Business Standard | n97051d5cc1 |
-| 2026-11-29 | 2 | [Vedanta Resources profit jumps nearly four fold to $2,139 million in Apr-Sep period](https://www.moneycontrol.com/news/business/companies/vedanta-resources-profit-jumps-nearly-four-fold-to-2-139-million-in-apr-sep-period-14091186.html) | Moneycontrol | n245786421b |
-| 2026-11-28 | 0 | [P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon](https://www.business-standard.com/content/press-releases-ani/p-v-sindhu-joins-run-for-zero-hunger-cause-event-ambassador-for-11th-vedanta-pink-city-half-marathon-126112800008_1.html) | Business Standard | ne6a3979db9 |

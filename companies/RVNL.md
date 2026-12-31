@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 11 | 0 | 0.89 |
+| 2026-12 | 20 | 13 | 0 | 0.90 |
 | 2026-11 | 19 | 8 | 2 | 0.47 |
 | 2026-10 | 14 | 2 | 0 | 0.43 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -15,6 +15,8 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [RVNL, Ircon International shares turn ex dividend today; what should investors know](https://www.businesstoday.in/markets/stocks/story/rvnl-ircon-international-shares-turn-ex-dividend-today-what-should-investors-know-576533-2026-12-31) | Business Today | payout | n8d520039ea |
+| 2026-12-31 | 1 | [Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date](https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html) | Mint | payout | n091363fad8 |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | payout | n35156c037d |
 | 2026-12-29 | 1 | [RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date](https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html) | Mint | payout | n8ecea41ddd |
 | 2026-12-28 | 3 | [Dividend stocks: RVNL, IRCON, IRCTC among 5 shares to turn ex date this week; check VAML buyback record date](https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28) | Business Today | payout | ne3498e94ed |
@@ -44,6 +46,8 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [RVNL, Ircon International shares turn ex dividend today; what should investors know](https://www.businesstoday.in/markets/stocks/story/rvnl-ircon-international-shares-turn-ex-dividend-today-what-should-investors-know-576533-2026-12-31) | Business Today | n8d520039ea |
+| 2026-12-31 | 1 | [Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date](https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html) | Mint | n091363fad8 |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | n35156c037d |
 | 2026-12-29 | 1 | [RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date](https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html) | Mint | n8ecea41ddd |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |

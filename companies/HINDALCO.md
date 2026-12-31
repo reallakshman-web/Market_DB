@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 5 | 1 | 0.50 |
+| 2026-12 | 19 | 7 | 1 | 0.74 |
 | 2026-11 | 48 | 16 | 5 | 0.42 |
 | 2026-10 | 12 | 1 | 5 | -0.42 |
 
@@ -44,6 +44,9 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 3 | [Hindustan Copper Shares Surge 10%, Hindalco Gains 5% As Donald Trump Announces 15% Tariff On Refined Copper Imports](https://www.freepressjournal.in/business/hindustan-copper-shares-surge-10-hindalco-gains-5-as-donald-trump-announces-15-tariff-on-refined-copper-imports) | freepressjournal.in | nb05a4b3fce |
+| 2026-12-31 | 3 | [Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump's tariffs send copper prices soaring](https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html) | Moneycontrol | n0b9ae4247c |
+| 2026-12-31 | 0 | [Markets open higher; Hindalco gains, UltraTech Cement falls](https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece) | BusinessLine | nca07ba4b8c |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
 | 2026-12-29 | 0 | [Tata Steel, VAML, Hindalco, JSW, Jindal Steel shares: Top metal picks, targets](https://www.businesstoday.in/markets/stocks/story/tata-steel-vaml-hindalco-jsw-jindal-steel-shares-top-metal-picks-targets-576085-2026-12-29) | Business Today | ndb8dd2ff8d |
 | 2026-12-24 | 0 | [New smelter to copper foil: Hindalco's next big copper push in Gujarat](https://www.thehindubusinessline.com/companies/new-smelter-to-copper-foil-hindalcos-next-big-copper-push-in-gujarat/article71852289.ece) | BusinessLine | n389abd9920 |
@@ -101,6 +104,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-06 | 0 | [Hindalco Reports Q2 FY27 results](https://www.equitybulls.com/news/378666/hindalco-reports-q2-fy27-results-record-results-driven-by-india-business-perform) | equitybulls.com | nccc0f63a66 |
 | 2026-11-06 | 1 | [Hindalco flags coal supply constraints, sees 5% rise in aluminium costs](https://www.business-standard.com/companies/news/hindalco-flags-coal-supply-constraints-sees-5-rise-in-aluminium-costs-126110601675_1.html) | Business Standard | n4aef14b261 |
 | 2026-11-06 | 3 | [Hindalco beats Q2 estimates as strong metal prices offset rising input costs](https://www.livemint.com/companies/company-results/hindalco-beats-q2-estimates-as-strong-metal-prices-offset-rising-input-costs-11793962947194.html) | Mint | nc9577c1363 |
-| 2026-11-06 | 0 | [Hindalco Industries Q2 Results: Net up 59% on firm metal prices](https://www.thehindubusinessline.com/companies/hindalco-industries-q2-net-up-59-at-7533-crore-on-firm-metal-prices/article71674136.ece) | BusinessLine | ndb3b1d2404 |
-| 2026-11-06 | 3 | [Hindalco Q2 result: Net profit jumps 59% to ₹7,533 cr, revenue rises 39%](https://www.business-standard.com/companies/quarterly-results/hindalco-q2-result-net-profit-jumps-59-to-7-533-cr-revenue-rises-39-126110601026_1.html) | Business Standard | n96f2057f04 |
-| 2026-11-06 | 1 | [Hindalco Industries Reports Consolidated Net Profit Of ₹7,533 Crore For The September Quarter With Revenue Rising To ₹91,708 Crore](https://www.freepressjournal.in/business/hindalco-industries-reports-consolidated-net-profit-of-7533-crore-for-the-september-quarter-with-revenue-rising-to-91708-crore) | freepressjournal.in | n458888bb24 |
