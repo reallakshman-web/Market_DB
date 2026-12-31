@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2026-12-31.
+Stories and average tone cover the 90 days up to 2027-01-01.
 
 | Fund house | Stories | Tone |
 |---|---|---|
@@ -28,7 +28,7 @@ Stories and average tone cover the 90 days up to 2026-12-31.
 | JM Financial Mutual Fund | 0 | - |
 | [Kotak Mutual Fund](kotak.md) | 29 | 0.21 |
 | [LIC Mutual Fund](lic.md) | 0 | - |
-| [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 6 | 0.00 |
+| [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 5 | 0.00 |
 | [Mirae Asset Mutual Fund](mirae-asset.md) | 41 | -0.02 |
 | [Motilal Oswal Mutual Fund](motilal-oswal.md) | 9 | 0.22 |
 | Navi Mutual Fund | 0 | - |
@@ -37,7 +37,7 @@ Stories and average tone cover the 90 days up to 2026-12-31.
 | [Old Bridge Mutual Fund](old-bridge.md) | 1 | 0.00 |
 | [PPFAS Mutual Fund](parag-parikh.md) | 30 | -0.23 |
 | [PGIM India Mutual Fund](pgim-india.md) | 3 | -0.33 |
-| [quant Mutual Fund](quant.md) | 10 | 0.00 |
+| [quant Mutual Fund](quant.md) | 9 | 0.00 |
 | Quantum Mutual Fund | 0 | - |
 | [Samco Mutual Fund](samco.md) | 1 | 0.00 |
 | [SBI Mutual Fund](sbi.md) | 51 | 0.24 |

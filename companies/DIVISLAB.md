@@ -6,7 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 5 | 3 | 0 | 1.20 |
+| 2026-12 | 6 | 3 | 0 | 1.00 |
 | 2026-11 | 9 | 8 | 0 | 2.00 |
 | 2026-10 | 4 | 0 | 1 | -0.50 |
 
@@ -14,6 +14,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [Societe Generale buys 1.4 lakh Divi's Labs shares from Morgan Stanley in back-to-back block deals](https://economictimes.indiatimes.com/markets/stocks/news/societe-generale-buys-1-4-lakh-divis-labs-shares-from-morgan-stanley-in-back-to-back-block-deals/articleshow/137204579.cms) | Economic Times | owners | n743644a954 |
 | 2026-11-09 | 2 | [Scaling up of projects to drive gains for Divi's Labs amid strong Q2 show](https://www.business-standard.com/markets/news/scaling-up-of-projects-to-drive-gains-for-divi-s-labs-amid-strong-q2-show-126110900986_1.html) | Business Standard | results | n2f17de0f0d |
 | 2026-11-09 | 2 | [Divi's Labs shares jump 4% as brokerages see up to 12% upside post-Q2 results; pharma index rises 1.5%](https://www.moneycontrol.com/news/business/markets/divi-s-labs-shares-jump-4-as-brokerages-see-up-to-12-upside-post-q2-results-pharma-index-rises-1-5-14075352.html) | Moneycontrol | results, target | n368e248e6c |
 | 2026-11-09 | 2 | [Divi's Labs hits 52-week high as street cheers record Q2; Elara at 'Sell'](https://www.thehindubusinessline.com/markets/stock-markets/divis-labs-hits-52-week-high-as-street-cheers-record-q2-elara-at-sell/article71681646.ece) | BusinessLine | results | na8b9ad6fc1 |
@@ -26,6 +27,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Societe Generale buys 1.4 lakh Divi's Labs shares from Morgan Stanley in back-to-back block deals](https://economictimes.indiatimes.com/markets/stocks/news/societe-generale-buys-1-4-lakh-divis-labs-shares-from-morgan-stanley-in-back-to-back-block-deals/articleshow/137204579.cms) | Economic Times | n743644a954 |
 | 2026-12-29 | 2 | [Divi's Labs Share Price: Divi's Labs zooms 51% from October low; hits new high in tepid market](https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html) | Business Standard | necf13ddee3 |
 | 2026-12-23 | 1 | [Divi's Labs, Acutaas, Data Patterns: Chadan Taparia is bullish on 3 stocks](https://www.business-standard.com/markets/news/divi-s-labs-acutaas-data-patterns-chadan-taparia-is-bullish-on-3-stocks-126122300095_1.html) | Business Standard | nbc55a1bd86 |
 | 2026-12-13 | 0 | [Divi's Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight](https://www.thehindubusinessline.com/portfolio/big-story/divis-labs-laurus-labs-anthem-biosciences-gland-pharma-and-sai-life-sciences-cdmo-sector-in-spotlight/article71805237.ece) | BusinessLine | nd60cf50fd8 |

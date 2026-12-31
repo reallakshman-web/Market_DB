@@ -2,6 +2,406 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nfc78a7aa81",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+   "url": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "ndb7bf8029c",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "RBI raises WMA limit for states and UTs to ₹67,839 crore - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-raises-wma-limit-for-states-and-uts-to-67839-crore/article71876979.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nd51fd9f771",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Trump signs new US export bank law blocking his own family from profiting off its deals",
+   "url": "https://www.livemint.com/news/us-news/trump-signs-new-us-export-bank-law-blocking-his-own-family-from-profiting-off-its-deals-11798734435558.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nbb3dd4e9bd",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Government keeps small savings schemes interest rates unchanged for January-March 2027",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/government-keeps-small-savings-schemes-interest-rates-unchanged-for-january-march-2027/article71877252.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "nb77fa77181",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "New Year relief: PhonePe, Google Pay get another year to meet UPI market share cap",
+   "url": "https://www.livemint.com/industry/banking/new-year-relief-phonepe-google-pay-get-another-year-to-meet-upi-market-share-cap-11798737338609.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "naedc228d1f",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
+   "url": "https://www.thehindubusinessline.com/economy/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan/article71877193.ece",
+   "site": "BusinessLine",
+   "tone": 0
+  },
+  {
+   "id": "n8dbe199599",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Trump signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
+   "url": "https://www.livemint.com/economy/trump-signs-15-year-chinese-car-ban-how-will-it-affect-billions-in-auto-trade-between-us-and-china-11798737766257.html",
+   "site": "Mint",
+   "tone": -2
+  },
+  {
+   "id": "n0093d1aa2b",
+   "at": "2027-01-01T00:00+05:30",
+   "title": "Small savings rates unchanged for January-March quarter despite rising bond yields",
+   "url": "https://www.livemint.com/news/small-savings-rates-unchanged-for-january-march-quarter-despite-rising-bond-yields-11798729670763.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "nefb242ac99",
+   "at": "2026-12-31T23:45+05:30",
+   "title": "Anubhav Singh Bassi buys ₹7 crore Mumbai home: Meet the other celebrities investing in DLF The Westpark",
+   "url": "https://www.livemint.com/industry/real-estate/anubhav-singh-bassi-buys-rs-7-crore-mumbai-home-meet-the-other-celebrities-investing-in-dlf-the-westpark-11798736661758.html",
+   "site": "Mint",
+   "companies": [
+    "DLF"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "na0303f9f0e",
+   "at": "2026-12-31T23:30+05:30",
+   "title": "Uttar Pradesh beats Maharashtra in new stock market investors in 2026",
+   "url": "https://www.businesstoday.in/markets/story/uttar-pradesh-beats-maharashtra-in-new-stock-market-investors-in-2026-576708-2026-12-31",
+   "site": "Business Today",
+   "tone": 1
+  },
+  {
+   "id": "n2360d53ed2",
+   "at": "2026-12-31T23:30+05:30",
+   "title": "GDP growth at 7% in UPA II, 5.7% in Modi I: What India's new GDP back series reveals",
+   "url": "https://www.businesstoday.in/latest/economy/story/gdp-growth-at-7-in-upa-ii-5-7-in-modi-i-what-indias-new-gdp-back-series-reveals-576707-2026-12-31",
+   "site": "Business Today",
+   "tone": 1
+  },
+  {
+   "id": "n11b8e16606",
+   "at": "2026-12-31T23:30+05:30",
+   "title": "NSE facilitates Rs 26.8 lakh crore fund mobilisation in 2026, IPOs raise Rs 1.97 lakh crore",
+   "url": "https://news.webindia123.com/news/Articles/Business/20261231/4539139.html",
+   "site": "webindia123.com",
+   "tone": 0
+  },
+  {
+   "id": "nbc9d6613f9",
+   "at": "2026-12-31T23:15+05:30",
+   "title": "Chartered Speed files IPO papers for third time, revises issue size to Rs 600 crore",
+   "url": "https://www.moneycontrol.com/news/business/ipo/chartered-speed-files-ipo-papers-for-third-time-revises-issue-size-to-rs-600-crore-14114728.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "na8b6b274ed",
+   "at": "2026-12-31T23:15+05:30",
+   "title": "Tata Trusts questions RBI's jurisdiction over charitable trusts in response to draft NBFC norms",
+   "url": "https://www.moneycontrol.com/news/business/companies/tata-trusts-questions-rbis-jurisdiction-over-charitable-trusts-in-response-to-draft-nbfc-norms-14114743.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "na0c4c6442a",
+   "at": "2026-12-31T23:15+05:30",
+   "title": "Trade Setup for January 1: Top 15 things to know before the opening bell",
+   "url": "https://www.moneycontrol.com/news/business/markets/trade-setup-for-january-1-top-15-things-to-know-before-the-opening-bell-14114751.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "ndcb8fb0782",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "New Year pick: Vikas Khemani fund buys smallcap stock that is down 70% YTD in bulk deal",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/new-year-pick-vikas-khemani-fund-buys-smallcap-stock-that-is-down-70-ytd-in-bulk-deal/articleshow/137206015.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n9780f5a32d",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "US stocks fall in final 2026 session as AI worries and rate hike fears weigh",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-fall-in-final-2026-session-as-ai-worries-and-rate-hike-fears-weigh/articleshow/137205666.cms",
+   "site": "Economic Times",
+   "tone": -3
+  },
+  {
+   "id": "n743644a954",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "Societe Generale buys 1.4 lakh Divi's Labs shares from Morgan Stanley in back-to-back block deals",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/societe-generale-buys-1-4-lakh-divis-labs-shares-from-morgan-stanley-in-back-to-back-block-deals/articleshow/137204579.cms",
+   "site": "Economic Times",
+   "companies": [
+    "DIVISLAB"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n5a9e5bf7ac",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "RBI Enhances Foreign Exchange Customer Support With Dedicated Help Desks And Virtual Meetings",
+   "url": "https://www.rediff.com/business/report/rbi-offices-to-have-customer-interface-for-forex-services/20261231.htm",
+   "site": "rediff.com",
+   "tone": 0
+  },
+  {
+   "id": "n41aca666ce",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "cotton import customs duty exemption: Govt extends customs duty exemption on cotton imports till June 30, 2027",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n393c846bab",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "Nvidia stock price prediction for 2027: CEO Jensen Huang, other key factors that can skyrocket AI shares in New Year",
+   "url": "https://economictimes.indiatimes.com/world/business/nvidia-stock-price-prediction-for-2027-ceo-jensen-huang-other-key-factors-that-can-skyrocket-ai-shares-in-new-year/articleshow/137204586.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n1e42c3cf9c",
+   "at": "2026-12-31T22:30+05:30",
+   "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+   "site": "cnbc.com",
+   "tone": -1
+  },
+  {
+   "id": "nf9253f6210",
+   "at": "2026-12-31T22:15+05:30",
+   "title": "Tata Trusts shares feedback with RBI on proposed changes to trusts-led NBFCs- Moneycontrol.com",
+   "url": "https://www.moneycontrol.com/news/business/companies/tata-trusts-shares-feedback-with-rbi-on-proposed-changes-to-trusts-led-nbfcs-14114743.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n8cfa8c5aa2",
+   "at": "2026-12-31T22:15+05:30",
+   "title": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000, stricter loan recovery norms and more",
+   "url": "https://www.moneycontrol.com/banking/new-rbi-rules-from-jan-1-cyber-fraud-compensation-up-to-rs-25-000-stricter-loan-recovery-norms-and-more-article-14114744.html",
+   "site": "Moneycontrol",
+   "tone": -2
+  },
+  {
+   "id": "n67d02b62e7",
+   "at": "2026-12-31T22:15+05:30",
+   "title": "Wall Street slides as copper surges 18% on US tariffs, oil jumps 6% on Iran strike fears",
+   "url": "https://www.moneycontrol.com/news/business/wall-street-slides-as-copper-surges-18-on-us-tariffs-oil-jumps-6-on-iran-strike-fears-14114740.html",
+   "site": "Moneycontrol",
+   "tone": 1
+  },
+  {
+   "id": "n54c8a2fd97",
+   "at": "2026-12-31T22:15+05:30",
+   "title": "Vedanta Aluminium to open Rs 3,400-crore share buyback on January 1",
+   "url": "https://www.moneycontrol.com/news/business/companies/vedanta-aluminium-s-rs-3-400-crore-share-buyback-opens-on-january-1-here-s-what-shareholders-need-to-know-14114747.html",
+   "site": "Moneycontrol",
+   "companies": [
+    "VAML"
+   ],
+   "tone": 2
+  },
+  {
+   "id": "n3706ee2699",
+   "at": "2026-12-31T22:00+05:30",
+   "title": "India has extended the Customs Duty exemption for cotton imports till the end of June 2027",
+   "url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+   "site": "The Hindu",
+   "tone": 0
+  },
+  {
+   "id": "nf6db848eb5",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-hits-refined-copper-imports-with-15-tariff",
+   "site": "asia.nikkei.com",
+   "tone": 0
+  },
+  {
+   "id": "nec4bd7028d",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "Bank of India cheque book alert: Check if your old cheques will stop working from January 1",
+   "url": "https://www.livemint.com/money/bank-of-india-cheque-book-alert-check-if-your-old-cheques-will-stop-working-from-january-1-11798729415774.html",
+   "site": "Mint",
+   "companies": [
+    "BANKINDIA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "neb7e39714f",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay",
+   "url": "https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html",
+   "site": "Mint",
+   "companies": [
+    "ICICIBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nd244ab776e",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "8th Pay Commission: Will Budget 2027 announce salary and pension hikes for central govt employees? What we know so far",
+   "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-budget-2027-announce-salary-and-pension-hikes-for-central-govt-employees-what-we-know-so-far-11798727391970.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nd2003b9215",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
+   "url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "nd16a68e66b",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...'",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms",
+   "site": "Times of India",
+   "companies": [
+    "ICICIBANK"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nb1a32b5157",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+   "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n9261a20260",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
+   "url": "https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html",
+   "site": "Mint",
+   "tone": -1
+  },
+  {
+   "id": "n543147c990",
+   "at": "2026-12-31T21:45+05:30",
+   "title": "Axis Group, Max Financial extend listing timeline for insurance JV by a year to Apr 2028",
+   "url": "https://www.livemint.com/industry/banking/axis-group-max-financial-extend-listing-timeline-for-insurance-jv-by-a-year-to-apr-2028-11798724729491.html",
+   "site": "Mint",
+   "companies": [
+    "MFSL"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nebe70d5f4e",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "India's GDP grew at fastest pace in 7 decades post-Covid, says govt data",
+   "url": "https://www.hindustantimes.com/business/indias-gdp-grew-at-fastest-pace-in-7-decades-post-covid-says-govt-data-101798730035254.html",
+   "site": "Hindustan Times",
+   "tone": 1
+  },
+  {
+   "id": "nebc91bac6a",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "SEBI sets 8 year tenure cap for stock exchange MDs, 10 years for those already in office",
+   "url": "https://www.businesstoday.in/latest/corporate/story/sebi-sets-8-year-tenure-cap-for-stock-exchange-mds-10-years-for-those-already-in-office-576700-2026-12-31",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "ne8e4c69464",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "Household debt hits 45.9% of GDP as savings fall: RBI",
+   "url": "https://dailypioneer.com/business/household-debt-rises-to-459-of-gdp-as-net-financial-savings-fall-rbi-flags-pockets-of-stress",
+   "site": "dailypioneer.com",
+   "tone": -1
+  },
+  {
+   "id": "n878246ee8c",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "RBI's net short dollar position falls for second straight month to $217.16 billion in November",
+   "url": "https://www.moneycontrol.com/banking/rbi-s-net-short-dollar-position-falls-for-second-straight-month-to-217-16-billion-in-november-article-14114735.html",
+   "site": "Moneycontrol",
+   "tone": -1
+  },
+  {
+   "id": "n84f5a879a6",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "Centre's fiscal deficit hits 63.2% of FY27 target in November; capex gathers pace",
+   "url": "https://www.moneycontrol.com/news/business/economy/centre-s-fiscal-deficit-hits-63-2-of-fy27-target-in-november-capex-gathers-pace-14114729.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n7ed878c5c8",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "Indian Markets: Key indices rise in year's final trading session after two-day slide",
+   "url": "https://www.newindianexpress.com/business/2026/Dec/31/indian-markets-key-indices-rise-in-years-final-trading-session-after-two-day-slide",
+   "site": "newindianexpress.com",
+   "tone": 1
+  },
+  {
+   "id": "n73b7a81db7",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "GDP rebasing cuts services' share of India's economy by 2 percentage points, raises agriculture and manufacturing",
+   "url": "https://www.moneycontrol.com/news/business/economy/gdp-rebasing-cuts-services-share-of-india-s-economy-by-2-percentage-points-raises-agriculture-and-manufacturing-14114727.html",
+   "site": "Moneycontrol",
+   "tone": 0
+  },
+  {
+   "id": "n5679da4e56",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2%: Govt keeps small savings rates unchanged for Q4",
+   "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+   "site": "Business Today",
+   "tone": 0
+  },
+  {
+   "id": "n2ae03b8352",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "IndiGo to add 10 new Airbus A321 XLR aircraft in 2027",
+   "url": "https://www.businesstoday.in/india/story/indigo-to-add-10-new-airbus-a321-xlr-aircraft-in-2027-576705-2026-12-31",
+   "site": "Business Today",
+   "companies": [
+    "INDIGO"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n2324f6616b",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "Markets wrap up last trading session of 2026 on bullish note; Sensex, Nifty down over 3 pc annually",
+   "url": "https://dailypioneer.com/business/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually",
+   "site": "dailypioneer.com",
+   "tone": 1
+  },
+  {
+   "id": "n1b12ba6ae4",
+   "at": "2026-12-31T21:30+05:30",
+   "title": "Eight banks report cyber incidents as RBI flags risk",
+   "url": "https://dailypioneer.com/business/eight-banks-reported-cyber-incidents-or-attempts-in-december-as-rbi-flags-systemic-risk",
+   "site": "dailypioneer.com",
+   "tone": -1
+  },
+  {
    "id": "ne874f6f242",
    "at": "2026-12-31T21:15+05:30",
    "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
@@ -1330,448 +1730,6 @@
    "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
    "site": "BusinessLine",
    "tone": 0
-  },
-  {
-   "id": "n9f39e95ffa",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
-   "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "n88e3c29a65",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Manufacturing, quick commerce to drive demand for Grade A c in 2027",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/manufacturing-quick-commerce-to-drive-demand-for-grade-a-c-in-2027/article71876158.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n8464f34199",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "India-UK trade pact: Lower duties on Scotch whisky and other spirits, higher quota for UK-made cars from January 1",
-   "url": "https://www.thehindubusinessline.com/economy/policy/india-notifies-second-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-import-duties-on-whisky-beer-gin/article71876203.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n832375687d",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "CMFRI study clears confusion over two hairtail species, to aid fisheries enforcement",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/cmfri-study-clears-confusion-over-two-hairtail-species-to-aid-fisheries-enforcement/article71875889.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n7aa98e773b",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "RBI approves reappointment of BK Divakara as CSB Bank Executive Director",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-clears-b-k-divakaras-three-year-reappointment-at-csb-bank/article71875407.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "CSBBANK"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n7a2b86ee5e",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
-   "site": "BusinessLine",
-   "tone": -1
-  },
-  {
-   "id": "n722eb9761f",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "TCS shares gain 3% ahead of Jan 12 results - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "TCS"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n5efc3a277b",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Gold Rate Today December 31: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-31-2026/article71875871.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n5d7c8bf6fd",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?",
-   "url": "https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31",
-   "site": "Business Today",
-   "companies": [
-    "TCS",
-    "WIPRO",
-    "INFY"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n33f30efa7c",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "ONGC explores sale/lease of 51-MW Hazira gas power plant - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/companies/ongc-explores-salelease-of-51-mw-hazira-gas-power-plant/article71875718.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "ONGC"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n32f2cb6254",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Kalyan Jewellers slides 9%, Titan falls 3% as gold correction rattles jewellery stocks",
-   "url": "https://www.businesstoday.in/markets/stocks/story/kalyan-jewellers-slides-9-titan-falls-3-as-gold-correction-rattles-jewellery-stocks-576623-2026-12-31",
-   "site": "Business Today",
-   "companies": [
-    "KALYANKJIL",
-    "TITAN"
-   ],
-   "tone": -1
-  },
-  {
-   "id": "n3056dd2b50",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Indian rice export prices fall from 21-month high; Thai rates rise on supply concerns",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-rice-export-prices-ease-from-21-month-high-as-demand-slows/article71875903.ece",
-   "site": "BusinessLine",
-   "tone": -1
-  },
-  {
-   "id": "n2f5b2c6510",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "HDFC Bank shares gain on year's last day - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "HDFCBANK"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n266f92cfeb",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "HSBC MF bets on earnings, bond income in 2027 - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n235b380344",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Finished steel imports rise 33.3% to 5.64 MT in April-November 2026",
-   "url": "https://www.thehindubusinessline.com/economy/finished-steel-imports-rise-333-to-564-mt-in-april-november-2026/article71876080.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "n1e89bb51ab",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Nifty, Sensex end decade long winning streak in 2026: What went wrong, what's ahead?",
-   "url": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "n1d785aae68",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Nifty tops 25,200, Sensex up 542 points - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
-   "site": "BusinessLine",
-   "tone": 1
-  },
-  {
-   "id": "n092b2be2b7",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "₹2,000-cr Campa Cola plant, food export campus feature in Vibrant Gujarat MoUs",
-   "url": "https://www.thehindubusinessline.com/news/national/vibrant-gujarat-mous-include-2000-cr-campa-cola-plant-food-export-campus-in-mehsana/article71875972.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n04bfc085a3",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Lodha Developers raises ₹200 cr through debentures - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/news/real-estate/lodha-developers-raises-200-cr-through-debentures/article71876151.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "LODHA"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n01b2ee04e4",
-   "at": "2026-12-31T16:30+05:30",
-   "title": "Capex is back, but it is not broad-based, Axis Bank's Vijay Mudbagal",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/capex-is-back-but-it-is-not-broad-based-axis-banks-vijay-mudbagal/article71876109.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "AXISBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n1614e93a1b",
-   "at": "2026-12-31T16:15+05:30",
-   "title": "Despite steel output and PLI push this year, coking coal imports remain a key concern",
-   "url": "https://www.hindustantimes.com/business/despite-steel-output-and-pli-push-this-year-coking-coal-imports-remain-a-key-concern-101798712717681.html",
-   "site": "Hindustan Times",
-   "tone": -1
-  },
-  {
-   "id": "n097dae1964",
-   "at": "2026-12-31T16:15+05:30",
-   "title": "PhysicsWallah to buy up to 65.85% of SmartSchool",
-   "url": "https://www.medianama.com/2026/12/223-physicswallah-smartschool-expand-k-12/",
-   "site": "medianama.com",
-   "companies": [
-    "PWL"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n8b700480dc",
-   "at": "2026-12-31T16:00+05:30",
-   "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won't be hit",
-   "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-   "site": "The Hindu",
-   "tone": 0
-  },
-  {
-   "id": "n6c1a48d005",
-   "at": "2026-12-31T16:00+05:30",
-   "title": "Cupid crash rattles TFCI, PC Jeweller, V2 Retail and Baazar Style as stocks tumble up to 37% in 2 days. What's the Halwasiya link?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-crash-rattles-tfci-pc-jeweller-v2-retail-and-baazar-style-as-stocks-tumble-up-to-37-in-2-days-whats-the-halwasiya-link/articleshow/137189244.cms",
-   "site": "Economic Times",
-   "companies": [
-    "PCJEWELLER"
-   ],
-   "tone": -3
-  },
-  {
-   "id": "nd0ce507dd9",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "SBI's Digital Banking Faces Year-End Turbulence, Customers Flag Login Failures & Transaction Glitches",
-   "url": "https://www.freepressjournal.in/business/sbis-digital-banking-faces-year-end-turbulence-customers-flag-login-failures-transaction-glitches",
-   "site": "freepressjournal.in",
-   "companies": [
-    "SBIN"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "ncada52e463",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Vodafone Idea: Telcos Get 26.9 Lakh Spam Complaints in 7 Months; 67,561 Resources Disconnected, ETTelecom",
-   "url": "https://telecom.economictimes.indiatimes.com/news/policy/telcos-receive-26-9-lakh-spam-complaints-in-seven-months-over-67500-resources-disconnected-pemmasani/137189335",
-   "site": "Economic Times",
-   "companies": [
-    "IDEA"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc73ac1d0cd",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
-   "url": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
-   "site": "Mint",
-   "companies": [
-    "PATANJALI"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nbf7615b4c6",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "HDFC Life Faces ₹254.87 Crore GST Demand, Insurer To Challenge Tax Order Before Appellate Authority",
-   "url": "https://www.freepressjournal.in/business/hdfc-life-faces-25487-crore-gst-demand-insurer-to-challenge-tax-order-before-appellate-authority",
-   "site": "freepressjournal.in",
-   "companies": [
-    "HDFCLIFE"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n9ba8a04af7",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-   "url": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
-   "site": "Mint",
-   "companies": [
-    "NETWEB",
-    "PERSISTENT",
-    "TCS",
-    "ANANTRAJ",
-    "TECHNOE",
-    "POWERINDIA",
-    "COFORGE"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n780cf4a045",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027?",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-palantir-shares-m-cap-top-500-bn-as-stock-doubles-from-june-lows-can-it-join-1-trn-club-in-2027-11798704391666.html",
-   "site": "Mint",
-   "tone": 2
-  },
-  {
-   "id": "n52aebec4b0",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Mukul Agarwal-mentored fund buys 500,000 shares in this jewellery stock",
-   "url": "https://www.livemint.com/market/stock-market-news/mukul-agarwal-mentored-fund-buys-500-000-shares-in-this-jewellery-stock-11798702823378.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n4363b973a3",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "India steps up domestic steel manufacturing push as finished steel imports surge 33.3%",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538947.html",
-   "site": "webindia123.com",
-   "tone": 2
-  },
-  {
-   "id": "n42166b44b7",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "8th Pay Commission: Is unions' demand for 3.833 fitment factor realistic? Here's what govt's fiscal headroom reveals",
-   "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-is-unions-demand-for-3-833-fitment-factor-realistic-heres-what-govts-fiscal-headroom-reveals-11798697956022.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n332791a44a",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Gold-silver passive FoF funds vs separate gold and silver ETFs: Where should you put money in 2027? Check returns, costs",
-   "url": "https://www.livemint.com/money/personal-finance/goldsilver-passive-fof-funds-vs-separate-gold-and-silver-etfs-where-should-you-put-money-in-2027-check-returns-costs-11798703267526.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "n2cf3cc69e8",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
-   "url": "https://www.livemint.com/market/stock-market-news/sagar-defence-shares-fall-over-10-from-listing-price-should-you-stay-invested-or-sell-expert-views-11798708251159.html",
-   "site": "Mint",
-   "tone": -1
-  },
-  {
-   "id": "n19cf117abb",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns",
-   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html",
-   "site": "Mint",
-   "companies": [
-    "VAML"
-   ],
-   "tone": 3
-  },
-  {
-   "id": "n04c0951f11",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "RBI digitises over 18 years of legacy FDI records, enables online retrieval from January 1",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538958.html",
-   "site": "webindia123.com",
-   "tone": 0
-  },
-  {
-   "id": "n0417594228",
-   "at": "2026-12-31T15:45+05:30",
-   "title": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
-   "url": "https://www.livemint.com/market/stock-market-news/panw-stock-price-today-palo-alto-networks-hits-record-high-nearly-triples-in-2026-whats-driving-the-rally-11798704456665.html",
-   "site": "Mint",
-   "tone": 3
-  },
-  {
-   "id": "ndead079c6b",
-   "at": "2026-12-31T15:30+05:30",
-   "title": "Nexa Defence I Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details",
-   "url": "https://www.moneycontrol.com/ipo/nexa-defence-i-ltd-ndl-ipodetail",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "ncaf7ccb038",
-   "at": "2026-12-31T15:30+05:30",
-   "title": "Oil, gas company experts roped in to solve surface drilling issues in Bengal mine: ECL chief",
-   "url": "https://economictimes.indiatimes.com/news/india/oil-gas-company-experts-roped-in-to-solve-surface-drilling-issues-in-bengal-mine-ecl-chief/articleshow/137194288.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "nc6bfb32059",
-   "at": "2026-12-31T15:30+05:30",
-   "title": "India revises customs duties on multiple imports from Australia and Norway",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-revises-customs-duties-on-multiple-imports-from-australia-and-norway/articleshow/137194116.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n4553e09285",
-   "at": "2026-12-31T15:30+05:30",
-   "title": "OYO shares surge 8%, stock up 31% from IPO listing price – What's driving the recent rally?",
-   "url": "https://www.moneycontrol.com/news/business/markets/oyo-shares-surge-8-stock-up-31-from-ipo-listing-price-what-s-driving-the-recent-rally-14114545.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "PRISMOYO"
-   ],
-   "tone": 3
-  },
-  {
-   "id": "n10c43c9864",
-   "at": "2026-12-31T15:30+05:30",
-   "title": "How SN Subrahmanyan grew L&T's overseas order book fivefold in five years",
-   "url": "https://www.moneycontrol.com/news/business/how-sn-subrahmanyan-grew-l-t-s-overseas-order-book-fivefold-in-five-years-14114528.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "LT"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "ne2d0125fd6",
-   "at": "2026-12-31T15:15+05:30",
-   "title": "Vinod Khosla's AI warning: Could India's $300 billion IT industry face a jobs shake up?",
-   "url": "https://www.businesstoday.in/technology/story/vinod-khoslas-ai-warning-could-indias-300-billion-it-industry-face-a-jobs-shake-up-576595-2026-12-31",
-   "site": "Business Today",
-   "tone": -1
-  },
-  {
-   "id": "ndbca1b78eb",
-   "at": "2026-12-31T15:15+05:30",
-   "title": "Buying an electric SUV? These launches from Tata, Mahindra & Hyundai could be worth the wait in the New Year",
-   "url": "https://www.businesstoday.in/auto/story/buying-an-electric-suv-these-launches-from-tata-mahindra-hyundai-could-be-worth-the-wait-in-the-new-year-576601-2026-12-31",
-   "site": "Business Today",
-   "companies": [
-    "HYUNDAI"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nc373f5cb38",
-   "at": "2026-12-31T15:15+05:30",
-   "title": "Gold's worst year since 2013, silver's worst since 1981: Can precious metals stage a comeback in 2027?",
-   "url": "https://www.businesstoday.in/personal-finance/story/golds-worst-year-since-2013-silvers-worst-since-1981-can-precious-metals-stage-a-comeback-in-2027-576605-2026-12-31",
-   "site": "Business Today",
-   "tone": 0
-  },
-  {
-   "id": "nad659b7a7e",
-   "at": "2026-12-31T15:15+05:30",
-   "title": "Raymond to acquire Germany's aerospace firm; stock gains 4%",
-   "url": "https://www.businesstoday.in/markets/stocks/story/raymond-to-acquire-germanys-aerospace-firm-stock-gains-4-576604-2026-12-31",
-   "site": "Business Today",
-   "tone": 1
   }
  ]
 }

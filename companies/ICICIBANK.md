@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 60 | 6 | 9 | -0.10 |
+| 2026-12 | 62 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay](https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html) | Mint | neb7e39714f |
+| 2026-12-31 | 0 | [ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms) | Times of India | nd16a68e66b |
 | 2026-12-31 | 0 | [ICICI Bank customers face difficulty in accessing digital banking channels](https://www.thehindubusinessline.com/money-and-banking/icici-bank-customers-face-difficulty-in-accessing-digital-banking-channels/article71877022.ece) | BusinessLine | n02978d9fe7 |
 | 2026-12-31 | 0 | [ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach](https://news.webindia123.com/news/Articles/Business/20261231/4539080.html) | webindia123.com | n837d52e1f4 |
 | 2026-12-31 | 0 | [ICICI Bank latest to face digital outage; disruption affects bank's mobile app, internet banking services](https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece) | The Hindu | n61ca5e6b08 |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-03 | 0 | [Smallcap, midcaps may outperform; SBI, ICICI Bank, M&M, Cipla, Sterlite among Nirmal Bang's top picks](https://www.businesstoday.in/markets/trending-stocks/story/smallcap-midcaps-may-outperform-sbi-icici-bank-mm-cipla-sterlite-tech-among-nirmal-bangs-top-picks-570986-2026-12-03) | Business Today | nc92bb37b63 |
 | 2026-12-02 | 1 | [Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for bluechip companies?](https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms) | Economic Times | n988ef7de5f |
 | 2026-12-01 | -1 | [Bank strike on Dec 3 over IDBI sale: Will SBI, HDFC Bank and ICICI Bank services be affected? What customers should know](https://www.livemint.com/money/personal-finance/bank-strike-on-dec-3-over-idbi-sale-will-sbi-hdfc-bank-and-icici-bank-services-be-affected-what-customers-should-know-11796131368779.html) | Mint | n18785e14a2 |
-| 2026-12-01 | -2 | [Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 26,050; ICICI Bank, Infosys top drags](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms) | Economic Times | ne05c2dd6d9 |
-| 2026-12-01 | 0 | [Bank holiday December 1: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed in your state today?](https://economictimes.indiatimes.com/wealth/save/bank-holiday-december-1-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed-in-your-state-today/articleshow/136295572.cms) | Economic Times | n24434c1af4 |
