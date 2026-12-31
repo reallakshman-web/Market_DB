@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 2 | 0 | 2.00 |
+| 2026-12 | 3 | 2 | 0 | 1.33 |
 | 2026-10 | 10 | 2 | 5 | -0.70 |
 
 ## Company events
@@ -23,6 +23,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL](https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html) | Mint | n41fe4c8d5d |
 | 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | n45a39fbc28 |
 | 2026-12-31 | 1 | [Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why](https://www.businesstoday.in/markets/stocks/story/polycab-india-hindustan-copper-kei-industries-rr-kabel-shares-rise-up-to-10-heres-why-576536-2026-12-31) | Business Today | n3897672b78 |
 | 2026-10-31 | -1 | [KEI Industries: Valuations Rewired For Risks and Rewards - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/kei-industries-valuations-rewired-for-risks-and-rewards/article71646136.ece) | BusinessLine | n34b2c3d968 |

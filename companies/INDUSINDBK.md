@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 27 | 8 | 2 | 0.26 |
+| 2026-12 | 28 | 8 | 3 | 0.14 |
 | 2026-11 | 30 | 7 | 1 | 0.27 |
 | 2026-10 | 19 | 4 | 8 | -0.11 |
 | 2026-09 | 14 | 1 | 0 | 0.07 |
@@ -15,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | -3 | [Customer alerted IndusInd Bank to Rs 39,000 credit card fraud on same day, but transactions were not reversed; Delhi consumer commission orders refund with Rs 30,000 compensation](https://timesofindia.indiatimes.com/legal/news/customer-alerted-indusind-bank-to-rs-39000-credit-card-fraud-on-same-day-but-transactions-were-not-reversed-delhi-consumer-commission-orders-refund-with-rs-30000-compensation/articleshow/137190562.cms) | Times of India | order | n7c2b782f30 |
 | 2026-12-19 | 1 | [RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal](https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html) | Mint | deal | n801c384bbc |
 | 2026-12-19 | 0 | [Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd Bank stake acquisition](https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece) | BusinessLine | deal | ne272a2b20b |
 | 2026-12-19 | 0 | [RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank](https://ianslive.in/rbi-allows-kotak-mahindra-bank-to-acquire-up-to-999-pc-stake-in-indusind-bank--20261219101659) | ianslive.in | deal | n72ba975543 |
@@ -54,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-23 | -1 | [IndusInd Bank posts ₹1,242 crore Q2 profit as provisions decline sharply](https://www.business-standard.com/companies/quarterly-results/indusind-bank-posts-1-242-crore-q2-profit-as-provisions-decline-sharply-126102301265_1.html) | Business Standard | results | n691ef90e84 |
 | 2026-10-23 | 0 | [IndusInd Bank reports ₹1,242 crores Net profit in Q2 FY27](https://www.equitybulls.com/news/377596/indusind-bank-reports-1-242-crores-net-profit-in-q2-fy27) | equitybulls.com | results | ne7b483d292 |
 | 2026-10-23 | 0 | [IndusInd Bank Q2 profit at Rs 1,242 crore; NII up 4% YoY](https://www.businesstoday.in/markets/stocks/story/indusind-bank-q2-profit-at-rs-1242-crore-nii-up-4-yoy-563338-2026-10-23) | Business Today | results | nc7421c48e0 |
-| 2026-10-23 | -1 | [IndusInd Bank Q2 Results: Lender posts profit of Rs 1,176 crore vs Rs 445 crore loss a year ago](https://economictimes.indiatimes.com/markets/stocks/earnings/indusind-bank-q2-results-lender-posts-profit-of-rs-1176-crore-vs-rs-445-crore-loss-a-year-ago/articleshow/135142692.cms) | Economic Times | results | n4569bcebc2 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -3 | [Customer alerted IndusInd Bank to Rs 39,000 credit card fraud on same day, but transactions were not reversed; Delhi consumer commission orders refund with Rs 30,000 compensation](https://timesofindia.indiatimes.com/legal/news/customer-alerted-indusind-bank-to-rs-39000-credit-card-fraud-on-same-day-but-transactions-were-not-reversed-delhi-consumer-commission-orders-refund-with-rs-30000-compensation/articleshow/137190562.cms) | Times of India | n7c2b782f30 |
 | 2026-12-27 | 2 | [IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?](https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html) | Mint | n67bd81c3c4 |
 | 2026-12-24 | 0 | [IndusInd Bank stock gains 4% in weak market, hits four-month high](https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html) | Business Standard | n29dc657650 |
 | 2026-12-21 | 0 | [Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy's Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece) | BusinessLine | n08fd341a9b |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-06 | 1 | [IndusInd Bank taps JP Morgan Xpedite for global remittance expansion](https://www.business-standard.com/companies/news/indusind-bank-jp-morgan-outward-remittance-123-currencies-126110600941_1.html) | Business Standard | n911ad443e8 |
 | 2026-10-27 | -1 | [Elara Securities: Banking & Financials - IndusInd Bank - Navigating well despite risks - Q2FY27 Update - Buy - TP: INR 1,020 - Upside: 22%](https://www.equitybulls.com/news/377792/elara-securities-banking-financials-indusind-bank-navigating-well-despite-risks) | equitybulls.com | nff95962c13 |
 | 2026-10-26 | 0 | [IndusInd Bank shares jump over 2% after Q2 results. Should you buy, sell or hold? Brokerages weigh in; target price](https://www.livemint.com/market/stock-market-news/indusind-bank-shares-rise-over-2-after-q2-results-should-you-buy-sell-or-hold-brokerages-weigh-in-check-target-price-11792997282785.html) | Mint | n9ccfbaab0b |
-| 2026-10-26 | 0 | [GIFT Nifty up 33 points; Infosys, Kotak Bank, TMCV, IndusInd Bank, Vedanta among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-33-points-infosys-kotak-bank-tmcv-indusind-bank-vedanta-among-top-stocks-in-focus-563529-2026-10-26) | Business Today | ndbe7d39eba |

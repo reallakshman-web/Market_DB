@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 26 | 6 | 6 | 0.00 |
+| 2026-12 | 27 | 6 | 7 | -0.11 |
 | 2026-11 | 75 | 27 | 8 | 0.59 |
 | 2026-10 | 43 | 12 | 9 | -0.05 |
 | 2026-09 | 6 | 0 | 2 | -0.50 |
@@ -60,6 +60,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -3 | [Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns](https://www.moneycontrol.com/news/business/markets/kalyan-titan-other-gold-jewellery-stocks-decline-up-to-4-on-rate-hike-concerns-14114448.html) | Moneycontrol | nb1a80622b7 |
 | 2026-12-23 | 0 | [Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html) | Moneycontrol | nc4ea792a91 |
 | 2026-12-22 | 0 | [Titan Company, JSW Steel, Asian Paints, SBI Life top gainers and losers on Nifty and Sensex on Tuesday](https://economictimes.indiatimes.com/markets/stocks/news/titan-company-jsw-steel-asian-paints-sbi-life-top-gainers-and-losers-on-nifty-and-sensex-on-tuesday/articleshow/136950322.cms) | Economic Times | n0381ac146a |
 | 2026-12-22 | 0 | [Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html) | Moneycontrol | ne12421ba9d |
@@ -119,4 +120,3 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-11-07 | 0 | [Noel Tata to retire as Titan Vice-Chairman on November 12 at 70](https://www.thehindubusinessline.com/companies/noel-tata-to-retire-as-titan-vice-chairman-on-november-12-under-tata-group-age-policy/article71677226.ece) | BusinessLine | n00ee267a34 |
 | 2026-11-07 | 0 | [Noel Tata To Retire As Titan Company Vice-Chairman On November 12 Under Tata Group's 70-Year Age Rule](https://www.freepressjournal.in/business/noel-tata-to-retire-as-titan-company-vice-chairman-on-november-12-under-tata-groups-70-year-age-rule) | freepressjournal.in | n060bfc97c5 |
 | 2026-11-07 | 0 | [Noel Tata to retire as Titan vice-chairman on November 12 after turning 70](https://economictimes.indiatimes.com/news/company/corporate-trends/noel-tata-to-retire-as-titan-vice-chairman-on-november-12-after-turning-70/articleshow/135624938.cms) | Economic Times | naf91419fb2 |
-| 2026-11-07 | 0 | [Noel N. Tata to retire as Titan Vice-Chairman on November 12 upon turning 70](https://www.tribuneindia.com/news/business/noel-n-tata-to-retire-as-titan-vice-chairman-on-november-12-upon-turning-70/) | tribuneindia.com | n802b4de164 |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 44 | 8 | 4 | 0.16 |
+| 2026-12 | 45 | 8 | 4 | 0.16 |
 | 2026-11 | 45 | 16 | 2 | 0.47 |
 | 2026-10 | 100 | 18 | 12 | 0.00 |
 | 2026-09 | 1 | 1 | 0 | 1.00 |
@@ -55,6 +55,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Buying an electric SUV? These launches from Tata, Mahindra & Hyundai could be worth the wait in the New Year](https://www.businesstoday.in/auto/story/buying-an-electric-suv-these-launches-from-tata-mahindra-hyundai-could-be-worth-the-wait-in-the-new-year-576601-2026-12-31) | Business Today | ndbca1b78eb |
 | 2026-12-28 | 0 | [Planning to buy an electric car in 2027? 5 new models from Mahindra, Tata, Hyundai and more](https://www.livemint.com/auto-news/planning-to-buy-an-electric-car-in-2027-5-new-models-from-mahindra-tata-hyundai-and-more-11798438528757.html) | Mint | n266116e962 |
 | 2026-12-27 | 0 | [Consumer panel in Raipur asks Hyundai dealer to refund ₹40,000 after customer finds incorrect chassis, engine number](https://www.livemint.com/money/consumer-panel-in-raipur-asks-hyundai-dealer-to-refund-rs-40-000-after-customer-finds-incorrect-chassis-engine-number-11798359721744.html) | Mint | nfc32b503db |
 | 2026-12-24 | -1 | [Hyundai Motor India CFO resigns, cites personal reasons - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/hyundai-motor-india-cfo-resigns-citing-personal-reasons/article71851789.ece) | BusinessLine | n6afbeaac53 |
@@ -114,4 +115,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-24 | 1 | [Car prices set to rise from December 1: Hyundai, Tata Motors announce hikes; here's how much more you may pay](https://www.businesstoday.in/auto/story/car-prices-set-to-rise-from-december-1-hyundai-tata-motors-announce-hikes-heres-how-much-more-you-may-pay-569245-2026-11-24) | Business Today | n36a9faa51d |
 | 2026-11-24 | 1 | [Buying a Hyundai car? Prices of select models to rise by up to ₹8,000 from December 1](https://www.livemint.com/auto-news/buying-a-hyundai-car-prices-of-select-models-to-rise-by-up-to-rs-8-000-from-december-1-11795514042469.html) | Mint | naeb1b98de1 |
 | 2026-11-24 | 0 | [Hyundai Motor to raise prices of select models by up to ₹8,000 from Dec 1](https://www.business-standard.com/industry/auto/hyundai-motor-to-raise-prices-of-select-models-by-up-to-8-000-from-dec-1-126112400389_1.html) | Business Standard | nfd6b862722 |
-| 2026-11-24 | 1 | [Tata Motors, Hyundai, Audi join Maruti Suzuki in raising car prices amid rising input costs](https://aninews.in/news/business/tata-motors-hyundai-audi-join-maruti-suzuki-in-raising-car-prices-amid-rising-input-costs20261124155642/) | aninews.in | n36d48c4817 |

@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 50 | 6 | 9 | -0.12 |
+| 2026-12 | 52 | 6 | 9 | -0.12 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -60,6 +60,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ICICI Bank app down: Thousands of users say unable to login; share screenshot with message 'DDOS Attack Detected from …'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-thousands-of-users-say-unable-to-login-share-screenshot-with-message-ddos-attack-detected-from-/articleshow/137192747.cms) | Times of India | nf601c560d4 |
+| 2026-12-31 | 0 | [ICICI Bank customers report iMobile app, net banking issues amid fresh banking service disruption](https://www.businesstoday.in/latest/corporate/story/icici-bank-customers-report-imobile-app-net-banking-issues-amid-fresh-banking-service-disruption-576591-2026-12-31) | Business Today | n77a0bdbab9 |
 | 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
 | 2026-12-30 | -1 | [₹229 Crore GST Demand Lands On ICICI Bank, Lender To Contest Tax Order & ₹23 Crore Penalty](https://www.freepressjournal.in/business/229-crore-gst-demand-lands-on-icici-bank-lender-to-contest-tax-order-23-crore-penalty) | freepressjournal.in | n2fc126dae7 |
 | 2026-12-30 | 0 | [Why 91% of ICICI Bank Card Machines Vanished From RBI Data in June 2026](https://trak.in/stories/icici-bank-card-machines-vanished-rbi-data-june-2026/) | trak.in | n8a00c0809e |
@@ -118,5 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-27 | -3 | [What is subvention scheme fraud? Why has SC directed HDFC Bank, ICICI Bank to sanction prosecution of officials](https://www.livemint.com/news/india/what-is-subvention-scheme-fraud-why-has-sc-directed-hdfc-bank-icici-bank-to-sanction-prosecution-of-officials-11795768632878.html) | Mint | nb89088fe3b |
 | 2026-11-27 | -3 | [Supreme Court Directs HDFC, ICICI Bank to Sanction Prosecution in Home Loan Subvention Fraud Case](https://www.rediff.com/business/report/supreme-court-directs-hdfc-icici-bank-to-sanction-prosecution-in-home-loan-subvention-fraud-case/20261127.htm) | rediff.com | n1a24023b7d |
 | 2026-11-27 | 0 | [Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy](https://www.livemint.com/market/stock-market-news/banking-stocks-hit-the-accelerator-nifty-bank-index-up-18-in-1-month-hdfc-bank-sbi-icici-bank-9-best-stocks-to-buy-11795758901361.html) | Mint | nea963cddef |
-| 2026-11-27 | 0 | [Bank holiday today: Are SBI, HDFC Bank, ICICI Bank open or closed in your state for Kanakadasa Jayanthi?](https://economictimes.indiatimes.com/wealth/save/bank-holiday-today-are-sbi-hdfc-bank-icici-bank-open-or-closed-in-your-state-for-kanakadasa-jayanthi/articleshow/136191781.cms) | Economic Times | nf7b816ee74 |
-| 2026-11-26 | 0 | [SC gives HDFC Bank, ICICI Bank, two lenders a week to sanction prosecution](https://www.business-standard.com/industry/banking/sc-gives-hdfc-bank-icici-bank-two-lenders-a-week-to-sanction-prosecution-126112601339_1.html) | Business Standard | n33fcb56a13 |

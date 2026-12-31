@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 32 | 8 | 4 | 0.22 |
+| 2026-12 | 33 | 8 | 4 | 0.21 |
 | 2026-11 | 49 | 14 | 2 | 0.39 |
 | 2026-10 | 104 | 31 | 20 | 0.26 |
 | 2026-09 | 12 | 3 | 3 | -0.17 |
@@ -60,6 +60,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [How Wipro consumer LED lighting can cut your monthly electricity bill](https://www.livemint.com/focus/how-wipro-consumer-led-lighting-can-cut-your-monthly-electricity-bill-11798702161168.html) | Mint | n01f44cd26b |
 | 2026-12-28 | 0 | [AI Agents Will Negotiate and Place Orders Across Firms by 2027: Wipro](https://trak.in/stories/ai-agents-negotiate-place-orders-across-firms-2027-wipro/) | trak.in | ndfed0c966a |
 | 2026-12-28 | 0 | [AI tech trends 2027: Wipro, LeadSquared & Ascendion predict agentic autonomy](https://www.deccanherald.com/business/ai-agents-to-negotiate-and-place-orders-in-2027-says-wipro-cto-sandhya-arun-4269315) | deccanherald.com | n9196539ef2 |
 | 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
@@ -119,4 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-11-23 | 1 | [TCS vs Infosys vs Wipro shares: Despite global AI bloodbath, why are Indian IT stocks rising? Experts decode](https://www.livemint.com/market/stock-market-news/tcs-vs-infosys-vs-wipro-shares-despite-global-ai-bloodbath-why-are-indian-it-stocks-rising-experts-decode-11795416602297.html) | Mint | n803b4f6359 |
 | 2026-11-23 | 1 | [TCS, Infosys, Wipro, other IT stocks rise up to 3% as AI bloodbath continues; Nasdaq logs worst week since 2020](https://economictimes.indiatimes.com/markets/stocks/news/tcs-infosys-wipro-other-it-stocks-rise-up-to-3-as-ai-stocks-bloodbath-continues-nasdaq-logs-worst-week-since-2020/articleshow/136089907.cms) | Economic Times | n655f46d8dc |
 | 2026-11-21 | 0 | [VS Raghavendra Rao Appointed as the Managing Director of Wipro GE Healthcare and President & CEO, GE HealthCare South Asia](https://www.business-standard.com/content/press-releases-ani/vs-raghavendra-rao-appointed-as-the-managing-director-of-wipro-ge-healthcare-and-president-ceo-ge-healthcare-south-asia-126112100019_1.html) | Business Standard | n0e857d5a51 |
-| 2026-11-20 | 0 | [Wipro GE Healthcare Names VS Raghavendra Rao MD, South Asia CEO Role Begins January 4](https://www.freepressjournal.in/business/wipro-ge-healthcare-names-vs-raghavendra-rao-md-south-asia-ceo-role-begins-january-4) | freepressjournal.in | nb0435b8cc6 |

@@ -2,6 +2,20 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "rbi64295",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295"
+  },
+  {
+   "id": "rbi64294",
+   "day": "2026-12-31",
+   "office": "Reserve Bank of India",
+   "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294"
+  },
+  {
    "id": "rbi64293",
    "day": "2026-12-31",
    "office": "Reserve Bank of India",
@@ -406,20 +420,6 @@
    "office": "Ministry of Finance",
    "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351143&lang=1&reg=20"
-  },
-  {
-   "id": "pib2351012",
-   "day": "2026-12-17",
-   "office": "Ministry of Finance",
-   "title": "DFS Secures Top Rankings in CPGRAMS Grievance Redressal Assessment for November 2026",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351012&lang=1&reg=20"
-  },
-  {
-   "id": "pib2351009",
-   "day": "2026-12-17",
-   "office": "Ministry of Finance",
-   "title": "Department of Expenditure Year End Review 2026:",
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351009&lang=1&reg=20"
   }
  ]
 }

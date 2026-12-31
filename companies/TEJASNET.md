@@ -6,7 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 16 | 6 | 0 | 0.44 |
+| 2026-12 | 18 | 8 | 0 | 0.56 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
 
@@ -21,6 +21,8 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Tejas Networks shares gain 6% as company bags 4G telecom equipment agreement](https://www.businesstoday.in/markets/stocks/story/tejas-networks-shares-gain-6-as-company-bags-77-million-4g-telecom-equipment-agreement-576538-2026-12-31) | Business Today | nd002609d9c |
+| 2026-12-31 | 2 | [Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer](https://economictimes.indiatimes.com/markets/stocks/news/tejas-networks-shares-surge-6-after-signing-4g-telecom-equipment-supply-deal-with-international-customer/articleshow/137190978.cms) | Economic Times | n5e11116097 |
 | 2026-12-31 | 1 | [Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat](https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece) | BusinessLine | n8eea53a875 |
 | 2026-12-31 | 0 | [Buzzing Stocks: Cyient DLM falls 2% after Macquarie maintains 'underperform'; Tejas Networks gains 3% on $77 million deal](https://www.moneycontrol.com/news/business/stocks/cyient-dlm-falls-2-after-macquarie-maintains-underperform-tejas-networks-gains-3-on-77-million-deal-14110524.html) | Moneycontrol | n1753d20fc3 |
 | 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |

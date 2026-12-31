@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 69 | 14 | 15 | -0.04 |
+| 2026-12 | 70 | 14 | 15 | -0.04 |
 | 2026-11 | 65 | 19 | 11 | 0.17 |
 | 2026-10 | 74 | 24 | 11 | 0.30 |
 | 2026-09 | 5 | 1 | 0 | 0.20 |
@@ -60,6 +60,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [F&O Radar: Long Call Butterfly Spread strategy for Paytm shares this week](https://economictimes.indiatimes.com/markets/options/fo-radar-long-call-butterfly-spread-strategy-for-paytm-shares-this-week/articleshow/137190724.cms) | Economic Times | ne3c5d30b36 |
 | 2026-12-25 | 0 | [PhonePe, Google Pay, Paytm dominate UPI: Can banks win back customers with in app rewards in 2027?](https://www.businesstoday.in/personal-finance/story/phonepe-google-pay-paytm-dominate-upi-can-banks-win-back-customers-with-in-app-rewards-in-2027-575157-2026-12-22) | Business Today | n3cdfebd3d7 |
 | 2026-12-24 | 0 | [PhonePe vs Paytm: Why the next fintech battle could be fought over lending rather than payments](https://www.businesstoday.in/industry/story/phonepe-vs-paytm-why-the-next-fintech-battle-could-be-fought-over-lending-rather-than-payments-575591-2026-12-24) | Business Today | nde2e19d252 |
 | 2026-12-24 | -1 | [MobiKwik, Paytm, Pine Labs shares fall as UPI MDR framework remains deferred](https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece) | BusinessLine | n8183281c8e |
@@ -119,4 +120,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-12-02 | 0 | [Warren Buffett passes away   From Ajit Jain to Paytm investment: A look at the billionaire investor's India connect](https://www.businesstoday.in/latest/corporate/story/warren-buffett-passes-away-from-ajit-jain-to-paytm-investment-a-look-at-the-billionaire-investors-india-connect-570629-2026-12-02) | Business Today | n4681090ae6 |
 | 2026-12-02 | 0 | [Price Action: Paytm shares fall 3% on block deal; Steamhouse India gains 5% on contract win](https://www.moneycontrol.com/news/business/stocks/price-action-paytm-shares-down-3-on-block-deal-steamhouse-india-rises-5-on-contract-win-14093391.html) | Moneycontrol | nc92878b417 |
 | 2026-12-02 | 0 | [Warren Buffett saw huge opportunities in India. Why did Berkshire Hathaway largely stay away, barring Paytm?](https://www.moneycontrol.com/news/business/markets/warren-buffett-saw-huge-opportunities-in-india-why-did-berkshire-hathaway-largely-stay-away-barring-paytm-14093490.html) | Moneycontrol | nc21513cd0a |
-| 2026-12-02 | -1 | [Paytm shares fall over 3% as Vijay Shekhar Sharma-owned entity plans 1.98% stake sale through block deal](https://www.moneycontrol.com/news/business/markets/paytm-shares-fall-over-3-as-vijay-shekhar-sharma-owned-entity-plans-1-98-stake-sale-through-block-deal-14093536.html) | Moneycontrol | nac916559e6 |

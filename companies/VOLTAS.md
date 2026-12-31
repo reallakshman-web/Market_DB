@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 12 | 5 | 2 | 0.33 |
+| 2026-12 | 13 | 5 | 2 | 0.31 |
 | 2026-11 | 31 | 7 | 3 | 0.29 |
 | 2026-10 | 2 | 2 | 0 | 2.00 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -41,6 +41,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Voltas, Blue Star shares tumble up to 5% as copper prices surge on US tariff move](https://www.businesstoday.in/markets/stocks/story/voltas-blue-star-shares-tumble-up-to-5-as-copper-prices-surge-on-us-tariff-move-576543-2026-12-31) | Business Today | n68af138daa |
 | 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | n5ecd27c874 |
 | 2026-12-22 | 1 | [Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers](https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html) | Mint | ndc1f89ea2a |
 | 2026-12-22 | 1 | [Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels](https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html) | Business Standard | ne26aef9418 |

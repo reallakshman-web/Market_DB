@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 61 | 14 | 8 | 0.10 |
+| 2026-12 | 63 | 14 | 9 | 0.06 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
 
@@ -59,6 +59,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Yes Bank shares fall 7 pc after board approves SMBC deal](https://ianslive.in/yes-bank-shares-fall-7-pc-after-smbc-investment-proposal--20261231121027) | ianslive.in | n86f6ff3d74 |
+| 2026-12-31 | -2 | [Yes Bank Shares Tumble 6% Despite ₹69,928 Crore SMBC Deal, Know Why Are Investors Worried?](https://www.freepressjournal.in/business/yes-bank-shares-tumble-6-despite-69928-crore-smbc-deal-know-why-are-investors-worried) | freepressjournal.in | naaacbc2f0e |
 | 2026-12-31 | -1 | [Yes Bank's shares drop 8% after SMBC control-deal announcement](https://www.vccircle.com/yesbank-s-shares-drop-8-after-smbc-control-deal-announcement) | vccircle.com | n0fceba0e51 |
 | 2026-12-31 | -2 | [Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons](https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html) | Mint | n0dcea95d88 |
 | 2026-12-31 | 0 | [Yes Bank Shares Fall 6% After Board Approves SMBC's ₹53,180 Crore Capital Infusion Plan](https://www.freepressjournal.in/business/yes-bank-shares-fall-6-after-board-approves-smbcs-53180-crore-capital-infusion-plan) | freepressjournal.in | n745f2e1627 |
@@ -117,5 +119,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-11 | 0 | [Sudhir Valia: ED Provisions Attachment of ₹1,414 Crore Assets in Yes Bank Money Laundering Case, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/ed-attaches-assets-worth-1414-crore-of-suraksha-arc-in-yes-bank-money-laundering-case/136639902) | Economic Times | n2d9920807b |
 | 2026-12-11 | 0 | [ED attaches Rs 1,414-cr assets of Suraksha ARC in Yes Bank case](https://economictimes.indiatimes.com/industry/banking/finance/banking/ed-attaches-rs-1414-cr-assets-of-suraksha-arc-in-yes-bank-case/articleshow/136634390.cms) | Economic Times | n3de07f7101 |
 | 2026-12-09 | 0 | [Yes Bank ₹8,415 Crore AT1 Bonds Case: SC Defers Contempt Petition Hearing To January](https://www.freepressjournal.in/business/yes-bank-8415-crore-at1-bonds-case-sc-defers-contempt-petition-hearing-to-january) | freepressjournal.in | n4ce2e447a2 |
-| 2026-12-09 | 0 | [Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027](https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html) | Moneycontrol | n3e59d8d74b |
-| 2026-12-08 | 0 | [Axis Trustee Services seeks contempt proceedings against Yes Bank over AT-1 bond write-down](https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-trustee-services-seeks-contempt-proceedings-against-yes-bank-over-at-1-bond-write-down/articleshow/136569256.cms) | Economic Times | n65d24242d9 |

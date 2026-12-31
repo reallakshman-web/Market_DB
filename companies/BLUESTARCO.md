@@ -6,7 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 4 | 3 | 0.22 |
+| 2026-12 | 10 | 4 | 3 | 0.20 |
 | 2026-11 | 9 | 4 | 1 | 0.67 |
 | 2026-10 | 8 | 5 | 0 | 0.88 |
 | 2026-09 | 3 | 0 | 0 | 0.00 |
@@ -26,6 +26,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Voltas, Blue Star shares tumble up to 5% as copper prices surge on US tariff move](https://www.businesstoday.in/markets/stocks/story/voltas-blue-star-shares-tumble-up-to-5-as-copper-prices-surge-on-us-tariff-move-576543-2026-12-31) | Business Today | n68af138daa |
 | 2026-12-31 | -1 | [Voltas shares fall 4%, Blue Star slips 3% as surging copper prices spark margin concerns](https://www.moneycontrol.com/news/business/markets/voltas-shares-fall-4-blue-star-slips-3-as-surging-copper-prices-spark-margin-concerns-14114405.html) | Moneycontrol | n5ecd27c874 |
 | 2026-12-24 | -2 | [New Blue Star Restaurant in Borabanda faces action after raid](https://www.siasat.com/new-blue-star-restaurant-in-borabanda-faces-action-after-raid-3607103/) | siasat.com | n885f9e5540 |
 | 2026-12-22 | 1 | [Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers](https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html) | Mint | ndc1f89ea2a |

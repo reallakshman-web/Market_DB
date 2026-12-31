@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 5 | 0 | 1.83 |
+| 2026-12 | 7 | 5 | 0 | 1.57 |
 | 2026-11 | 14 | 8 | 2 | 0.93 |
 | 2026-10 | 3 | 1 | 1 | -0.33 |
 
@@ -26,6 +26,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030](https://www.thehindubusinessline.com/companies/hindustan-copper-eyes-chilean-mines-targets-three-fold-production-increase-by-2030/article71875393.ece) | BusinessLine | ncd48deab10 |
 | 2026-12-31 | 3 | [Hindustan Copper Shares Surge 10%, Hindalco Gains 5% As Donald Trump Announces 15% Tariff On Refined Copper Imports](https://www.freepressjournal.in/business/hindustan-copper-shares-surge-10-hindalco-gains-5-as-donald-trump-announces-15-tariff-on-refined-copper-imports) | freepressjournal.in | nb05a4b3fce |
 | 2026-12-31 | 3 | [Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump's tariffs send copper prices soaring](https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html) | Moneycontrol | n0b9ae4247c |
 | 2026-12-31 | 3 | [Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper imports](https://economictimes.indiatimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms) | Economic Times | nb21db034ee |

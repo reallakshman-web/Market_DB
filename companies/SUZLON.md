@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 18 | 2 | 7 | -0.61 |
+| 2026-12 | 19 | 2 | 8 | -0.68 |
 | 2026-11 | 30 | 6 | 8 | -0.10 |
 | 2026-10 | 51 | 7 | 21 | -0.51 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -54,6 +54,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | -2 | [Inox Wind, Suzlon shares sink to 52 week lows; both stocks down 48% in six months. What should investors do?](https://www.businesstoday.in/markets/stocks/story/inox-wind-suzlon-shares-sink-to-52-week-lows-both-stocks-down-48-in-six-months-what-should-investors-do-576565-2026-12-31) | Business Today | n57ff1a8395 |
 | 2026-12-29 | -1 | [Suzlon shareholders face biggest loss in seven years, here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shareholders-face-biggest-loss-in-seven-years-heres-what-brokerages-say-576103-2026-12-29) | Business Today | nb9cc5b04a6 |
 | 2026-12-28 | -1 | [Suzlon Energy shares climb 5% from recent 52 week low; what do technical charts indicate?](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shares-climb-5-from-recent-52-week-low-what-do-technical-charts-indicate-576005-2026-12-28) | Business Today | ndcd3135b0c |
 | 2026-12-28 | 2 | [Tenneco Clean Air, Suzlon Energy, Inox Wind shares rally up to 15% as government begins assessment of 25 GW legacy wind projects](https://www.moneycontrol.com/news/business/markets/tenneco-clean-air-suzlon-energy-inox-wind-shares-rally-up-to-15-as-government-begins-assessment-of-25-gw-legacy-wind-projects-14112512.html) | Moneycontrol | n3c9864a95b |
@@ -113,4 +114,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | -3 | [Fresh low for Suzlon Energy post Q2 results, stock tumbles 9%](https://www.businesstoday.in/markets/stocks/story/fresh-low-for-suzlon-energy-post-q2-results-stock-tumbles-564699-2026-10-30) | Business Today | n79ff90bddf |
 | 2026-10-30 | -1 | [Suzlon Energy shares fall 4% as Nuvama, others slash target prices after Q2 margins disappoint. What lies ahead?](https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-shares-fall-4-as-nuvama-others-slash-target-prices-after-q2-margins-disappoint-what-lies-ahead/articleshow/135342553.cms) | Economic Times | n00ccc6702b |
 | 2026-10-30 | 0 | [Stocks in news today: RIL, Suzlon Energy, Trent, Deepak Nitrite and more](https://www.businesstoday.in/markets/stocks/story/stocks-in-news-today-ril-suzlon-energy-trent-deepak-nitrite-and-more-564679-2026-10-30) | Business Today | n925cf063a6 |
-| 2026-10-30 | 0 | [Suzlon share price targets see sharp cuts; what UBS, Investec, Ambit, ICICI Sec, Axis say post Q2 results](https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-targets-see-sharp-cuts-what-ubs-investec-ambit-icici-sec-axis-say-post-q2-results-564676-2026-10-30) | Business Today | n012a163029 |

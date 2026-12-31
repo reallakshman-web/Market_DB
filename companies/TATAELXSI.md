@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 9 | 0 | 1 | -0.11 |
+| 2026-12 | 10 | 1 | 1 | 0.10 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 10 | 0 | 0.82 |
 
@@ -34,6 +34,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 2 | [Tata Elxsi shareholders take a Rs 44,000 crore hit, shares down 66% from record high; what's next?](https://www.businesstoday.in/markets/stocks/story/tata-elxsi-shareholders-take-a-rs-44000-crore-hit-shares-down-66-from-record-high-whats-next-576567-2026-12-31) | Business Today | n788480bb65 |
 | 2026-12-29 | 0 | [Tata Elxsi gets ₹4.79 crore contract to build life-size Tejas Mk2 model for Aero India 2027 show](https://www.livemint.com/news/india/tata-elxsi-gets-rs-4-79-crore-contract-to-build-life-size-tejas-mk2-model-for-aero-india-2027-show-11798481293167.html) | Mint | nb931ef92a4 |
 | 2026-12-22 | 0 | [Tata Elxsi's MOBIUS+ to Power Collaboration with ACKO on Next-Generation EV Ownership Experiences](https://www.equitybulls.com/news/381045/tata-elxsi-s-mobius-power-collaboration-acko-next) | equitybulls.com | n5ef4cc692f |
 | 2026-12-17 | -1 | [Tata Elxsi, KPIT Tech shares rise up to 4.5% as US Senate passes Chinese car ban Bill: Here's why](https://www.moneycontrol.com/news/business/markets/tata-elxsi-kpit-tech-shares-rise-up-to-4-5-as-us-senate-passes-chinese-car-ban-bill-here-s-why-14106094.html) | Moneycontrol | n4436d62580 |
