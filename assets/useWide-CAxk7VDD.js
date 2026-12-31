@@ -1,0 +1,1 @@
+import{r}from"./index-B9W0a4xb.js";const n=()=>typeof window>"u"?null:window.matchMedia?.("(min-width: 900px)"),s=e=>{const t=n();return t?.addEventListener?.("change",e),()=>t?.removeEventListener?.("change",e)},c=()=>r.useSyncExternalStore(s,()=>n()?.matches??!0,()=>!0);export{c as u};
