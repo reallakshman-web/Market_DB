@@ -5,7 +5,7 @@ Stories and average tone cover the 90 days up to 2026-12-31.
 | Fund house | Stories | Tone |
 |---|---|---|
 | 360 ONE Mutual Fund | 0 | - |
-| [Aditya Birla Sun Life Mutual Fund](aditya-birla-sun-life.md) | 13 | -0.31 |
+| [Aditya Birla Sun Life Mutual Fund](aditya-birla-sun-life.md) | 14 | -0.29 |
 | Angel One Mutual Fund | 0 | - |
 | [Axis Mutual Fund](axis.md) | 31 | -0.06 |
 | [Bajaj Finserv Mutual Fund](bajaj-finserv.md) | 1 | 0.00 |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 69 | 11 | 13 | -0.09 |
+| 2026-12 | 70 | 12 | 13 | -0.07 |
 | 2026-11 | 58 | 20 | 2 | 0.57 |
 | 2026-10 | 74 | 11 | 21 | -0.24 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -15,6 +15,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1 | [Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV](https://www.thehindubusinessline.com/companies/maruti-suzuki-targets-10-q4-growth-bets-on-small-cars-and-suv/article71876372.ece) | BusinessLine | results | n9c3dc51090 |
 | 2026-12-24 | -1 | [He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court](https://www.livemint.com/money/he-handed-over-his-maruti-800-but-the-dealer-never-transferred-it-why-a-74-year-old-was-dragged-to-court-11798095348173.html) | Mint | regulator | n56e85c7f02 |
 | 2026-12-21 | -2 | [CBI Books STES Chief Maruti Navale, Trustees In Alleged Financial Fraud; Probe Flags Suspected Role Of Govt Officials](https://www.freepressjournal.in/pune/cbi-books-stes-chief-maruti-navale-trustees-in-alleged-financial-fraud-probe-flags-suspected-role-of-govt-officials) | freepressjournal.in | regulator | n9cdc017e14 |
 | 2026-12-15 | 0 | ['I think CEOs are paid too much': Maruti Suzuki chairman RC Bhargava urges profit sharing with workers](https://www.businesstoday.in/latest/corporate/story/i-think-ceos-are-paid-too-much-maruti-chairman-rc-bhargava-urges-profit-sharing-with-workers-573267-2026-12-15) | Business Today | management | n875d792095 |
@@ -54,12 +55,12 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-27 | 0 | [Maruti Suzuki vs Bajaj Auto: Which auto stock to buy ahead of Q2 results 2026? Experts decode](https://www.livemint.com/market/stock-market-news/maruti-suzuki-vs-bajaj-auto-which-auto-stock-to-buy-ahead-of-q2-results-2026-experts-decode-11793080790074.html) | Mint | results | n67cd683b20 |
 | 2026-10-27 | -2 | [Maruti Suzuki Q2 earnings preview: Stock near 52 week low, here's what brokerages expect](https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-q2-earnings-preview-stock-near-52-week-low-heres-what-brokerages-expect-563840-2026-10-27) | Business Today | results, target | n05efa1f59f |
 | 2026-10-27 | 0 | [Q2 results 2026 today, schedule: L&T, Maruti Suzuki - 100 more firms to declare quarterly earnings; Oct 27 Tue list](https://www.livemint.com/market/stock-market-news/q2-results-2026-today-schedule-l-t-maruti-suzuki-tat-53-more-firms-to-declare-quarterly-earnings-oct-22-tue-lis-11793066756896.html) | Mint | results | n2fe35dea20 |
-| 2026-10-25 | 0 | [Maruti Suzuki Victoris Aurum Edition: ₹22,990 kit brings premium looks, cabin upgrades; check price, top features](https://www.livemint.com/auto-news/maruti-suzuki-victoris-aurum-edition-22-990-kit-brings-premium-looks-cabin-upgrades-check-price-top-features-11792863068236.html) | Mint | target | nad9748e474 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV](https://www.thehindubusinessline.com/companies/maruti-suzuki-targets-10-q4-growth-bets-on-small-cars-and-suv/article71876372.ece) | BusinessLine | n9c3dc51090 |
 | 2026-12-28 | 0 | [Maruti's strategic charge in SUVs - The HinduBusinessLine](https://www.thehindubusinessline.com/catalyst/marutis-strategic-charge-in-suvs/article71862219.ece) | BusinessLine | n1e82f27645 |
 | 2026-12-26 | 0 | [Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers](https://www.livemint.com/auto-news/maruti-e-vitara-toyota-urban-cruiser-ebella-get-discounts-of-up-to-7-lakh-check-prices-and-year-end-offers-11798212777944.html) | Mint | n175e7f1c48 |
 | 2026-12-25 | 0 | [Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility](https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html) | Mint | n8e1a2430f9 |
@@ -119,4 +120,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | 0 | [India's SUV race shifts gears as Maruti Suzuki overtakes Mahindra in November](https://economictimes.indiatimes.com/industry/auto/cars-uvs/maruti-overtakes-mahindra-in-november-suv-sales-but-the-race-is-far-from-over/articleshow/136370117.cms) | Economic Times | n513542e51a |
 | 2026-12-02 | 0 | [Maruti Overtakes Mahindra To Become India's Largest SUV Seller In Nov](https://www.freepressjournal.in/business/maruti-overtakes-mahindra-to-become-indias-largest-suv-seller-in-nov) | freepressjournal.in | n4f3f599921 |
 | 2026-12-02 | 1 | [Maruti gains ground in SUVs, TaMo rides EVs](https://timesofindia.indiatimes.com/business/india-business/maruti-gains-ground-in-suvs-tamo-rides-evs/articleshow/136351614.cms) | Times of India | na227bfbc00 |
-| 2026-12-01 | 0 | [Maruti overtakes M&M to become India's largest SUV seller in November](https://www.business-standard.com/industry/auto/maruti-overtakes-m-m-to-become-india-s-largest-suv-seller-in-november-126120101160_1.html) | Business Standard | n124232c541 |

@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 6 | 0 | 2 | -0.33 |
+| 2026-12 | 9 | 0 | 2 | -0.22 |
 | 2026-11 | 12 | 5 | 0 | 0.75 |
 | 2026-10 | 6 | 0 | 0 | 0.00 |
 | 2026-09 | 3 | 1 | 0 | 0.33 |
@@ -31,6 +31,9 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
+| 2026-12-31 | 0 | [No communication from Qatar Energy on LNG supply from January: Petronet LNG](https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece) | BusinessLine | n28b7f05669 |
+| 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |
 | 2026-12-15 | 0 | [Buzzing Stocks: ixigo, Yatra Online gain 2% each on stake acquisition deal; Petronet LNG shares fall 3%](https://www.moneycontrol.com/news/business/stocks/buzzing-stocks-ixigo-yatra-online-gain-2-each-on-stake-acquisition-deal-petronet-lng-share-price-sheds-3-14103911.html) | Moneycontrol | n9ad5677467 |
 | 2026-12-15 | -1 | [Petronet LNG shares fall 4% as QatarEnergy cuts contracted LNG supplies for 2027 by a third](https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-as-qatarenergy-cuts-contracted-lng-supplies-for-2027-by-a-third-14104084.html) | Moneycontrol | n5b7ae35abe |
 | 2026-12-15 | -1 | [Petronet LNG shares fall 4% as Qatar Energy shashes 2027 gas supplies, force majeure continues amid Hormuz disruption](https://economictimes.indiatimes.com/markets/stocks/news/petronet-lng-shares-in-focus-as-qatar-energy-slashes-2027-gas-supplies-force-majeure-continues-amid-hormuz-disruption/articleshow/136746066.cms) | Economic Times | n17eabd4789 |

@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 23 | 9 | 5 | 0.04 |
+| 2026-12 | 25 | 9 | 5 | 0.04 |
 | 2026-11 | 21 | 5 | 0 | 0.48 |
 | 2026-10 | 19 | 6 | 1 | 0.42 |
 
@@ -50,6 +50,8 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
+| 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
 | 2026-12-22 | -2 | [GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too](https://www.livemint.com/market/stock-market-news/gail-vs-petronet-pl-capital-turns-cautious-on-psu-stock-downgrades-lng-major-too-what-should-investors-do-target-11797933167018.html) | Mint | ncc80998f92 |
 | 2026-12-22 | 0 | [M&M, GAIL, CDSL shares among Religare's top 10 stock picks for 2027 across five themes](https://www.businesstoday.in/markets/stocks/story/mm-gail-cdsl-shares-among-religares-top-10-stock-picks-for-2027-across-five-themes-574881-2026-12-22) | Business Today | n2871d94dca |
@@ -108,5 +110,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-28 | 0 | [GAIL India to invest $63 million in heating unit at Ratnagiri LNG terminal](https://www.thehindubusinessline.com/companies/gail-india-to-invest-63-million-in-heating-unit-at-ratnagiri-lng-terminal/article71634466.ece) | BusinessLine | n3d723bf6b8 |
 | 2026-10-28 | 0 | [GAIL India to invest $63 million in heating unit at Ratnagiri LNG terminal, executive says](https://economictimes.indiatimes.com/industry/energy/oil-gas/gail-india-to-invest-63-million-in-heating-unit-at-ratnagiri-lng-terminal-executive-says/articleshow/135253852.cms) | Economic Times | n3fab4df43c |
 | 2026-10-17 | 0 | [NMDC inks pact with GAIL arm to secure natural gas supplies for 2 MT pellet plant](https://www.thehindu.com/business/nmdc-inks-pact-with-gail-arm-to-secure-natural-gas-supplies-for-2-mt-pellet-plant/article71597144.ece) | The Hindu | n9fa7ffdb99 |
-| 2026-10-07 | 0 | [GAIL (India) Limited Launches Season 2 of 'Wah Kya Energy Hai' Campaign, Topping It Up with an Anthem](https://aninews.in/news/business/gail-india-limited-launches-season-2-of-8216wah-kya-energy-hai8217-campaign-topping-it-up-with-an-anthem20261007160355/) | aninews.in | nd5fa80d988 |
-| 2026-10-07 | 0 | [GAIL Launches Season 2 Of 'Wah Kya Energy Hai' Campaign With 'Naye Bharat Ki Nayi Energy' Anthem](https://www.freepressjournal.in/business/gail-launches-season-2-of-wah-kya-energy-hai-campaign-with-naye-bharat-ki-nayi-energy-anthem) | freepressjournal.in | n0eb668ddc4 |

@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 84 | 15 | 4 | 0.32 |
+| 2026-12 | 85 | 16 | 4 | 0.33 |
 | 2026-11 | 8 | 1 | 0 | 0.13 |
 | 2026-10 | 12 | 0 | 0 | 0.00 |
 
@@ -59,6 +59,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 1 | [Goa beats Bali in January, February: OYO's Ritesh Agarwal shares 2026 travel trends](https://www.businesstoday.in/india/story/goa-beats-bali-in-january-february-oyos-ritesh-agarwal-shares-2026-travel-trends-576695-2026-12-31) | Business Today | n68b8e5ba6a |
 | 2026-12-31 | 3 | [OYO shares surge 8%, stock up 31% from IPO listing price – What's driving the recent rally?](https://www.moneycontrol.com/news/business/markets/oyo-shares-surge-8-stock-up-31-from-ipo-listing-price-what-s-driving-the-recent-rally-14114545.html) | Moneycontrol | n4553e09285 |
 | 2026-12-28 | 3 | [OYO shares rally 7%, extend gains to 43% above IPO price. What's driving the surge?](https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-rally-7-extend-gains-to-43-above-ipo-price-whats-driving-the-surge/articleshow/137097034.cms) | Economic Times | n4f2727b9e9 |
 | 2026-12-28 | 3 | [OYO share price jumps 11% to a fresh high, gains 47% from IPO price   Can the rally continue? What investors should know](https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html) | Mint | n9194f42be0 |
@@ -118,4 +119,3 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 | 2026-12-11 | 0 | [OYO IPO hits D-Street: Should you bid for ₹3,350-cr offer? Analysts answer](https://www.business-standard.com/markets/news/oyo-ipo-hits-d-street-should-you-bid-for-3-350-cr-offer-analysts-answer-126121000664_1.html) | Business Standard | n098371a0f3 |
 | 2026-12-10 | 0 | [OYO parent PRISM raises Rs 1,507 crore from Singapore's GIC, Malaysia's Khazanah, LIC in anchor round](https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-raises-rs-1-507-crore-from-singapore-s-gic-malaysia-s-khazanah-lic-in-anchor-round-14101202.html) | Moneycontrol | n11855d6b36 |
 | 2026-12-10 | 0 | [Oyo parent Prism is set to check into D-Street. Should investors stay?](https://www.livemint.com/market/ipo/oyo-ipo-prism-ipo-stock-market-investors-hotel-industry-india-11796882537365.html) | Mint | n06862ce198 |
-| 2026-12-10 | 0 | [OYO earns 80% of revenue outside India: What does a big global bet mean for investors?](https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-earns-80-of-revenue-outside-india-what-does-a-big-global-bet-mean-for-investors/articleshow/136612169.cms) | Economic Times | n3e1afbd1d1 |

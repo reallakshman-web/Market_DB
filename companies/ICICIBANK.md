@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 56 | 6 | 9 | -0.11 |
+| 2026-12 | 60 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
 | 2026-09 | 7 | 3 | 1 | 0.14 |
@@ -60,6 +60,10 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [ICICI Bank customers face difficulty in accessing digital banking channels](https://www.thehindubusinessline.com/money-and-banking/icici-bank-customers-face-difficulty-in-accessing-digital-banking-channels/article71877022.ece) | BusinessLine | n02978d9fe7 |
+| 2026-12-31 | 0 | [ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach](https://news.webindia123.com/news/Articles/Business/20261231/4539080.html) | webindia123.com | n837d52e1f4 |
+| 2026-12-31 | 0 | [ICICI Bank latest to face digital outage; disruption affects bank's mobile app, internet banking services](https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece) | The Hindu | n61ca5e6b08 |
+| 2026-12-31 | 0 | [Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down](https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down) | newindianexpress.com | n8907f9a3ef |
 | 2026-12-31 | 0 | [ICICI Bank mobile app, internet banking face disruption amid spate of bank outages](https://www.moneycontrol.com/banking/icici-bank-mobile-app-internet-banking-face-disruption-amid-spate-of-bank-outages-article-14114663.html) | Moneycontrol | n7522aff4af |
 | 2026-12-31 | 0 | [ICICI Bank services down: app and login issues reported](https://dailypioneer.com/business/icici-bank-services-down-customers-report-app-and-login-problems) | dailypioneer.com | n8802f28687 |
 | 2026-12-31 | 0 | [ICICI Bank Hit by Outage as Internet Banking, Mobile App Go Down](https://www.deccanchronicle.com/business/companies/icici-bank-hit-by-outage-as-internet-banking-mobile-app-go-down-2018896) | deccanchronicle.com | n6883bffe41 |
@@ -116,7 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-01 | -1 | [Bank strike on Dec 3 over IDBI sale: Will SBI, HDFC Bank and ICICI Bank services be affected? What customers should know](https://www.livemint.com/money/personal-finance/bank-strike-on-dec-3-over-idbi-sale-will-sbi-hdfc-bank-and-icici-bank-services-be-affected-what-customers-should-know-11796131368779.html) | Mint | n18785e14a2 |
 | 2026-12-01 | -2 | [Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 26,050; ICICI Bank, Infosys top drags](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms) | Economic Times | ne05c2dd6d9 |
 | 2026-12-01 | 0 | [Bank holiday December 1: Are SBI, HDFC Bank, ICICI Bank and other banks open or closed in your state today?](https://economictimes.indiatimes.com/wealth/save/bank-holiday-december-1-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed-in-your-state-today/articleshow/136295572.cms) | Economic Times | n24434c1af4 |
-| 2026-11-30 | 0 | [Market wrap: ICICI Bank, Eternal, Tata Consumer, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Monday](https://economictimes.indiatimes.com/markets/stocks/news/market-wrap-icici-bank-eternal-tata-consumer-adani-ports-sez-top-gainers-and-losers-on-nifty-and-sensex-on-monday/articleshow/136296850.cms) | Economic Times | n6d0f4aed50 |
-| 2026-11-30 | 0 | [Zaggle Prepaid Ocean Services Ltd enters into agreement with ICICI Bank](https://www.equitybulls.com/news/379842/zaggle-prepaid-ocean-services-ltd-enters-into-agreement) | equitybulls.com | na77a8be27f |
-| 2026-11-30 | 1 | [ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings](https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-axis-bank-lead-bank-nifty-higher-ahead-of-rbi-fed-policy-meetings/article71759768.ece) | BusinessLine | na063a50372 |
-| 2026-11-29 | 0 | [Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets](https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html) | Mint | n71b4257978 |

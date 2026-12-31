@@ -6,7 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 2 | 0 | 0 | 0.00 |
+| 2026-12 | 3 | 0 | 0 | 0.00 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 10 | 2 | 3 | -0.40 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
@@ -23,6 +23,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [MF investor base set to double to 12 crore in 3-4 years: Aditya Birla Sun Life AMC](https://www.thehindubusinessline.com/markets/mf-investor-base-set-to-double-to-12-crore-in-3-4-years-aditya-birla-sun-life-amc/article71876370.ece) | BusinessLine | n222f6ace39 |
 | 2026-12-25 | 0 | [Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO](https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html) | Moneycontrol | n37e2448f4d |
 | 2026-12-03 | 0 | [Travelstack Tech raises Rs 298 crore from anchor investors ahead of IPO; HDFC MF, Aditya Birla Sun Life lead](https://www.moneycontrol.com/news/business/ipo/travelstack-tech-raises-rs-298-crore-from-anchor-investors-ahead-of-ipo-hdfc-mf-aditya-birla-sun-life-lead-14095344.html) | Moneycontrol | n67a5972a7d |
 | 2026-11-30 | 0 | [Mutual Fund SIP update: Aditya Birla Sun Life Mutual Fund discontinues SIPs and STPs in 3 international schemes](https://www.livemint.com/mutual-fund/mutual-fund-sip-update-aditya-birla-sun-life-mutual-fund-discontinues-sips-and-stps-in-3-international-schemes-11796039172606.html) | Mint | n45cf619a83 |

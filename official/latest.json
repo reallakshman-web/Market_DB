@@ -121,6 +121,13 @@
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
   },
   {
+   "id": "pib2357581",
+   "day": "2026-12-31",
+   "office": "Ministry of Statistics and Programme Implementation",
+   "title": "MoSPI invites Nominations for the C. R. Rao National Award in Statistics – 2027",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357581&lang=1&reg=20"
+  },
+  {
    "id": "rbi64288",
    "day": "2026-12-30",
    "office": "Reserve Bank of India",
@@ -413,13 +420,6 @@
    "office": "Reserve Bank of India",
    "title": "Government Stock - Auction Results: Cut-off",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249"
-  },
-  {
-   "id": "rbi64248",
-   "day": "2026-12-24",
-   "office": "Reserve Bank of India",
-   "title": "Result of Underwriting Auction conducted on December 24, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
   }
  ]
 }

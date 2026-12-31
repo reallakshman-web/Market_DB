@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 44 | 4 | 11 | -0.18 |
+| 2026-12 | 47 | 4 | 11 | -0.17 |
 | 2026-11 | 49 | 10 | 9 | 0.02 |
 | 2026-10 | 47 | 11 | 14 | -0.23 |
 | 2026-09 | 2 | 2 | 0 | 2.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2026-12-31 | 0 | [Ion Exchange Bags ₹162.01 Crore Contract From BPCL, Secures Five-Year Refinery Maintenance Deal](https://www.freepressjournal.in/business/ion-exchange-bags-16201-crore-contract-from-bpcl-secures-five-year-refinery-maintenance-deal) | freepressjournal.in | order | nb09e1fa818 |
 | 2026-12-23 | -2 | [BPCL shares fall over 1% despite clarification on Rs 3,306 crore proposed tax penalty](https://www.moneycontrol.com/news/business/stocks/bpcl-shares-fall-over-1-despite-clarification-on-rs-3-306-crore-proposed-tax-penalty-14109926.html) | Moneycontrol | regulator | nd6645b203f |
 | 2026-12-23 | -1 | [BPCL to contest TN's Rs 3,306 crore penalty over petrol, diesel sales](https://dailypioneer.com/india/bpcl-to-contest-tns-rs-3306-crore-penalty-over-petrol-diesel-sales) | dailypioneer.com | regulator | n04cc3ab1e7 |
 | 2026-12-22 | -1 | [BPCL to contest the ₹3,306-crore penalty by Tamil Nadu Commercial Taxes department](https://www.thehindubusinessline.com/companies/bpcl-to-contest-the-3306-crore-penalty-by-tamil-nadu-commercial-taxes-department/article71845771.ece) | BusinessLine | regulator | nafdc467f84 |
@@ -54,12 +55,14 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-24 | -1 | [BPCL Q2 profit drops 21 pc to Rs 4,863 crore; revenue rises nearly 30 pc](https://news.webindia123.com/news/Articles/Business/20261024/4514465.html) | webindia123.com | results | n45c6384e99 |
 | 2026-10-24 | 0 | [Bharat Petroleum Corporation Limited Announces Financial Results for Q2 and H1 FY 2026-27](https://www.equitybulls.com/news/377614/bharat-petroleum-corporation-limited-announces-financial-results-for-q2-and-h1-f) | equitybulls.com | results | nbf91782a40 |
 | 2026-10-24 | -3 | [BPCL Q2 net profit falls 21.5% to ₹4,863 crore on weak marketing margins](https://www.business-standard.com/companies/quarterly-results/bpcl-q2-net-profit-falls-21-5-to-4-863-crore-on-weak-marketing-margins-126102301630_1.html) | Business Standard | results | ndfb8fe36b7 |
-| 2026-10-23 | -1 | [BPCL Q2 Results: Net profit declines 21% YoY to Rs 4,863 crore, revenue grows 29%](https://economictimes.indiatimes.com/markets/stocks/earnings/bpcl-q2-results-net-profit-declines-21-yoy-to-rs-4863-crore-revenue-grows-29/articleshow/135149653.cms) | Economic Times | results | n55c3eb55f0 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
+| 2026-12-31 | 0 | [Ion Exchange Bags ₹162.01 Crore Contract From BPCL, Secures Five-Year Refinery Maintenance Deal](https://www.freepressjournal.in/business/ion-exchange-bags-16201-crore-contract-from-bpcl-secures-five-year-refinery-maintenance-deal) | freepressjournal.in | nb09e1fa818 |
+| 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |
 | 2026-12-24 | 0 | [HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say](https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html) | Business Standard | n39b0acb38a |
 | 2026-12-23 | -2 | [BPCL shares fall over 1% despite clarification on Rs 3,306 crore proposed tax penalty](https://www.moneycontrol.com/news/business/stocks/bpcl-shares-fall-over-1-despite-clarification-on-rs-3-306-crore-proposed-tax-penalty-14109926.html) | Moneycontrol | nd6645b203f |
 | 2026-12-23 | -1 | [BPCL to contest TN's Rs 3,306 crore penalty over petrol, diesel sales](https://dailypioneer.com/india/bpcl-to-contest-tns-rs-3306-crore-penalty-over-petrol-diesel-sales) | dailypioneer.com | n04cc3ab1e7 |
@@ -117,6 +120,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-28 | 0 | [BPCL Clears Rs 1.27 Lakh Cr Refinery, Petrochemical Project In Andhra Pradesh](https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698) | businessworld.in | n0a337d799a |
 | 2026-11-28 | 1 | [BPCL board approves ₹1.27 lakh crore refinery, petrochemical complex in Andhra Pradesh](https://www.businesstoday.in/latest/corporate/story/bpcl-board-approves-rs1-27-lakh-crore-refinery-petrochemical-complex-in-andhra-pradesh-570087-2026-11-28) | Business Today | ne31c8a7ab7 |
 | 2026-11-28 | 1 | [BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra](https://www.business-standard.com/companies/news/bpcl-approves-1-27-trillion-refinery-petrochemical-complex-in-andhra-126112800562_1.html) | Business Standard | n9e4cbc1bce |
-| 2026-11-28 | 1 | [BPCL: BPCL approves ₹1.26 lakh crore investment for new refinery and petrochemical complex in Andhra Pradesh](https://economictimes.indiatimes.com/industry/energy/oil-gas/bpcl-approves-1-26-lakh-crore-investment-for-new-refinery-and-petrochemical-complex-in-andhra-pradesh/articleshow/136244939.cms) | Economic Times | n714e157996 |
-| 2026-11-28 | 1 | [BPCL approves ₹1.27 lakh crore Andhra Refinery, targets July 2032 for commercial operations](https://www.thehindubusinessline.com/companies/bpcl-approves-127-lakh-crore-andhra-refinery-targets-july-2032-for-commercial-operations/article71754048.ece) | BusinessLine | na7e9919239 |
-| 2026-11-28 | 1 | [BPCL approves Rs 1.27 lakh crore Andhra Refinery, targets July 2032 for commercial operations](https://aninews.in/news/business/bpcl-approves-rs-127-lakh-crore-andhra-refinery-targets-july-2032-for-commercial-operations16020261128143610/) | aninews.in | n368ea52e58 |

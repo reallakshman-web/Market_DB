@@ -6,7 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 1 | 0 | 0 | 0.00 |
+| 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 9 | 2 | 3 | -0.44 |
 | 2026-09 | 2 | 0 | 0 | 0.00 |
 
@@ -22,6 +22,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [MF investor base set to double to 12 crore in 3-4 years: Aditya Birla Sun Life AMC](https://www.thehindubusinessline.com/markets/mf-investor-base-set-to-double-to-12-crore-in-3-4-years-aditya-birla-sun-life-amc/article71876370.ece) | BusinessLine | n222f6ace39 |
 | 2026-12-25 | 0 | [Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO](https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html) | Moneycontrol | n37e2448f4d |
 | 2026-10-22 | 2 | [Elara Securities - Non-Lending Financials - Aditya Birla Sun Life AMC - Early signs of flow recovery, at a higher cost - Q2FY27 Update - Accumulate - TP: INR 1,100 - Upside: 16%](https://www.equitybulls.com/news/377431/elara-securities-non-lending-financials-aditya-birla-sun-life-amc-early-signs-of) | equitybulls.com | nf8372dac3f |
 | 2026-10-22 | 0 | [Buy Aditya Birla Sun Life AMC; target of Rs 1160: Motilal Oswal](https://www.moneycontrol.com/news/business/earnings/buy-aditya-birla-sun-life-amc-target-of-rs-1160-motilal-oswal-14057475.html) | Moneycontrol | ndac12223f7 |

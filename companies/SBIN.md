@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 171 | 26 | 18 | 0.04 |
+| 2026-12 | 172 | 26 | 18 | 0.04 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
 | 2026-09 | 31 | 6 | 8 | -0.06 |
@@ -60,6 +60,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down](https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down) | newindianexpress.com | n8907f9a3ef |
 | 2026-12-31 | 0 | [ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages](https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm) | rediff.com | n98364099ac |
 | 2026-12-31 | 0 | [SBI's Digital Banking Faces Year-End Turbulence, Customers Flag Login Failures & Transaction Glitches](https://www.freepressjournal.in/business/sbis-digital-banking-faces-year-end-turbulence-customers-flag-login-failures-transaction-glitches) | freepressjournal.in | nd0ce507dd9 |
 | 2026-12-31 | -1 | [Global Money May Shift From Wall Street To India In 2027, SBI Funds Bets On Weaker Dollar & Cooling AI Trade](https://www.freepressjournal.in/business/global-money-may-shift-from-wall-street-to-india-in-2027-sbi-funds-bets-on-weaker-dollar-cooling-ai-trade) | freepressjournal.in | n7cc64e35b7 |
@@ -119,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-21 | -3 | [PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers](https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-crash-up-to-6-5-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers-14108468.html) | Moneycontrol | n379f72fb3a |
 | 2026-12-21 | 0 | [SBI plans to discontinue YONO Lite: How users can migrate to YONO](https://www.business-standard.com/finance/personal-finance/sbi-plans-to-discontinue-yono-lite-how-users-can-migrate-to-yono-126122100229_1.html) | Business Standard | n37ad63735b |
 | 2026-12-21 | 0 | [Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html) | Mint | n05c9a252d6 |
-| 2026-12-21 | 1 | [BT Big Story   Kotak to SBI: Why Indian banks are under growing cyber threat](https://www.businesstoday.in/industry/banks/story/bt-big-story-kotak-to-sbi-why-indian-banks-are-under-growing-cyber-threat-574590-2026-12-21) | Business Today | n29ce3c3d5d |
