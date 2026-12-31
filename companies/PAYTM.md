@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 71 | 15 | 15 | -0.03 |
 | 2026-11 | 65 | 19 | 11 | 0.17 |
 | 2026-10 | 74 | 24 | 11 | 0.30 |
@@ -60,6 +61,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know](https://www.livemint.com/money/paytm-payments-banks-atal-pension-yojana-registration-cancelled-what-existing-subscribers-should-know-11798740543596.html) | Mint | n3e21dc43c6 |
 | 2026-12-31 | 1 | [Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock](https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html) | Mint | nf3ef61477f |
 | 2026-12-31 | 0 | [F&O Radar: Long Call Butterfly Spread strategy for Paytm shares this week](https://economictimes.indiatimes.com/markets/options/fo-radar-long-call-butterfly-spread-strategy-for-paytm-shares-this-week/articleshow/137190724.cms) | Economic Times | ne3c5d30b36 |
 | 2026-12-25 | 0 | [PhonePe, Google Pay, Paytm dominate UPI: Can banks win back customers with in app rewards in 2027?](https://www.businesstoday.in/personal-finance/story/phonepe-google-pay-paytm-dominate-upi-can-banks-win-back-customers-with-in-app-rewards-in-2027-575157-2026-12-22) | Business Today | n3cdfebd3d7 |
@@ -119,4 +121,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-12-02 | 0 | [Paytm's Vijay Shekhar Sharma calls Buffett 'greatest teacher of capitalism'](https://www.business-standard.com/companies/news/paytm-s-vijay-shekhar-sharma-calls-buffett-greatest-teacher-of-capitalism-126120200163_1.html) | Business Standard | nded80e4d8b |
 | 2026-12-02 | 0 | [Paytm, Meesho, Lenskart shares see Rs 5,965 crore worth block deals; seller details](https://www.businesstoday.in/markets/stocks/story/paytm-meesho-lenskart-shares-see-rs-5965-crore-worth-block-deals-seller-details-570634-2026-12-02) | Business Today | n8318bc45f9 |
 | 2026-12-02 | 0 | [Warren Buffett passes away   From Ajit Jain to Paytm investment: A look at the billionaire investor's India connect](https://www.businesstoday.in/latest/corporate/story/warren-buffett-passes-away-from-ajit-jain-to-paytm-investment-a-look-at-the-billionaire-investors-india-connect-570629-2026-12-02) | Business Today | n4681090ae6 |
-| 2026-12-02 | 0 | [Price Action: Paytm shares fall 3% on block deal; Steamhouse India gains 5% on contract win](https://www.moneycontrol.com/news/business/stocks/price-action-paytm-shares-down-3-on-block-deal-steamhouse-india-rises-5-on-contract-win-14093391.html) | Moneycontrol | nc92878b417 |

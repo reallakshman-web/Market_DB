@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 13 | 2 | 0 | 0.15 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 2 | 0 | 1.20 |
@@ -27,6 +28,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [DCB Bank detects cybersecurity incident, says no financial impact on customers](https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece) | BusinessLine | n10a351248d |
 | 2026-12-31 | 0 | [DCB Bank detects cyber security incident, says no financial impact on customer accounts](https://news.webindia123.com/news/Articles/Business/20261231/4539094.html) | webindia123.com | n34c5f9f720 |
 | 2026-12-30 | 0 | [DCB Bank introduces specialised finance product for medical professionals, financing up to INR 7.5 Crore](https://news.webindia123.com/news/Articles/Business/20261230/4538528.html) | webindia123.com | n3b685326c9 |
 | 2026-12-15 | 0 | [Fixed deposit rates up to 8.75%: SBI, BoB, DCB Bank and NBFCs revise rates](https://www.business-standard.com/finance/personal-finance/fixed-deposit-rates-up-to-8-75-sbi-bob-dcb-bank-and-nbfcs-revise-rates-126121500462_1.html) | Business Standard | n0eab2f3fd9 |

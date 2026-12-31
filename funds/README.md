@@ -11,7 +11,7 @@ Stories and average tone cover the 90 days up to 2027-01-01.
 | [Bajaj Finserv Mutual Fund](bajaj-finserv.md) | 1 | 0.00 |
 | [Bandhan Mutual Fund](bandhan.md) | 5 | -0.20 |
 | [Bank of India Mutual Fund](bank-of-india.md) | 1 | 0.00 |
-| [Baroda BNP Paribas Mutual Fund](baroda-bnp-paribas.md) | 7 | -0.29 |
+| [Baroda BNP Paribas Mutual Fund](baroda-bnp-paribas.md) | 8 | -0.25 |
 | [Canara Robeco Mutual Fund](canara-robeco.md) | 8 | 0.13 |
 | [Capitalmind Mutual Fund](capitalmind.md) | 1 | 2.00 |
 | [DSP Mutual Fund](dsp.md) | 13 | 0.00 |

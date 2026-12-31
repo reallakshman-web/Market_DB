@@ -6,6 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 4 | 0 | 1 | -0.50 |
 | 2026-10 | 1 | 0 | 0 | 0.00 |
@@ -14,6 +15,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO](https://www.thehindubusinessline.com/markets/baroda-bnp-paribas-mf-mops-up-828-cr-via-balanced-hybrid-nfo/article71876308.ece) | BusinessLine | nd8cd271af9 |
 | 2026-12-22 | 0 | [Consumption, AI, gold among 6 investment themes to watch in 2027: Baroda BNP Paribas Mutual Fund](https://economictimes.indiatimes.com/mf/analysis/consumption-ai-gold-among-6-investment-themes-to-watch-in-2027-baroda-bnp-paribas-mutual-fund/articleshow/136946196.cms) | Economic Times | nea06a80565 |
 | 2026-12-22 | 0 | [Indian equities in a rare sweet spot for 2027: Baroda BNP Paribas MF](https://www.business-standard.com/markets/news/indian-equities-in-a-rare-sweet-spot-for-2027-baroda-bnp-paribas-mf-126122200433_1.html) | Business Standard | n954d4522c6 |
 | 2026-11-27 | 0 | [NFO Insight: Baroda BNP Paribas Balanced Hybrid Fund is open for subscription. Can it cushion equity market volatility?](https://economictimes.indiatimes.com/mf/analysis/nfo-insight-baroda-bnp-paribas-balanced-hybrid-fund-is-open-for-subscription-can-it-cushion-equity-market-volatility/articleshow/136209945.cms) | Economic Times | nd20fa3e969 |

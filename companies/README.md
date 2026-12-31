@@ -8,7 +8,7 @@
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 206 | 0.15 |
 | [State Bank of India (SBIN)](SBIN.md) | 553 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 115 | 0.54 |
-| [Axis Bank (AXISBANK)](AXISBANK.md) | 182 | 0.23 |
+| [Axis Bank (AXISBANK)](AXISBANK.md) | 183 | 0.22 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 77 | 0.13 |
 | [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 97 | 0.07 |
 | [Punjab National Bank (PNB)](PNB.md) | 192 | -0.38 |
@@ -26,7 +26,7 @@
 | [City Union Bank (CUB)](CUB.md) | 27 | 0.19 |
 | [Central Bank of India (CENTRALBK)](CENTRALBK.md) | 20 | 1.05 |
 | [CSB Bank (CSBBANK)](CSBBANK.md) | 15 | 0.07 |
-| [DCB Bank (DCBBANK)](DCBBANK.md) | 20 | 0.40 |
+| [DCB Bank (DCBBANK)](DCBBANK.md) | 21 | 0.38 |
 | [Equitas Small Finance Bank (EQUITASBNK)](EQUITASBNK.md) | 24 | -0.13 |
 | [IDBI Bank (IDBI)](IDBI.md) | 276 | -0.21 |
 | [Indian Overseas Bank (IOB)](IOB.md) | 17 | 0.53 |
@@ -46,7 +46,7 @@
 | [ICICI Prudential AMC (ICICIAMC)](ICICIAMC.md) | 24 | 0.83 |
 | [ICICI Lombard (ICICIGI)](ICICIGI.md) | 23 | 0.65 |
 | [Life Insurance Corporation (LICI)](LICI.md) | 135 | 0.16 |
-| [One97 Communications (PAYTM)](PAYTM.md) | 210 | 0.15 |
+| [One97 Communications (PAYTM)](PAYTM.md) | 211 | 0.15 |
 | [PB Fintech (POLICYBZR)](POLICYBZR.md) | 47 | 0.38 |
 | [Jio Financial Services (JIOFIN)](JIOFIN.md) | 41 | 0.12 |
 | [Indian Railway Finance (IRFC)](IRFC.md) | 35 | 0.57 |
@@ -270,7 +270,7 @@
 | [Sarda Energy (SARDAEN)](SARDAEN.md) | 3 | -0.67 |
 | [Shyam Metalics (SHYAMMETL)](SHYAMMETL.md) | 19 | 0.74 |
 | [Usha Martin (USHAMART)](USHAMART.md) | 4 | -0.25 |
-| [Vedanta Aluminium (VAML)](VAML.md) | 66 | 0.70 |
+| [Vedanta Aluminium (VAML)](VAML.md) | 67 | 0.72 |
 | [Welspun Corp (WELCORP)](WELCORP.md) | 32 | 1.34 |
 | [Maruti Suzuki (MARUTI)](MARUTI.md) | 190 | 0.05 |
 | [Mahindra & Mahindra (M&M)](M_M.md) | 85 | 0.54 |

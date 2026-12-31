@@ -6,6 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 2.00 |
 | 2026-12 | 43 | 21 | 4 | 0.88 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 20 | 9 | 5 | 0.35 |
@@ -15,6 +16,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 2 | [Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7](https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece) | BusinessLine | payout | nfd5d257c2f |
 | 2026-12-31 | 2 | [Vedanta Aluminium to open Rs 3,400-crore share buyback on January 1](https://www.moneycontrol.com/news/business/companies/vedanta-aluminium-s-rs-3-400-crore-share-buyback-opens-on-january-1-here-s-what-shareholders-need-to-know-14114747.html) | Moneycontrol | payout | n54c8a2fd97 |
 | 2026-12-31 | 3 | [Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html) | Mint | payout | n19cf117abb |
 | 2026-12-31 | 2 | [Vedanta Aluminium Metal share buyback: Check key dates, offer price, premium on the issue](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-metal-share-buyback-check-key-dates-offer-price-premium-on-the-issue-576579-2026-12-31) | Business Today | payout | n5658e5092a |
@@ -59,6 +61,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7](https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece) | BusinessLine | nfd5d257c2f |
 | 2026-12-31 | 2 | [Vedanta Aluminium to open Rs 3,400-crore share buyback on January 1](https://www.moneycontrol.com/news/business/companies/vedanta-aluminium-s-rs-3-400-crore-share-buyback-opens-on-january-1-here-s-what-shareholders-need-to-know-14114747.html) | Moneycontrol | n54c8a2fd97 |
 | 2026-12-31 | 3 | [Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html) | Mint | n19cf117abb |
 | 2026-12-31 | 2 | [Vedanta Aluminium Metal share buyback: Check key dates, offer price, premium on the issue](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-metal-share-buyback-check-key-dates-offer-price-premium-on-the-issue-576579-2026-12-31) | Business Today | n5658e5092a |
@@ -118,4 +121,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-28 | 1 | [Vedanta Aluminium Q2 results: Net profit more than doubles to Rs 5,167 crore; debt falls](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-q2-results-net-profit-more-than-doubles-to-rs-5167-crore-debt-falls-564307-2026-10-28) | Business Today | n66dc37e1ac |
 | 2026-10-23 | -3 | [Why are mid, small-caps bleeding? Indices crash up to 4% - Swiggy, Meesho, Vedanta Aluminium, MCX lose big](https://www.livemint.com/market/stock-market-news/why-are-mid-small-caps-bleeding-indices-crash-up-to-4-swiggy-meesho-vedanta-aluminium-mcx-lose-big-11792737065942.html) | Mint | n7872d98322 |
 | 2026-10-23 | -2 | [Vedanta Aluminium, NACL, Hindustan Copper, Vedanta shares slump as Nifty Metal slides over 3%](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-nacl-hindustan-copper-vedanta-shares-slump-as-nifty-metal-slides-over-3-563214-2026-10-23) | Business Today | n2d4da2f8cf |
-| 2026-10-19 | 3 | [Power Mech Projects Secures ₹327.35 Crore Operation and Maintenance Contract from Vedanta Aluminium Metal](https://www.equitybulls.com/news/377209/power-mech-projects-secures-327-35-crore-operation-and-maintenance-contract-from) | equitybulls.com | n74dd3d3ca2 |
