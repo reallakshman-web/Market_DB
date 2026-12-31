@@ -2,6 +2,84 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n0a2aaa0d77",
+   "at": "2026-12-31T06:00+05:30",
+   "title": "Stock market today: Live updates",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "site": "cnbc.com",
+   "tone": 0
+  },
+  {
+   "id": "na778937123",
+   "at": "2026-12-31T04:00+05:30",
+   "title": "Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know",
+   "url": "https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html",
+   "site": "Mint",
+   "companies": [
+    "INFY"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n6e90c7aadf",
+   "at": "2026-12-31T04:00+05:30",
+   "title": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+   "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+   "site": "Mint",
+   "companies": [
+    "INFY"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "nd7fa810a48",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "US stocks end lower as AI uncertainty weighs on sentiment",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-lower-as-ai-uncertainty-weighs-on-sentiment/articleshow/137182356.cms",
+   "site": "Economic Times",
+   "tone": -3
+  },
+  {
+   "id": "nd457fa4834",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 2027, details here",
+   "url": "https://economictimes.indiatimes.com/world/business/us-federal-reserve-interest-rate-prediction-after-fed-minutes-today-traders-project-multiple-hikes-in-2027-details-here/articleshow/137182261.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n65b626b0a8",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "Labubu challenger Yuy gains ground in fierce China character goods market",
+   "url": "https://asia.nikkei.com/business/media-entertainment/labubu-challenger-yuy-gains-ground-in-fierce-china-character-goods-market",
+   "site": "asia.nikkei.com",
+   "tone": 1
+  },
+  {
+   "id": "n12b8c5a850",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "Bharat Technology Ltd acquires shares of Spafax",
+   "url": "https://www.equitybulls.com/news/381410/bharat-technology-ltd-acquires-shares-spafax",
+   "site": "equitybulls.com",
+   "tone": 0
+  },
+  {
+   "id": "n0974123b64",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "Fed minutes point to more rate hikes as inflation refuses to cool",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-minutes-point-to-more-rate-hikes-as-inflation-refuses-to-cool/articleshow/137181594.cms",
+   "site": "Economic Times",
+   "tone": -1
+  },
+  {
+   "id": "n02ca019806",
+   "at": "2026-12-31T03:15+05:30",
+   "title": "Bitcoin price BTC USD prediction 2027: Bitcoin price prediction 2027: Will BTC USD hit $100,000 after the New Year begins or is another 2022-style bear market looming? Here's what crypto traders need to watch",
+   "url": "https://economictimes.indiatimes.com/world/business/bitcoin-price-prediction-2027-will-btc-usd-hit-100000-after-the-new-year-begins-or-is-another-2022-style-bear-market-looming-heres-what-crypto-traders-need-to-watch/articleshow/137181950.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
    "id": "nfd444cad7c",
    "at": "2026-12-31T03:00+05:30",
    "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
@@ -1684,84 +1762,6 @@
    "url": "https://www.freepressjournal.in/business/rupee-slips-5-paise-to-9368-against-us-dollar-global-tensions-keep-currency-under-pressure",
    "site": "freepressjournal.in",
    "tone": -2
-  },
-  {
-   "id": "n772a89f98c",
-   "at": "2026-12-30T17:15+05:30",
-   "title": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council",
-   "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-or-gain-20-world-gold-council/articleshow/137167363.cms",
-   "site": "Economic Times",
-   "tone": -1
-  },
-  {
-   "id": "n6e6ee056fe",
-   "at": "2026-12-30T17:15+05:30",
-   "title": "Trade Marks (Amendment) Bill, Designs (Amendment) Bill referred to parliamentary panel for scrutiny",
-   "url": "https://economictimes.indiatimes.com/news/india/trade-marks-amendment-bill-designs-amendment-bill-referred-to-parliamentary-panel-for-scrutiny/articleshow/137167275.cms",
-   "site": "Economic Times",
-   "tone": 0
-  },
-  {
-   "id": "n6648e8bb6c",
-   "at": "2026-12-30T17:15+05:30",
-   "title": "Will AI Replace Software Jobs? Zoho Founder Sridhar Vembu Says Artificial Intelligence Could Improve Work Quality Rather Than Eliminate Jobs",
-   "url": "https://www.freepressjournal.in/business/will-ai-replace-software-jobs-zoho-founder-sridhar-vembu-says-artificial-intelligence-could-improve-work-quality-rather-than-eliminate-jobs",
-   "site": "freepressjournal.in",
-   "tone": 1
-  },
-  {
-   "id": "n2f0514a4d2",
-   "at": "2026-12-30T17:15+05:30",
-   "title": "Retail investors endured market turmoil without returns: Angel One's Dinesh Thakkar sees bigger opportunity in 2027",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-endured-market-turmoil-without-returns-angel-ones-dinesh-thakkar-sees-bigger-opportunity-in-2027/articleshow/137168473.cms",
-   "site": "Economic Times",
-   "companies": [
-    "ANGELONE"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n2920068b8f",
-   "at": "2026-12-30T17:15+05:30",
-   "title": "Yes Bank Board Approves ₹53,180 Crore SMBC Capital Infusion, Open Offer Price Fixed At ₹22.10",
-   "url": "https://www.freepressjournal.in/business/yes-bank-board-approves-53180-crore-smbc-capital-infusion-open-offer-price-fixed-at-2210",
-   "site": "freepressjournal.in",
-   "companies": [
-    "YESBANK"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "nc9b1f91865",
-   "at": "2026-12-30T17:00+05:30",
-   "title": "Markets fall for second day amid bank stock sell-off, U.S. Fed rate hike fears; Sensex down 635 points",
-   "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
-   "site": "The Hindu",
-   "tone": -3
-  },
-  {
-   "id": "ndf6096743b",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Sagar Defence valued at $2.3 bn on market debut; ADIA among 70 anchors",
-   "url": "https://www.vccircle.com/sagardefence-valued-at-2-3-bn-on-market-debut-adia-among-70-anchors",
-   "site": "vccircle.com",
-   "tone": 0
-  },
-  {
-   "id": "ncf7487a94d",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Corporate bond with 9.80% interest rate: Get ₹25,000 on ₹1 lakh investment; minimum investment ₹10,000",
-   "url": "https://www.livemint.com/market/bonds/corporate-bond-with-9-80-interest-rate-get-rs-25-000-on-rs-1-lakh-investment-minimum-investment-rs-10000-11798625872122.html",
-   "site": "Mint",
-   "tone": 0
-  },
-  {
-   "id": "nc010039a23",
-   "at": "2026-12-30T16:45+05:30",
-   "title": "Tamil Nadu: CM Vijay's government allocates ₹3,000 crore for rural employment under VB-G RAM G scheme",
-   "url": "https://www.livemint.com/news/tamil-nadu-cm-vijays-government-allocates-3-000-crore-for-rural-employment-under-vb-g-ram-g-scheme-11798626003886.html",
-   "site": "Mint",
-   "tone": 0
   }
  ]
 }

@@ -124,7 +124,7 @@
 | [UTI Asset Management (UTIAMC)](UTIAMC.md) | 10 | 0.10 |
 | [Zaggle Prepaid (ZAGGLE)](ZAGGLE.md) | 20 | 0.15 |
 | [Tata Consultancy Services (TCS)](TCS.md) | 379 | 0.37 |
-| [Infosys (INFY)](INFY.md) | 326 | 0.07 |
+| [Infosys (INFY)](INFY.md) | 328 | 0.07 |
 | [HCL Technologies (HCLTECH)](HCLTECH.md) | 109 | 0.45 |
 | [Wipro (WIPRO)](WIPRO.md) | 175 | 0.24 |
 | [Tech Mahindra (TECHM)](TECHM.md) | 129 | 0.74 |

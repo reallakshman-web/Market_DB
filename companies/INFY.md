@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2026-12 | 97 | 12 | 29 | -0.32 |
+| 2026-12 | 99 | 12 | 29 | -0.31 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
 | 2026-09 | 16 | 0 | 4 | -0.50 |
@@ -60,6 +60,8 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2026-12-31 | 0 | [Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know](https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html) | Mint | na778937123 |
+| 2026-12-31 | 0 | [From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia](https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html) | Mint | n6e90c7aadf |
 | 2026-12-30 | 0 | [Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026](https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html) | Mint | n7a1b8abb84 |
 | 2026-12-30 | 0 | [A billion-dollar cybersecurity business takes shape at Infosys](https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html) | Mint | n2073b0bc02 |
 | 2026-12-30 | 0 | [Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in](https://www.businesstoday.in/markets/stocks/story/infosys-share-price-target-capital-allocation-policy-ceo-transition-ai-deflation-what-fy27-guidance-factors-in-576300-2026-12-30) | Business Today | n46cc3aea7f |
@@ -118,5 +120,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | 0 | ['At least 6 hours in office': Infosys tightens hybrid work rules, here's how employees' office routine will change](https://www.businesstoday.in/latest/corporate/story/at-least-6-hours-in-office-infosys-tightens-hybrid-work-rules-heres-how-employees-office-routine-will-change-573625-2026-12-16) | Business Today | nb827cf82dd |
 | 2026-12-16 | -1 | [Infosys, HCL Tech, LTM shares: 3 reasons why IT stocks are falling today](https://www.businesstoday.in/markets/stocks/story/infosys-hcl-tech-ltm-shares-3-reasons-why-it-stocks-are-falling-today-573617-2026-12-16) | Business Today | n69008619f3 |
 | 2026-12-16 | 0 | [Infosys Tightens Hybrid Work Rules, Employees To Clock At Least Six Hours In Office From January 1](https://www.freepressjournal.in/business/infosys-tightens-hybrid-work-rules-employees-to-clock-at-least-six-hours-in-office-from-january-1) | freepressjournal.in | nc9f51f659d |
-| 2026-12-16 | 0 | [Infosys work from office mandate: Infosys tightens work from office mandate, raises minimum hours](https://economictimes.indiatimes.com/tech/information-tech/infosys-tightens-work-from-office-mandate-raises-minimum-hours/articleshow/136778899.cms) | Economic Times | n3e384dafac |
-| 2026-12-16 | -3 | [Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags](https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html) | Mint | n973ba8b37e |
