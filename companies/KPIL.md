@@ -6,6 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 3.00 |
 | 2026-12 | 4 | 2 | 0 | 1.50 |
 | 2026-11 | 4 | 3 | 0 | 2.25 |
 | 2026-10 | 8 | 8 | 0 | 2.75 |
@@ -15,6 +16,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 3 | [Kalpataru Projects International bags new orders worth ₹1,837 cr in India, abroad](https://www.thehindubusinessline.com/news/real-estate/kalpataru-projects-international-bags-new-orders-worth-1837-cr-in-india-abroad/article71879612.ece) | BusinessLine | order | ne506a475ab |
 | 2026-12-15 | 3 | [KPIL latest orders: Kalpataru Projects International Limited win Rs 2,534 crore orders across power and buildings sectors](https://economictimes.indiatimes.com/industry/energy/power/kalpataru-projects-and-lmg-win-rs-2534-crore-orders-across-power-and-buildings-sectors/articleshow/136748743.cms) | Economic Times | order | ndc002f88d8 |
 | 2026-12-15 | 0 | [Kalpataru Projects Extends Winning Streak With ₹2,534 Crore Orders, Eyes ₹35,000 Crore FY27 Target](https://www.freepressjournal.in/business/kalpataru-projects-extends-winning-streak-with-2534-crore-orders-eyes-35000-crore-fy27-target) | freepressjournal.in | order | n1d07b87e94 |
 | 2026-12-15 | 3 | [Kalpataru Projects shares jump 3% as company secures Rs 2,534 crore orders](https://www.businesstoday.in/markets/stocks/story/kalpataru-projects-shares-rise-company-secures-rs-2534-crore-orders-573278-2026-12-15) | Business Today | order | na7cace3608 |
@@ -39,6 +41,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [Kalpataru Projects International bags new orders worth ₹1,837 cr in India, abroad](https://www.thehindubusinessline.com/news/real-estate/kalpataru-projects-international-bags-new-orders-worth-1837-cr-in-india-abroad/article71879612.ece) | BusinessLine | ne506a475ab |
 | 2026-12-15 | 3 | [KPIL latest orders: Kalpataru Projects International Limited win Rs 2,534 crore orders across power and buildings sectors](https://economictimes.indiatimes.com/industry/energy/power/kalpataru-projects-and-lmg-win-rs-2534-crore-orders-across-power-and-buildings-sectors/articleshow/136748743.cms) | Economic Times | ndc002f88d8 |
 | 2026-12-15 | 0 | [Kalpataru Projects Extends Winning Streak With ₹2,534 Crore Orders, Eyes ₹35,000 Crore FY27 Target](https://www.freepressjournal.in/business/kalpataru-projects-extends-winning-streak-with-2534-crore-orders-eyes-35000-crore-fy27-target) | freepressjournal.in | n1d07b87e94 |
 | 2026-12-15 | 3 | [Kalpataru Projects shares jump 3% as company secures Rs 2,534 crore orders](https://www.businesstoday.in/markets/stocks/story/kalpataru-projects-shares-rise-company-secures-rs-2534-crore-orders-573278-2026-12-15) | Business Today | na7cace3608 |

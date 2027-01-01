@@ -6,6 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 25 | 4 | 11 | -0.56 |
 | 2026-11 | 21 | 4 | 2 | 0.24 |
 | 2026-10 | 20 | 5 | 3 | 0.15 |
@@ -31,6 +32,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)](https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html) | Mint | n98f01ba8d2 |
 | 2026-12-30 | 0 | [Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others](https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece) | BusinessLine | nb987db702e |
 | 2026-12-30 | 0 | [Waaree Energies shares: 5 reasons why this solar stock is in focus today](https://www.businesstoday.in/markets/stocks/story/waaree-energies-shares-5-reasons-why-this-solar-stock-is-in-focus-today-576303-2026-12-30) | Business Today | n7f1d1634dd |
 | 2026-12-30 | 0 | [GIFT Nifty up 39 pts; Jio Financial, Waaree, Safar Defence, IndiGo, Dixon among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30) | Business Today | n703160c7c1 |
@@ -90,4 +92,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-27 | -2 | [Waaree Energies explores data centre entry as Q2 FY27 profit falls 15%](https://www.thehindubusinessline.com/info-tech/waaree-energies-explores-data-centre-entry-as-q2-fy27-profit-falls-15/article71632470.ece) | BusinessLine | ncc406ccff9 |
 | 2026-10-21 | 0 | [Waaree Renewables Technologies Ltd Share Price Today, Waaree Renewables Technologies Ltd Stock Price NSE, BSE](https://www.businesstoday.in/stocks/waaree-renewables-technologies-ltd-share-price-366107) | Business Today | nb09fc6ce81 |
 | 2026-10-15 | 0 | [Buy Waaree Energies; target of Rs 3115: Prabhudas Lilladher](https://www.moneycontrol.com/news/business/buy-waaree-energies-target-of-rs-3115-prabhudas-lilladher-14052689.html) | Moneycontrol | neb748cb9b7 |
-| 2026-10-14 | 0 | [Suzlon, BHEL, Adani Power, Tata Power, Adani Energy, Waaree shares: Targets, Q2 preview](https://www.businesstoday.in/markets/stocks/story/suzlon-bhel-adani-power-tata-power-adani-energy-waaree-shares-targets-q2-preview-561493-2026-10-14) | Business Today | n091a5fef33 |

@@ -6,6 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 14 | 4 | 2 | 0.29 |
 | 2026-11 | 14 | 5 | 1 | 0.43 |
 | 2026-10 | 15 | 4 | 5 | -0.27 |
@@ -39,6 +40,8 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ACC Merges with Ambuja Cements: Adani Group Consolidates Cement Business](https://dailypioneer.com/business/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio) | dailypioneer.com | nc40a374f0c |
+| 2027-01-01 | 0 | [ACC merges with Ambuja Cements in 328:100 share-swap ratio](https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece) | BusinessLine | nf9d2a58035 |
 | 2026-12-27 | -2 | [Ambuja Cements to Challenge Rs 102 Crore GST Demands Over Alleged ITC Irregularities](https://dailypioneer.com/business/ambuja-cements-faces-over-rs-102-crore-in-gst-demands-plans-appeal) | dailypioneer.com | n665adc21e2 |
 | 2026-12-26 | 0 | [Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal](https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece) | The Hindu | n9c6a92b1fe |
 | 2026-12-26 | -1 | [Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal](https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece) | BusinessLine | n1151164a22 |

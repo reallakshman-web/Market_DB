@@ -4,8 +4,8 @@
 
 | Company | Stories | Tone |
 |---|---|---|
-| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 448 | 0.13 |
-| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 209 | 0.15 |
+| [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 449 | 0.13 |
+| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 212 | 0.14 |
 | [State Bank of India (SBIN)](SBIN.md) | 555 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 115 | 0.54 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 184 | 0.22 |
@@ -16,7 +16,7 @@
 | [Union Bank of India (UNIONBANK)](UNIONBANK.md) | 55 | 0.36 |
 | [Indian Bank (INDIANB)](INDIANB.md) | 77 | 0.21 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 82 | -0.04 |
-| [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 82 | -0.85 |
+| [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 85 | -0.84 |
 | [Yes Bank (YESBANK)](YESBANK.md) | 203 | -0.12 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 44 | 0.43 |
@@ -40,7 +40,7 @@
 | [Ujjivan Small Finance Bank (UJJIVANSFB)](UJJIVANSFB.md) | 6 | 0.83 |
 | [Bajaj Finance (BAJFINANCE)](BAJFINANCE.md) | 133 | 0.34 |
 | [Bajaj Finserv (BAJAJFINSV)](BAJAJFINSV.md) | 23 | 1.00 |
-| [SBI Life Insurance (SBILIFE)](SBILIFE.md) | 36 | 0.03 |
+| [SBI Life Insurance (SBILIFE)](SBILIFE.md) | 37 | 0.03 |
 | [HDFC Life Insurance (HDFCLIFE)](HDFCLIFE.md) | 35 | 0.43 |
 | [ICICI Life Insurance (ICICILIFE)](ICICILIFE.md) | 40 | 0.45 |
 | [ICICI Prudential AMC (ICICIAMC)](ICICIAMC.md) | 24 | 0.83 |
@@ -63,7 +63,7 @@
 | [SBI Cards (SBICARD)](SBICARD.md) | 15 | 0.20 |
 | [HDFC Asset Management (HDFCAMC)](HDFCAMC.md) | 35 | 0.20 |
 | [Nippon Life India Asset Management (NAM-INDIA)](NAM-INDIA.md) | 5 | 0.20 |
-| [BSE Ltd (BSE)](BSE.md) | 38 | 1.39 |
+| [BSE Ltd (BSE)](BSE.md) | 39 | 1.38 |
 | [Multi Commodity Exchange (MCX)](MCX.md) | 10 | -0.20 |
 | [Central Depository Services (CDSL)](CDSL.md) | 25 | 0.56 |
 | [Computer Age Management Services (CAMS)](CAMS.md) | 15 | 0.73 |
@@ -123,7 +123,7 @@
 | [Tata Capital (TATACAP)](TATACAP.md) | 38 | 0.55 |
 | [UTI Asset Management (UTIAMC)](UTIAMC.md) | 10 | 0.10 |
 | [Zaggle Prepaid (ZAGGLE)](ZAGGLE.md) | 20 | 0.15 |
-| [Tata Consultancy Services (TCS)](TCS.md) | 383 | 0.37 |
+| [Tata Consultancy Services (TCS)](TCS.md) | 384 | 0.37 |
 | [Infosys (INFY)](INFY.md) | 330 | 0.06 |
 | [HCL Technologies (HCLTECH)](HCLTECH.md) | 110 | 0.45 |
 | [Wipro (WIPRO)](WIPRO.md) | 176 | 0.23 |
@@ -135,7 +135,7 @@
 | [Oracle Financial Services (OFSS)](OFSS.md) | 2 | 1.00 |
 | [Tata Elxsi (TATAELXSI)](TATAELXSI.md) | 33 | 0.58 |
 | [KPIT Technologies (KPITTECH)](KPITTECH.md) | 12 | -0.33 |
-| [L&T Technology Services (LTTS)](LTTS.md) | 22 | 0.50 |
+| [L&T Technology Services (LTTS)](LTTS.md) | 23 | 0.48 |
 | [Cyient (CYIENT)](CYIENT.md) | 70 | -0.01 |
 | [Tata Technologies (TATATECH)](TATATECH.md) | 16 | 0.19 |
 | [Affle (AFFLE)](AFFLE.md) | 9 | 0.33 |
@@ -159,12 +159,12 @@
 | [Sonata Software (SONATSOFTW)](SONATSOFTW.md) | 7 | 0.00 |
 | [Tanla Platforms (TANLA)](TANLA.md) | 10 | -0.20 |
 | [Zensar Technologies (ZENSARTECH)](ZENSARTECH.md) | 13 | 0.69 |
-| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 297 | 0.36 |
-| [Swiggy (SWIGGY)](SWIGGY.md) | 201 | 0.06 |
+| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 299 | 0.35 |
+| [Swiggy (SWIGGY)](SWIGGY.md) | 204 | 0.05 |
 | [FSN E-Commerce (NYKAA)](NYKAA.md) | 96 | 0.61 |
 | [Info Edge (NAUKRI)](NAUKRI.md) | 52 | 0.37 |
 | [Lenskart (LENSKART)](LENSKART.md) | 86 | 0.43 |
-| [Meesho (MEESHO)](MEESHO.md) | 129 | 0.33 |
+| [Meesho (MEESHO)](MEESHO.md) | 130 | 0.34 |
 | [BlackBuck (BLACKBUCK)](BLACKBUCK.md) | 2 | 0.50 |
 | [CarTrade Tech (CARTRADE)](CARTRADE.md) | 10 | -0.40 |
 | [Brainbees Solutions (FIRSTCRY)](FIRSTCRY.md) | 31 | 0.45 |
@@ -186,17 +186,17 @@
 | [ITI Ltd (ITI)](ITI.md) | 2 | 1.50 |
 | [RailTel Corporation (RAILTEL)](RAILTEL.md) | 55 | 0.22 |
 | [Sterlite Technologies (STLTECH)](STLTECH.md) | 17 | 0.47 |
-| [Tejas Networks (TEJASNET)](TEJASNET.md) | 24 | 0.54 |
+| [Tejas Networks (TEJASNET)](TEJASNET.md) | 25 | 0.52 |
 | [Tata Teleservices Maharashtra (TTML)](TTML.md) | 2 | 1.50 |
 | [Zee Entertainment (ZEEL)](ZEEL.md) | 43 | 0.51 |
 | [Sun TV Network (SUNTV)](SUNTV.md) | 5 | 0.00 |
-| [PVR INOX (PVRINOX)](PVRINOX.md) | 35 | 0.80 |
+| [PVR INOX (PVRINOX)](PVRINOX.md) | 36 | 0.78 |
 | [Network18 (NETWORK18)](NETWORK18.md) | 9 | 0.44 |
 | [Prime Focus (PFOCUS)](PFOCUS.md) | 13 | 0.69 |
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 335 | 0.42 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 163 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 171 | 0.53 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 175 | 0.54 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 57 | 0.51 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 143 | -0.13 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 67 | -0.07 |
@@ -208,12 +208,12 @@
 | [Aegis Logistics (AEGISLOG)](AEGISLOG.md) | 18 | 0.33 |
 | Aegis Vopak Terminals (AEGISVOPAK) | 0 | - |
 | [Castrol India (CASTROLIND)](CASTROLIND.md) | 9 | 0.33 |
-| [Chennai Petroleum (CHENNPETRO)](CHENNPETRO.md) | 7 | 0.43 |
+| [Chennai Petroleum (CHENNPETRO)](CHENNPETRO.md) | 8 | 0.50 |
 | [Mangalore Refinery and Petrochemicals (MRPL)](MRPL.md) | 28 | 0.21 |
 | [Vedanta Oil and Gas (VOGL)](VOGL.md) | 11 | 0.27 |
 | [NTPC (NTPC)](NTPC.md) | 105 | 0.41 |
 | [Power Grid Corporation (POWERGRID)](POWERGRID.md) | 53 | 1.04 |
-| [Adani Green Energy (ADANIGREEN)](ADANIGREEN.md) | 72 | 0.22 |
+| [Adani Green Energy (ADANIGREEN)](ADANIGREEN.md) | 74 | 0.24 |
 | [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 115 | 0.45 |
 | [Adani Energy Solutions (ADANIENSOL)](ADANIENSOL.md) | 32 | 0.81 |
 | [Adani Total Gas (ATGL)](ATGL.md) | 15 | 1.13 |
@@ -224,7 +224,7 @@
 | [Torrent Power (TORNTPOWER)](TORNTPOWER.md) | 14 | 0.57 |
 | [NTPC Green Energy (NTPCGREEN)](NTPCGREEN.md) | 26 | 0.35 |
 | [Suzlon Energy (SUZLON)](SUZLON.md) | 99 | -0.40 |
-| [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 65 | -0.11 |
+| [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 66 | -0.11 |
 | [Premier Energies (PREMIERENE)](PREMIERENE.md) | 28 | 0.32 |
 | [ACME Solar (ACMESOLAR)](ACMESOLAR.md) | 32 | 0.34 |
 | [CESC (CESC)](CESC.md) | 14 | -0.36 |
@@ -240,16 +240,16 @@
 | [Reliance Power (RPOWER)](RPOWER.md) | 6 | -0.17 |
 | [Sterling and Wilson Renewable (SWSOLAR)](SWSOLAR.md) | 4 | 1.00 |
 | [Vedanta Power (VEDPOWER)](VEDPOWER.md) | 16 | 0.50 |
-| [Vikram Solar (VIKRAMSOLR)](VIKRAMSOLR.md) | 10 | -0.30 |
+| [Vikram Solar (VIKRAMSOLR)](VIKRAMSOLR.md) | 11 | -0.27 |
 | [Waaree Renewable (WAAREERTL)](WAAREERTL.md) | 24 | 0.42 |
 | [Tata Steel (TATASTEEL)](TATASTEEL.md) | 373 | -0.05 |
 | [JSW Steel (JSWSTEEL)](JSWSTEEL.md) | 66 | 0.65 |
-| [Hindalco Industries (HINDALCO)](HINDALCO.md) | 76 | 0.43 |
+| [Hindalco Industries (HINDALCO)](HINDALCO.md) | 77 | 0.43 |
 | [Vedanta (VEDL)](VEDL.md) | 210 | 0.40 |
 | [Hindustan Zinc (HINDZINC)](HINDZINC.md) | 74 | 0.45 |
 | [NMDC (NMDC)](NMDC.md) | 42 | 0.14 |
 | [Steel Authority of India (SAIL)](SAIL.md) | 75 | 0.12 |
-| [Jindal Steel (JINDALSTEL)](JINDALSTEL.md) | 36 | 0.28 |
+| [Jindal Steel (JINDALSTEL)](JINDALSTEL.md) | 37 | 0.27 |
 | [National Aluminium (NATIONALUM)](NATIONALUM.md) | 43 | 0.37 |
 | [Hindustan Copper (HINDCOPPER)](HINDCOPPER.md) | 24 | 0.96 |
 | [APL Apollo Tubes (APLAPOLLO)](APLAPOLLO.md) | 64 | -0.44 |
@@ -272,11 +272,11 @@
 | [Usha Martin (USHAMART)](USHAMART.md) | 4 | -0.25 |
 | [Vedanta Aluminium (VAML)](VAML.md) | 68 | 0.75 |
 | [Welspun Corp (WELCORP)](WELCORP.md) | 32 | 1.34 |
-| [Maruti Suzuki (MARUTI)](MARUTI.md) | 191 | 0.05 |
-| [Mahindra & Mahindra (M&M)](M_M.md) | 86 | 0.57 |
+| [Maruti Suzuki (MARUTI)](MARUTI.md) | 196 | 0.06 |
+| [Mahindra & Mahindra (M&M)](M_M.md) | 87 | 0.57 |
 | [Bajaj Auto (BAJAJ-AUTO)](BAJAJ-AUTO.md) | 50 | 0.46 |
-| [Hero MotoCorp (HEROMOTOCO)](HEROMOTOCO.md) | 44 | 0.27 |
-| [Eicher Motors (EICHERMOT)](EICHERMOT.md) | 86 | 0.43 |
+| [Hero MotoCorp (HEROMOTOCO)](HEROMOTOCO.md) | 45 | 0.29 |
+| [Eicher Motors (EICHERMOT)](EICHERMOT.md) | 89 | 0.44 |
 | [TVS Motor (TVSMOTOR)](TVSMOTOR.md) | 106 | 0.24 |
 | [Ashok Leyland (ASHOKLEY)](ASHOKLEY.md) | 53 | 0.68 |
 | [Samvardhana Motherson (MOTHERSON)](MOTHERSON.md) | 34 | 0.41 |
@@ -288,10 +288,10 @@
 | [Exide Industries (EXIDEIND)](EXIDEIND.md) | 13 | 0.54 |
 | [Amara Raja Energy & Mobility (ARE&M)](ARE_M.md) | 10 | 0.20 |
 | [Sona BLW Precision (SONACOMS)](SONACOMS.md) | 11 | 1.09 |
-| [Escorts Kubota (ESCORTS)](ESCORTS.md) | 20 | 0.00 |
-| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 227 | 0.21 |
-| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 213 | 0.23 |
-| [Ola Electric (OLAELEC)](OLAELEC.md) | 116 | -0.02 |
+| [Escorts Kubota (ESCORTS)](ESCORTS.md) | 21 | -0.05 |
+| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 229 | 0.22 |
+| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 214 | 0.23 |
+| [Ola Electric (OLAELEC)](OLAELEC.md) | 117 | -0.01 |
 | [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 185 | 0.16 |
 | [Ather Energy (ATHERENERG)](ATHERENERG.md) | 49 | 0.86 |
 | [Belrise Industries (BELRISE)](BELRISE.md) | 12 | 0.92 |
@@ -379,7 +379,7 @@
 | [Vijaya Diagnostic (VIJAYA)](VIJAYA.md) | 6 | 0.17 |
 | [ITC (ITC)](ITC.md) | 199 | 0.16 |
 | [Hindustan Unilever (HINDUNILVR)](HINDUNILVR.md) | 74 | 0.84 |
-| [Nestle India (NESTLEIND)](NESTLEIND.md) | 63 | 0.06 |
+| [Nestle India (NESTLEIND)](NESTLEIND.md) | 64 | 0.06 |
 | [Britannia Industries (BRITANNIA)](BRITANNIA.md) | 46 | 0.35 |
 | [Tata Consumer Products (TATACONSUM)](TATACONSUM.md) | 36 | 0.83 |
 | [Dabur India (DABUR)](DABUR.md) | 60 | 0.52 |
@@ -414,7 +414,7 @@
 | [Berger Paints (BERGEPAINT)](BERGEPAINT.md) | 15 | 0.40 |
 | [Havells India (HAVELLS)](HAVELLS.md) | 25 | 0.16 |
 | [Voltas (VOLTAS)](VOLTAS.md) | 46 | 0.37 |
-| [Dixon Technologies (DIXON)](DIXON.md) | 48 | -0.15 |
+| [Dixon Technologies (DIXON)](DIXON.md) | 49 | -0.14 |
 | [Crompton Greaves Consumer (CROMPTON)](CROMPTON.md) | 14 | 0.14 |
 | [Blue Star (BLUESTARCO)](BLUESTARCO.md) | 27 | 0.56 |
 | [Pidilite Industries (PIDILITIND)](PIDILITIND.md) | 20 | 0.35 |
@@ -444,9 +444,9 @@
 | [Whirlpool of India (WHIRLPOOL)](WHIRLPOOL.md) | 4 | 0.00 |
 | [Avenue Supermarts (DMART)](DMART.md) | 53 | 0.04 |
 | [Trent (TRENT)](TRENT.md) | 103 | 0.83 |
-| [Jubilant FoodWorks (JUBLFOOD)](JUBLFOOD.md) | 15 | -0.60 |
-| [Indian Hotels (INDHOTEL)](INDHOTEL.md) | 39 | 0.59 |
-| [ITC Hotels (ITCHOTELS)](ITCHOTELS.md) | 51 | 0.75 |
+| [Jubilant FoodWorks (JUBLFOOD)](JUBLFOOD.md) | 16 | -0.56 |
+| [Indian Hotels (INDHOTEL)](INDHOTEL.md) | 40 | 0.57 |
+| [ITC Hotels (ITCHOTELS)](ITCHOTELS.md) | 52 | 0.73 |
 | [Page Industries (PAGEIND)](PAGEIND.md) | 12 | -0.42 |
 | [Aditya Birla Fashion and Retail (ABFRL)](ABFRL.md) | 4 | 1.50 |
 | [Aditya Birla Lifestyle Brands (ABLBL)](ABLBL.md) | 2 | 0.50 |
@@ -456,7 +456,7 @@
 | [Delta Corp (DELTACORP)](DELTACORP.md) | 7 | 0.29 |
 | [Devyani International (DEVYANI)](DEVYANI.md) | 17 | 0.65 |
 | [EIH Ltd (EIHOTEL)](EIHOTEL.md) | 1 | -3.00 |
-| [Lemon Tree Hotels (LEMONTREE)](LEMONTREE.md) | 45 | 0.36 |
+| [Lemon Tree Hotels (LEMONTREE)](LEMONTREE.md) | 46 | 0.35 |
 | [Vedant Fashions (MANYAVAR)](MANYAVAR.md) | 2 | 0.50 |
 | [Mahindra Holidays (MHRIL)](MHRIL.md) | 4 | 0.75 |
 | [Prism (OYO) (PRISMOYO)](PRISMOYO.md) | 105 | 0.28 |
@@ -475,7 +475,7 @@
 | [Welspun Living (WELSPUNLIV)](WELSPUNLIV.md) | 20 | 0.75 |
 | [UltraTech Cement (ULTRACEMCO)](ULTRACEMCO.md) | 65 | 0.29 |
 | [Grasim Industries (GRASIM)](GRASIM.md) | 36 | 0.22 |
-| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 43 | 0.14 |
+| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 45 | 0.13 |
 | ACC Ltd (ACC) | 0 | - |
 | [Shree Cement (SHREECEM)](SHREECEM.md) | 19 | -0.11 |
 | [Dalmia Bharat (DALBHARAT)](DALBHARAT.md) | 26 | 0.73 |
@@ -512,7 +512,7 @@
 | [Gujarat Fluorochemicals (FLUOROCHEM)](FLUOROCHEM.md) | 5 | 0.20 |
 | [Galaxy Surfactants (GALAXYSURF)](GALAXYSURF.md) | 3 | 0.33 |
 | [Gujarat Narmada Valley Fertilizers (GNFC)](GNFC.md) | 9 | 0.44 |
-| [Graphite India (GRAPHITE)](GRAPHITE.md) | 3 | 1.00 |
+| [Graphite India (GRAPHITE)](GRAPHITE.md) | 4 | 0.75 |
 | [Himadri Speciality Chemical (HSCL)](HSCL.md) | 11 | 1.09 |
 | [Jubilant Ingrevia (JUBLINGREA)](JUBLINGREA.md) | 9 | 0.56 |
 | [Kaveri Seed (KSCL)](KSCL.md) | 2 | 0.00 |
@@ -543,7 +543,7 @@
 | [Sobha (SOBHA)](SOBHA.md) | 17 | -0.06 |
 | [Sunteck Realty (SUNTECK)](SUNTECK.md) | 8 | 0.63 |
 | [Larsen & Toubro (LT)](LT.md) | 230 | 0.83 |
-| [Rail Vikas Nigam (RVNL)](RVNL.md) | 54 | 0.61 |
+| [Rail Vikas Nigam (RVNL)](RVNL.md) | 55 | 0.56 |
 | [Ircon International (IRCON)](IRCON.md) | 30 | 0.90 |
 | [NBCC India (NBCC)](NBCC.md) | 56 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |
@@ -554,7 +554,7 @@
 | [IRB Infrastructure (IRB)](IRB.md) | 10 | 0.60 |
 | [KEC International (KEC)](KEC.md) | 24 | 1.04 |
 | [KNR Constructions (KNRCON)](KNRCON.md) | 2 | 0.00 |
-| [Kalpataru Projects (KPIL)](KPIL.md) | 16 | 2.31 |
+| [Kalpataru Projects (KPIL)](KPIL.md) | 17 | 2.35 |
 | [NCC Ltd (NCC)](NCC.md) | 29 | 0.69 |
 | [RITES (RITES)](RITES.md) | 16 | 0.56 |
 | [Techno Electric (TECHNOE)](TECHNOE.md) | 3 | 0.00 |
@@ -618,7 +618,7 @@
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
 | [InterGlobe Aviation (INDIGO)](INDIGO.md) | 351 | 0.07 |
 | [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 63 | -0.03 |
-| [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 115 | 0.72 |
+| [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 116 | 0.72 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |
 | [Delhivery (DELHIVERY)](DELHIVERY.md) | 26 | 0.46 |
 | [GMR Airports (GMRAIRPORT)](GMRAIRPORT.md) | 22 | 0.05 |

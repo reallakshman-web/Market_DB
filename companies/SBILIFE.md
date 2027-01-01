@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 16 | 0 | 3 | -0.19 |
 | 2026-11 | 8 | 0 | 0 | 0.00 |
 | 2026-10 | 12 | 3 | 1 | 0.33 |
@@ -29,6 +30,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Friday](https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-nestle-india-sbi-life-adani-ports-sez-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/137222614.cms) | Economic Times | n1d8dbbc267 |
 | 2026-12-28 | -1 | [Axis Bank, Bank of India, CSB Bank, KVB, SBI Life shares fall up to 4% after cybersecurity incidents](https://www.businesstoday.in/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28) | Business Today | n7a044acd0a |
 | 2026-12-25 | 0 | [Bank of India suspends digital fund transfers after cyber alert; SBI Life spots suspicious activity](https://www.tribuneindia.com/news/business/bank-of-india-suspends-digital-fund-transfers-after-cyber-alert-sbi-life-spots-suspicious-activity/) | tribuneindia.com | n7011ce6916 |
 | 2026-12-25 | -1 | [BOI halts fund transfers after cyber scare; SBI Life flags security event](https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html) | Business Standard | n84da971183 |

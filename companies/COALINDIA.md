@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 1 | 0 | 0.50 |
+| 2027-01 | 6 | 5 | 0 | 1.00 |
 | 2026-12 | 47 | 21 | 2 | 0.70 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
@@ -61,6 +61,10 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Coal India December production rises 8.6%, supplies hit record 76.6 MT](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt/articleshow/137223390.cms) | Economic Times | n4339332c8e |
+| 2027-01-01 | 1 | [Coal India output rises 9% to 82.2 MT in December](https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece) | The Hindu | n5727bb7faf |
+| 2027-01-01 | 1 | [Coal India December 2026 coal production rises 8.6% to 82.2 million tonnes](https://www.thehindubusinessline.com/markets/commodities/coal-india-output-grows-86-in-december-as-coal-despatches-surge-161/article71879580.ece) | BusinessLine | n15ec2f19b8 |
+| 2027-01-01 | 2 | [Coal India Records 8.6% Growth In December Coal Output To 82.2 MT As Offtake Jumps 16.1%](https://www.freepressjournal.in/business/coal-india-records-86-growth-in-december-coal-output-to-822-mt-as-offtake-jumps-161) | freepressjournal.in | n2f07bc8d19 |
 | 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | nbb376033d9 |
 | 2027-01-01 | 0 | [Who is Anand? Meet Mahanadi Coalfields' new Director (Technical), former Coal India executive](https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html) | Mint | nd9afc7b3a0 |
 | 2026-12-28 | 0 | [At five of seven Coal India arms, 80% of output is from private miners](https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html) | Business Standard | n4877248031 |
@@ -117,7 +121,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-30 | 0 | [Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal](https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html) | Mint | n15a8c99611 |
 | 2026-11-27 | 1 | [Government achieves 44% of FY27 CPSE dividend target, Coal India leads payouts](https://www.rediff.com/business/report/government-achieves-44-of-fy27-cpse-dividend-target-coal-india-leads-payouts/20261127.htm) | rediff.com | neeb62494d7 |
 | 2026-11-27 | -2 | [Coal India arm Mahanadi Coalfields makes muted market debut; shares fall 2%](https://www.thehindubusinessline.com/markets/coal-india-arm-mahanadi-coalfields-makes-muted-market-debut-shares-fall-2/article71749525.ece) | BusinessLine | n4afd10d023 |
-| 2026-11-27 | 0 | [Coal India unit Mahanadi Coalfields lists at 2% discount to IPO price](https://www.business-standard.com/markets/news/coal-india-unit-mahanadi-coalfields-share-price-lists-at-2-discount-to-ipo-price-126112700213_1.html) | Business Standard | n8785511cca |
-| 2026-11-27 | -1 | [Coal India unit Mahanadi Coalfields makes muted stock exchange debut](https://www.vccircle.com/coalindia-unit-mahanadi-coalfields-makes-muted-stock-exchange-debut) | vccircle.com | ne687d0ac85 |
-| 2026-11-26 | 0 | [Mahanadi Coalfield shares to list tomorrow; analysts recommend trading strategy for Coal India unit](https://www.moneycontrol.com/news/business/ipo/mahanadi-coalfield-shares-to-list-tomorrow-analysts-recommend-trading-strategy-for-coal-india-unit-14089505.html) | Moneycontrol | ne01efe0606 |
-| 2026-11-26 | 0 | [Mahanadi Coalfields to list on Nov 27: How Coal India's subsidiaries BCCL, CMPDI fared on D-Street](https://economictimes.indiatimes.com/markets/stocks/news/mahanadi-coalfields-to-list-on-nov-27-how-coal-indias-subsidiaries-bccl-cmpdi-fared-on-d-street/articleshow/136179117.cms) | Economic Times | nf8973e948c |

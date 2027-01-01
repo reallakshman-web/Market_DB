@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 3 | 0 | 0 | 0.00 |
+| 2027-01 | 6 | 0 | 1 | -0.17 |
 | 2026-12 | 62 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
@@ -61,6 +61,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ICICI Bank Outage: Internet and Mobile Banking Services Hit by Technical Issue](https://www.rediff.com/business/report/icici-bank-outage-internet-and-mobile-banking-services-hit-by-technical-issue/20270101.htm) | rediff.com | n478dbd0ef3 |
+| 2027-01-01 | -1 | [ICICI Bank services restored after technical glitch; cyberattack concerns emerge](https://www.businesstoday.in/india/story/icici-bank-services-restored-after-technical-glitch-cyberattack-concerns-emerge-576763-2027-01-01) | Business Today | n26adb4fed8 |
+| 2027-01-01 | 0 | [ICICI Bank Restores Digital Banking Services After New Year's Eve Outage](https://dailypioneer.com/business/icici-bank-digital-banking-services-restored-after-outage) | dailypioneer.com | n2d8a4d27c0 |
 | 2027-01-01 | 0 | [ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption](https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html) | Mint | nabb875eddc |
 | 2027-01-01 | 0 | [ICICI Bank restores digital banking services after technical glitch disrupts access on New Year's Eve](https://www.hindustantimes.com/business/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve-101798782549028.html) | Hindustan Times | n8fa37ce13d |
 | 2027-01-01 | 0 | [FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank](https://www.livemint.com/money/personal-finance/fd-interest-rates-2027-5-private-banks-offering-up-to-7-5-returns-on-fixed-deposits-beat-sbi-hdfc-bank-icici-bank-11798774230866.html) | Mint | n9f4143cbb1 |
@@ -118,6 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-08 | 0 | [HDFC Bank, ICICI Bank, Canara Bank revise SMS alert rules from January 2027: Which banking transactions will no longer trigger SMS notifications?](https://economictimes.indiatimes.com/wealth/save/hdfc-bank-icici-bank-canara-bank-revise-sms-alert-rules-from-january-2027-which-banking-transactions-will-no-longer-trigger-sms-notifications/articleshow/136553491.cms) | Economic Times | n88bed598a7 |
 | 2026-12-07 | 0 | [Bank lending rates rise after RBI repo rate hike — Check revised rates of Bank of Baroda, ICICI Bank and others](https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html) | Mint | n180f3bfcbe |
 | 2026-12-07 | 0 | [HDFC Bank, ICICI Bank to End SMS Alerts for Transactions Below Rs 500 Starting January 2027](https://dailypioneer.com/business/hdfc-icici-bank-stop-sms-alerts-transactions-rs-500-january-2027) | dailypioneer.com | n7d1fded989 |
-| 2026-12-07 | 0 | [ICICI Bank To Stop SMS Alerts For Online Transactions Of ₹500 Or Less, Free Email Alerts To Continue](https://www.freepressjournal.in/business/icici-bank-to-stop-sms-alerts-for-online-transactions-of-500-or-less-free-email-alerts-to-continue) | freepressjournal.in | n3910093547 |
-| 2026-12-07 | 0 | [India a standout investment opportunity for 2027; Varun Beverages, ICICI Bank, Eternal among top picks: CLSA](https://www.businesstoday.in/markets/stocks/story/india-a-standout-investment-opportunity-for-2027-varun-beverages-icici-bank-eternal-among-top-picks-clsa-571515-2026-12-07) | Business Today | n5d24c5f29e |
-| 2026-12-04 | 0 | [HDFC Bank, ICICI Bank, other rate-sensitive stocks in focus ahead of RBI MPC decision. What to expect?](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-icici-bank-other-rate-sensitive-stocks-in-focus-ahead-of-rbi-mpc-decision-what-to-expect/articleshow/136439065.cms) | Economic Times | ne0a5c27aac |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 6 | 1 | 0 | 0.33 |
 | 2026-12 | 70 | 12 | 13 | -0.07 |
 | 2026-11 | 58 | 20 | 2 | 0.57 |
 | 2026-10 | 74 | 11 | 21 | -0.24 |
@@ -61,6 +61,11 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Maruti Suzuki December Sales Fall 19.1 Per Cent To 1.76 Lakh Units Amid Component Supply Disruptions; Exports Rise 45 Pc](https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc) | freepressjournal.in | n51c109dfff |
+| 2027-01-01 | 2 | [Tata Motors Passenger Vehicles, Maruti Suzuki post record sales in 2026; Tata EV sales surge 93%](https://news.webindia123.com/news/Articles/Business/20270101/4539380.html) | webindia123.com | n298181295f |
+| 2027-01-01 | 0 | [Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier](https://www.moneycontrol.com/news/business/companies/maruti-suzuki-says-dealer-inventory-at-just-one-day-amid-fire-incident-at-supplier-14115038.html) | Moneycontrol | n7a033bbdd5 |
+| 2027-01-01 | 0 | [Maruti Suzuki posts record 27.43 lakh sales in 2026 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/maruti-suzuki-posts-record-2743-lakh-sales-in-2026/article71879643.ece) | BusinessLine | na2768b4031 |
+| 2027-01-01 | 0 | [Maruti Suzuki says dealer inventory at just one day amid fire incident at Haryana supplier](https://www.thehindubusinessline.com/companies/maruti-suzuki-says-dealer-inventory-at-just-one-day-amid-fire-incident-at-supplier/article71879700.ece) | BusinessLine | n60dce6a268 |
 | 2027-01-01 | 0 | [Maruti Suzuki logs highest sales in 2026, domestic sales cross 20 lakh mark for first time](https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-logs-highest-sales-in-2026-domestic-sales-cross-20-lakh-mark-for-first-time-576748-2027-01-01) | Business Today | n398c045dc3 |
 | 2026-12-31 | 1 | [Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV](https://www.thehindubusinessline.com/companies/maruti-suzuki-targets-10-q4-growth-bets-on-small-cars-and-suv/article71876372.ece) | BusinessLine | n9c3dc51090 |
 | 2026-12-28 | 0 | [Maruti's strategic charge in SUVs - The HinduBusinessLine](https://www.thehindubusinessline.com/catalyst/marutis-strategic-charge-in-suvs/article71862219.ece) | BusinessLine | n1e82f27645 |
@@ -116,8 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-09 | 0 | [Hyundai to set up R&D centre in Telangana, India's second largest by any OEM, after Maruti Suzuki](https://www.thehindubusinessline.com/companies/hyundai-to-set-up-rd-centre-in-telangana-indias-second-largest-by-any-oem-after-maruti-suzuki/article71796433.ece) | BusinessLine | n385c946d69 |
 | 2026-12-07 | 0 | [Maruti Suzuki Swift, Dzire December 2026 offers: How much year-end discount can you get on India's popular hatchback and sedan?](https://economictimes.indiatimes.com/news/new-updates/maruti-suzuki-swift-dzire-december-2026-offers-how-much-year-end-discount-can-you-get-on-indias-popular-hatchback-and-sedan/articleshow/136514501.cms) | Economic Times | n94c4d27e8a |
 | 2026-12-07 | 0 | [Maruti Suzuki's five cars are among India's top 5 best-selling vehicles in November](https://www.thehindubusinessline.com/companies/maruti-suzukis-five-cars-are-among-indias-top-5-best-selling-vehicles-in-november/article71783359.ece) | BusinessLine | ne154859d0a |
-| 2026-12-07 | 1 | [Switching to fast lane: 'In a first, Maruti's local sales cross two million mark, small cars set for growth after four years'](https://economictimes.indiatimes.com/industry/auto/auto-news/switching-to-fast-lane-in-a-first-marutis-local-sales-cross-two-million-mark-small-cars-set-for-growth-after-four-years/articleshow/136507884.cms) | Economic Times | ne071736331 |
-| 2026-12-03 | 0 | [Maruti Suzuki launches nationwide winter vehicle care campaign, offers free health checks till Jan 4](https://economictimes.indiatimes.com/industry/auto/cars-uvs/maruti-suzuki-launches-nationwide-winter-vehicle-care-campaign-offers-free-health-checks-till-jan-4/articleshow/136419236.cms) | Economic Times | ne7505597ec |
-| 2026-12-02 | 0 | [Maruti Suzuki overtakes Mahindra in November SUV sales as battle for market leadership intensifies](https://www.moneycontrol.com/news/business/maruti-suzuki-overtakes-mahindra-in-november-suv-sales-as-battle-for-market-leadership-intensifies-14094086.html) | Moneycontrol | na57981da85 |
-| 2026-12-02 | 0 | [India's SUV race shifts gears as Maruti Suzuki overtakes Mahindra in November](https://economictimes.indiatimes.com/industry/auto/cars-uvs/maruti-overtakes-mahindra-in-november-suv-sales-but-the-race-is-far-from-over/articleshow/136370117.cms) | Economic Times | n513542e51a |
-| 2026-12-02 | 0 | [Maruti Overtakes Mahindra To Become India's Largest SUV Seller In Nov](https://www.freepressjournal.in/business/maruti-overtakes-mahindra-to-become-indias-largest-suv-seller-in-nov) | freepressjournal.in | n4f3f599921 |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 1 | 0 | 0.50 |
 | 2026-12 | 20 | 8 | 5 | 0.40 |
 | 2026-11 | 37 | 6 | 9 | -0.08 |
 | 2026-10 | 58 | 11 | 10 | -0.12 |
@@ -61,6 +61,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Ola Electric shares fall 26% in a year; what could drive a turnaround in 2027?](https://www.businesstoday.in/markets/stocks/story/ola-electric-shares-fall-26-in-a-year-what-could-drive-a-turnaround-in-2027-576768-2027-01-01) | Business Today | n065e531868 |
 | 2027-01-01 | 0 | [Ola Electric's dealer bet fails to buoy, sales hit new lows](https://www.livemint.com/companies/bhavish-aggarwal-ola-electric-sales-dealers-electric-twowheeler-11798707341520.html) | Mint | nf863a2ecd7 |
 | 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | n2ed66f35be |
 | 2026-12-29 | 1 | [Ola Electric Mobility shares jump over 8% on F&O inclusion: What changes for investors? Technical levels to watch](https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html) | Mint | n4a7544ecb6 |
@@ -120,4 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-03 | 0 | [Stocks to watch: ITC, Lupin, NBCC, SBI, Dr Reddy's, Bosch, Ola Electric](https://www.business-standard.com/markets/news/stocks-to-watch-itc-lupin-nbcc-sbi-dr-reddy-s-bosch-ola-electric-126110300104_1.html) | Business Standard | n30983407a6 |
 | 2026-11-02 | 0 | [Best EV stock to buy: Ather Energy vs Ola Electric Mobility; which is better profit-making deal? Investors guide, target](https://www.livemint.com/market/stock-market-news/best-ev-stock-to-buy-ather-energy-vs-ola-electric-mobility-which-is-better-profit-making-deal-investors-guide-target-11793608999266.html) | Mint | ne904b7f591 |
 | 2026-10-29 | -1 | [Ola Electric, Vedanta, CarTrade Tech: Top stocks to trade — Check key levels, targets & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-vedanta-cartrade-tech-top-stocks-to-trade-check-key-levels-targets-stop-loss-564424-2026-10-29) | Business Today | n516dd465ee |
-| 2026-10-28 | 1 | [Ola Electric stock jumps 11% in week; rights issue fully subscribed ahead of closing date - Check key details](https://www.livemint.com/market/stock-market-news/ola-electric-stock-jumps-11-in-week-rights-issue-fully-subscribed-ahead-of-closing-date-check-key-details-11793204693665.html) | Mint | n28d0f0dd12 |

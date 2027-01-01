@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 1 | -1.00 |
+| 2027-01 | 5 | 1 | 3 | -1.00 |
 | 2026-12 | 69 | 20 | 11 | 0.33 |
 | 2026-11 | 32 | 5 | 4 | 0.09 |
 | 2026-10 | 103 | 22 | 24 | -0.11 |
@@ -16,6 +16,8 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | -2 | [Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know](https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html) | Mint | capital | n31805e7499 |
+| 2027-01-01 | -3 | [Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms) | Economic Times | capital | n7b741e8e25 |
 | 2027-01-01 | 0 | [Cake over salad! Swiggy's New Year's Eve orders reveal what Indians really ate before 2027  ](https://timesofindia.indiatimes.com/etimes/trending/cake-over-salad-swiggys-new-years-eve-orders-reveal-what-indians-really-ate-before-2027/articleshow/137218303.cms) | Times of India | order | n7cfb0bb3e7 |
 | 2027-01-01 | -2 | [Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why](https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html) | Moneycontrol | capital | n6aa5b25250 |
 | 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | regulator | n934b9c5baf |
@@ -54,13 +56,14 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-10-23 | -3 | [Swiggy shares hit 10% lower circuit post-Q2 results; brokerages cut target prices over profitability concerns](https://www.moneycontrol.com/news/business/markets/swiggy-shares-hit-10-lower-circuit-post-q2-results-brokerages-cut-target-prices-over-profitability-concerns-14058231.html) | Moneycontrol | results, target | n92bb160285 |
 | 2026-10-23 | -1 | [Swiggy shares fall 13%, below lowest Street target on Q2 loss; time to sell?](https://www.businesstoday.in/markets/stocks/story/swiggy-shares-fall-13-below-lowest-street-target-on-q2-loss-time-to-sell-563196-2026-10-23) | Business Today | results | n379b8f8aa2 |
 | 2026-10-23 | -3 | [Swiggy shares crash 14%, hit 52-week low after Q2 results. Here's why Jefferies, Nomura, Bernstein cut target price](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-tumble-over-8-after-q2-results-heres-why-jefferies-nomura-bernstein-cut-target-price/articleshow/135133939.cms) | Economic Times | results, target | n2938ca6c29 |
-| 2026-10-23 | 1 | [Swiggy's Strategic Shift to Inventory Model: Anticipates 80 bps Margin Boost for Instamart, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/swiggy-to-shift-to-inventory-model-starting-q3-fy27-eyes-80-bps-instamart-margin-boost/135132060) | Economic Times | results | ne8f15ead93 |
-| 2026-10-23 | 0 | [Swiggy CEO Aims to Strengthen Business Amidst Blinkit's Competitive Edge, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/swiggy-ceo-sriharsha-majety-says-rival-blinkit-has-the-stronger-flywheel-aims-to-fix-basics-before-expanding/135132165) | Economic Times | management | ndac239a60c |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [Swiggy investors in a fix: Down 52% from 52 week high, where is the stock headed in 2027?](https://www.businesstoday.in/markets/stocks/story/swiggy-investors-in-a-fix-down-52-from-52-week-high-where-is-the-stock-headed-in-2027-576761-2027-01-01) | Business Today | ne72cb81160 |
+| 2027-01-01 | -2 | [Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know](https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html) | Mint | n31805e7499 |
+| 2027-01-01 | -3 | [Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms) | Economic Times | n7b741e8e25 |
 | 2027-01-01 | 0 | [Cake over salad! Swiggy's New Year's Eve orders reveal what Indians really ate before 2027  ](https://timesofindia.indiatimes.com/etimes/trending/cake-over-salad-swiggys-new-years-eve-orders-reveal-what-indians-really-ate-before-2027/articleshow/137218303.cms) | Times of India | n7cfb0bb3e7 |
 | 2027-01-01 | -2 | [Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why](https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html) | Moneycontrol | n6aa5b25250 |
 | 2026-12-29 | 0 | [HDFC Bank To Swiggy: Test Your Biz IQ!](https://www.rediff.com/business/report/hdfc-bank-to-swiggy-test-your-biz-iq/20261229.htm) | rediff.com | n6c6d5770a6 |
@@ -118,6 +121,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-09 | 1 | [Swiggy Instamart plans to exit tier 2, tier 3 cities; reassessing expansion strategy: Report](https://www.businesstoday.in/latest/corporate/story/swiggy-instamart-plans-to-exit-tier-2-tier-3-cities-reassessing-expansion-strategy-report-572047-2026-12-09) | Business Today | n787e4b79bc |
 | 2026-12-09 | 2 | [Swiggy shares surge nearly 10% as Instamart prepares to exit 10 cities amid cost-cutting push](https://www.moneycontrol.com/news/business/markets/swiggy-shares-rise-over-2-as-instamart-prepares-to-exit-10-cities-amid-cost-cutting-push-14099332.html) | Moneycontrol | nca00b2054b |
 | 2026-12-09 | -1 | [Swiggy shares fall 4% as Instamart looks to exit 10 smaller cities amid cost-cutting push](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-in-focus-as-instamart-looks-to-exit-10-smaller-cities-amid-cost-cutting-push/articleshow/136579151.cms) | Economic Times | n650a834351 |
-| 2026-12-09 | 0 | [Instamart scaling back: Swiggy quick commerce exits 10 smaller cities and cuts 340 roles](https://www.deccanherald.com/business/companies/instamart-to-scale-back-operations-in-10-smaller-cities-4247171) | deccanherald.com | n753b8e02bb |
-| 2026-12-08 | 0 | [Swiggy Instamart plans to exit 10 smaller cities amid viability review](https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece) | BusinessLine | nc1872d8160 |
-| 2026-12-08 | 0 | [Swiggy's Instamart to shut operations in 10 tier-II, III cities days after trimming workforce](https://www.moneycontrol.com/news/business/startup/swiggy-s-instamart-to-shut-operations-in-10-tier-ii-iii-cities-days-after-trimming-workforce-14099076.html) | Moneycontrol | n99d35348ee |

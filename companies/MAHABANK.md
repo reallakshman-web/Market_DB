@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 4 | 0 | 1 | -0.25 |
 | 2026-12 | 61 | 3 | 32 | -1.28 |
 | 2026-11 | 8 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 7 | 2 | 0.67 |
@@ -35,6 +35,9 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Bank of Maharashtra receives bomb threat; Amitabh Bachchan's Jalsa, Maharashtra CM's office and Assembly also named](https://www.livemint.com/news/india/bank-of-maharashtra-receives-bomb-threat-amitabh-bachchans-jalsa-maharashtra-cms-office-and-assembly-also-named-11798802167324.html) | Mint | n4cab69185b |
+| 2027-01-01 | -1 | [Bank of Maharashtra assures systems secure after delayed operations following extended EOD process](https://news.webindia123.com/news/Articles/Business/20270101/4539337.html) | webindia123.com | n8f72bc33da |
+| 2027-01-01 | 0 | [Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report](https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html) | Mint | n7e1f4c4c24 |
 | 2027-01-01 | 0 | [Bank of Maharashtra says 'technical glitch' behind zero balances in Maharashtra govt employees' salary accounts](https://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-says-technical-glitch-behind-zero-balances-in-maharashtra-govt-employees-salary-accounts-14115006.html) | Moneycontrol | ne9f20f5fd9 |
 | 2026-12-29 | 1 | [Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine](https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html) | Mint | n89f915c979 |
 | 2026-12-26 | 0 | [Bank of Maharashtra's ₹92 cr cyberattack: What's Pune auto driver's connection to case? Details here](https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html) | Mint | nc091ccf0a2 |
@@ -92,6 +95,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | -3 | [Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?](https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html) | Mint | nd46a0fdd63 |
 | 2026-12-12 | 0 | [Best 3 stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html) | Mint | nf5b0807fbe |
 | 2026-12-10 | 0 | [Bank of Maharashtra Raises MCLR by 5 Basis Points on Most Tenors](https://www.equitybulls.com/news/380427/bank-maharashtra-raises-mclr-5-basis-points-most) | equitybulls.com | n95a938c545 |
-| 2026-12-07 | 0 | [Bank of Maharashtra hikes FD interest rates: Senior citizens can earn up to 7.60% on 400-day deposit; check rates of other deposits](https://economictimes.indiatimes.com/wealth/invest/bank-of-maharashtra-hikes-fd-interest-rates-senior-citizens-can-earn-up-to-7-60-on-400-day-deposit-check-rates-of-other-deposits/articleshow/136520792.cms) | Economic Times | n1c32f084b5 |
-| 2026-12-07 | -1 | [HDFC Bank, Bank of Maharashtra & CSB Bank revise FD rates; check latest returns after RBI repo rate hike](https://www.moneycontrol.com/explainers/personal-finanace/hdfc-bank-bank-of-maharashtra-csb-bank-revise-fd-rates-check-latest-returns-after-rbi-repo-rate-hike-article-14097781.html) | Moneycontrol | n6f2b517da1 |
-| 2026-12-07 | 0 | [Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%](https://www.livemint.com/money/personal-finance/bank-of-maharashtra-hikes-fd-interest-rates-by-up-to-125-bps-super-senior-citizens-to-get-76-11796575622622.html) | Mint | nf7a779be7f |

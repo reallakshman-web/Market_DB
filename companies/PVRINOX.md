@@ -6,6 +6,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 12 | 3 | 0 | 0.50 |
 | 2026-11 | 11 | 6 | 0 | 1.27 |
 | 2026-10 | 12 | 5 | 1 | 0.67 |
@@ -29,6 +30,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Hind Zinc, Hindalco, PVR Inox, Tata Comm among top 11 stocks picks for 2027 for up to 93% upside](https://www.businesstoday.in/markets/trending-stocks/story/hind-zinc-hindalco-pvr-inox-tata-comm-among-top-11-stocks-picks-for-2027-for-up-to-93-upside-576762-2027-01-01) | Business Today | n7b73d6054f |
 | 2026-12-23 | 0 | [PVR INOX, LuLu add two Kerala cinemas - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/pvr-inox-lulu-add-two-kerala-cinemas/article71848626.ece) | BusinessLine | n3de3ba94f5 |
 | 2026-12-22 | 0 | [PVR INOX brings PXL, LUXE to Gurugram - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/pvr-inox-brings-pxl-luxe-to-gurugram/article71844731.ece) | BusinessLine | n8ca2419f75 |
 | 2026-12-22 | 0 | [PVR INOX Ltd opens new 5-screen cinema at AIPL Joy Central, Sector 65, Gurugram, Haryana](https://www.equitybulls.com/news/381052/pvr-inox-ltd-opens-new-5-screen-cinema) | equitybulls.com | n5f106c561f |

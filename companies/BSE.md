@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 14 | 11 | 0 | 1.71 |
 | 2026-11 | 15 | 10 | 2 | 1.20 |
 | 2026-10 | 9 | 5 | 0 | 1.22 |
@@ -50,6 +51,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [BSE shares rise as new fees kick in - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece) | BusinessLine | nef397c9441 |
 | 2026-12-29 | 2 | [Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%](https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html) | Mint | n50f5e6c201 |
 | 2026-12-23 | 0 | [Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-vedanta-aluminium-bse-shares-in-focus-on-wednesday-dec-23-full-list-here-11797989733769.html) | Mint | ne4bb2633f8 |
 | 2026-12-21 | 1 | [BSE shares jump 60% in 2026, but brokerages still see up to 18% upside. What do they expect?](https://economictimes.indiatimes.com/markets/stocks/news/bse-shares-jump-60-in-2026-but-brokerages-still-see-up-to-18-upside-what-do-they-expect/articleshow/136913361.cms) | Economic Times | n32df626ebe |

@@ -6,6 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 11 | 3 | 1 | 0.36 |
 | 2026-11 | 23 | 8 | 0 | 0.61 |
 | 2026-10 | 17 | 11 | 1 | 1.18 |
@@ -53,6 +54,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details](https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html) | Mint | nbe538036f7 |
 | 2026-12-23 | -1 | [ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort, expansion plan](https://www.livemint.com/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html) | Mint | n6eec41b62c |
 | 2026-12-19 | 0 | [ITC Hotels Completes 50 Years](https://www.deccanchronicle.com/business/latest/itc-hotels-completes-50-years-2015533) | deccanchronicle.com | n11f39c4e15 |
 | 2026-12-19 | 0 | [ITC Hotels' EPIQ Collection surpasses 1,000 keys across seven destinations](https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/itc-hotels-epiq-collection-surpasses-1000-keys-across-seven-destinations-with-new-projects-in-ayodhya-jim-corbett-and-lucknow/articleshow/136872827.cms) | Economic Times | nfaee6d8e94 |

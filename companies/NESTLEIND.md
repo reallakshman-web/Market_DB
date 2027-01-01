@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 10 | 1 | 0 | 0.10 |
 | 2026-11 | 6 | 0 | 3 | -0.50 |
 | 2026-10 | 54 | 11 | 9 | -0.02 |
@@ -42,6 +43,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Friday](https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-nestle-india-sbi-life-adani-ports-sez-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/137222614.cms) | Economic Times | n1d8dbbc267 |
 | 2026-12-21 | 0 | [Stocks to buy in 2027: HDFC Bank, Nestle India among Nirmal Bang's top six bets for New Year; sees up to 36% upside](https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html) | Moneycontrol | n1c6bedef1b |
 | 2026-12-21 | 0 | [HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets](https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html) | Mint | n78b0c25755 |
 | 2026-12-19 | 0 | [Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html) | Mint | n9935af5b77 |
@@ -101,4 +103,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-10-09 | 0 | [FSSAI Takes Action Against Dr Reddy's, Nestle, Amazon for Misleading Protein Claims, ETRetail](https://retail.economictimes.indiatimes.com/news/health-and-beauty/fssai-issues-notices-to-dr-reddys-nestle-health-science-amazon-flipkart-over-misleading-protein-claims/134805197) | Economic Times | n23bd51152e |
 | 2026-10-09 | 0 | [FSSAI pulls up Dr Reddy's, Nestle Health Science over Celevida claims](https://economictimes.indiatimes.com/industry/healthcare/biotech/fssai-pulls-up-dr-reddys-nestle-health-science-over-celevida-claims/articleshow/134799544.cms) | Economic Times | n1ea2fde32d |
 | 2026-10-09 | 0 | [FSSAI send notices to Dr Reddy's, Nestle Health Science, Amazon, Flipkart over misleading protein supplement](https://www.livemint.com/news/fssai-send-notices-to-dr-reddys-nestle-health-science-amazon-flipkart-over-misleading-protein-supplement-11791479386322.html) | Mint | n7d23f1e934 |
-| 2026-10-08 | 0 | [FSSAI issues notice to Dr. Reddy's, Nestle Health Science, e-comm players over misleading claims](https://www.thehindubusinessline.com/companies/fssai-issues-notice-to-dr-reddys-nestle-health-science-e-comm-players-over-misleading-claims/article71560990.ece) | BusinessLine | n793bdc3d3c |

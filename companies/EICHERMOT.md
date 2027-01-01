@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 3 | 2 | 0 | 2.00 |
+| 2027-01 | 6 | 4 | 0 | 1.33 |
 | 2026-12 | 22 | 7 | 2 | 0.27 |
 | 2026-11 | 53 | 16 | 3 | 0.47 |
 | 2026-10 | 11 | 2 | 0 | 0.27 |
@@ -41,6 +41,9 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Friday](https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-nestle-india-sbi-life-adani-ports-sez-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/137222614.cms) | Economic Times | n1d8dbbc267 |
+| 2027-01-01 | 1 | [Eicher Motors shares gain 5% as Kotak retains 'Add' rating, raises fair value](https://www.businesstoday.in/markets/stocks/story/eicher-motors-shares-jump-5-as-kotak-retains-add-rating-raises-fair-value-576767-2027-01-01) | Business Today | n829d96d43d |
+| 2027-01-01 | 1 | [Royal Enfield December sales grow 46% to 1.51 lakh units - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/royal-enfield-december-sales-grow-46-to-151-lakh-units/article71879419.ece) | BusinessLine | n9bf9fa19ff |
 | 2027-01-01 | 3 | [Eicher Motors shares rise 5% to hit record high on Royal Enfield's best ever monthly sales](https://www.businesstoday.in/markets/trending-stocks/story/eicher-motors-shares-rise-5-to-hit-record-high-on-royal-enfields-best-ever-monthly-sales-576745-2027-01-01) | Business Today | n1f67771e4c |
 | 2027-01-01 | 3 | [Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027](https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html) | Moneycontrol | n314b89d4ab |
 | 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
@@ -98,6 +101,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-13 | 0 | [Eicher Motors delivers best-ever quarter with highest-ever revenue and EBITDA](https://www.equitybulls.com/news/378898/eicher-motors-delivers-best-ever-quarter-with-highest-ever-revenue-and-ebitda) | equitybulls.com | n57b457a767 |
 | 2026-11-13 | 2 | [Eicher Motors Q2 net profit up 15% YoY to Rs.1,573 crore - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/eicher-motors-q2-net-profit-up-15-yoy-to-rs1573-crore/article71699086.ece) | BusinessLine | na8bf6558a3 |
 | 2026-11-13 | 1 | [Eicher Motors posts 15% rise in Q2 profit as Royal Enfield sales hit record](https://www.business-standard.com/companies/quarterly-results/eicher-motors-posts-15-rise-in-q2-profit-as-royal-enfield-sales-hit-record-126111301605_1.html) | Business Standard | n02a0d8150a |
-| 2026-11-13 | 3 | [Eicher Motors Q2 Profit Rises 15% To ₹1,573 Crore, Revenue Climbs 20%](https://www.freepressjournal.in/business/eicher-motors-q2-profit-rises-15-to-1573-crore-revenue-climbs-20) | freepressjournal.in | n61211864a4 |
-| 2026-11-13 | 0 | [Market wrap: Eicher Motors, HUL, Shriram Finance, Tata Motors PV top gainers and losers on Nifty and Sensex on Friday](https://economictimes.indiatimes.com/markets/stocks/news/market-wrap-eicher-motors-hul-shriram-finance-tata-motors-pv-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/135803821.cms) | Economic Times | nc77f2ba40e |
-| 2026-11-13 | 3 | [Eicher Motors Q2 Results: Profit rises 15% YoY to Rs 1,573 crore, revenue jumps 20%](https://economictimes.indiatimes.com/markets/stocks/earnings/eicher-motors-q2-results-profit-rises-15-yoy-to-rs-1573-crore-revenue-jumps-20/articleshow/135803696.cms) | Economic Times | n926e839080 |

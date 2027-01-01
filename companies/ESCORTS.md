@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 1 | 0 | 0 | 0.00 |
 | 2026-11 | 15 | 4 | 5 | -0.07 |
 | 2026-10 | 5 | 1 | 1 | -0.40 |
@@ -26,6 +27,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [Escorts Kubota's December tractor sales decline 16.5% to 6,324 units](https://www.thehindubusinessline.com/economy/agri-business/escorts-kubotas-december-tractor-sales-decline-165-to-6324-units/article71879276.ece) | BusinessLine | n0a3839e68e |
 | 2026-12-12 | 0 | [JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more](https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms) | Economic Times | na68170a177 |
 | 2026-11-15 | 0 | [Escorts Kubota plans new UP plant with 60,000-tractor capacity: CFO](https://www.business-standard.com/companies/news/escorts-kubota-plans-new-up-plant-with-60-000-tractor-capacity-cfo-126111500168_1.html) | Business Standard | nbb38380458 |
 | 2026-11-15 | 0 | [Escorts Kubota to set up new UP plant with 60,000-tractor capacity](https://www.thehindubusinessline.com/companies/escorts-kubota-to-set-up-new-up-plant-with-60000-tractor-capacity/article71704181.ece) | BusinessLine | n9f098be84d |

@@ -6,6 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 6 | 2 | 0 | 0.50 |
 | 2026-09 | 2 | 1 | 0 | 0.50 |
@@ -14,6 +15,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more](https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html) | Mint | payout | nf47f82b525 |
 | 2026-11-10 | 0 | [Chennai Petroleum Corp to M&M: Brokerages' Diwali picks for Samvat 2083](https://www.business-standard.com/markets/news/chennai-petroleum-corp-to-m-m-brokerages-diwali-picks-for-samvat-2083-126111000784_1.html) | Business Standard | target | n44cfe640b6 |
 | 2026-10-23 | 0 | [Chennai Petroleum vs MRPL: Which PSU refinery stock wins on Q2 profit, revenue, dividends? Experts weigh in on outlook](https://www.livemint.com/market/stock-market-news/chennai-petroleum-vs-mrpl-which-psu-refinery-stock-wins-on-q2-profit-revenue-dividends-experts-weigh-in-on-outlook-11792771887198.html) | Mint | results, payout | n85f012bb1f |
 | 2026-10-22 | 1 | [Chennai Petroleum Corporation Ltd declares interim dividend of Rs. 25](https://www.equitybulls.com/news/377467/chennai-petroleum-corporation-ltd-declares-interim-dividend-of-rs-25) | equitybulls.com | payout | n9a810178fc |
@@ -24,6 +26,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more](https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html) | Mint | nf47f82b525 |
 | 2026-11-10 | 0 | [Chennai Petroleum Corp to M&M: Brokerages' Diwali picks for Samvat 2083](https://www.business-standard.com/markets/news/chennai-petroleum-corp-to-m-m-brokerages-diwali-picks-for-samvat-2083-126111000784_1.html) | Business Standard | n44cfe640b6 |
 | 2026-10-28 | 0 | [Trade Spotlight: How should you trade Chennai Petroleum, Sansera Engineering, Zydus Lifesciences, Indian Hotels, Glenmark Pharma, and others on October 28?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-chennai-petroleum-sansera-engineering-zydus-lifesciences-indian-hotels-glenmark-pharma-and-others-on-october-28-14061798.html) | Moneycontrol | n6646fb73be |
 | 2026-10-23 | 0 | [Chennai Petroleum vs MRPL: Which PSU refinery stock wins on Q2 profit, revenue, dividends? Experts weigh in on outlook](https://www.livemint.com/market/stock-market-news/chennai-petroleum-vs-mrpl-which-psu-refinery-stock-wins-on-q2-profit-revenue-dividends-experts-weigh-in-on-outlook-11792771887198.html) | Mint | n85f012bb1f |

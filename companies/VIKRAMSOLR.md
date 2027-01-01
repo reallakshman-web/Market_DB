@@ -6,6 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 3 | 0 | 1 | -1.00 |
 | 2026-11 | 2 | 0 | 1 | -1.50 |
 | 2026-10 | 5 | 2 | 1 | 0.60 |
@@ -26,6 +27,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)](https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html) | Mint | n98f01ba8d2 |
 | 2026-12-24 | 0 | [Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027](https://www.livemint.com/market/stock-market-news/waaree-energies-vs-vikram-solar-vs-acme-solar-top-solar-stock-to-buy-as-pm-surya-ghar-portal-reopening-on-jan-4-2027-11798089176438.html) | Mint | nf4a2dc2e97 |
 | 2026-12-21 | -3 | [Waaree Energies, Premier Energies, Vikram Solar, other solar stocks tank up to 9%. What's triggering the decline?](https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-premier-energies-vikram-solar-other-solar-stocks-tank-up-to-9-whats-triggering-the-decline/articleshow/136913830.cms) | Economic Times | nc619eebbf2 |
 | 2026-12-03 | 0 | [Vikram Solar Reaffirms Top Performer Status in Kiwa PVEL's Mid-Year Scorecard Update](https://www.equitybulls.com/news/380048/vikram-solar-reaffirms-top-performer-status-kiwa-pvel) | equitybulls.com | n9a8edbfa42 |

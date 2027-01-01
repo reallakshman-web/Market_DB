@@ -6,6 +6,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 18 | 8 | 0 | 0.56 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 1 | 0 | 0.60 |
@@ -21,6 +22,7 @@ Listed on NSE. Telecom. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?](https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html) | Mint | n43743b391f |
 | 2026-12-31 | 1 | [Tejas Networks shares gain 6% as company bags 4G telecom equipment agreement](https://www.businesstoday.in/markets/stocks/story/tejas-networks-shares-gain-6-as-company-bags-77-million-4g-telecom-equipment-agreement-576538-2026-12-31) | Business Today | nd002609d9c |
 | 2026-12-31 | 2 | [Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer](https://economictimes.indiatimes.com/markets/stocks/news/tejas-networks-shares-surge-6-after-signing-4g-telecom-equipment-supply-deal-with-international-customer/articleshow/137190978.cms) | Economic Times | n5e11116097 |
 | 2026-12-31 | 1 | [Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat](https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece) | BusinessLine | n8eea53a875 |

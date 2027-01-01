@@ -6,6 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 8 | 2 | 0 | 0.25 |
 | 2026-11 | 17 | 6 | 0 | 0.71 |
 | 2026-10 | 21 | 2 | 0 | 0.10 |
@@ -25,6 +26,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details](https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html) | Mint | nbe538036f7 |
 | 2026-12-24 | 0 | [Lemon Tree Hotels Ltd opens Lemon Tree Hotel, Sasan Gir](https://www.equitybulls.com/news/381179/lemon-tree-hotels-ltd-opens-lemon-tree-hotel) | equitybulls.com | n7242c2482e |
 | 2026-12-22 | 1 | [Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree](https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html) | Business Standard | n1577a9538e |
 | 2026-12-18 | 1 | [Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside](https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html) | Mint | n6a575fb275 |

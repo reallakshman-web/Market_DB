@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 13 | 1 | 4 | -0.46 |
 | 2026-11 | 10 | 3 | 1 | 0.40 |
 | 2026-10 | 24 | 9 | 2 | 0.63 |
@@ -34,6 +35,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Hero MotoCorp Ends 2026 With 19% Growth, December Dispatches Hit 5.45 Lakh Units As VIDA Shines](https://www.freepressjournal.in/business/hero-motocorp-ends-2026-with-19-growth-december-dispatches-hit-545-lakh-units-as-vida-shines) | freepressjournal.in | nd395e1d35a |
 | 2026-12-17 | 0 | [Hero MotoCorp-UNICEF partner to engage children on road safety in UP, Rajasthan, TN](https://www.thehindubusinessline.com/news/hero-motocorp-unicef-partner-to-engage-children-on-road-safety-in-up-rajasthan-tn/article71826177.ece) | BusinessLine | n644173afe6 |
 | 2026-12-17 | 0 | [Hero MotoCorp Ltd partners with UNICEF for strengthening Road Safety for Children and Youth across India](https://www.equitybulls.com/news/380815/hero-motocorp-ltd-partners-unicef-strengthening-road-safety) | equitybulls.com | n6057f85afa |
 | 2026-12-17 | -1 | [Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27 growth forecast to 14%; here's why](https://www.moneycontrol.com/news/business/stocks/kotak-downgrades-tvs-motor-retains-sell-on-hero-motocorp-bajaj-auto-despite-raising-fy27-growth-forecast-to-14-here-s-why-14105950.html) | Moneycontrol | nf7e4846df5 |

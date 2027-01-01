@@ -6,6 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 23 | 2 | 8 | -0.65 |
 | 2026-11 | 16 | 5 | 0 | 0.69 |
 | 2026-10 | 10 | 3 | 4 | -0.20 |
@@ -15,6 +16,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 0 | [Dixon Technologies share price target: How to trade the stock after China HKC JV called off?](https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html) | Mint | target | n36da7b0b03 |
 | 2026-12-30 | -3 | [Dixon Tech shares tumble 12 pc after HKC joint venture deal collapses](https://ianslive.in/dixon-tech-shares-tumble-12-pc-after-hkc-joint-venture-deal-collapses--20261230104005) | ianslive.in | deal | nd1fb6acfa7 |
 | 2026-12-29 | 0 | [Dixon scraps proposed joint venture with China's HKC, to pursue display manufacturing independently](https://www.moneycontrol.com/news/business/companies/dixon-scraps-proposed-joint-venture-with-china-s-hkc-to-pursue-display-manufacturing-independently-14113331.html) | Moneycontrol | deal | ndf64a8db6c |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
@@ -38,6 +40,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Dixon Technologies share price target: How to trade the stock after China HKC JV called off?](https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html) | Mint | n36da7b0b03 |
 | 2026-12-31 | 0 | [Dixon Technologies News: Dixon-HKC Display JV Called Off After China Approvals Stall; Dixon to Own 100% of India Business, ETTelecom](https://telecom.economictimes.indiatimes.com/news/devices/dixon-hkc-electronic-display-jv-scrapped-as-china-dilly-dallies-on-approvals/137186441) | Economic Times | nf74b97ad60 |
 | 2026-12-30 | 0 | [Dixon terminates display unit JV pact with Chinese firm HKC Overseas](https://www.thehindubusinessline.com/companies/dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-overseas/article71872396.ece) | BusinessLine | na6aeadbb21 |
 | 2026-12-30 | -1 | [Dixon shares trade 3.18% lower after HKC venture ends - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece) | BusinessLine | nbb7cc13488 |

@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 3.00 |
+| 2027-01 | 2 | 2 | 0 | 2.00 |
 | 2026-12 | 18 | 2 | 3 | -0.33 |
 | 2026-11 | 53 | 26 | 1 | 1.09 |
 | 2026-10 | 25 | 6 | 6 | -0.36 |
@@ -52,6 +52,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [M&M reports 29% growth in December sales at 1.11 lakh units](https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece) | BusinessLine | ndec9e9b237 |
 | 2027-01-01 | 3 | [Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in 2027](https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html) | Moneycontrol | n314b89d4ab |
 | 2026-12-24 | -3 | [Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears](https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html) | Moneycontrol | n3ba2534445 |
 | 2026-12-24 | 0 | [BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1](https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html) | Business Standard | n74e72b80e8 |
@@ -111,4 +112,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-05 | 3 | [M&M Q2 consolidated PAT surges on strong SUV demand, beats Maruti and Hyundai](https://www.livemint.com/companies/company-results/mm-strong-suv-demand-maruti-hyundai-11793878483326.html) | Mint | n2c39072574 |
 | 2026-11-05 | 0 | [M&M cuts FY27 tractor industry growth forecast to flat amid drought fears](https://www.business-standard.com/companies/news/m-m-cuts-fy27-tractor-industry-growth-forecast-to-flat-amid-drought-fears-126110501298_1.html) | Business Standard | nd8169642e4 |
 | 2026-11-05 | 3 | [M&M Q2 consolidated profit rises 25% to ₹4,588 cr on strong auto show](https://www.business-standard.com/companies/quarterly-results/m-m-q2-consolidated-profit-rises-25-to-4-588-cr-on-strong-auto-show-126110500963_1.html) | Business Standard | n03a8244425 |
-| 2026-11-05 | 2 | [Mahindra & Mahindra Q2 FY27 net profit rises 25% to ₹4,588 crore](https://www.thehindubusinessline.com/companies/mahindra-mahindra-q2-fy27-net-profit-rises-25-to-4588-crore/article71669194.ece) | BusinessLine | nf55df1c316 |

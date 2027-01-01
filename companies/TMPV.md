@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 2 | 0 | 1.50 |
 | 2026-12 | 56 | 18 | 2 | 0.41 |
 | 2026-11 | 95 | 27 | 17 | 0.05 |
 | 2026-10 | 82 | 21 | 3 | 0.33 |
@@ -60,6 +61,8 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [Tata Motors Passenger Vehicles, Maruti Suzuki post record sales in 2026; Tata EV sales surge 93%](https://news.webindia123.com/news/Articles/Business/20270101/4539380.html) | webindia123.com | n298181295f |
+| 2027-01-01 | 1 | [Tata Motors' December CV sales rise 18% to 50,154 units - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece) | BusinessLine | ncdd925dfc7 |
 | 2026-12-30 | 1 | [Desi cos in fast lane in 2026: Tata Motors, Mahindra drive growth in India's passenger vehicle market](https://www.moneycontrol.com/automobile/desi-cos-in-fast-lane-in-2026-tata-motors-mahindra-drive-growth-in-india-s-passenger-vehicle-market-article-14113990.html) | Moneycontrol | ne9bdaded63 |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | n589a63e680 |
@@ -118,5 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-01 | 1 | [Sensex Today   Stock Market LIVE Updates: Nifty opens below 26,000, Sensex down 460 pts; Tata Motors PV, Dr Reddy's gain](https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-12-2026-alpha-liveblog-14092215.html) | Moneycontrol | nce0646f95d |
 | 2026-11-30 | 1 | [Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans](https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html) | Mint | n09198af6b2 |
 | 2026-11-29 | 0 | [TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details](https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html) | Mint | ne141cf34b8 |
-| 2026-11-28 | -1 | [S&P cuts Tata Motors PV ratings on weaker JLR margins, poor cash](https://economictimes.indiatimes.com/industry/auto/cars-uvs/sp-cuts-tata-motors-pv-ratings-on-weaker-jlr-margins-poor-cash/articleshow/136232398.cms) | Economic Times | n0c91acac6e |
-| 2026-11-27 | 0 | [S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on cash burn](https://www.thehindubusinessline.com/companies/sp-cuts-tata-motors-pv-rating-to-bbb-jlr-to-bb-on-cash-burn/article71751339.ece) | BusinessLine | n2088accc57 |
