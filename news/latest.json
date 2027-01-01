@@ -2,6 +2,54 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n62ff548bad",
+   "at": "2027-01-02T03:00+05:30",
+   "title": "Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their ₹12 crore brand",
+   "url": "https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "naf284f4e04",
+   "at": "2027-01-02T01:45+05:30",
+   "title": "Centre yielding to US pressure on UPI market cap, says Congress",
+   "url": "https://www.tribuneindia.com/news/business/centre-yielding-to-us-pressure-on-upi-market-cap-says-congress/",
+   "site": "tribuneindia.com",
+   "tone": -1
+  },
+  {
+   "id": "n8c0c82347f",
+   "at": "2027-01-02T01:45+05:30",
+   "title": "Trump shuts US market to Chinese cars until 2042; Beijing vows retaliation",
+   "url": "https://economictimes.indiatimes.com/news/international/business/trump-shuts-us-market-to-chinese-cars-until-2042-beijing-vows-retaliation/articleshow/137232098.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n51367ae796",
+   "at": "2027-01-02T01:45+05:30",
+   "title": "China's BYD relies on foreign markets to notch 6th straight year of growth",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth",
+   "site": "asia.nikkei.com",
+   "tone": 1
+  },
+  {
+   "id": "n888bde055a",
+   "at": "2027-01-02T01:15+05:30",
+   "title": "Zepto IPO: Quick commerce firm raises Rs 444 crore in funding round",
+   "url": "https://www.deccanherald.com/business/companies/zepto-raises-rs-444-crore-in-pre-ipo-round-4274706",
+   "site": "deccanherald.com",
+   "tone": 0
+  },
+  {
+   "id": "n08e95961b2",
+   "at": "2027-01-02T00:45+05:30",
+   "title": "RBI Invites Applications for Top Tech Roles to Boost Digital Infrastructure",
+   "url": "https://dailypioneer.com/business/rbi-to-hire-ai-cybersecurity-technology-chiefs",
+   "site": "dailypioneer.com",
+   "tone": 1
+  },
+  {
    "id": "ndc13171ef1",
    "at": "2027-01-02T00:15+05:30",
    "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
@@ -1739,60 +1787,6 @@
    "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-to-issue-new-10-20-notes-with-enhanced-security-features/article71879627.ece",
    "site": "BusinessLine",
    "tone": 0
-  },
-  {
-   "id": "n82696f51ba",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "India's New Year's Eve shopping trends: 12 grapes, ₹1 lakh gold coin and unusual orders",
-   "url": "https://www.thehindubusinessline.com/news/variety/12-grapes-1-lakh-gold-coin-indias-quirky-new-years-eve-shopping-trends/article71879558.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n7a033bbdd5",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier",
-   "url": "https://www.moneycontrol.com/news/business/companies/maruti-suzuki-says-dealer-inventory-at-just-one-day-amid-fire-incident-at-supplier-14115038.html",
-   "site": "Moneycontrol",
-   "companies": [
-    "MARUTI"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n7949c2a447",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Moneycontrol Pro Panorama",
-   "url": "https://www.moneycontrol.com/news/business/economy/moneycontrol-pro-panorama-cautious-optimism-14114915.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "n69049b89f5",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Gold Rate Today January 1: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
-   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-january-1-2027/article71879522.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n62a17d1ae2",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Rice exporters urge Centre to extend RoDTEP scheme through FY28",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/rice-exporters-urge-centre-to-extend-rodtep-scheme-through-fy28/article71879399.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n6220ba6e67",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Meesho shares hits record high on earnings hopes - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "MEESHO"
-   ],
-   "tone": 2
   }
  ]
 }
