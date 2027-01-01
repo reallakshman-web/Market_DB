@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 2 | 0 | 1.50 |
+| 2027-01 | 4 | 4 | 0 | 1.50 |
 | 2026-12 | 56 | 18 | 2 | 0.41 |
 | 2026-11 | 95 | 27 | 17 | 0.05 |
 | 2026-10 | 82 | 21 | 3 | 0.33 |
@@ -16,6 +16,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [Indonesia order cushions Tata Motors as domestic CV sales growth moderates](https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece) | BusinessLine | order | n938334a9c3 |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | order | n589a63e680 |
 | 2026-12-17 | -2 | [Tata Motors PV shares fall as Gujarat expansion plans and proposed US ban on Chinese cars draw focus](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-shares-fall-as-gujarat-expansion-plans-and-proposed-us-ban-on-chinese-cars-draw-focus/articleshow/136809334.cms) | Economic Times | regulator | ncc191fb5e9 |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
@@ -55,12 +56,13 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | 1 | [Tata Motors takes 89.42% stake in Iveco, gains control of Italian CV maker](https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-takes-89-42-stake-in-iveco-gains-control-of-italian-cv-maker/articleshow/135371215.cms) | Economic Times | deal | necc682f472 |
 | 2026-10-30 | 0 | [Tata Motors completes Iveco takeover with 89.42% stake, buyout continues](https://www.business-standard.com/companies/news/tata-motors-completes-iveco-takeover-with-89-42-stake-buyout-continues-126103001773_1.html) | Business Standard | deal | na7e639c794 |
 | 2026-10-27 | 0 | [Tata Motors' takeover bid for Iveco clears 80% acceptance threshold](https://www.vccircle.com/tatamotors-takeover-bid-for-iveco-clears-80-acceptance-threshold) | vccircle.com | deal | n65907a1cc7 |
-| 2026-10-27 | 0 | [Tata Motors' Iveco Takeover Offer Clears Key 80% Threshold](https://www.deccanchronicle.com/business/autos/tata-motors-iveco-takeover-offer-clears-key-80-threshold-1999220) | deccanchronicle.com | deal | n18ad180ae4 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Indonesia order cushions Tata Motors as domestic CV sales growth moderates](https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece) | BusinessLine | n938334a9c3 |
+| 2027-01-01 | 2 | [Tata Motors Hits Top Gear In 2026 With Record 7.84 Lakh Passenger Vehicle Sales, EV Sales Surge 93%](https://www.freepressjournal.in/business/tata-motors-hits-top-gear-in-2026-with-record-784-lakh-passenger-vehicle-sales-ev-sales-surge-93) | freepressjournal.in | nbe4c9dad09 |
 | 2027-01-01 | 2 | [Tata Motors Passenger Vehicles, Maruti Suzuki post record sales in 2026; Tata EV sales surge 93%](https://news.webindia123.com/news/Articles/Business/20270101/4539380.html) | webindia123.com | n298181295f |
 | 2027-01-01 | 1 | [Tata Motors' December CV sales rise 18% to 50,154 units - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece) | BusinessLine | ncdd925dfc7 |
 | 2026-12-30 | 1 | [Desi cos in fast lane in 2026: Tata Motors, Mahindra drive growth in India's passenger vehicle market](https://www.moneycontrol.com/automobile/desi-cos-in-fast-lane-in-2026-tata-motors-mahindra-drive-growth-in-india-s-passenger-vehicle-market-article-14113990.html) | Moneycontrol | ne9bdaded63 |
@@ -119,5 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-01 | 2 | [Tata Motors CV sales rise 18% to 42,028 units in November, exports jump 128%](https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-cv-sales-rise-18-to-42028-units-in-november-exports-jump-128/articleshow/136317427.cms) | Economic Times | nb340c68f93 |
 | 2026-12-01 | 3 | [Tata Investment, Tata Chemicals, Tata Motors shares rally up to 13% as Tata Sons board approves listing plan](https://economictimes.indiatimes.com/markets/stocks/news/tata-investment-tata-chemicals-tata-motors-shares-rally-up-to-13-as-tata-sons-board-approves-listing-plan/articleshow/136313973.cms) | Economic Times | n786ca778bc |
 | 2026-12-01 | 1 | [Sensex Today   Stock Market LIVE Updates: Nifty opens below 26,000, Sensex down 460 pts; Tata Motors PV, Dr Reddy's gain](https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-12-2026-alpha-liveblog-14092215.html) | Moneycontrol | nce0646f95d |
-| 2026-11-30 | 1 | [Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans](https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html) | Mint | n09198af6b2 |
-| 2026-11-29 | 0 | [TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details](https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html) | Mint | ne141cf34b8 |

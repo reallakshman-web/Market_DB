@@ -16,7 +16,7 @@
 | [Union Bank of India (UNIONBANK)](UNIONBANK.md) | 55 | 0.36 |
 | [Indian Bank (INDIANB)](INDIANB.md) | 77 | 0.21 |
 | [Bank of India (BANKINDIA)](BANKINDIA.md) | 82 | -0.04 |
-| [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 85 | -0.84 |
+| [Bank of Maharashtra (MAHABANK)](MAHABANK.md) | 87 | -0.85 |
 | [Yes Bank (YESBANK)](YESBANK.md) | 203 | -0.12 |
 | [IDFC First Bank (IDFCFIRSTB)](IDFCFIRSTB.md) | 37 | 0.22 |
 | [Federal Bank (FEDERALBNK)](FEDERALBNK.md) | 44 | 0.43 |
@@ -32,7 +32,7 @@
 | [Indian Overseas Bank (IOB)](IOB.md) | 17 | 0.53 |
 | [Jammu and Kashmir Bank (J&KBANK)](J_KBANK.md) | 11 | 0.82 |
 | [Karur Vysya Bank (KARURVYSYA)](KARURVYSYA.md) | 30 | 0.37 |
-| [Karnataka Bank (KTKBANK)](KTKBANK.md) | 22 | 0.18 |
+| [Karnataka Bank (KTKBANK)](KTKBANK.md) | 23 | 0.13 |
 | [Punjab & Sind Bank (PSB)](PSB.md) | 11 | 0.45 |
 | [South Indian Bank (SOUTHBANK)](SOUTHBANK.md) | 35 | 0.49 |
 | [Tamilnad Mercantile Bank (TMB)](TMB.md) | 15 | 0.73 |
@@ -55,7 +55,7 @@
 | [REC (RECLTD)](RECLTD.md) | 28 | 0.54 |
 | [Cholamandalam Investment (CHOLAFIN)](CHOLAFIN.md) | 14 | 0.36 |
 | [Shriram Finance (SHRIRAMFIN)](SHRIRAMFIN.md) | 71 | 0.10 |
-| [Muthoot Finance (MUTHOOTFIN)](MUTHOOTFIN.md) | 33 | 0.30 |
+| [Muthoot Finance (MUTHOOTFIN)](MUTHOOTFIN.md) | 34 | 0.32 |
 | [Manappuram Finance (MANAPPURAM)](MANAPPURAM.md) | 14 | -0.14 |
 | [LIC Housing Finance (LICHSGFIN)](LICHSGFIN.md) | 14 | -0.43 |
 | [Mahindra & Mahindra Financial Services (M&MFIN)](M_MFIN.md) | 14 | 0.14 |
@@ -124,7 +124,7 @@
 | [UTI Asset Management (UTIAMC)](UTIAMC.md) | 10 | 0.10 |
 | [Zaggle Prepaid (ZAGGLE)](ZAGGLE.md) | 20 | 0.15 |
 | [Tata Consultancy Services (TCS)](TCS.md) | 384 | 0.37 |
-| [Infosys (INFY)](INFY.md) | 330 | 0.06 |
+| [Infosys (INFY)](INFY.md) | 331 | 0.05 |
 | [HCL Technologies (HCLTECH)](HCLTECH.md) | 110 | 0.45 |
 | [Wipro (WIPRO)](WIPRO.md) | 176 | 0.23 |
 | [Tech Mahindra (TECHM)](TECHM.md) | 129 | 0.74 |
@@ -188,20 +188,20 @@
 | [Sterlite Technologies (STLTECH)](STLTECH.md) | 17 | 0.47 |
 | [Tejas Networks (TEJASNET)](TEJASNET.md) | 25 | 0.52 |
 | [Tata Teleservices Maharashtra (TTML)](TTML.md) | 2 | 1.50 |
-| [Zee Entertainment (ZEEL)](ZEEL.md) | 43 | 0.51 |
+| [Zee Entertainment (ZEEL)](ZEEL.md) | 44 | 0.50 |
 | [Sun TV Network (SUNTV)](SUNTV.md) | 5 | 0.00 |
 | [PVR INOX (PVRINOX)](PVRINOX.md) | 36 | 0.78 |
-| [Network18 (NETWORK18)](NETWORK18.md) | 9 | 0.44 |
+| [Network18 (NETWORK18)](NETWORK18.md) | 10 | 0.40 |
 | [Prime Focus (PFOCUS)](PFOCUS.md) | 13 | 0.69 |
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 335 | 0.42 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 163 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 175 | 0.54 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 176 | 0.54 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 57 | 0.51 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 143 | -0.13 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 67 | -0.07 |
 | [GAIL India (GAIL)](GAIL.md) | 64 | 0.28 |
-| [Petronet LNG (PETRONET)](PETRONET.md) | 25 | 0.24 |
+| [Petronet LNG (PETRONET)](PETRONET.md) | 26 | 0.15 |
 | [Indraprastha Gas (IGL)](IGL.md) | 3 | -1.00 |
 | [Mahanagar Gas (MGL)](MGL.md) | 3 | 0.00 |
 | [Oil India (OIL)](OIL.md) | 47 | 0.11 |
@@ -211,7 +211,7 @@
 | [Chennai Petroleum (CHENNPETRO)](CHENNPETRO.md) | 8 | 0.50 |
 | [Mangalore Refinery and Petrochemicals (MRPL)](MRPL.md) | 28 | 0.21 |
 | [Vedanta Oil and Gas (VOGL)](VOGL.md) | 11 | 0.27 |
-| [NTPC (NTPC)](NTPC.md) | 105 | 0.41 |
+| [NTPC (NTPC)](NTPC.md) | 107 | 0.40 |
 | [Power Grid Corporation (POWERGRID)](POWERGRID.md) | 53 | 1.04 |
 | [Adani Green Energy (ADANIGREEN)](ADANIGREEN.md) | 74 | 0.24 |
 | [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 115 | 0.45 |
@@ -220,10 +220,10 @@
 | [Tata Power (TATAPOWER)](TATAPOWER.md) | 135 | 0.30 |
 | [JSW Energy (JSWENERGY)](JSWENERGY.md) | 22 | 0.59 |
 | [NHPC (NHPC)](NHPC.md) | 23 | 0.17 |
-| [SJVN (SJVN)](SJVN.md) | 22 | 0.77 |
+| [SJVN (SJVN)](SJVN.md) | 23 | 0.74 |
 | [Torrent Power (TORNTPOWER)](TORNTPOWER.md) | 14 | 0.57 |
 | [NTPC Green Energy (NTPCGREEN)](NTPCGREEN.md) | 26 | 0.35 |
-| [Suzlon Energy (SUZLON)](SUZLON.md) | 99 | -0.40 |
+| [Suzlon Energy (SUZLON)](SUZLON.md) | 100 | -0.40 |
 | [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 66 | -0.11 |
 | [Premier Energies (PREMIERENE)](PREMIERENE.md) | 28 | 0.32 |
 | [ACME Solar (ACMESOLAR)](ACMESOLAR.md) | 32 | 0.34 |
@@ -272,10 +272,10 @@
 | [Usha Martin (USHAMART)](USHAMART.md) | 4 | -0.25 |
 | [Vedanta Aluminium (VAML)](VAML.md) | 68 | 0.75 |
 | [Welspun Corp (WELCORP)](WELCORP.md) | 32 | 1.34 |
-| [Maruti Suzuki (MARUTI)](MARUTI.md) | 196 | 0.06 |
-| [Mahindra & Mahindra (M&M)](M_M.md) | 87 | 0.57 |
+| [Maruti Suzuki (MARUTI)](MARUTI.md) | 197 | 0.05 |
+| [Mahindra & Mahindra (M&M)](M_M.md) | 88 | 0.56 |
 | [Bajaj Auto (BAJAJ-AUTO)](BAJAJ-AUTO.md) | 50 | 0.46 |
-| [Hero MotoCorp (HEROMOTOCO)](HEROMOTOCO.md) | 45 | 0.29 |
+| [Hero MotoCorp (HEROMOTOCO)](HEROMOTOCO.md) | 46 | 0.30 |
 | [Eicher Motors (EICHERMOT)](EICHERMOT.md) | 89 | 0.44 |
 | [TVS Motor (TVSMOTOR)](TVSMOTOR.md) | 106 | 0.24 |
 | [Ashok Leyland (ASHOKLEY)](ASHOKLEY.md) | 53 | 0.68 |
@@ -289,8 +289,8 @@
 | [Amara Raja Energy & Mobility (ARE&M)](ARE_M.md) | 10 | 0.20 |
 | [Sona BLW Precision (SONACOMS)](SONACOMS.md) | 11 | 1.09 |
 | [Escorts Kubota (ESCORTS)](ESCORTS.md) | 21 | -0.05 |
-| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 229 | 0.22 |
-| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 214 | 0.23 |
+| [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 231 | 0.23 |
+| [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 216 | 0.24 |
 | [Ola Electric (OLAELEC)](OLAELEC.md) | 117 | -0.01 |
 | [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 185 | 0.16 |
 | [Ather Energy (ATHERENERG)](ATHERENERG.md) | 49 | 0.86 |
@@ -560,7 +560,7 @@
 | [Techno Electric (TECHNOE)](TECHNOE.md) | 3 | 0.00 |
 | [VA Tech Wabag (WABAG)](WABAG.md) | 9 | -0.22 |
 | [Siemens (SIEMENS)](SIEMENS.md) | 40 | 0.70 |
-| [ABB India (ABB)](ABB.md) | 31 | 0.55 |
+| [ABB India (ABB)](ABB.md) | 32 | 0.53 |
 | [Cummins India (CUMMINSIND)](CUMMINSIND.md) | 13 | -0.77 |
 | [CG Power (CGPOWER)](CGPOWER.md) | 9 | 0.78 |
 | [Bharat Heavy Electricals (BHEL)](BHEL.md) | 96 | 0.63 |

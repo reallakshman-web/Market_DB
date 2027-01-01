@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 1.00 |
+| 2027-01 | 3 | 1 | 0 | 0.33 |
 | 2026-12 | 25 | 2 | 0 | 0.08 |
 | 2026-11 | 33 | 11 | 0 | 0.55 |
 | 2026-10 | 50 | 18 | 3 | 0.54 |
@@ -16,6 +16,8 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 0 | [NTPC appoints Virendra Malik as CFO](https://economictimes.indiatimes.com/news/company/corporate-trends/ntpc-appoints-virendra-malik-as-cfo/articleshow/137221705.cms) | Economic Times | management | ne17dbc0234 |
+| 2027-01-01 | 0 | [NTPC appoints Virendra Malik as CFO - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ntpc-appoints-virendra-malik-as-cfo/article71879988.ece) | BusinessLine | management | ndca003a141 |
 | 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | order | nbb376033d9 |
 | 2026-12-24 | 0 | [Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power](https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html) | Mint | management | na2ffa650e8 |
 | 2026-12-13 | 0 | [Sai Urja Indo Ventures Declared L1 in Rs 24.96 Crore NTPC Facility Management Order](https://www.equitybulls.com/news/380569/sai-urja-indo-ventures-declared-l1-rs-24) | equitybulls.com | order | n82cd77fabc |
@@ -54,13 +56,13 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-01 | 1 | [NTPC Q2 power generation grows 13% to 118 bn units; coal dispatch up 28%](https://www.business-standard.com/companies/news/ntpc-q2-power-generation-grows-13-to-118-bn-units-coal-dispatch-up-28-126100100726_1.html) | Business Standard | results | n501cb909a6 |
 | 2026-10-01 | 1 | [NTPC power generation grows 13% to 118 bn units in Q2; coal dispatch up 28%](https://economictimes.indiatimes.com/industry/energy/power/ntpc-power-generation-grows-13-to-118-bn-units-in-q2-coal-dispatch-up-28/articleshow/134615511.cms) | Economic Times | results | nd14cc75b32 |
 | 2026-10-01 | 2 | [NTPC power generation rises nearly 13% in Q2; coal dispatch, power trading also jump](https://aninews.in/news/business/ntpc-power-generation-rises-nearly-13-in-q2-coal-dispatch-power-trading-also-jump20261001132004/) | aninews.in | results | n28af763c6a |
-| 2026-09-26 | 0 | [NTPC, EDF Power form joint venture to develop low-carbon energy projects](https://www.livemint.com/companies/news/ntpc-edf-power-form-joint-venture-to-develop-low-carbon-energy-projects-details-here-11790407305935.html) | Mint | deal | n3bc037f454 |
-| 2026-09-26 | 0 | [NTPC, EDF form joint venture to develop low-carbon energy projects](https://www.tribuneindia.com/news/business/ntpc-edf-form-joint-venture-to-develop-low-carbon-energy-projects/) | tribuneindia.com | deal | n065d1227ed |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [NTPC appoints Virendra Malik as CFO](https://economictimes.indiatimes.com/news/company/corporate-trends/ntpc-appoints-virendra-malik-as-cfo/articleshow/137221705.cms) | Economic Times | ne17dbc0234 |
+| 2027-01-01 | 0 | [NTPC appoints Virendra Malik as CFO - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ntpc-appoints-virendra-malik-as-cfo/article71879988.ece) | BusinessLine | ndca003a141 |
 | 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | nbb376033d9 |
 | 2026-12-31 | 0 | [IRFC signs ₹8,000-cr loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.thehindubusinessline.com/money-and-banking/irfc-signs-8000-cr-loan-agreements-with-ntpc-mining-sinnar-thermal-power/article71875069.ece) | BusinessLine | n559b1f2b22 |
 | 2026-12-31 | 0 | [IRFC stock in focus after signing ₹8,000 crore loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.businesstoday.in/markets/stocks/story/irfc-stock-in-focus-after-signing-rs8000-crore-loan-agreements-with-ntpc-mining-sinnar-thermal-power-576529-2026-12-31) | Business Today | nb2f914420c |
@@ -119,5 +121,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-02 | 0 | [Stocks to watch: RIL, Jio Platforms, NTPC, Muthoot Finance, Bank of Baroda](https://www.business-standard.com/markets/news/stocks-to-watch-ril-jio-platforms-ntpc-muthoot-finance-bank-of-baroda-126110200060_1.html) | Business Standard | n28cfed232b |
 | 2026-11-02 | 0 | [Top stocks to watch today: Reliance Industries, Jio Platforms, NTPC, ITC shares in focus on Monday, 2 Nov](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-reliance-industries-jio-platforms-ntpc-itc-shares-in-focus-on-monday-2-nov-full-list-11793583063816.html) | Mint | n53d7890c2c |
 | 2026-11-02 | 0 | [Stocks to Watch Today: RIL, Maruti Suzuki, EAAA, NTPC, Affle, KIMS, NCC, Jio Platforms, Coal India, Granules, RBM Infracon, Bank of Baroda in focus on 2 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ril-maruti-suzuki-eaaa-ntpc-affle-kims-ncc-jio-platforms-coal-india-granules-rbm-infracon-bank-of-baroda-in-focus-on-2-november-14065603.html) | Moneycontrol | n2817e3b1ba |
-| 2026-11-02 | 0 | [Stocks in news: Reliance Industries, Jio Platforms, M&M, CDSL, ITC, NTPC, IOCL and Hero MotoCorp](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-reliance-industries-jio-platforms-mm-cdsl-itc-ntpc-iocl-and-hero-motocorp/articleshow/135432220.cms) | Economic Times | n34c82f80f4 |
-| 2026-10-31 | 0 | [NTPC posts net profit of ₹7,351 Cr in Q2 FY27 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ntpc-posts-net-profit-of-7351-cr-in-q2-fy27/article71649635.ece) | BusinessLine | nfe793a1da5 |

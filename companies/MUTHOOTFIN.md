@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 9 | 2 | 5 | -0.33 |
 | 2026-11 | 18 | 7 | 7 | 0.22 |
 | 2026-10 | 6 | 5 | 1 | 1.50 |
@@ -29,6 +30,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Muthoot Finance shares rise 2% after JPMorgan note on gold lenders; here's why](https://www.moneycontrol.com/news/business/stocks/muthoot-finance-shares-rise-2-after-jpmorgan-note-on-gold-lenders-here-s-why-14115068.html) | Moneycontrol | nb1e02c8d47 |
 | 2026-12-24 | -2 | [Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?](https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html) | Mint | ne7c03c5b47 |
 | 2026-12-22 | -1 | [Manappuram, IIFL, Muthoot Finance fall up to 6% after FM Sitharaman's gold loan remarks. What did she say?](https://economictimes.indiatimes.com/markets/stocks/news/manappuram-iifl-muthoot-finance-fall-up-to-6-after-fm-sitharamans-gold-loan-remarks-what-did-she-say/articleshow/136944120.cms) | Economic Times | n7ba2435937 |
 | 2026-12-22 | -1 | [Muthoot Finance, Manappuram Finance, IIFL Finance Shares Fall Up To 7% As Finance Minister Urges Lenders To Avoid Hasty Gold Auctions](https://www.freepressjournal.in/business/muthoot-finance-manappuram-finance-iifl-finance-shares-fall-up-to-7-as-finance-minister-urges-lenders-to-avoid-hasty-gold-auctions) | freepressjournal.in | n99c0b669e7 |

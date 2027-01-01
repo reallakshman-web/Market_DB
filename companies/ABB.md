@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 9 | 4 | 0 | 1.22 |
 | 2026-11 | 19 | 5 | 0 | 0.47 |
 | 2026-10 | 2 | 0 | 1 | -1.50 |
@@ -36,6 +36,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [After 30 years at ABB, TK Sridhar takes charge as India MD](https://www.thehindubusinessline.com/companies/t-k-sridhar-assumes-charge-as-abb-india-country-managing-director/article71879959.ece) | BusinessLine | n43605cb8ea |
 | 2027-01-01 | 0 | [TK Sridhar assumes office as Country Managing Director of ABB India Limited](https://news.webindia123.com/news/Articles/Business/20270101/4539282.html) | webindia123.com | n250c98bcde |
 | 2026-12-22 | 3 | [ABB wins ₹271 crore order to supply advanced traction technologies for Indian Railways](https://www.equitybulls.com/news/380997/abb-wins-271-crore-order-supply-advanced-traction) | equitybulls.com | na60ad46319 |
 | 2026-12-21 | 3 | [ABB wins ₹271 crore order to supply advanced traction technologies for Indian Railways](https://www.thehindu.com/business/Industry/abb-wins-271-crore-order-to-supply-advanced-traction-technologies-for-indian-railways/article71841285.ece) | The Hindu | n8307c3d4a4 |

@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 1 | -1.00 |
+| 2027-01 | 3 | 0 | 2 | -1.00 |
 | 2026-12 | 101 | 12 | 29 | -0.31 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
@@ -61,6 +61,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%](https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html) | Mint | n220846d8bc |
 | 2027-01-01 | 0 | [Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick](https://www.moneycontrol.com/news/business/stocks/infosys-sees-400-billion-ai-opportunity-by-2030-remains-nomura-s-top-largecap-it-pick-14114928.html) | Moneycontrol | n20bfb47700 |
 | 2027-01-01 | -2 | [IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps](https://www.moneycontrol.com/news/business/stocks/it-q3-earnings-preview-nomura-expects-infosys-to-cut-fy27-guidance-sees-midcaps-outperforming-largecaps-14114907.html) | Moneycontrol | n5d04e156b6 |
 | 2026-12-31 | 0 | [TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?](https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31) | Business Today | n5d7c8bf6fd |
@@ -120,4 +121,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-17 | 0 | [Infosys office hours: Infosys raises minimum daily office hours to six hours from 2027](https://www.deccanherald.com/business/companies/infosys-raises-minimum-daily-office-hours-from-35-to-6-from-january-2027-4256151) | deccanherald.com | n948027b8b5 |
 | 2026-12-16 | 0 | [Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027](https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html) | Mint | n7e3db4df50 |
 | 2026-12-16 | 0 | [Meta Muse comes to India; Infosys tightens work-from-office rules](https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/meta-muse-lands-in-india-infosys-tightens-work-from-office-rules/articleshow/136792949.cms) | Economic Times | na7cfb979a1 |
-| 2026-12-16 | 0 | [Infosys raises minimum office hours to six under hybrid work policy](https://www.thehindubusinessline.com/info-tech/infosys-raises-minimum-office-hours-to-six-under-hybrid-work-policy/article71822301.ece) | BusinessLine | n4b64755e65 |

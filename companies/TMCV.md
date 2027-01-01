@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 1.00 |
+| 2027-01 | 3 | 3 | 0 | 1.33 |
 | 2026-12 | 52 | 16 | 2 | 0.38 |
 | 2026-11 | 87 | 25 | 15 | 0.10 |
 | 2026-10 | 79 | 19 | 3 | 0.29 |
@@ -16,6 +16,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [Indonesia order cushions Tata Motors as domestic CV sales growth moderates](https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece) | BusinessLine | order | n938334a9c3 |
 | 2026-12-28 | 0 | [NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27](https://news.webindia123.com/news/Articles/Business/20261228/4537733.html) | webindia123.com | order | n589a63e680 |
 | 2026-12-17 | -2 | [Tata Motors PV shares fall as Gujarat expansion plans and proposed US ban on Chinese cars draw focus](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-shares-fall-as-gujarat-expansion-plans-and-proposed-us-ban-on-chinese-cars-draw-focus/articleshow/136809334.cms) | Economic Times | regulator | ncc191fb5e9 |
 | 2026-12-14 | 0 | [Sunil Singhania-backed Abakkus Flexi Cap Fund increases stake in Tata Motors, Dixon Technologies, Groww and 18 others](https://economictimes.indiatimes.com/mf/analysis/sunil-singhania-backed-abakkus-flexi-cap-fund-increases-stake-in-tata-motors-dixon-technologies-groww-and-18-others/articleshow/136718273.cms) | Economic Times | deal | n51a875464b |
@@ -55,12 +56,13 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-27 | 0 | [Tata Motors' takeover bid for Iveco clears 80% acceptance threshold](https://www.vccircle.com/tatamotors-takeover-bid-for-iveco-clears-80-acceptance-threshold) | vccircle.com | deal | n65907a1cc7 |
 | 2026-10-27 | 0 | [Tata Motors' Iveco Takeover Offer Clears Key 80% Threshold](https://www.deccanchronicle.com/business/autos/tata-motors-iveco-takeover-offer-clears-key-80-threshold-1999220) | deccanchronicle.com | deal | n18ad180ae4 |
 | 2026-10-27 | 0 | [Tata Motors shares in focus as firm's takeover bid in Italy's Iveco crosses 80% threshold](https://www.businesstoday.in/markets/stocks/story/tata-motors-shares-in-focus-as-firms-takeover-bid-in-italys-iveco-crosses-threshold-563833-2026-10-27) | Business Today | deal | n7136176556 |
-| 2026-10-27 | 0 | [Tata Motors secures 89.42% stake in Iveco as takeover offer crosses threshold](https://www.moneycontrol.com/automobile/tata-motors-secures-89-42-stake-in-iveco-as-takeover-offer-crosses-threshold-article-14060638.html) | Moneycontrol | deal | n2c82139522 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Indonesia order cushions Tata Motors as domestic CV sales growth moderates](https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece) | BusinessLine | n938334a9c3 |
+| 2027-01-01 | 2 | [Tata Motors Hits Top Gear In 2026 With Record 7.84 Lakh Passenger Vehicle Sales, EV Sales Surge 93%](https://www.freepressjournal.in/business/tata-motors-hits-top-gear-in-2026-with-record-784-lakh-passenger-vehicle-sales-ev-sales-surge-93) | freepressjournal.in | nbe4c9dad09 |
 | 2027-01-01 | 1 | [Tata Motors' December CV sales rise 18% to 50,154 units - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece) | BusinessLine | ncdd925dfc7 |
 | 2026-12-30 | 1 | [Desi cos in fast lane in 2026: Tata Motors, Mahindra drive growth in India's passenger vehicle market](https://www.moneycontrol.com/automobile/desi-cos-in-fast-lane-in-2026-tata-motors-mahindra-drive-growth-in-india-s-passenger-vehicle-market-article-14113990.html) | Moneycontrol | ne9bdaded63 |
 | 2026-12-29 | 0 | [Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html) | Mint | ncc9549596b |
@@ -119,5 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-28 | -1 | [S&P cuts Tata Motors PV ratings on weaker JLR margins, poor cash](https://economictimes.indiatimes.com/industry/auto/cars-uvs/sp-cuts-tata-motors-pv-ratings-on-weaker-jlr-margins-poor-cash/articleshow/136232398.cms) | Economic Times | n0c91acac6e |
 | 2026-11-27 | 0 | [S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on cash burn](https://www.thehindubusinessline.com/companies/sp-cuts-tata-motors-pv-rating-to-bbb-jlr-to-bb-on-cash-burn/article71751339.ece) | BusinessLine | n2088accc57 |
 | 2026-11-27 | -3 | [S&P downgrades Tata Motors PV on JLRs weak performance - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/sp-downgrades-tata-motors-pv-on-jlrs-weak-performance/article71750380.ece) | BusinessLine | n87d8414e11 |
-| 2026-11-27 | 0 | [Tata Power, Tata Steel, Tata Motors, Tata Chemicals: Tata stocks in focus as Tata Trusts sues Tata Sons](https://www.businesstoday.in/markets/stocks/story/tata-power-tata-steel-tata-motors-tata-chemicals-tata-stocks-in-focus-as-tata-trusts-sue-tata-sons-569795-2026-11-27) | Business Today | ndaa17fc74b |
-| 2026-11-27 | 0 | [Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-nse-tata-group-texmaco-rail-tata-motors-shares-in-focus-on-friday-27-november-full-list-11795742921342.html) | Mint | ncfca814638 |

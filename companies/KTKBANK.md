@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 12 | 0 | 0 | 0.00 |
 | 2026-10 | 9 | 3 | 0 | 0.67 |
@@ -14,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | -1 | [RBI Imposes ₹66 Lakh Penalty On Karnataka Bank For Non-Compliance With KYC Norms And Employee Compensation Directions](https://www.freepressjournal.in/business/rbi-imposes-66-lakh-penalty-on-karnataka-bank-for-non-compliance-with-kyc-norms-and-employee-compensation-directions) | freepressjournal.in | regulator | n2fe5a0fb4e |
 | 2026-12-04 | 0 | [Mr. Udaya Kumar Hebbar assumes charge as Managing Director & CEO of Karnataka Bank](https://www.equitybulls.com/news/380119/mr-udaya-kumar-hebbar-assumes-charge-managing-director) | equitybulls.com | management | n1dd45ea3e8 |
 | 2026-12-04 | 0 | [Karnataka Bank appoints Udaya Kumar Hebbar as MD and CEO - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/udaya-kumar-hebbar-assumes-charge-as-md-and-ceo-of-karnataka-bank/article71775968.ece) | BusinessLine | management | n623b4310c9 |
 | 2026-11-18 | 0 | [Karnataka Bank Appoints Seasoned Banker Mr. Udaya Kumar Hebbar as Managing Director & CEO](https://www.equitybulls.com/news/379259/karnataka-bank-appoints-seasoned-banker-mr-udaya-kumar) | equitybulls.com | management | nc2fffb5b79 |
@@ -37,6 +39,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [RBI Imposes ₹66 Lakh Penalty On Karnataka Bank For Non-Compliance With KYC Norms And Employee Compensation Directions](https://www.freepressjournal.in/business/rbi-imposes-66-lakh-penalty-on-karnataka-bank-for-non-compliance-with-kyc-norms-and-employee-compensation-directions) | freepressjournal.in | n2fe5a0fb4e |
 | 2026-12-04 | 0 | [Mr. Udaya Kumar Hebbar assumes charge as Managing Director & CEO of Karnataka Bank](https://www.equitybulls.com/news/380119/mr-udaya-kumar-hebbar-assumes-charge-managing-director) | equitybulls.com | n1dd45ea3e8 |
 | 2026-12-04 | 0 | [Karnataka Bank appoints Udaya Kumar Hebbar as MD and CEO - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/udaya-kumar-hebbar-assumes-charge-as-md-and-ceo-of-karnataka-bank/article71775968.ece) | BusinessLine | n623b4310c9 |
 | 2026-11-18 | 0 | [Karnataka Bank Appoints Seasoned Banker Mr. Udaya Kumar Hebbar as Managing Director & CEO](https://www.equitybulls.com/news/379259/karnataka-bank-appoints-seasoned-banker-mr-udaya-kumar) | equitybulls.com | nc2fffb5b79 |

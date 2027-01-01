@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 4 | 0 | 1 | -0.25 |
+| 2027-01 | 6 | 0 | 2 | -0.67 |
 | 2026-12 | 61 | 3 | 32 | -1.28 |
 | 2026-11 | 8 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 7 | 2 | 0.67 |
@@ -35,6 +35,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -3 | [Bank of Maharashtra fraud: Cops find Chinese link; woman accused 'converted' crypto into cash](https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879831.ece) | BusinessLine | ndc4704665a |
+| 2027-01-01 | 0 | [Salary credited, balance zero? Bank of Maharashtra clears the air after New Year's Day glitch hits customers](https://www.livemint.com/industry/banking/salary-credited-balance-zero-bank-of-maharashtra-clears-the-air-after-new-year-s-day-glitch-hits-customers-11798808827129.html) | Mint | n0d77a18fe6 |
 | 2027-01-01 | 0 | [Bank of Maharashtra receives bomb threat; Amitabh Bachchan's Jalsa, Maharashtra CM's office and Assembly also named](https://www.livemint.com/news/india/bank-of-maharashtra-receives-bomb-threat-amitabh-bachchans-jalsa-maharashtra-cms-office-and-assembly-also-named-11798802167324.html) | Mint | n4cab69185b |
 | 2027-01-01 | -1 | [Bank of Maharashtra assures systems secure after delayed operations following extended EOD process](https://news.webindia123.com/news/Articles/Business/20270101/4539337.html) | webindia123.com | n8f72bc33da |
 | 2027-01-01 | 0 | [Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report](https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html) | Mint | n7e1f4c4c24 |
@@ -93,5 +95,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | -3 | [Bank of Maharashtra shares crash 11% after state's drought relief package; biggest fall in two-and-a-half years](https://www.moneycontrol.com/news/business/markets/bank-of-maharashtra-shares-plunge-11-5-suffer-biggest-single-day-fall-in-two-and-a-half-years-psu-banks-fall-14105085.html) | Moneycontrol | ne621c8f85a |
 | 2026-12-16 | -2 | [Bank of Maharashtra shares tumble 12% after CM Fadnavis' drought relief package. What's the concern?](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-maharashtra-shares-tumble-12-after-cm-fadnavis-drought-relief-package-whats-the-concern/articleshow/136778859.cms) | Economic Times | n6ab28ecd43 |
 | 2026-12-16 | -3 | [Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?](https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html) | Mint | nd46a0fdd63 |
-| 2026-12-12 | 0 | [Best 3 stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html) | Mint | nf5b0807fbe |
-| 2026-12-10 | 0 | [Bank of Maharashtra Raises MCLR by 5 Basis Points on Most Tenors](https://www.equitybulls.com/news/380427/bank-maharashtra-raises-mclr-5-basis-points-most) | equitybulls.com | n95a938c545 |

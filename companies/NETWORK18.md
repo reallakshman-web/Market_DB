@@ -6,6 +6,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 1 | 0 | 0.20 |
 | 2026-11 | 1 | 1 | 0 | 1.00 |
 | 2026-10 | 3 | 1 | 0 | 0.67 |
@@ -25,6 +26,7 @@ Listed on NSE. Media. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Network18's special new year's day documentary on Make In India](https://www.moneycontrol.com/news/business/network18-s-special-new-year-s-day-documentary-on-make-in-india-14115080.html) | Moneycontrol | nb9d06a92f5 |
 | 2026-12-24 | 0 | [Reliance consolidates Network18 holding through ₹1,779 crore stake deal](https://www.business-standard.com/companies/news/reliance-consolidates-network18-holding-through-1-779-crore-stake-deal-126122301406_1.html) | Business Standard | n6baf1473b7 |
 | 2026-12-23 | 0 | [Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore](https://www.thehindubusinessline.com/companies/ril-acquires-5094-stake-in-network18-from-six-promoter-entities-for-1779-crore/article71849933.ece) | BusinessLine | nf9eff6fab9 |
 | 2026-12-23 | 1 | [Block deals: Network18 sees 50.9% stake change hands; Raghav Productivity, Dalmia Bharat Sugar jump up to 13%](https://www.businesstoday.in/markets/stocks/story/block-deals-network18-sees-50-9-stake-change-hands-raghav-productivity-dalmia-bharat-sugar-also-in-focus-575182-2026-12-23) | Business Today | nc894b6e94a |
