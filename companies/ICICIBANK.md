@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 62 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
@@ -60,6 +61,8 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ICICI Bank restores digital banking services after technical glitch disrupts access on New Year's Eve](https://www.hindustantimes.com/business/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve-101798782549028.html) | Hindustan Times | n8fa37ce13d |
+| 2027-01-01 | 0 | [FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank](https://www.livemint.com/money/personal-finance/fd-interest-rates-2027-5-private-banks-offering-up-to-7-5-returns-on-fixed-deposits-beat-sbi-hdfc-bank-icici-bank-11798774230866.html) | Mint | n9f4143cbb1 |
 | 2026-12-31 | 0 | [ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay](https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html) | Mint | neb7e39714f |
 | 2026-12-31 | 0 | [ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms) | Times of India | nd16a68e66b |
 | 2026-12-31 | 0 | [ICICI Bank customers face difficulty in accessing digital banking channels](https://www.thehindubusinessline.com/money-and-banking/icici-bank-customers-face-difficulty-in-accessing-digital-banking-channels/article71877022.ece) | BusinessLine | n02978d9fe7 |
@@ -118,5 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-07 | 0 | [India a standout investment opportunity for 2027; Varun Beverages, ICICI Bank, Eternal among top picks: CLSA](https://www.businesstoday.in/markets/stocks/story/india-a-standout-investment-opportunity-for-2027-varun-beverages-icici-bank-eternal-among-top-picks-clsa-571515-2026-12-07) | Business Today | n5d24c5f29e |
 | 2026-12-04 | 0 | [HDFC Bank, ICICI Bank, other rate-sensitive stocks in focus ahead of RBI MPC decision. What to expect?](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-icici-bank-other-rate-sensitive-stocks-in-focus-ahead-of-rbi-mpc-decision-what-to-expect/articleshow/136439065.cms) | Economic Times | ne0a5c27aac |
 | 2026-12-03 | 0 | [Smallcap, midcaps may outperform; SBI, ICICI Bank, M&M, Cipla, Sterlite among Nirmal Bang's top picks](https://www.businesstoday.in/markets/trending-stocks/story/smallcap-midcaps-may-outperform-sbi-icici-bank-mm-cipla-sterlite-tech-among-nirmal-bangs-top-picks-570986-2026-12-03) | Business Today | nc92bb37b63 |
-| 2026-12-02 | 1 | [Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for bluechip companies?](https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms) | Economic Times | n988ef7de5f |
-| 2026-12-01 | -1 | [Bank strike on Dec 3 over IDBI sale: Will SBI, HDFC Bank and ICICI Bank services be affected? What customers should know](https://www.livemint.com/money/personal-finance/bank-strike-on-dec-3-over-idbi-sale-will-sbi-hdfc-bank-and-icici-bank-services-be-affected-what-customers-should-know-11796131368779.html) | Mint | n18785e14a2 |

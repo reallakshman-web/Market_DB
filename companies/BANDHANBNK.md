@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -3.00 |
 | 2026-12 | 18 | 2 | 4 | -0.17 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 22 | 11 | 0 | 0.77 |
@@ -36,6 +37,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -3 | [BT EXPLAINER   No OTP, no authorisation, ₹8.13 crore gone: What does the Bandhan Bank cyber fraud mean for your money](https://www.businesstoday.in/industry/banks/story/bt-explainer-no-otp-no-authorisation-rs8-13-crore-gone-what-does-the-bandhan-bank-cyber-fraud-mean-for-your-money-576733-2027-01-01) | Business Today | n4350840cde |
 | 2026-12-30 | 1 | [Bandhan Bank Cybersecurity Incident: Lenders Face Rising Cyber Attacks In 2026](https://www.rediff.com/business/report/bandhan-bank-cybersecurity-incident-lenders-face-rising-cyber-attacks-in-2026/20261230.htm) | rediff.com | n52a75efcc2 |
 | 2026-12-29 | 0 | [Bandhan Bank detects cyber security incident, takes necessary steps](https://www.thehindubusinessline.com/money-and-banking/bandhan-bank-detects-cyber-security-incident-takes-necessary-steps/article71869529.ece) | BusinessLine | n57edc9a1c5 |
 | 2026-12-29 | 0 | [Bandhan Bank updates on cyber security incident](https://www.equitybulls.com/news/381318/bandhan-bank-updates-cyber-security-incident) | equitybulls.com | nea66d98a4f |

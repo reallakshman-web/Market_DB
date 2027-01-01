@@ -6,6 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -2.00 |
 | 2026-12 | 88 | 20 | 16 | -0.02 |
 | 2026-11 | 49 | 16 | 7 | 0.22 |
 | 2026-10 | 262 | 107 | 27 | 0.52 |
@@ -15,6 +16,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | -2 | [IT Q3 preview: Rupee appreciation to weight on margins; PL downgrades TCS, Wirpo, HCL Tech, LTTS](https://www.businesstoday.in/markets/stocks/story/it-q3-preview-rupee-appreciation-to-weight-on-margins-pl-downgrades-tcs-wirpo-hcl-tech-ltts-576726-2027-01-01) | Business Today | results, target | nccc9c63dcf |
 | 2026-12-31 | 1 | [TCS shares gain 3% ahead of Jan 12 results - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece) | BusinessLine | results | n722eb9761f |
 | 2026-12-23 | 1 | [TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details](https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html) | Mint | results, payout | na39b9e792e |
 | 2026-12-23 | 1 | [TCS to consider third interim dividend with Q3 results; tentative record date set](https://www.businesstoday.in/markets/stocks/story/tcs-to-consider-third-interim-dividend-with-q3-results-tentative-record-date-set-575361-2026-12-23) | Business Today | results, payout | nb6c198af0e |
@@ -54,12 +56,12 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-15 | 0 | [TCS launches Industrial Intelligence Foundry for industrial AI; completes BBY Services India acquisition](https://www.businesstoday.in/markets/stocks/story/tcs-launches-industrial-intelligence-foundry-for-industrial-ai-completes-bby-services-india-llp-acquisition-561846-2026-10-15) | Business Today | deal | n3f7f0b5fe8 |
 | 2026-10-14 | 0 | [Nashik: TCS Case Sees Court Hearings Begin In Six Cases, All Trials To Be Heard Together](https://www.freepressjournal.in/pune/nashik-tcs-case-sees-court-hearings-begin-in-six-cases-all-trials-to-be-heard-together) | freepressjournal.in | regulator | n91f7b1ed8b |
 | 2026-10-13 | 1 | [Dividend comparison: TCS, Tata Elxsi, Trent - Which Tata stock paid highest amount in FY26? What 9 firms disbursed](https://www.livemint.com/market/stock-market-news/dividend-comparison-tcs-tata-elxsi-trent-which-tata-stock-paid-highest-amount-in-fy26-what-9-firms-disbursed-11791875007417.html) | Mint | payout | n3f99df0fbf |
-| 2026-10-13 | 2 | [Nifty IT surges 3% as strong HCL Tech earnings lift IT stocks; TCS, Infosys gain amid global AI selloff](https://www.moneycontrol.com/news/business/markets/nifty-it-surges-3-as-strong-hcl-tech-earnings-lift-it-stocks-tcs-infosys-gain-amid-global-ai-selloff-14050681.html) | Moneycontrol | results | n70e600ec6d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -2 | [IT Q3 preview: Rupee appreciation to weight on margins; PL downgrades TCS, Wirpo, HCL Tech, LTTS](https://www.businesstoday.in/markets/stocks/story/it-q3-preview-rupee-appreciation-to-weight-on-margins-pl-downgrades-tcs-wirpo-hcl-tech-ltts-576726-2027-01-01) | Business Today | nccc9c63dcf |
 | 2026-12-31 | 1 | [TCS shares gain 3% ahead of Jan 12 results - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece) | BusinessLine | n722eb9761f |
 | 2026-12-31 | 0 | [TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?](https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31) | Business Today | n5d7c8bf6fd |
 | 2026-12-31 | 0 | [Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge](https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html) | Mint | n9ba8a04af7 |
@@ -119,4 +121,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-10 | -3 | [TCS becomes first systems integrator to partner with Mistral on crash AI](https://www.business-standard.com/companies/news/tcs-becomes-first-systems-integrator-to-partner-with-mistral-on-crash-ai-126120801273_1.html) | Business Standard | n8f0d65da35 |
 | 2026-12-10 | -1 | [Infosys, TCS, HCL Tech, other IT stocks fall up to 3%, snap four-day winning streak. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-hcl-tech-other-it-stocks-fall-up-to-3-snap-four-day-winning-streak-heres-why/articleshow/136611240.cms) | Economic Times | n1c63d3fba3 |
 | 2026-12-09 | 0 | [TCS to reimagine Bureau of Indian Standards' Manakonline as an AI-powered digital platform](https://www.equitybulls.com/news/380379/tcs-reimagine-bureau-indian-standards-manakonline-ai) | equitybulls.com | n414db9be7a |
-| 2026-12-09 | 1 | [Tata Consultancy Services: TCS wins deal to modernise Bureau of Indian Standards digital portal, ETTelecom](https://telecom.economictimes.indiatimes.com/news/enterprise-services/tcs-wins-deal-to-modernise-bureau-of-indian-standards-digital-portal/136583352) | Economic Times | n46731f869e |

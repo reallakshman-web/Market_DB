@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 7 | 3 | 0 | 0.43 |
 | 2026-11 | 9 | 0 | 1 | -0.11 |
 | 2026-10 | 13 | 5 | 1 | 0.62 |
@@ -29,6 +30,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Data Patterns, Radico Khaitan, Sona Comstar among top stock picks by Master Capital](https://www.businesstoday.in/markets/trending-stocks/story/data-patterns-radico-khaitan-sona-comstar-among-top-stock-picks-by-master-capital-576714-2027-01-01) | Business Today | nd7378b114a |
 | 2026-12-22 | 1 | [Bengaluru key market as Radico Khaitan targets 25% growth in luxury spirits business](https://economictimes.indiatimes.com/industry/cons-products/liquor/bengaluru-key-market-as-radico-khaitan-targets-25-growth-in-luxury-spirits-business/articleshow/136954340.cms) | Economic Times | n54803cbd2e |
 | 2026-12-12 | 0 | [Radico Khaitan, Tilaknagar Industries: Why Motilal Oswal sees further upside in liquor stocks](https://economictimes.indiatimes.com/markets/stocks/news/radico-khaitan-tilaknagar-industries-why-motilal-oswal-sees-further-upside-in-liquor-stocks/articleshow/136675325.cms) | Economic Times | n2d76ad7bd8 |
 | 2026-12-09 | 0 | [Delhi excise policy: Premium spirits best placed, says Jefferies; Radico Khaitan, United Spirits and Allied Blenders top picks](https://www.moneycontrol.com/news/business/markets/delhi-excise-policy-premium-spirits-best-placed-says-jefferies-radico-khaitan-united-spirits-and-allied-blenders-top-picks-14099980.html) | Moneycontrol | n16248038b9 |

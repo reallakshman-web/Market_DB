@@ -6,6 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 26 | 13 | 4 | 0.81 |
 | 2026-11 | 15 | 4 | 3 | 0.40 |
 | 2026-10 | 7 | 2 | 1 | 0.57 |
@@ -32,6 +33,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Data Patterns, Radico Khaitan, Sona Comstar among top stock picks by Master Capital](https://www.businesstoday.in/markets/trending-stocks/story/data-patterns-radico-khaitan-sona-comstar-among-top-stock-picks-by-master-capital-576714-2027-01-01) | Business Today | nd7378b114a |
 | 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
 | 2026-12-28 | 1 | [Bharat Forge, BEML, Data Patterns shares in focus after AMCA consortium wins L1 bid](https://www.businesstoday.in/markets/stocks/story/bharat-forge-beml-data-patterns-shares-in-focus-after-amca-consortium-wins-l1-bid-575820-2026-12-28) | Business Today | n08918abe94 |
 | 2026-12-27 | 0 | [Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus](https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html) | Mint | n974545ea7a |

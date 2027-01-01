@@ -6,6 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 34 | 3 | 3 | 0.06 |
 | 2026-11 | 49 | 7 | 2 | 0.12 |
 | 2026-10 | 45 | 23 | 5 | 0.76 |
@@ -60,6 +61,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings](https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html) | Moneycontrol | n3c0b6ae4d1 |
 | 2026-12-31 | -1 | [Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss](https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html) | Mint | na7aaada2f0 |
 | 2026-12-29 | 3 | [Ola Electric shares rally 7%, Meesho & Welspun Corp gain as NSE to add F&O contracts from Jan 27. What this means for investors?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms) | Economic Times | n2ed66f35be |
 | 2026-12-29 | 2 | [Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026](https://www.businesstoday.in/markets/trending-stocks/story/ola-electric-meesho-welspun-corp-tmcv-to-enter-fo-segment-stocks-rally-up-to-190-in-2026-576087-2026-12-29) | Business Today | n6658d51539 |
@@ -119,4 +121,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-14 | 0 | [Softbank further trims India exposure, offloads Meesho shares worth Rs 1,885 cr](https://economictimes.indiatimes.com/markets/stocks/news/softbank-further-trims-india-exposure-offloads-meesho-shares-worth-rs-1885-cr/articleshow/135820907.cms) | Economic Times | n5aa2154b11 |
 | 2026-11-13 | 0 | [SoftBank sells 1.65% stake in Meesho for Rs 1,885 crore; Fidelity, Societe Generale among 16 buyers](https://www.moneycontrol.com/news/business/markets/softbank-sells-1-65-stake-in-meesho-for-rs-1-885-crore-fidelity-societe-generale-among-16-buyers-14079735.html) | Moneycontrol | nb7b7a14c22 |
 | 2026-11-13 | 0 | [Looking for stocks to buy for 2027? HDFC Bank, Meesho, Paytm, Park Medi, LG Electronics - Ventura's top picks revealed](https://www.livemint.com/market/stock-market-news/looking-for-stocks-to-buy-for-2027-hdfc-bank-meesho-paytm-park-medi-lg-electronics-venturas-top-picks-revealed-11794556121055.html) | Mint | n75b2634ad1 |
-| 2026-11-13 | 2 | [Cupid, Meesho shares trade at all time high, more upside likely?](https://www.businesstoday.in/markets/stocks/story/cupid-meesho-shares-trade-at-all-time-high-more-upside-likely-567325-2026-11-13) | Business Today | nf654a9ca7f |

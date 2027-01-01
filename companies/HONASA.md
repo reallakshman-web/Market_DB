@@ -6,6 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 19 | 5 | 0 | 0.63 |
 | 2026-11 | 12 | 9 | 0 | 1.50 |
 | 2026-10 | 14 | 8 | 0 | 1.21 |
@@ -50,6 +51,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-12-30 | 0 | [Honasa Consumer Fang Oral Acquisition: Honasa Consumer to Acquire 51% Stake in Fang Oral for Rs 85 Crore, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/honasa-consumer-to-acquire-26-pc-additional-stake-in-fang-oral-for-rs-85-crore-raise-holding-to-51-pc/137161249) | Economic Times | nf221cc2996 |
 | 2026-12-30 | 0 | [Honasa Consumer to buy majority stake in Fang Oral for ₹85 crore; check stock reaction](https://www.businesstoday.in/markets/stocks/story/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs85-crore-check-stock-reaction-576350-2026-12-30) | Business Today | nf6c98067a8 |
 | 2026-12-24 | 0 | [Broker's Call: Honasa Consumer (Buy) - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece) | BusinessLine | ne55b615862 |

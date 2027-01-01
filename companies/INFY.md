@@ -6,6 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 1 | -1.00 |
 | 2026-12 | 101 | 12 | 29 | -0.31 |
 | 2026-11 | 57 | 24 | 7 | 0.46 |
 | 2026-10 | 185 | 64 | 38 | 0.18 |
@@ -15,6 +16,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | -2 | [IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps](https://www.moneycontrol.com/news/business/stocks/it-q3-earnings-preview-nomura-expects-infosys-to-cut-fy27-guidance-sees-midcaps-outperforming-largecaps-14114907.html) | Moneycontrol | results | n5d04e156b6 |
 | 2026-12-30 | 0 | [Infosys share price target: Capital allocation policy, CEO transition, AI deflation & what FY27 guidance factors in](https://www.businesstoday.in/markets/stocks/story/infosys-share-price-target-capital-allocation-policy-ceo-transition-ai-deflation-what-fy27-guidance-factors-in-576300-2026-12-30) | Business Today | target, management | n46cc3aea7f |
 | 2026-12-24 | -1 | [Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?](https://economictimes.indiatimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms) | Economic Times | results | na5b845296e |
 | 2026-12-24 | 0 | [Infosys merger: Tech major combines three step-down units to cut red tape](https://www.deccanherald.com/business/infosys-arm-to-merge-three-group-entities-into-optimum-healthcare-it-4265690) | deccanherald.com | deal | n9dc2f26ef8 |
@@ -54,12 +56,13 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-26 | 0 | [Top IT stocks to buy after Q2 results: TCS vs Infosys vs Wipro vs HCL vs Tech Mahindra](https://www.livemint.com/market/stock-market-news/top-it-stocks-to-buy-after-q2-results-tcs-vs-infosys-vs-wipro-vs-hcl-vs-tech-mahindra-what-market-experts-recommend-11793003820220.html) | Mint | results | n1b703b782e |
 | 2026-10-26 | -2 | [Infosys stock falls after Q2 earnings miss, guidance cut, but pares loss to 1%; brokerages see margin pressure](https://www.moneycontrol.com/news/business/markets/infosys-stock-falls-nearly-3-after-q2-earnings-miss-guidance-cut-brokerages-see-margin-pressure-14059873.html) | Moneycontrol | results, target | n1eafaaa666 |
 | 2026-10-26 | -3 | [Infosys shares crash 4% - Should investors buy, sell, hold this IT stock after Q2 results? Experts decode](https://www.livemint.com/market/stock-market-news/infosys-shares-crash-4-should-investors-buy-sell-hold-this-it-stock-after-q2-results-experts-decode-target-price-11792990538154.html) | Mint | results | nd200ff7c32 |
-| 2026-10-26 | 0 | [Infosys Shares Fall 4% After Q2 Results, Revenue Growth Guidance Cut To 1-2%](https://www.freepressjournal.in/business/infosys-shares-fall-4-after-q2-results-revenue-growth-guidance-cut-to-1-2) | freepressjournal.in | results | nb92ebe3e63 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick](https://www.moneycontrol.com/news/business/stocks/infosys-sees-400-billion-ai-opportunity-by-2030-remains-nomura-s-top-largecap-it-pick-14114928.html) | Moneycontrol | n20bfb47700 |
+| 2027-01-01 | -2 | [IT Q3 earnings preview: Nomura expects Infosys to cut FY27 guidance, sees midcaps outperforming largecaps](https://www.moneycontrol.com/news/business/stocks/it-q3-earnings-preview-nomura-expects-infosys-to-cut-fy27-guidance-sees-midcaps-outperforming-largecaps-14114907.html) | Moneycontrol | n5d04e156b6 |
 | 2026-12-31 | 0 | [TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?](https://www.businesstoday.in/markets/stocks/story/tcs-wipro-infosys-how-it-shares-performed-in-2026-and-what-lies-ahead-576608-2026-12-31) | Business Today | n5d7c8bf6fd |
 | 2026-12-31 | 0 | [New Infosys Gratuity Policy from Jan 1, 2027: How employees benefits will change? All details here](https://www.livemint.com/companies/news/new-infosys-gratuity-policy-from-jan-1-2027-how-employees-benefits-will-change-all-details-here-11798697106186.html) | Mint | n6f63ebe6b0 |
 | 2026-12-31 | 0 | [Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know](https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html) | Mint | na778937123 |
@@ -118,5 +121,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-12-16 | 0 | [Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027](https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html) | Mint | n7e3db4df50 |
 | 2026-12-16 | 0 | [Meta Muse comes to India; Infosys tightens work-from-office rules](https://economictimes.indiatimes.com/tech/newsletters/tech-top-5/meta-muse-lands-in-india-infosys-tightens-work-from-office-rules/articleshow/136792949.cms) | Economic Times | na7cfb979a1 |
 | 2026-12-16 | 0 | [Infosys raises minimum office hours to six under hybrid work policy](https://www.thehindubusinessline.com/info-tech/infosys-raises-minimum-office-hours-to-six-under-hybrid-work-policy/article71822301.ece) | BusinessLine | n4b64755e65 |
-| 2026-12-16 | 0 | [Infosys office rules: IT major tightens return-to-office mandate](https://www.deccanherald.com/business/companies/infosys-raises-minimum-daily-office-hours-from-35-to-6-from-january-2027-memo-shows-4256151) | deccanherald.com | nfe93302714 |
-| 2026-12-16 | 0 | ['At least 6 hours in office': Infosys tightens hybrid work rules, here's how employees' office routine will change](https://www.businesstoday.in/latest/corporate/story/at-least-6-hours-in-office-infosys-tightens-hybrid-work-rules-heres-how-employees-office-routine-will-change-573625-2026-12-16) | Business Today | nb827cf82dd |

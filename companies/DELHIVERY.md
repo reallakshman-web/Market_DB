@@ -6,6 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 1 | 0 | 0.20 |
 | 2026-11 | 12 | 3 | 0 | 0.42 |
 | 2026-10 | 8 | 6 | 1 | 0.75 |
@@ -29,6 +30,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings](https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html) | Moneycontrol | n3c0b6ae4d1 |
 | 2026-12-19 | 1 | [Delhivery adds 2.35 lakh sq ft Nagpur facility to expand logistics network](https://www.business-standard.com/companies/news/delhivery-adds-2-35-lakh-sq-ft-nagpur-facility-to-expand-logistics-network-126121900870_1.html) | Business Standard | n7cd5a1684e |
 | 2026-12-17 | 0 | [Delhivery opens 4,580 centres for walk-in bookings across India](https://www.thehindubusinessline.com/economy/logistics/delhivery-opens-4580-centres-for-walk-in-bookings-across-india/article71826356.ece) | BusinessLine | nf48e6965f2 |
 | 2026-12-17 | 0 | [Delhivery opens 4,580 centres across India to offer walk-in bookings](https://www.business-standard.com/companies/news/delhivery-opens-4-580-centres-across-india-to-offer-walk-in-bookings-126121700509_1.html) | Business Standard | n9128562859 |

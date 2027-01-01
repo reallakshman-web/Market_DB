@@ -6,6 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 2 | 2 | 0.20 |
 | 2026-11 | 9 | 3 | 0 | 0.44 |
 | 2026-10 | 9 | 3 | 0 | 0.67 |
@@ -39,6 +40,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Delhivery, Shadowfax shares fall over 4% as Meesho's logistics insourcing raises growth concerns; check ratings](https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html) | Moneycontrol | n3c0b6ae4d1 |
 | 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | n0c1e9b4963 |
 | 2026-12-17 | -3 | [Shadowfax Technologies Disputes ₹5.91 Crore Insolvency Claim by Vivriti Capital](https://www.equitybulls.com/news/380793/shadowfax-technologies-disputes-5-91-crore-insolvency-claim) | equitybulls.com | n6267c7bcd6 |
 | 2026-12-11 | 3 | [Shadowfax Technologies surges 5% on heavy huge volume; zooms 231% since Feb](https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231-since-feb-126121100409_1.html) | Business Standard | n3c357af72a |

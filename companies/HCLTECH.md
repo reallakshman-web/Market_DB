@@ -6,6 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 23 | 4 | 0 | 0.26 |
 | 2026-11 | 13 | 2 | 1 | 0.08 |
 | 2026-10 | 74 | 26 | 3 | 0.57 |
@@ -57,6 +58,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-12-29 | 0 | [HCLTech AI Labs: Over 500 global enterprises seek support to scale AI adoption](https://www.thehindubusinessline.com/info-tech/hcltech-sees-rising-demand-to-scale-ai-adoption-across-global-enterprises/article71865877.ece) | BusinessLine | n5896da249f |
 | 2026-12-26 | 3 | [Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity](https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html) | Mint | n0a925c4989 |
 | 2026-12-22 | 1 | [HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems](https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html) | Mint | nad67d16fba |
@@ -116,4 +118,3 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 | 2026-10-13 | 0 | [HCLTech's next test: Sustaining margins, deal momentum amid rich valuations](https://www.business-standard.com/markets/news/hcltech-s-next-test-sustaining-margins-deal-momentum-amid-rich-valuations-126101301119_1.html) | Business Standard | n1eb254b501 |
 | 2026-10-13 | 1 | [HCLTech sparks IT-led surge; Nifty posts sharpest single-day gain since June](https://www.thehindubusinessline.com/markets/hcltech-sparks-it-led-surge-nifty-posts-sharpest-single-day-gain-since-june/article71579061.ece) | BusinessLine | n17d32726c0 |
 | 2026-10-13 | 1 | [HCLTech jumps as margin beat, deal wins outweigh software weakness](https://www.thehindubusinessline.com/markets/hcltech-jumps-as-margin-beat-deal-wins-outweigh-software-weakness/article71577962.ece) | BusinessLine | n1f3269226d |
-| 2026-10-13 | 0 | [Buy HCL Technologies; target of Rs 1435: Anand Rathi](https://www.moneycontrol.com/news/business/buy-hcl-technologies-target-of-rs-1435-anand-rathi-14050746.html) | Moneycontrol | n28898e5258 |

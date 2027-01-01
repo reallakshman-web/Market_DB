@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 34 | 7 | 2 | 0.15 |
 | 2026-11 | 39 | 7 | 1 | 0.28 |
 | 2026-10 | 68 | 25 | 6 | 0.50 |
@@ -60,6 +61,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [BT Opening Bell: Sensex falls 300 pts, Nifty at 25,200; HCL Tech, Adani Ports, Bajaj Finance top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-300-pts-nifty-at-25200-hcl-tech-adani-ports-bajaj-finance-top-losers-576721-2027-01-01) | Business Today | nab9a38e2ff |
 | 2026-12-29 | 0 | [Bajaj Finance, Shriram Finance, CIFC, MMFS shares: Stick to quality names, says InCred Equities](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-shriram-finance-cifc-mmfs-shares-stick-to-quality-names-says-incred-equities-576206-2026-12-29) | Business Today | ndd5907beda |
 | 2026-12-23 | -2 | [Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,450; Bajaj Finance, TechM slip up to 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms) | Economic Times | n43b9bc7896 |
 | 2026-12-21 | 0 | [Bajaj Finance to invest Rs 400 crore to double down on payments business, exit merchant acquiring](https://www.moneycontrol.com/banking/bajaj-finance-to-invest-rs-400-crore-to-double-down-on-payments-business-exit-merchant-acquiring-article-14108290.html) | Moneycontrol | n59a7ef7b72 |
@@ -119,4 +121,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-11-12 | 0 | [Stocks to Watch Today: Bajaj Finance, Tata Power, Mishra Dhatu Nigam, Aurobindo Pharma, ITC, Aditya Infotech, DCX Systems in focus on 12 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-bajaj-finance-tata-power-mishra-dhatu-nigam-aurobindo-pharma-itc-aditya-infotech-dcx-systems-in-focus-on-12-november-14077441.html) | Moneycontrol | nbc065ca7d3 |
 | 2026-11-12 | 0 | [Bajaj Finance unveils share sale to raise up to $1.25 billion](https://economictimes.indiatimes.com/markets/stocks/news/bajaj-finance-unveils-share-sale-to-raise-up-to-1-25-billion/articleshow/135751856.cms) | Economic Times | n5b56bd1007 |
 | 2026-11-11 | 0 | [Bajaj Finance launches ₹11,700-crore QIP at ₹992.25 per share](https://www.thehindubusinessline.com/markets/bajaj-finance-launches-11700-crore-share-sale-sets-floor-price-at-99225/article71690436.ece) | BusinessLine | n873f636db0 |
-| 2026-11-11 | 0 | [Bajaj Finance opens QIP at Rs 992.25 floor price, may offer up to 5% discount](https://economictimes.indiatimes.com/markets/stocks/news/bajaj-finance-opens-qip-at-rs-992-25-floor-price-may-offer-up-to-5-discount/articleshow/135738099.cms) | Economic Times | n2b746f40f8 |

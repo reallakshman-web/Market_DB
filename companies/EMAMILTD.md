@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 1 | 0 | 0.60 |
 | 2026-11 | 13 | 9 | 1 | 1.08 |
 | 2026-10 | 4 | 1 | 0 | 0.50 |
@@ -30,6 +31,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-12-29 | 3 | [Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?](https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html) | Mint | n8cf5e29fd1 |
 | 2026-12-02 | 0 | [Emami Group announces entry into compressed biogas sector with planned investment of ₹2,000 crore](https://www.thehindubusinessline.com/companies/emami-group-announces-entry-into-compressed-biogas-sector-with-planned-investment-of-2000-crore/article71765647.ece) | BusinessLine | n4a61cfb5e1 |
 | 2026-12-01 | 0 | [Emami Group enters compressed biogas market, plans to invest Rs 2,000 crore across West Bengal, Tamil Nadu, Odisha and Uttar Pradesh over five years; MoU signed with TN](https://timesofindia.indiatimes.com/city/kolkata/emami-group-enters-compressed-biogas-market-plans-to-invest-rs-2000-crore-across-west-bengal-tamil-nadu-odisha-and-uttar-pradesh-over-five-years-mou-signed-with-tn/articleshow/136330954.cms) | Times of India | n517175a398 |

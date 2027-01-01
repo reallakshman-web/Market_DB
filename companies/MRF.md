@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-11 | 26 | 7 | 7 | 0.00 |
 | 2026-10 | 2 | 0 | 1 | -0.50 |
 
@@ -40,6 +41,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-11-21 | 0 | [Vizhinjam port to move 1,500 tonnes of African rubber for MRF to Kottayam ICD](https://www.moneycontrol.com/news/business/vizhinjam-port-to-move-1-500-tonnes-of-african-rubber-for-mrf-to-kottayam-icd-14086275.html) | Moneycontrol | n11ba8e702f |
 | 2026-11-19 | 1 | [MRF faces a long road to margin recovery as costs stay high](https://www.livemint.com/market/mark-to-market/mrf-share-price-margin-pressure-raw-material-costs-tyre-industry-11795072540789.html) | Mint | ncfae2541cf |
 | 2026-11-15 | 0 | [Stock splits & dividends: Oil India, Cochin Shipyard, MRF among 31 companies turning ex-record date this week](https://economictimes.indiatimes.com/markets/stocks/news/stock-splits-dividends-oil-india-cochin-shipyard-mrf-among-31-companies-turning-ex-record-date-this-week/articleshow/135846835.cms) | Economic Times | nf36e41e226 |

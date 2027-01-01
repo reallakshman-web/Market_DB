@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 0 | 1 | -0.50 |
 | 2026-12 | 13 | 2 | 0 | 0.15 |
 | 2026-11 | 2 | 0 | 0 | 0.00 |
 | 2026-10 | 5 | 2 | 0 | 1.20 |
@@ -28,6 +28,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [DCB Bank shares fall nearly 2% after cyber security incident, lender says customer accounts unaffected](https://www.moneycontrol.com/news/business/stocks/dcb-bank-shares-fall-nearly-2-after-cyber-security-incident-lender-says-customer-accounts-unaffected-14114936.html) | Moneycontrol | n7f0a5d5887 |
 | 2027-01-01 | 0 | [DCB Bank detects cybersecurity incident, says no financial impact on customers](https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece) | BusinessLine | n10a351248d |
 | 2026-12-31 | 0 | [DCB Bank detects cyber security incident, says no financial impact on customer accounts](https://news.webindia123.com/news/Articles/Business/20261231/4539094.html) | webindia123.com | n34c5f9f720 |
 | 2026-12-30 | 0 | [DCB Bank introduces specialised finance product for medical professionals, financing up to INR 7.5 Crore](https://news.webindia123.com/news/Articles/Business/20261230/4538528.html) | webindia123.com | n3b685326c9 |

@@ -6,6 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 4 | 0 | 1 | -0.25 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-09 | 1 | 0 | 1 | -1.00 |
@@ -20,6 +21,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-12-24 | 0 | [Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html) | Moneycontrol | na100796c22 |
 | 2026-12-02 | 0 | [Stock to buy today: Jyoti CNC Automation (₹1,132) – BUY - The HinduBusinessLine](https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-jyoti-cnc-automation-1132-buy/article71765079.ece) | BusinessLine | n1adaa5f187 |
 | 2026-12-02 | -1 | [Wockhardt, CMPDI, Jyoti CNC: Top stocks to trade — Check key levels, target price & stop loss](https://www.businesstoday.in/markets/trending-stocks/story/wockhardt-cmpdi-jyoti-cnc-top-stocks-to-trade-check-key-levels-target-price-stop-loss-570625-2026-12-02) | Business Today | n8362a5cbc8 |

@@ -6,6 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 153 | 16 | 38 | -0.14 |
 | 2026-11 | 97 | 26 | 10 | 0.24 |
 | 2026-10 | 100 | 27 | 14 | 0.23 |
@@ -60,6 +61,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Crude sensitive shares fall as oil surges 7%; HPCL, IndiGo, others decline up to 2%](https://www.moneycontrol.com/news/business/markets/crude-sensitive-shares-fall-as-oil-surges-7-hpcl-indigo-others-decline-up-to-2-14114927.html) | Moneycontrol | n38d7ff664a |
 | 2026-12-31 | 0 | [IndiGo to add 10 new Airbus A321 XLR aircraft in 2027](https://www.businesstoday.in/india/story/indigo-to-add-10-new-airbus-a321-xlr-aircraft-in-2027-576705-2026-12-31) | Business Today | n2ae03b8352 |
 | 2026-12-31 | 0 | [IndiGo sees 'significant opportunities ahead'; to add 10 A321 XLRs in 2027](https://www.thehindubusinessline.com/economy/logistics/indigo-sees-significant-opportunities-ahead-to-add-10-a321-xlrs-in-2027/article71876816.ece) | BusinessLine | n5f80f0d8ba |
 | 2026-12-31 | 0 | [Valid visa, confirmed tickets, yet no boarding: IndiGo told to pay passenger ₹60,583](https://www.livemint.com/money/personal-finance/valid-visa-confirmed-tickets-yet-no-boarding-indigo-told-to-pay-passenger-60-583-what-consumer-court-observed-11798700054078.html) | Mint | na683f0867a |
@@ -119,4 +121,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-12-18 | 0 | [IndiGo shares slide 4% as Adani group explores airline foray with co-founder Rakesh Gangwal](https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-in-focus-as-adani-group-explores-airline-foray-with-co-founder-rakesh-gangwal/articleshow/136838991.cms) | Economic Times | na81bbbf9e7 |
 | 2026-12-18 | -1 | [IndiGo shares fall 4% as Adani Group reportedly explores airline venture with co-founder Rakesh Gangwal](https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-4-as-adani-group-reportedly-explores-airline-venture-with-co-founder-rakesh-gangwal-14106752.html) | Moneycontrol | n813beb146f |
 | 2026-12-18 | 2 | [Buzzing Stocks: Consolidated Construction surges 20% on multiple order wins; InterGlobe Aviation falls 4%, BSE shares gain 4%](https://www.moneycontrol.com/news/business/stocks/buzzing-stocks-consolidated-construction-surges-20-on-multiple-order-wins-interglobe-aviation-falls-4-bse-shares-gain-4-14106646.html) | Moneycontrol | n6cee83e4ce |
-| 2026-12-18 | -1 | [Sensex Today   Stock Market LIVE Updates: Sensex down 200 pts, Nifty at 25,620; BSE jumps 5%, IndiGo slips 3%, FMCG drag](https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-18-12-2026-liveblog-alpha-liveblog-14106582.html) | Moneycontrol | n5e60a2b0ca |

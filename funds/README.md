@@ -20,7 +20,7 @@ Stories and average tone cover the 90 days up to 2027-01-01.
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
 | [HDFC Mutual Fund](hdfc.md) | 56 | 0.14 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |
-| [HSBC Mutual Fund](hsbc.md) | 7 | -0.29 |
+| [HSBC Mutual Fund](hsbc.md) | 8 | -0.25 |
 | [ICICI Prudential Mutual Fund](icici-prudential.md) | 41 | 0.46 |
 | [Invesco Mutual Fund](invesco.md) | 11 | 0.09 |
 | [ITI Mutual Fund](iti.md) | 1 | 0.00 |

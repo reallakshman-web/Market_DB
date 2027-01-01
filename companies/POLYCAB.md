@@ -6,6 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 2.00 |
 | 2026-12 | 5 | 4 | 0 | 1.60 |
 | 2026-11 | 4 | 0 | 2 | -1.25 |
 | 2026-10 | 32 | 7 | 14 | -0.75 |
@@ -37,6 +38,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [Copper rally: Price hikes coming? How it will impact Polycab, Havells, RR Kabel](https://www.businesstoday.in/markets/stocks/story/copper-rally-price-hikes-coming-how-it-will-impact-polycab-havells-rr-kabel-576724-2027-01-01) | Business Today | na94c6b468d |
 | 2026-12-31 | 0 | [Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL](https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html) | Mint | n41fe4c8d5d |
 | 2026-12-31 | 1 | [Polycab shares jump 9% as US tariff lifts copper prices - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece) | BusinessLine | nafdb00334c |
 | 2026-12-31 | 3 | [Polycab shares jump 10% as Trump's tariff move sends copper price soaring](https://economictimes.indiatimes.com/markets/stocks/news/polycab-shares-jump-10-as-trumps-tariff-move-sends-copper-price-soaring/articleshow/137189086.cms) | Economic Times | n838bf1ddf3 |

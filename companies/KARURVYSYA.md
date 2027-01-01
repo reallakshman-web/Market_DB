@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 12 | 3 | 2 | 0.17 |
 | 2026-11 | 3 | 1 | 0 | 0.33 |
 | 2026-10 | 15 | 7 | 1 | 0.67 |
@@ -24,6 +25,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [Karur Vysya Bank – Is the gold loan worry an opportunity for investors?](https://www.moneycontrol.com/news/business/moneycontrol-research/karur-vysya-bank-is-the-gold-loan-worry-an-opportunity-for-investors-14114807.html) | Moneycontrol | n6e158fc0f2 |
 | 2026-12-27 | 0 | [Karur Vysya Bank Ltd updates on suspected event in KVB DLite](https://www.equitybulls.com/news/381277/karur-vysya-bank-ltd-updates-suspected-event-kvb) | equitybulls.com | ne4c1f66ea2 |
 | 2026-12-26 | 0 | [Karur Vysya Bank briefly suspends services on mobile banking app; restores later](https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html) | Mint | n4474810cf3 |
 | 2026-12-26 | 2 | [717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened](https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html) | Mint | nbc4afe5c51 |

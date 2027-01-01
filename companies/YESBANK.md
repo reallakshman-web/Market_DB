@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 2.00 |
 | 2026-12 | 63 | 14 | 9 | 0.06 |
 | 2026-11 | 36 | 1 | 7 | -0.22 |
 | 2026-10 | 104 | 9 | 23 | -0.20 |
@@ -14,6 +15,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 2 | [Yes Bank shares gain nearly 3% as Nomura sees growth potential in SMBC's proposed acquisition](https://www.moneycontrol.com/news/business/stocks/yes-bank-shares-gain-nearly-3-as-nomura-sees-growth-potential-in-smbc-s-proposed-acquisition-14114890.html) | Moneycontrol | deal | ne40b9e8ee5 |
 | 2026-12-31 | -1 | [Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution](https://www.moneycontrol.com/news/business/markets/yes-bank-shares-fall-6-after-smbc-s-rs-53-180-crore-investment-proposal-nomura-flags-earnings-dilution-14114234.html) | Moneycontrol | results | n28723eeded |
 | 2026-12-31 | -2 | [Price Action: Shadowfax Technologies shares fall 2% after block deal; Yes Bank drops 6% on Japan's SMBC investment deal](https://www.moneycontrol.com/news/business/stocks/price-action-shadowfax-technologies-shares-fall-2-after-block-deal-yes-bank-drops-6-on-japan-s-smbc-investment-deal-14110526.html) | Moneycontrol | owners | n0c1e9b4963 |
 | 2026-12-31 | 0 | [SMBC to become Yes Bank's promoter with 62% stake](https://dailypioneer.com/business/smbc-to-become-yes-banks-promoter-with-62-stake) | dailypioneer.com | deal, owners | naa08b8b617 |
@@ -53,12 +55,12 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-22 | -3 | [Yes Bank Loan Fraud Case: Mumbai Special CBI Court Discharges Cox & Kings Executive Hardik Valia; Cites Lack Of Evidence Linking Him To Forgery](https://www.freepressjournal.in/mumbai/yes-bank-loan-fraud-case-mumbai-special-cbi-court-discharges-cox-kings-executive-hardik-valia-cites-lack-of-evidence-linking-him-to-forgery) | freepressjournal.in | regulator | nfbc8617146 |
 | 2026-12-22 | 1 | [Japan's SMFG Open To Raising Stake In Yes Bank Beyond 25%, Eyes Expansion Of Indian Financial Services Business](https://www.freepressjournal.in/business/japans-smfg-open-to-raising-stake-in-yes-bank-beyond-25-eyes-expansion-of-indian-financial-services-business) | freepressjournal.in | deal | n376570eddf |
 | 2026-12-22 | 0 | ['We don't necessarily see 25% as the upper limit': Sumitomo Mitsui CEO on Yes Bank stake](https://www.moneycontrol.com/news/business/we-don-t-necessarily-see-25-as-the-upper-limit-sumitomo-mitsui-ceo-on-yes-bank-stake-14109003.html) | Moneycontrol | deal, management | n765a4e2040 |
-| 2026-12-09 | 0 | [Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027](https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html) | Moneycontrol | regulator | n3e59d8d74b |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [Yes Bank shares gain nearly 3% as Nomura sees growth potential in SMBC's proposed acquisition](https://www.moneycontrol.com/news/business/stocks/yes-bank-shares-gain-nearly-3-as-nomura-sees-growth-potential-in-smbc-s-proposed-acquisition-14114890.html) | Moneycontrol | ne40b9e8ee5 |
 | 2026-12-31 | 0 | [Yes Bank shares fall 7 pc after board approves SMBC deal](https://ianslive.in/yes-bank-shares-fall-7-pc-after-smbc-investment-proposal--20261231121027) | ianslive.in | n86f6ff3d74 |
 | 2026-12-31 | -2 | [Yes Bank Shares Tumble 6% Despite ₹69,928 Crore SMBC Deal, Know Why Are Investors Worried?](https://www.freepressjournal.in/business/yes-bank-shares-tumble-6-despite-69928-crore-smbc-deal-know-why-are-investors-worried) | freepressjournal.in | naaacbc2f0e |
 | 2026-12-31 | -1 | [Yes Bank's shares drop 8% after SMBC control-deal announcement](https://www.vccircle.com/yesbank-s-shares-drop-8-after-smbc-control-deal-announcement) | vccircle.com | n0fceba0e51 |
@@ -118,4 +120,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-11 | 0 | [Yes Bank case: ED attaches assets worth ₹1,413.94 crore linked to Sudhir Valia Group](https://www.thehindu.com/business/Industry/yes-bank-case-ed-attaches-assets-worth-141394-crore-linked-to-sudhir-valia-group/article71799738.ece) | The Hindu | nde4aea4265 |
 | 2026-12-11 | 0 | [Sudhir Valia: ED Provisions Attachment of ₹1,414 Crore Assets in Yes Bank Money Laundering Case, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/ed-attaches-assets-worth-1414-crore-of-suraksha-arc-in-yes-bank-money-laundering-case/136639902) | Economic Times | n2d9920807b |
 | 2026-12-11 | 0 | [ED attaches Rs 1,414-cr assets of Suraksha ARC in Yes Bank case](https://economictimes.indiatimes.com/industry/banking/finance/banking/ed-attaches-rs-1414-cr-assets-of-suraksha-arc-in-yes-bank-case/articleshow/136634390.cms) | Economic Times | n3de07f7101 |
-| 2026-12-09 | 0 | [Yes Bank ₹8,415 Crore AT1 Bonds Case: SC Defers Contempt Petition Hearing To January](https://www.freepressjournal.in/business/yes-bank-8415-crore-at1-bonds-case-sc-defers-contempt-petition-hearing-to-january) | freepressjournal.in | n4ce2e447a2 |

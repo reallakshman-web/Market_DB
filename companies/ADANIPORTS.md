@@ -6,6 +6,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 34 | 11 | 1 | 0.41 |
 | 2026-11 | 42 | 11 | 1 | 0.40 |
 | 2026-10 | 41 | 28 | 2 | 1.44 |
@@ -60,6 +61,7 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [BT Opening Bell: Sensex falls 300 pts, Nifty at 25,200; HCL Tech, Adani Ports, Bajaj Finance top losers](https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-300-pts-nifty-at-25200-hcl-tech-adani-ports-bajaj-finance-top-losers-576721-2027-01-01) | Business Today | nab9a38e2ff |
 | 2026-12-31 | 2 | [BSE, Eternal, Adani Ports among 5 Nifty winners of 2026: Will the rally run out of steam?](https://www.businesstoday.in/markets/stocks/story/bse-eternal-adani-ports-among-5-nifty-winners-of-2026-will-the-rally-run-out-of-steam-576635-2026-12-31) | Business Today | n39cbef32ad |
 | 2026-12-28 | 0 | [GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?](https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html) | Mint | n4f3a5722a7 |
 | 2026-12-20 | 1 | [Adani Ports docks into distressed assets to chart expansion course](https://www.newindianexpress.com/business/2026/Dec/20/adani-ports-docks-into-distressed-assets-to-chart-expansion-course) | newindianexpress.com | n82520a4576 |
@@ -119,4 +121,3 @@ Listed on NSE. Transport. Headlines that name it, newest first. Tone runs from -
 | 2026-11-05 | 0 | [Adani Ports to enter Europe with €2.56 billion buyout of Evos](https://www.livemint.com/companies/news/adani-ports-to-enter-europe-with-2-56-billion-buyout-of-evos-11793883536082.html) | Mint | na4ef147dfd |
 | 2026-11-05 | 0 | [Adani Ports to acquire Europe's second largest liquid storage operator Evos, add 8 European terminals](https://www.businesstoday.in/latest/corporate/story/adani-ports-to-acquire-europes-second-largest-liquid-storage-operator-evos-add-8-european-terminals-566027-2026-11-05) | Business Today | n1c196d5bce |
 | 2026-11-05 | 0 | [Adani Ports to acquire 100% stake in Netherlands-based Evos for USD 2.88 billion](https://news.webindia123.com/news/Articles/Business/20261105/4516319.html) | webindia123.com | n799cebad3e |
-| 2026-11-05 | 0 | [Adani Ports to acquire Dutch operator Evos in €1.18 billion deal](https://www.business-standard.com/companies/news/adani-ports-to-acquire-dutch-operator-evos-in-1-18-billion-deal-126110501810_1.html) | Business Standard | n7c748f3768 |

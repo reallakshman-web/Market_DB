@@ -6,6 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 0 | 1 | -0.20 |
 | 2026-11 | 1 | 0 | 0 | 0.00 |
 | 2026-10 | 1 | 0 | 1 | -1.00 |
@@ -15,6 +16,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF](https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms) | Economic Times | n953e54c896 |
 | 2026-12-31 | -1 | [Stock market in 2027: HSBC Mutual Fund's 5 big sectoral bets and 2 risks that may spoil the party](https://economictimes.indiatimes.com/mf/mf-news/stock-market-in-2027-hsbc-mutual-funds-5-big-sectoral-bets-and-2-risks-that-may-spoil-the-party/articleshow/137197986.cms) | Economic Times | na10796ef1b |
 | 2026-12-31 | 0 | [HSBC MF bets on earnings, bond income in 2027 - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece) | BusinessLine | n266f92cfeb |
 | 2026-12-17 | 0 | [Peak XV, Sequoia sell Rs 1,636 crore worth of Honasa shares; HSBC MF, Morgan Stanley, Norges Bank among buyers](https://economictimes.indiatimes.com/markets/stocks/news/peak-xv-sequoia-sell-rs-1636-crore-worth-of-honasa-shares-hsbc-mf-morgan-stanley-norges-bank-among-buyers/articleshow/136826940.cms) | Economic Times | ne2b6483b8c |

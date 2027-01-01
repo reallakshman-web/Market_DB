@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 2 | 0 | 0 | 0.00 |
 | 2026-11 | 2 | 2 | 0 | 2.00 |
 | 2026-10 | 6 | 4 | 0 | 1.33 |
@@ -22,6 +23,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Data Patterns, Radico Khaitan, Sona Comstar among top stock picks by Master Capital](https://www.businesstoday.in/markets/trending-stocks/story/data-patterns-radico-khaitan-sona-comstar-among-top-stock-picks-by-master-capital-576714-2027-01-01) | Business Today | nd7378b114a |
 | 2026-12-16 | 0 | [Avalon, Sona Comstar, Sansera, LG Electronics: 4 stocks to buy after India US trade deal](https://www.businesstoday.in/markets/stocks/story/avalon-sona-comstar-sansera-lg-electronics-4-stocks-to-buy-after-india-us-trade-deal-573579-2026-12-16) | Business Today | n234faae4a2 |
 | 2026-12-02 | 0 | [Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html) | Moneycontrol | nfabcf6c097 |
 | 2026-11-01 | 2 | [Sona Comstar expects annual investments to rise as business grows: MD](https://www.business-standard.com/companies/news/sona-comstar-expects-annual-investments-to-rise-as-business-grows-md-126110100123_1.html) | Business Standard | ne016981dcf |

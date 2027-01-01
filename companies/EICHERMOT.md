@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 22 | 7 | 2 | 0.27 |
 | 2026-11 | 53 | 16 | 3 | 0.47 |
 | 2026-10 | 11 | 2 | 0 | 0.27 |
@@ -40,6 +41,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html) | Moneycontrol | nabdaf38eeb |
 | 2026-12-24 | 0 | [Royal Enfield maker Eicher Motors invests ₹43 crore in Bounce as EV startup raises ₹225 crore: What the deal means](https://www.livemint.com/companies/news/royal-enfield-maker-eicher-motors-invests-43-crore-in-bounce-as-ev-startup-raises-225-crore-what-the-deal-means-11798113314181.html) | Mint | n4a6795ab8f |
 | 2026-12-24 | 0 | [Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece) | BusinessLine | n1cb0fcb810 |
 | 2026-12-24 | 0 | [Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html) | Mint | n881a6746f4 |
@@ -99,4 +101,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-13 | 3 | [Eicher Motors Q2 Results: Profit rises 15% YoY to Rs 1,573 crore, revenue jumps 20%](https://economictimes.indiatimes.com/markets/stocks/earnings/eicher-motors-q2-results-profit-rises-15-yoy-to-rs-1573-crore-revenue-jumps-20/articleshow/135803696.cms) | Economic Times | n926e839080 |
 | 2026-11-13 | 0 | [Royal Enfield Himalayan 750: Peak Easy - The HinduBusinessLine](https://www.thehindubusinessline.com/specials/auto-focus/royal-enfield-himalayan-750-peak-easy/article71697435.ece) | BusinessLine | n3aef05e389 |
 | 2026-11-13 | 2 | [Eicher Motors Q2 results: Net profit rises 15% to Rs 1,573 crore](https://www.moneycontrol.com/news/business/earnings/eicher-motors-q2-results-net-profit-rises-15-to-rs-1-573-crore-14079711.html) | Moneycontrol | n612d80cafe |
-| 2026-11-13 | 2 | [Eicher Motors Q2FY27 results: Net profit rises 15% to ₹1,573 crore](https://www.business-standard.com/companies/quarterly-results/eicher-motors-q2fy27-results-net-profit-rises-15-to-1-573-crore-126111301188_1.html) | Business Standard | n141a3bb193 |

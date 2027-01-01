@@ -6,6 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 7 | 0 | 0 | 0.00 |
 | 2026-11 | 33 | 5 | 8 | 0.00 |
 | 2026-10 | 26 | 5 | 8 | -0.19 |
@@ -41,6 +42,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Crude sensitive shares fall as oil surges 7%; HPCL, IndiGo, others decline up to 2%](https://www.moneycontrol.com/news/business/markets/crude-sensitive-shares-fall-as-oil-surges-7-hpcl-indigo-others-decline-up-to-2-14114927.html) | Moneycontrol | n38d7ff664a |
 | 2026-12-24 | 0 | [HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say](https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html) | Business Standard | n39b0acb38a |
 | 2026-12-21 | 0 | [Royal Enfield, HPCL partner for lubricant circularity initiative](https://www.thehindubusinessline.com/companies/royal-enfield-and-hpcl-partner-in-lubricant-circularity-initiative/article71840577.ece) | BusinessLine | n51f55bd717 |
 | 2026-12-21 | 0 | [Royal Enfield partners with HPCL to recycle used automotive lubricants](https://www.thehindubusinessline.com/companies/royal-enfield-partners-with-hpcl-to-recycle-used-automotive-lubricants/article71840434.ece) | BusinessLine | n52cd834ef7 |
@@ -100,4 +102,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-22 | -1 | [HPCL Q2 Results: Profit falls 9% to Rs 3,483 crore despite 26% sales jump as crude oil prices bite](https://www.moneycontrol.com/news/business/earnings/hpcl-q2-results-profit-falls-9-to-rs-3-483-crore-despite-26-sales-jump-as-crude-oil-prices-bite-14057867.html) | Moneycontrol | n4d1c4a1f73 |
 | 2026-10-22 | -1 | [HPCL Q2 FY27 Net Profit Falls 6.07% To ₹3,625.22 Crore; Revenue Rises 26%](https://www.freepressjournal.in/business/hpcl-q2-fy27-net-profit-falls-607-to-362522-crore-revenue-rises-26) | freepressjournal.in | n15ff9e81fb |
 | 2026-10-22 | 0 | [Q2 results today: Adani Energy, Havells, HPCL, Swiggy, 57 more on Oct 22](https://www.business-standard.com/companies/quarterly-results/q2-results-today-adani-energy-havells-hpcl-swiggy-57-more-on-oct-22-126102200533_1.html) | Business Standard | n0bd6d329a4 |
-| 2026-10-22 | 0 | [Stocks in news: Reliance Industries, Eternal, Alkem Labs, BEL, HPCL, Swiggy and GMDC](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-reliance-industries-eternal-alkem-labs-bel-hpcl-swiggy-and-gmdc/articleshow/135102947.cms) | Economic Times | n5c45819a07 |

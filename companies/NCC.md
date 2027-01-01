@@ -6,7 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 1 | 0 | 0.50 |
 | 2026-12 | 6 | 0 | 0 | 0.00 |
 | 2026-11 | 9 | 4 | 0 | 1.22 |
 | 2026-10 | 15 | 6 | 1 | 0.73 |
@@ -16,6 +16,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [Smallcap stock NCC jumps 5% after bagging orders worth Rs 1763 crore in Dec](https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stock-ncc-jumps-5-after-bagging-orders-worth-rs-1763-crore-in-dec/articleshow/137215525.cms) | Economic Times | order | n2e6522bc79 |
 | 2026-11-30 | 0 | [NCC Ltd receives order worth Rs. 448.32 crore in November 2026](https://www.equitybulls.com/news/379875/ncc-ltd-receives-order-worth-rs-448-32) | equitybulls.com | order | n0818d8201b |
 | 2026-11-30 | 3 | [NCC Bags ₹448.32 Crore Order, Buildings Division Secures November Contract](https://www.freepressjournal.in/business/ncc-bags-44832-crore-order-buildings-division-secures-november-contract) | freepressjournal.in | order | ncad75d6d51 |
 | 2026-11-01 | 3 | [NCC Limited Secures Eight Additional Orders Worth ₹1,862.45 Crore in October 2026](https://www.equitybulls.com/news/378233/ncc-limited-secures-eight-additional-orders-worth-1-862-45-crore-in-october-2026) | equitybulls.com | order | n5aa52e8c28 |
@@ -33,6 +34,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Smallcap stock NCC jumps 5% after bagging orders worth Rs 1763 crore in Dec](https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stock-ncc-jumps-5-after-bagging-orders-worth-rs-1763-crore-in-dec/articleshow/137215525.cms) | Economic Times | n2e6522bc79 |
 | 2027-01-01 | 0 | [Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html) | Moneycontrol | nd24af45b0b |
 | 2026-12-26 | 0 | [Suvendu writes to Rajnath Singh seeking NCC programmes in all Bengal schools, colleges](https://www.moneycontrol.com/news/business/suvendu-writes-to-rajnath-singh-seeking-ncc-programmes-in-all-bengal-schools-colleges-14111535.html) | Moneycontrol | n706ba33f9a |
 | 2026-12-19 | 0 | [Baramulla's Safia Sajad makes history: Becomes district's 1st woman NCC cadet selected for Republic Day Camp 2027](https://economictimes.indiatimes.com/news/new-updates/baramullas-safia-sajad-makes-history-becomes-districts-1st-woman-ncc-cadet-selected-for-republic-day-camp-2027/articleshow/136869816.cms) | Economic Times | n27a9122c11 |

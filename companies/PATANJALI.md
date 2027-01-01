@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 1 | 1 | 0.00 |
 | 2026-12 | 49 | 27 | 16 | 0.55 |
 | 2026-11 | 17 | 4 | 6 | -0.18 |
 | 2026-10 | 2 | 0 | 1 | -1.00 |
@@ -15,6 +16,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 3 | [Patanjali Foods shares rise over 3%, recover from 7.5% intraday fall ahead of board meeting on buyback](https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-rise-over-3-recover-from-7-5-intraday-fall-ahead-of-board-meeting-on-buyback-14114882.html) | Moneycontrol | payout | nad35755849 |
 | 2026-12-31 | -1 | [Patanjali Foods stock sinks 23% amid concerns over buyback](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-stock-sinks-23-amid-concerns-over-buyback/articleshow/137185792.cms) | Economic Times | payout | nc4d644e69a |
 | 2026-12-30 | -2 | [Patanjali Foods shares plunge 26% as buyback uncertainty weighs on investor sentiment](https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30) | Business Today | payout | n61b615c2b9 |
 | 2026-12-21 | 1 | [Patanjali Foods shares fall 5% as company revisits ₹965 crore buyback terms](https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html) | Business Standard | payout | ncc2410a4bd |
@@ -54,12 +56,13 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-12-04 | -2 | [Patanjali Foods' Ruchi No. 1 vanaspati batch declared unsafe in Kolkata; FSSAI issues sale ban, company plans retesting](https://timesofindia.indiatimes.com/city/delhi/patanjali-foods-ruchi-no-1-vanaspati-batch-declared-unsafe-in-kolkata-fssai-issues-sale-ban-company-plans-retesting/articleshow/136454503.cms) | Times of India | regulator | na2656d0d5c |
 | 2026-12-04 | -2 | [Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch](https://www.thehindubusinessline.com/companies/patanjali-foods-vanaspati-sample-found-unsafe-in-kolkata-fssai-bans-sale-of-one-batch/article71776927.ece) | BusinessLine | regulator | ne531378d48 |
 | 2026-11-26 | 1 | [Patanjali Foods Declares Second Interim Dividend of Rs. 1.25 Per Share for FY 2026-27](https://www.equitybulls.com/news/379695/patanjali-foods-declares-second-interim-dividend-rs-1) | equitybulls.com | payout | ne5417032d9 |
-| 2026-11-26 | 1 | [Patanjali Foods declares second interim dividend of Rs 1.25 per share; sets Dec 11 as record date](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-declares-second-interim-dividend-of-rs-1-25-per-share-sets-dec-11-as-record-date/articleshow/136190643.cms) | Economic Times | payout | n1f84f8f873 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [Patanjali Foods shares rise over 3%, recover from 7.5% intraday fall ahead of board meeting on buyback](https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-rise-over-3-recover-from-7-5-intraday-fall-ahead-of-board-meeting-on-buyback-14114882.html) | Moneycontrol | nad35755849 |
+| 2027-01-01 | -3 | [36% crash in a month! Patanjali Foods shares rebound after falling 6% today](https://www.livemint.com/market/stock-market-news/36-crash-in-a-month-patanjali-foods-shares-rebound-after-falling-6-today-should-you-buy-sell-or-hold-11798776871347.html) | Mint | n7de25673df |
 | 2026-12-31 | 0 | [Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?](https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html) | Mint | nc73ac1d0cd |
 | 2026-12-31 | -3 | [Patanjali Foods shares: ₹7,459 crore market cap wiped out as stock crashes 23% in one day](https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html) | Mint | nbba63df347 |
 | 2026-12-31 | -1 | [Patanjali Foods stock sinks 23% amid concerns over buyback](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-stock-sinks-23-amid-concerns-over-buyback/articleshow/137185792.cms) | Economic Times | nc4d644e69a |
@@ -118,5 +121,3 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 | 2026-11-14 | 3 | [Patanjali Foods Q2 revenue rises 15.55% to Rs 11,323 crore, edible oil business hits record high](https://aninews.in/news/business/patanjali-foods-q2-revenue-rises-1555-to-rs-11323-crore-edible-oil-business-hits-record-high20261114182054/) | aninews.in | n90b78c8ca8 |
 | 2026-11-14 | -2 | [Patanjali Foods Q2 FY27 results: Net profit falls 19% to ₹420 crore](https://www.business-standard.com/companies/quarterly-results/patanjali-foods-q2-fy27-results-net-profit-falls-19-to-420-crore-126111400828_1.html) | Business Standard | na730954be7 |
 | 2026-11-14 | 0 | [Patanjali Foods reports muted rural demand amid inflation, banks on wedding season and winter demand for H2 growth](https://economictimes.indiatimes.com/industry/cons-products/fmcg/patanjali-foods-reports-muted-rural-demand-amid-inflation-banks-on-wedding-season-and-winter-demand-for-h2-growth/articleshow/135829940.cms) | Economic Times | nec16e46d96 |
-| 2026-11-14 | -2 | [Patanjali Foods Q2 profit down 19% to ₹420 cr, revenue up at ₹11,406 cr](https://www.thehindubusinessline.com/companies/patanjali-foods-q2-profit-down-19-to-420-cr-revenue-up-at-11406-cr/article71701517.ece) | BusinessLine | na586428eb5 |
-| 2026-11-14 | -2 | [Patanjali Foods Q2 profit tanks 19 pc to Rs 420 crore](https://ianslive.in/patanjali-foods-q2-profit-falls-188-pc-to-rs-420-crore--20261114153411) | ianslive.in | n7bb18fcb0d |
