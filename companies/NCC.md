@@ -6,6 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 6 | 0 | 0 | 0.00 |
 | 2026-11 | 9 | 4 | 0 | 1.22 |
 | 2026-10 | 15 | 6 | 1 | 0.73 |
@@ -32,6 +33,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html) | Moneycontrol | nd24af45b0b |
 | 2026-12-26 | 0 | [Suvendu writes to Rajnath Singh seeking NCC programmes in all Bengal schools, colleges](https://www.moneycontrol.com/news/business/suvendu-writes-to-rajnath-singh-seeking-ncc-programmes-in-all-bengal-schools-colleges-14111535.html) | Moneycontrol | n706ba33f9a |
 | 2026-12-19 | 0 | [Baramulla's Safia Sajad makes history: Becomes district's 1st woman NCC cadet selected for Republic Day Camp 2027](https://economictimes.indiatimes.com/news/new-updates/baramullas-safia-sajad-makes-history-becomes-districts-1st-woman-ncc-cadet-selected-for-republic-day-camp-2027/articleshow/136869816.cms) | Economic Times | n27a9122c11 |
 | 2026-12-17 | 0 | [Jharkhand to get its own NCC directorate on December 18](https://economictimes.indiatimes.com/news/defence/jharkhand-to-get-its-own-ncc-directorate-on-december-18/articleshow/136822711.cms) | Economic Times | nc14da9f7f8 |

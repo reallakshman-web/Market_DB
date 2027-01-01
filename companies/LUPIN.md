@@ -6,6 +6,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 26 | 4 | 2 | 0.08 |
 | 2026-11 | 33 | 9 | 5 | 0.12 |
 | 2026-10 | 18 | 3 | 0 | 0.39 |
@@ -34,6 +35,7 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html) | Moneycontrol | nd24af45b0b |
 | 2026-12-24 | 1 | [Lupin's Denosumab biosimilar gets approval in Japan](https://www.thehindu.com/business/lupins-denosumab-biosimilar-gets-approval-in-japan/article71852705.ece) | The Hindu | nad28d946bb |
 | 2026-12-22 | 0 | [GIFT Nifty up 23 pts; Welspun, HCL Tech, Lupin, BEML, IIFL Finance, BoI, GESC among top stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-23-pts-welspun-hcl-tech-lupin-beml-iifl-finance-boi-gesc-among-top-stocks-in-focus-574861-2026-12-22) | Business Today | n19b9b6ee97 |
 | 2026-12-22 | 0 | [Stocks to watch, Dec 22: BEML, Lupin, Strides Pharma, Welspun Corp, Shree Renuka Sugars, GRSE, BCPL Railway, Zaggle, WeWork](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-22-beml-lupin-strides-pharma-welspun-corp-shree-renuka-sugars-grse-bcpl-railway-zaggle-wework/article71843640.ece) | BusinessLine | n0fd566da07 |
@@ -93,4 +95,3 @@ Listed on NSE. Pharma. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-03 | 3 | [Stocks to watch, Nov 3: GRSE, Dr Reddy's, Lupin, NBCC, HPCL and others bag major orders, approvals](https://www.thehindubusinessline.com/markets/buzzing-stocks-grse-dr-reddys-lupin-nbcc-hpcl-belrise-and-datakosa-in-focus/article71659200.ece) | BusinessLine | n138dc32c62 |
 | 2026-11-03 | 0 | [Stocks to Watch Today: Lupin, NBCC, ITC, NALCO, KEC International, GSFC, Trident, Marico, Akums Drugs, Granules, SFC Environmental, BLS Polymers in focus on 3 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-lupin-nbcc-itc-nalco-kec-international-gsfc-trident-marico-akums-drugs-granules-sfc-environmental-bls-polymers-in-focus-on-3-november-14066829.html) | Moneycontrol | n1f09ad6990 |
 | 2026-11-02 | 1 | [Lupin Receives U.S. FDA Approval for Amifampridine Tablets](https://www.equitybulls.com/news/378329/lupin-receives-u-s-fda-approval-for-amifampridine-tablets) | equitybulls.com | ne26737d882 |
-| 2026-10-27 | 0 | [Lupin's global ambitions rest on innovation and specialty medicines](https://www.businesstoday.in/magazine/profile/story/lupins-global-ambitions-rest-on-innovation-and-specialty-medicines-564100-2026-10-27) | Business Today | nf487c480fc |

@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 64 | 2 | 32 | -1.14 |
 | 2026-11 | 55 | 18 | 6 | 0.40 |
 | 2026-10 | 75 | 19 | 23 | -0.32 |
@@ -60,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html) | Mint | na4fbae75b6 |
 | 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
 | 2026-12-28 | 0 | [SBI, BOB, PNB shares: 49% FPI limit hike may unlock passive inflows, says Jefferies](https://www.businesstoday.in/markets/stocks/story/sbi-bob-pnb-shares-49-fpi-limit-hike-may-unlock-passive-inflows-says-jefferies-575960-2026-12-28) | Business Today | n85fc113b97 |
 | 2026-12-27 | 0 | [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares](https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html) | Mint | n6b255f7bef |
@@ -119,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-05 | 0 | [NIA files first chargesheet against 5 in PNB fake currency notes case](https://www.moneycontrol.com/news/business/nia-files-first-chargesheet-against-5-in-pnb-fake-currency-notes-case-14096578.html) | Moneycontrol | n80c882d17f |
 | 2026-12-04 | 0 | [Ind-Ra affirms rating of PNB Gilts Ltd](https://www.equitybulls.com/news/380118/ind-ra-affirms-rating-pnb-gilts-ltd) | equitybulls.com | n8a7ffed557 |
 | 2026-12-03 | 0 | [Consumer Commission Orders PNB to Refund or Deliver Auctioned Property Within 2 Months, ETRealty](https://realty.economictimes.indiatimes.com/news/regulatory/consumer-commission-orders-pnb-to-hand-over-auctioned-property-or-give-refund-with-interest/136405429) | Economic Times | n08ee439b87 |
-| 2026-12-03 | -2 | [DCB, South Indian, KVB, CUB, PNB, Central Bank shares tumble ahead of RBI policy](https://www.businesstoday.in/markets/stocks/story/dcb-south-indian-kvb-cub-pnb-central-bank-shares-tumble-ahead-of-rbi-policy-571008-2026-12-03) | Business Today | na080fab9ff |

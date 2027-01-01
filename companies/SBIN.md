@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 172 | 26 | 18 | 0.04 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
@@ -60,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html) | Mint | na4fbae75b6 |
 | 2026-12-31 | 0 | [Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down](https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down) | newindianexpress.com | n8907f9a3ef |
 | 2026-12-31 | 0 | [ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages](https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm) | rediff.com | n98364099ac |
 | 2026-12-31 | 0 | [SBI's Digital Banking Faces Year-End Turbulence, Customers Flag Login Failures & Transaction Glitches](https://www.freepressjournal.in/business/sbis-digital-banking-faces-year-end-turbulence-customers-flag-login-failures-transaction-glitches) | freepressjournal.in | nd0ce507dd9 |
@@ -119,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-21 | 0 | [Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra](https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html) | Mint | n986f67df6f |
 | 2026-12-21 | -3 | [PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers](https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-crash-up-to-6-5-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers-14108468.html) | Moneycontrol | n379f72fb3a |
 | 2026-12-21 | 0 | [SBI plans to discontinue YONO Lite: How users can migrate to YONO](https://www.business-standard.com/finance/personal-finance/sbi-plans-to-discontinue-yono-lite-how-users-can-migrate-to-yono-126122100229_1.html) | Business Standard | n37ad63735b |
-| 2026-12-21 | 0 | [Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar](https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html) | Mint | n05c9a252d6 |

@@ -6,6 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 112 | 21 | 2 | 0.38 |
 | 2026-11 | 43 | 23 | 2 | 1.14 |
 | 2026-10 | 76 | 43 | 1 | 1.29 |
@@ -60,6 +61,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Adani Power's ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors](https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html) | Mint | n7b0e8a2c4b |
 | 2026-12-31 | 1 | [How SN Subrahmanyan grew L&T's overseas order book fivefold in five years](https://www.moneycontrol.com/news/business/how-sn-subrahmanyan-grew-l-t-s-overseas-order-book-fivefold-in-five-years-14114528.html) | Moneycontrol | n10c43c9864 |
 | 2026-12-29 | 0 | [L&T's Vyoma.AI unveils LTN Compute with NVIDIA](https://www.equitybulls.com/news/381295/l-t-s-vyoma-ai-unveils-ltn-compute) | equitybulls.com | n927f5e9e29 |
 | 2026-12-29 | 0 | [How L&T And NVIDIA Are Building India's AI Computing Future](https://www.rediff.com/business/report/lt-arm-unveils-nvidia-backed-ai-platform-plans-ai-factory/20261228.htm) | rediff.com | nb8d66c56ef |
@@ -119,4 +121,3 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 | 2026-12-16 | 0 | [AM Naik, chairman emeritus of Larsen & Toubro, passes away at age of 84](https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html) | Business Standard | n682a07ed50 |
 | 2026-12-16 | 0 | [L&T's chairman emeritus AM Naik dies aged 84](https://www.moneycontrol.com/news/business/companies/l-t-s-chairman-emeritus-am-naik-dies-aged-84-14105456.html) | Moneycontrol | n9cc7bde134 |
 | 2026-12-16 | 1 | [Hope AI investments will improve profits going forward: L&T CMD](https://www.business-standard.com/industry/news/hope-ai-investments-will-improve-profits-going-forward-l-t-cmd-126121600869_1.html) | Business Standard | nf0c5aee6a9 |
-| 2026-12-16 | 0 | [Larsen & Toubro's AI Strategy: Boosting Profits And Efficiency](https://www.rediff.com/business/report/lt-cmd-hopes-ai-investments-will-improve-profits/20261216.htm) | rediff.com | n991aff6178 |

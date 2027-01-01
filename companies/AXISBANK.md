@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 83 | 11 | 9 | 0.02 |
 | 2026-11 | 38 | 12 | 6 | 0.26 |
 | 2026-10 | 65 | 21 | 8 | 0.45 |
@@ -61,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html) | Mint | n9221ba71e2 |
 | 2027-01-01 | 0 | [Capex revival remains uneven: Axis Bank's Vijay Mulbagal - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/capex-is-back-but-it-is-not-broad-based-axis-banks-vijay-mulbagal/article71876109.ece) | BusinessLine | n6da333c6ea |
 | 2026-12-31 | 0 | [Axis Bank extends Axis Max Life listing deadline by a year to April 2028](https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms) | Economic Times | n671e9203b9 |
 | 2026-12-31 | 0 | [ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages](https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm) | rediff.com | n98364099ac |
@@ -120,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-09 | 0 | [8th Pay Commission pay hike: How a 3.833 fitment factor compares with MOFSL, Axis Bank and JPMorgan salary estimates now](https://www.livemint.com/money/personal-finance/8th-pay-commission-pay-hike-how-a-3-833-fitment-factor-compares-with-mofsl-axis-bank-and-jpmorgan-salary-estimates-now-11796808641935.html) | Mint | n6c505726af |
 | 2026-12-08 | 0 | [8th Pay Commission: Revised basic pay and fiscal impact under MOFSL, Axis Bank and JPMorgan fitment factor scenarios](https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-revised-basic-pay-under-nc-jcm-mofsl-axis-bank-and-jp-morgan-fitment-factor-assumptions-14099090.html) | Moneycontrol | nf7800fd82c |
 | 2026-12-07 | 0 | [Morgan Stanley raises Axis Bank share price target by 11% with Overweight rating. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-axis-bank-share-price-target-by-11-with-overweight-rating-heres-why/articleshow/136514076.cms) | Economic Times | n4814ad9824 |
-| 2026-12-06 | 0 | [8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29](https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html) | Mint | nbd61cf0f53 |

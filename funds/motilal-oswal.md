@@ -6,6 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 4 | 0 | 0 | 0.00 |
 | 2026-11 | 5 | 2 | 0 | 0.40 |
 
@@ -19,6 +20,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Daily Voice: Motilal Oswal MF's Ajay Khandelwal identifies 6 promising themes for 2027](https://www.moneycontrol.com/news/business/markets/daily-voice-ajay-khandelwal-of-motilal-oswal-mf-identifies-6-promising-themes-for-2027-backed-by-structural-demand-profitability-and-improving-returns-14114774.html) | Moneycontrol | nc3c26d5d89 |
 | 2026-12-23 | 0 | [Motilal Oswal MF Launches 'Motilal Oswal Nifty Energy Index Fund'](https://www.equitybulls.com/news/381103/motilal-oswal-mf-launches-motilal-oswal-nifty-energy) | equitybulls.com | n24aa9d318c |
 | 2026-12-22 | 0 | [New NFO alert! Motilal Oswal Mutual Fund launches Nifty Energy Index—Check offer period, minimum investment and more](https://www.livemint.com/money/new-nfo-alert-motilal-oswal-mutual-fund-launches-nifty-energy-index-check-offer-period-minimum-investment-and-more-11797936115086.html) | Mint | n40aee862b1 |
 | 2026-12-02 | 0 | [SoftBank arm SVF II Meerkat offloads Rs 1,882 crore Meesho stake in block deal; Motilal Oswal MF, Singapore govt among buyers](https://economictimes.indiatimes.com/markets/stocks/news/softbank-arm-svf-ii-meerkat-offloads-rs-1882-crore-meesho-stake-in-block-deal-motilal-oswal-mf-singapore-govt-among-buyers/articleshow/136382036.cms) | Economic Times | n87ddfab382 |

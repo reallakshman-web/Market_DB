@@ -30,7 +30,7 @@ Stories and average tone cover the 90 days up to 2027-01-01.
 | [LIC Mutual Fund](lic.md) | 0 | - |
 | [Mahindra Manulife Mutual Fund](mahindra-manulife.md) | 5 | 0.00 |
 | [Mirae Asset Mutual Fund](mirae-asset.md) | 41 | -0.02 |
-| [Motilal Oswal Mutual Fund](motilal-oswal.md) | 9 | 0.22 |
+| [Motilal Oswal Mutual Fund](motilal-oswal.md) | 10 | 0.20 |
 | Navi Mutual Fund | 0 | - |
 | [Nippon India Mutual Fund](nippon-india.md) | 29 | 0.07 |
 | NJ Mutual Fund | 0 | - |

@@ -6,12 +6,12 @@
 |---|---|---|
 | [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 447 | 0.13 |
 | [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 206 | 0.15 |
-| [State Bank of India (SBIN)](SBIN.md) | 553 | 0.04 |
+| [State Bank of India (SBIN)](SBIN.md) | 554 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 115 | 0.54 |
-| [Axis Bank (AXISBANK)](AXISBANK.md) | 183 | 0.22 |
+| [Axis Bank (AXISBANK)](AXISBANK.md) | 184 | 0.22 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 77 | 0.13 |
 | [Bank of Baroda (BANKBARODA)](BANKBARODA.md) | 97 | 0.07 |
-| [Punjab National Bank (PNB)](PNB.md) | 192 | -0.38 |
+| [Punjab National Bank (PNB)](PNB.md) | 193 | -0.37 |
 | [Canara Bank (CANBK)](CANBK.md) | 86 | -0.10 |
 | [Union Bank of India (UNIONBANK)](UNIONBANK.md) | 55 | 0.36 |
 | [Indian Bank (INDIANB)](INDIANB.md) | 77 | 0.21 |
@@ -214,7 +214,7 @@
 | [NTPC (NTPC)](NTPC.md) | 104 | 0.40 |
 | [Power Grid Corporation (POWERGRID)](POWERGRID.md) | 53 | 1.04 |
 | [Adani Green Energy (ADANIGREEN)](ADANIGREEN.md) | 71 | 0.23 |
-| [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 113 | 0.45 |
+| [Adani Power (ADANIPOWER)](ADANIPOWER.md) | 114 | 0.46 |
 | [Adani Energy Solutions (ADANIENSOL)](ADANIENSOL.md) | 32 | 0.81 |
 | [Adani Total Gas (ATGL)](ATGL.md) | 15 | 1.13 |
 | [Tata Power (TATAPOWER)](TATAPOWER.md) | 135 | 0.30 |
@@ -291,7 +291,7 @@
 | [Escorts Kubota (ESCORTS)](ESCORTS.md) | 20 | 0.00 |
 | [Tata Motors Passenger Vehicles (TMPV)](TMPV.md) | 227 | 0.21 |
 | [Tata Motors (commercial vehicles) (TMCV)](TMCV.md) | 213 | 0.23 |
-| [Ola Electric (OLAELEC)](OLAELEC.md) | 115 | -0.02 |
+| [Ola Electric (OLAELEC)](OLAELEC.md) | 116 | -0.02 |
 | [Hyundai Motor India (HYUNDAI)](HYUNDAI.md) | 183 | 0.15 |
 | [Ather Energy (ATHERENERG)](ATHERENERG.md) | 49 | 0.86 |
 | [Belrise Industries (BELRISE)](BELRISE.md) | 12 | 0.92 |
@@ -322,7 +322,7 @@
 | [Dr Reddy's Laboratories (DRREDDY)](DRREDDY.md) | 78 | -0.01 |
 | [Cipla (CIPLA)](CIPLA.md) | 42 | -0.31 |
 | [Divi's Laboratories (DIVISLAB)](DIVISLAB.md) | 19 | 1.16 |
-| [Lupin (LUPIN)](LUPIN.md) | 77 | 0.17 |
+| [Lupin (LUPIN)](LUPIN.md) | 78 | 0.17 |
 | [Aurobindo Pharma (AUROPHARMA)](AUROPHARMA.md) | 33 | 0.18 |
 | [Torrent Pharmaceuticals (TORNTPHARM)](TORNTPHARM.md) | 12 | -0.67 |
 | [Zydus Lifesciences (ZYDUSLIFE)](ZYDUSLIFE.md) | 105 | 0.10 |
@@ -376,7 +376,7 @@
 | [Poly Medicure (POLYMED)](POLYMED.md) | 3 | 0.67 |
 | [Rainbow Children's Medicare (RAINBOW)](RAINBOW.md) | 3 | 1.33 |
 | [Thyrocare (THYROCARE)](THYROCARE.md) | 5 | 0.40 |
-| [Vijaya Diagnostic (VIJAYA)](VIJAYA.md) | 5 | 0.20 |
+| [Vijaya Diagnostic (VIJAYA)](VIJAYA.md) | 6 | 0.17 |
 | [ITC (ITC)](ITC.md) | 199 | 0.16 |
 | [Hindustan Unilever (HINDUNILVR)](HINDUNILVR.md) | 74 | 0.84 |
 | [Nestle India (NESTLEIND)](NESTLEIND.md) | 63 | 0.06 |
@@ -542,8 +542,8 @@
 | [Signature Global (SIGNATURE)](SIGNATURE.md) | 44 | 0.34 |
 | [Sobha (SOBHA)](SOBHA.md) | 17 | -0.06 |
 | [Sunteck Realty (SUNTECK)](SUNTECK.md) | 8 | 0.63 |
-| [Larsen & Toubro (LT)](LT.md) | 229 | 0.83 |
-| [Rail Vikas Nigam (RVNL)](RVNL.md) | 52 | 0.63 |
+| [Larsen & Toubro (LT)](LT.md) | 230 | 0.83 |
+| [Rail Vikas Nigam (RVNL)](RVNL.md) | 54 | 0.61 |
 | [Ircon International (IRCON)](IRCON.md) | 30 | 0.90 |
 | [NBCC India (NBCC)](NBCC.md) | 56 | 0.39 |
 | [Afcons Infrastructure (AFCONS)](AFCONS.md) | 10 | 1.10 |
@@ -555,7 +555,7 @@
 | [KEC International (KEC)](KEC.md) | 24 | 1.04 |
 | [KNR Constructions (KNRCON)](KNRCON.md) | 2 | 0.00 |
 | [Kalpataru Projects (KPIL)](KPIL.md) | 16 | 2.31 |
-| [NCC Ltd (NCC)](NCC.md) | 27 | 0.70 |
+| [NCC Ltd (NCC)](NCC.md) | 28 | 0.68 |
 | [RITES (RITES)](RITES.md) | 16 | 0.56 |
 | [Techno Electric (TECHNOE)](TECHNOE.md) | 3 | 0.00 |
 | [VA Tech Wabag (WABAG)](WABAG.md) | 9 | -0.22 |

@@ -6,6 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 20 | 13 | 0 | 0.90 |
 | 2026-11 | 19 | 8 | 2 | 0.47 |
 | 2026-10 | 14 | 2 | 0 | 0.43 |
@@ -46,6 +47,8 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen and Toubro, Cupid, Kilburn Engineering in focus on 1 January](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ion-exchange-rail-vikas-nigam-bajel-projects-viviana-power-ncc-lupin-larsen-and-toubro-cupid-kilburn-engineering-in-focus-on-1-january-14114777.html) | Moneycontrol | nd24af45b0b |
+| 2027-01-01 | 0 | [Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html) | Mint | n9221ba71e2 |
 | 2026-12-31 | 1 | [RVNL, Ircon International shares turn ex dividend today; what should investors know](https://www.businesstoday.in/markets/stocks/story/rvnl-ircon-international-shares-turn-ex-dividend-today-what-should-investors-know-576533-2026-12-31) | Business Today | n8d520039ea |
 | 2026-12-31 | 1 | [Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date](https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html) | Mint | n091363fad8 |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | n35156c037d |
