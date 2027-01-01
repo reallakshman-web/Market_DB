@@ -6,6 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 18 | 0 | 3 | -0.33 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 33 | 8 | 7 | 0.24 |
@@ -15,6 +16,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 0 | [Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak](https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html) | Mint | results | n918258d856 |
 | 2026-12-15 | 0 | [FSSAI Prosecution Against DMart: FSSAI finds DMart rice flour sample unsafe, orders prosecution, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/fssai-finds-dmart-rice-flour-sample-unsafe-orders-prosecution/136744874) | Economic Times | order | nd9654436d4 |
 | 2026-12-14 | 0 | [FSSAI Finds DMart Rice Flour Sample Unsafe, Orders Prosecution](https://www.deccanchronicle.com/nation/crime/fssai-finds-dmart-rice-flour-sample-unsafe-orders-prosecution-2013819) | deccanchronicle.com | order | n4e2976d936 |
 | 2026-11-19 | 1 | [Trent, ABFRL, DMart, ABDL, Page Industries: Q2 growth impacted by calendar shift; check targets](https://www.businesstoday.in/markets/trending-stocks/story/trent-abfrl-dmart-abdl-page-industries-q2-growth-impacted-by-calendar-shift-check-targets-568410-2026-11-19) | Business Today | results | n14ed5540cb |
@@ -42,6 +44,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak](https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html) | Mint | n918258d856 |
 | 2026-12-30 | 0 | [Avenue Supermarts Ltd opens 3 new stores at Madurai, Gadag and Udaipur](https://www.equitybulls.com/news/381394/avenue-supermarts-ltd-opens-3-new-stores-madurai) | equitybulls.com | n7506bf9bae |
 | 2026-12-30 | 0 | [Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback?](https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html) | Mint | n8aba9cbe9b |
 | 2026-12-25 | 0 | [Avenue Supermarts Ltd opens new store at Mira Road, Thane](https://www.equitybulls.com/news/381242/avenue-supermarts-ltd-opens-new-store-mira-road) | equitybulls.com | n1e614a07de |

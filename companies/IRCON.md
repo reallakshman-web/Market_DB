@@ -6,6 +6,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 3.00 |
 | 2026-12 | 15 | 11 | 0 | 1.27 |
 | 2026-11 | 3 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 4 | 0 | 0.67 |
@@ -15,6 +16,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 3 | [IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak](https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html) | Mint | order | nc7e555e92c |
 | 2026-12-31 | 1 | [RVNL, Ircon International shares turn ex dividend today; what should investors know](https://www.businesstoday.in/markets/stocks/story/rvnl-ircon-international-shares-turn-ex-dividend-today-what-should-investors-know-576533-2026-12-31) | Business Today | payout | n8d520039ea |
 | 2026-12-31 | 1 | [Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date](https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html) | Mint | payout | n091363fad8 |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | payout | n35156c037d |
@@ -40,6 +42,7 @@ Listed on NSE. Construction. Headlines that name it, newest first. Tone runs fro
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak](https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html) | Mint | nc7e555e92c |
 | 2026-12-31 | 1 | [RVNL, Ircon International shares turn ex dividend today; what should investors know](https://www.businesstoday.in/markets/stocks/story/rvnl-ircon-international-shares-turn-ex-dividend-today-what-should-investors-know-576533-2026-12-31) | Business Today | n8d520039ea |
 | 2026-12-31 | 1 | [Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date](https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html) | Mint | n091363fad8 |
 | 2026-12-29 | 1 | [PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets](https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html) | Mint | n35156c037d |

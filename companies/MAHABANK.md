@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 6 | 0 | 2 | -0.67 |
+| 2027-01 | 7 | 0 | 3 | -1.00 |
 | 2026-12 | 61 | 3 | 32 | -1.28 |
 | 2026-11 | 8 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 7 | 2 | 0.67 |
@@ -35,6 +35,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | -3 | [Bank of Maharashtra Rs 92.54 crore fraud: Crypto trail leads Pune police to possible Chinese link](https://www.moneycontrol.com/news/business/bank-of-maharashtra-rs-92-54-crore-fraud-crypto-trail-leads-pune-police-to-possible-chinese-link-14115151.html) | Moneycontrol | nde8564ba98 |
 | 2027-01-01 | -3 | [Bank of Maharashtra fraud: Cops find Chinese link; woman accused 'converted' crypto into cash](https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879831.ece) | BusinessLine | ndc4704665a |
 | 2027-01-01 | 0 | [Salary credited, balance zero? Bank of Maharashtra clears the air after New Year's Day glitch hits customers](https://www.livemint.com/industry/banking/salary-credited-balance-zero-bank-of-maharashtra-clears-the-air-after-new-year-s-day-glitch-hits-customers-11798808827129.html) | Mint | n0d77a18fe6 |
 | 2027-01-01 | 0 | [Bank of Maharashtra receives bomb threat; Amitabh Bachchan's Jalsa, Maharashtra CM's office and Assembly also named](https://www.livemint.com/news/india/bank-of-maharashtra-receives-bomb-threat-amitabh-bachchans-jalsa-maharashtra-cms-office-and-assembly-also-named-11798802167324.html) | Mint | n4cab69185b |
@@ -94,4 +95,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-16 | -1 | [Bank of Maharashtra shares tumble over 12% after Maharashtra's Rs 57,757 crore drought relief package](https://news.webindia123.com/news/Articles/Business/20261216/4533572.html) | webindia123.com | na10ba6d55e |
 | 2026-12-16 | -3 | [Bank of Maharashtra shares crash 11% after state's drought relief package; biggest fall in two-and-a-half years](https://www.moneycontrol.com/news/business/markets/bank-of-maharashtra-shares-plunge-11-5-suffer-biggest-single-day-fall-in-two-and-a-half-years-psu-banks-fall-14105085.html) | Moneycontrol | ne621c8f85a |
 | 2026-12-16 | -2 | [Bank of Maharashtra shares tumble 12% after CM Fadnavis' drought relief package. What's the concern?](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-maharashtra-shares-tumble-12-after-cm-fadnavis-drought-relief-package-whats-the-concern/articleshow/136778859.cms) | Economic Times | n6ab28ecd43 |
-| 2026-12-16 | -3 | [Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?](https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html) | Mint | nd46a0fdd63 |

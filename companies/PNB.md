@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 1 | 0 | 0.50 |
+| 2027-01 | 4 | 1 | 1 | -0.50 |
 | 2026-12 | 64 | 2 | 32 | -1.14 |
 | 2026-11 | 55 | 18 | 6 | 0.40 |
 | 2026-10 | 75 | 19 | 23 | -0.32 |
@@ -16,6 +16,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | -3 | [PNB Fraud Case: Mumbai Court Terminates Fugitive Economic Offender Proceedings Against Nirav Modi's Close Associate Sandeep Mistry](https://www.freepressjournal.in/mumbai/pnb-fraud-case-mumbai-court-terminates-fugitive-economic-offender-proceedings-against-nirav-modis-close-associate-sandeep-mistry) | freepressjournal.in | regulator | n388ac5e0b2 |
 | 2026-12-24 | -3 | [Who is Purvi Modi? Nirav Modi's sister gets pardon, turns CBI approver in 2 PNB fraud cases](https://www.livemint.com/news/india/who-is-purvi-modi-nirav-modi-s-sister-gets-pardon-turns-cbi-approver-in-2-pnb-fraud-cases-11798117155526.html) | Mint | regulator | n8c010b8da4 |
 | 2026-12-24 | -3 | [Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers](https://www.livemint.com/news/india/nirav-modis-sister-purvi-gets-pardon-in-pnb-fraud-cases-what-she-told-cbi-about-overseas-transactions-fund-transfers-11798080618408.html) | Mint | regulator | nba9ba2abfa |
 | 2026-12-23 | -3 | [PNB Fraud Case: Mumbai Special CBI Court Grants Pardon To Nirav Modi's Sister Purvi Modi In ₹23,780 Crore Scam, Allows Her To Turn Approver](https://www.freepressjournal.in/mumbai/pnb-fraud-case-mumbai-special-cbi-court-grants-pardon-to-nirav-modis-sister-purvi-modi-in-23780-crore-scam-allows-her-to-turn-approver) | freepressjournal.in | regulator | nf99e31856c |
@@ -55,12 +56,13 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-31 | -3 | [CBI books PNB staffer for Rs 10-cr fraud at Greater Noida branch](https://dailypioneer.com/delhi/cbi-books-pnb-staffer-for-rs-10-cr-fraud-at-greater-noida-branch) | dailypioneer.com | regulator | nd165588b1e |
 | 2026-10-29 | -3 | [PNB suspends 12 employees, files CBI case over alleged bank fraud involving ₹10 crore](https://economictimes.indiatimes.com/industry/banking/finance/banking/pnb-suspends-12-employees-files-cbi-case-over-alleged-bank-fraud-involving-10-crore/articleshow/135317397.cms) | Economic Times | regulator | nde12cfc730 |
 | 2026-10-29 | 2 | [Punjab National Bank shares gain 2% as Q2 net profit climbs 13%](https://www.businesstoday.in/markets/stocks/story/punjab-national-bank-shares-gain-2-as-q2-net-profit-climbs-13-564442-2026-10-29) | Business Today | results | n154f309ee4 |
-| 2026-10-20 | -3 | [PNB Fraud Case: Special CBI Court Rejects Plea To Cancel NBW Against Nirav Modi's Close Aide Mihir Bhansali After 7 Years Of Absence](https://www.freepressjournal.in/mumbai/pnb-fraud-case-special-cbi-court-rejects-plea-to-cancel-nbw-against-nirav-modis-close-aide-mihir-bhansali-after-7-years-of-absence) | freepressjournal.in | regulator | n6ddfe3c34e |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Canara, PNB global business up 16.3% and 13.6% in Q3FY27 - The HinduBusinessLine](https://www.thehindubusinessline.com/money-and-banking/canara-pnb-global-business-up-163-and-136-in-q3fy27/article71880935.ece) | BusinessLine | n1cf314f848 |
+| 2027-01-01 | -3 | [PNB Fraud Case: Mumbai Court Terminates Fugitive Economic Offender Proceedings Against Nirav Modi's Close Associate Sandeep Mistry](https://www.freepressjournal.in/mumbai/pnb-fraud-case-mumbai-court-terminates-fugitive-economic-offender-proceedings-against-nirav-modis-close-associate-sandeep-mistry) | freepressjournal.in | n388ac5e0b2 |
 | 2027-01-01 | 1 | [PNB Raises Lending Rates By 20 Basis Points, Borrowers Face Higher Interest Costs From January 1](https://www.freepressjournal.in/business/pnb-raises-lending-rates-by-20-basis-points-borrowers-face-higher-interest-costs-from-january-1) | freepressjournal.in | n2dd2bb02fa |
 | 2027-01-01 | 0 | [Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html) | Mint | na4fbae75b6 |
 | 2026-12-29 | 0 | [SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike](https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html) | Mint | ncf706545b5 |
@@ -119,5 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-06 | 0 | [PNB ordered to refund ₹74.5 lakh with interest if it fails to hand over auctioned property to successful bidder—Details](https://www.livemint.com/money/pnb-ordered-to-refund-74-5-lakh-with-interest-if-it-fails-to-hand-over-auctioned-property-to-successful-bidderdetails-11796559426397.html) | Mint | n14023be3c6 |
 | 2026-12-06 | 0 | [Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?](https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-icici-axis-pnb-branches-across-india-closed-for-the-weekend-on-sunday-6-december-11796521254793.html) | Mint | na2ff90367f |
 | 2026-12-05 | 0 | [Punjab National Bank Raises RLLR to 8.85% From December 5, 2026](https://www.equitybulls.com/news/380180/punjab-national-bank-raises-rllr-8-85-december) | equitybulls.com | n44ba6f80ef |
-| 2026-12-05 | 0 | [NIA files first chargesheet against 5 in PNB fake currency notes case](https://www.moneycontrol.com/news/business/nia-files-first-chargesheet-against-5-in-pnb-fake-currency-notes-case-14096578.html) | Moneycontrol | n80c882d17f |
-| 2026-12-04 | 0 | [Ind-Ra affirms rating of PNB Gilts Ltd](https://www.equitybulls.com/news/380118/ind-ra-affirms-rating-pnb-gilts-ltd) | equitybulls.com | n8a7ffed557 |

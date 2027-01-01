@@ -6,6 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 1 | -1.50 |
 | 2026-12 | 97 | 14 | 10 | 0.11 |
 | 2026-11 | 248 | 43 | 58 | -0.15 |
 | 2026-10 | 30 | 8 | 2 | 0.23 |
@@ -15,6 +16,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 0 | [Tata Steel has a 2030 problem: Why its CEO is worried about iron ore supply](https://www.moneycontrol.com/news/business/tata-steel-has-a-2030-problem-why-its-ceo-is-worried-about-iron-ore-supply-14115139.html) | Moneycontrol | management | n1ad1841f15 |
 | 2026-12-27 | 0 | [Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself](https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html) | Mint | deal, regulator | n6b6922291b |
 | 2026-12-25 | 0 | [Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake](https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html) | Mint | deal | n870f23e592 |
 | 2026-12-18 | 3 | [Devson Catalyst Secures Repeat Orders from Tata Steel Limited and Maiden Pilot Order from JSW Steel](https://www.equitybulls.com/news/380878/devson-catalyst-secures-repeat-orders-tata-steel-limited) | equitybulls.com | order | n40f305b064 |
@@ -54,12 +56,13 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-01 | 1 | [Steel prices hover near four-year highs, margins improve; why Nomura remains bullish on Tata Steel, JSW Steel and Jindal Steel](https://www.moneycontrol.com/news/business/stocks/steel-prices-hover-near-four-year-highs-margins-improve-why-nomura-remains-bullish-on-tata-steel-jsw-steel-and-jindal-steel-14092530.html) | Moneycontrol | results | n8b6fd6519a |
 | 2026-12-01 | -1 | [Tata Steel, APL Apollo may restructure deal amid debt, RPT concerns](https://www.business-standard.com/companies/news/tata-steel-apl-apollo-may-restructure-deal-amid-debt-rpt-concerns-126113001196_1.html) | Business Standard | capital | n7f4e203f97 |
 | 2026-11-30 | -2 | ['APL Apollo deal is earnings dilutive': HSBC downgrades Tata Steel to 'Hold', slashes target price by 29%](https://www.moneycontrol.com/news/business/markets/apl-apollo-deal-is-earnings-dilutive-hsbc-downgrades-tata-steel-to-hold-target-price-slashed-by-29-14091740.html) | Moneycontrol | results, target | n13c8f4c3d7 |
-| 2026-11-30 | -1 | [Tata Steel, APL Apollo explain deal to SEBI; transaction likely to be restructured to address concerns](https://www.moneycontrol.com/news/business/markets/tata-steel-apl-apollo-explain-deal-to-sebi-transaction-likely-to-be-restructured-to-address-concerns-14091729.html) | Moneycontrol | regulator | n2f5be85c68 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -3 | [Tata Steel flags iron ore supply challenge after 2030, warns global uncertainty could weigh on India](https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms) | Economic Times | n0d22018ea1 |
+| 2027-01-01 | 0 | [Tata Steel has a 2030 problem: Why its CEO is worried about iron ore supply](https://www.moneycontrol.com/news/business/tata-steel-has-a-2030-problem-why-its-ceo-is-worried-about-iron-ore-supply-14115139.html) | Moneycontrol | n1ad1841f15 |
 | 2026-12-31 | 0 | [SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss](https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html) | Mint | n66d85165ec |
 | 2026-12-30 | 0 | [Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html) | Mint | nb6b91f68bb |
 | 2026-12-29 | 0 | [Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29) | Business Today | na55a871e07 |
@@ -118,5 +121,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-02 | 0 | [SEBI had no issues with Tata Steel's side of APL Apollo deal: TV Narendran](https://www.moneycontrol.com/news/business/sebi-had-no-issues-with-tata-steel-s-side-of-apl-apollo-deal-tv-narendran-14093900.html) | Moneycontrol | n4c70f594fa |
 | 2026-12-02 | 0 | [Sanjay Gupta won't tender stake in Tata Steel open offer, APL Apollo admits mistake in earlier deal structure](https://www.moneycontrol.com/news/business/markets/sanjay-gupta-won-t-tender-stake-in-tata-steel-open-offer-apl-apollo-admits-mistake-in-earlier-deal-structure-14093972.html) | Moneycontrol | n217c10be84 |
 | 2026-12-02 | 1 | [Brokerages turn positive on APL Apollo after Tata Steel recasts deal](https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html) | Business Standard | n6c3a001e00 |
-| 2026-12-02 | 0 | [Tata Steel Cancels Rs 28,000 Crore Business Transfer Deal With APL Apollo After Investor Backlash](https://trak.in/stories/tata-steel-cancels-rs-28000-crore-business-transfer-deal-with-apl-apollo-after-investor-backlash/) | trak.in | na85887b75a |
-| 2026-12-02 | 0 | ['Our intent was to do the right thing…': Tata Steel CFO Koushik Chatterjee on why the APL Apollo Tubes deal was revisited](https://www.businesstoday.in/latest/corporate/story/our-intent-was-to-do-the-right-thing-tata-steel-cfo-koushik-chatterjee-on-why-the-apl-apollo-tubes-deal-was-revisited-570681-2026-12-02) | Business Today | ne567329f45 |

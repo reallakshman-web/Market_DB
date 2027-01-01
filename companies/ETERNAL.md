@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 1 | -0.50 |
+| 2027-01 | 3 | 0 | 1 | -0.33 |
 | 2026-12 | 63 | 20 | 2 | 0.65 |
 | 2026-11 | 92 | 11 | 1 | 0.23 |
 | 2026-10 | 143 | 38 | 13 | 0.31 |
@@ -61,6 +61,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal](https://www.livemint.com/companies/people/who-is-surobhi-das-iim-graduate-and-former-zomato-employee-building-aircraft-with-deepinder-goyal-11798810140091.html) | Mint | n34aed84cd8 |
 | 2027-01-01 | 0 | [New Year's Eve 2027: Eternal Logs 11 Million Orders, Rs 635 Crore NOV Amid Record Food and Quick Commerce Demand](https://dailypioneer.com/business/new-years-eve-sees-record-demand-for-food-quick-commerce-eternal-logs-11-million-orders) | dailypioneer.com | n7bd1a7c225 |
 | 2027-01-01 | -1 | [Zomato and Blinkit's December 31 orders crossed ₹635 crore, yet fell short of Dhanteras sales](https://www.hindustantimes.com/trending/zomato-and-blinkit-s-december-31-orders-crossed-635-crore-yet-fell-short-of-dhanteras-sales-101798797910616.html) | Hindustan Times | n1a47068c9d |
 | 2026-12-31 | 0 | [Eternal Faces ₹44.48 Crore GST Demand From Two States, Zomato Parent Plans Legal Challenge](https://www.freepressjournal.in/business/eternal-faces-4448-crore-gst-demand-from-two-states-zomato-parent-plans-legal-challenge) | freepressjournal.in | n19c7238ee7 |
@@ -120,4 +121,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-03 | 0 | [Eternal shares: Jefferies says AI ventures can offer asymmetric upside; stock up 32% in 2026](https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03) | Business Today | n9f01899ac8 |
 | 2026-12-03 | 0 | [Deepinder Goyal opens Ether, AI platform built by 'rogue' Zomato engineers](https://www.business-standard.com/technology/artificial-intelligence/deepinder-goyal-opens-ether-ai-platform-built-by-rogue-zomato-engineers-126120201468_1.html) | Business Standard | nd33bf32c7b |
 | 2026-12-03 | 0 | [Eternal opens its internally developed enterprise AI platform Ether to external companies](https://news.webindia123.com/news/Articles/Business/20261202/4527561.html) | webindia123.com | n30c68746f5 |
-| 2026-12-03 | 0 | [Eternal Opens Ether, Its Enterprise AI Building Platform, to Businesses](https://www.equitybulls.com/news/380023/eternal-opens-ether-enterprise-ai-building-platform) | equitybulls.com | n48a4e704ce |

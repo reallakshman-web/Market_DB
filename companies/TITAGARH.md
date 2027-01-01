@@ -6,6 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 5 | 1 | 0 | 0.60 |
 | 2026-11 | 13 | 6 | 2 | 1.08 |
 | 2026-10 | 4 | 2 | 0 | 1.00 |
@@ -27,6 +28,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu](https://www.thehindubusinessline.com/companies/ramkrishna-titagarh-rail-wheels-commences-production-at-forged-wheel-unit-in-tamil-nadu/article71881213.ece) | BusinessLine | n00dd652cce |
 | 2026-12-21 | 0 | [Stocks to Watch Today: Alembic Pharma, Aurobindo, IndusInd Bank, RailTel, LCC Projects, Diamond Power, Titagarh Rail, Belrise Industries in focus on 21 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-alembic-pharma-aurobindo-indusind-bank-railtel-lcc-projects-diamond-power-titagarh-rail-belrise-industries-in-focus-on-21-december-14108007.html) | Moneycontrol | n8f1c504bed |
 | 2026-12-18 | 0 | [Hon'ble Raksha Mantri Hands Over Licensing Agreement for Transfer of Technology of Type P Metal Canister to Titagarh](https://www.equitybulls.com/news/380911/hon-ble-raksha-mantri-hands-over-licensing-agreement) | equitybulls.com | nf43457b8b4 |
 | 2026-12-18 | 0 | [Titagarh Achieves Back-to-Back Commissioning Milestones with DSC A22 Joining the Indian Navy](https://www.equitybulls.com/news/380915/titagarh-achieves-back-back-commissioning-milestones-dsc) | equitybulls.com | n8a4c9ea794 |

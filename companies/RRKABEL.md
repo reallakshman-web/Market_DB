@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 2.00 |
+| 2027-01 | 2 | 2 | 0 | 1.50 |
 | 2026-12 | 9 | 4 | 1 | 0.44 |
 | 2026-11 | 2 | 1 | 1 | 0.00 |
 | 2026-10 | 3 | 1 | 1 | 0.00 |
@@ -15,6 +15,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-02 | 1 | [Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump's 15% copper tariff sends prices soaring](https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html) | Mint | results | n460c9cae4a |
 | 2026-12-31 | 2 | [RR Kabel shares rally 5% after Trump's tariff order- Can copper rally revive the stock after 37% slump in 3 months?](https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html) | Mint | order | nd119ee94cf |
 | 2026-12-25 | -1 | [RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price](https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html) | Mint | target | n24218f270b |
 | 2026-10-28 | 1 | [R R Kabel Reports 52% Q2 Revenue Growth; PAT Rises 55% to ₹1,806 Million](https://www.equitybulls.com/news/377995/r-r-kabel-reports-52-q2-revenue-growth-pat-rises-55-to-1-806-million) | equitybulls.com | results | nd0e3809010 |
@@ -23,6 +24,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 1 | [Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump's 15% copper tariff sends prices soaring](https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html) | Mint | n460c9cae4a |
 | 2027-01-01 | 2 | [Copper rally: Price hikes coming? How it will impact Polycab, Havells, RR Kabel](https://www.businesstoday.in/markets/stocks/story/copper-rally-price-hikes-coming-how-it-will-impact-polycab-havells-rr-kabel-576724-2027-01-01) | Business Today | na94c6b468d |
 | 2026-12-31 | 2 | [RR Kabel shares rally 5% after Trump's tariff order- Can copper rally revive the stock after 37% slump in 3 months?](https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html) | Mint | nd119ee94cf |
 | 2026-12-31 | 0 | [Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL](https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html) | Mint | n41fe4c8d5d |

@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 7 | 5 | 0 | 0.86 |
+| 2027-01 | 8 | 6 | 0 | 0.88 |
 | 2026-12 | 47 | 21 | 2 | 0.70 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
@@ -61,6 +61,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Coal India's production for 9MFY27 grows 2.4% at 541.6 mt](https://www.thehindubusinessline.com/companies/coal-indias-production-for-9mfy27-grows-24-at-5416-mt/article71881020.ece) | BusinessLine | n2f3ec2b060 |
 | 2027-01-01 | 0 | [Coal India incorporates subsidiary for renewable projects in Uttar Pradesh](https://www.thehindubusinessline.com/companies/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/article71879963.ece) | BusinessLine | n5199b4826b |
 | 2027-01-01 | 1 | [Coal India December production rises 8.6%, supplies hit record 76.6 MT](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt/articleshow/137223390.cms) | Economic Times | n4339332c8e |
 | 2027-01-01 | 1 | [Coal India output rises 9% to 82.2 MT in December](https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece) | The Hindu | n5727bb7faf |
@@ -120,4 +121,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-30 | 3 | [BEML Wins ₹320 Crore Coal India Order, Mining Dumper Deal Includes Maintenance](https://www.freepressjournal.in/business/beml-wins-320-crore-coal-india-order-mining-dumper-deal-includes-maintenance) | freepressjournal.in | n4687868371 |
 | 2026-11-30 | 1 | [BEML shares rise 4% as Coal India awards Rs 320 crore order for mining dumpers](https://www.businesstoday.in/markets/stocks/story/beml-stock-coal-india-awards-rs-320-crore-order-for-mining-dumpers-570242-2026-11-30) | Business Today | ndf34758fb3 |
 | 2026-11-30 | 0 | [Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal](https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html) | Mint | n15a8c99611 |
-| 2026-11-27 | 1 | [Government achieves 44% of FY27 CPSE dividend target, Coal India leads payouts](https://www.rediff.com/business/report/government-achieves-44-of-fy27-cpse-dividend-target-coal-india-leads-payouts/20261127.htm) | rediff.com | neeb62494d7 |

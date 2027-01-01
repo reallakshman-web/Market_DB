@@ -1,6 +1,6 @@
 # Fund houses
 
-Stories and average tone cover the 90 days up to 2027-01-01.
+Stories and average tone cover the 90 days up to 2027-01-02.
 
 | Fund house | Stories | Tone |
 |---|---|---|

@@ -6,7 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 2.00 |
+| 2027-01 | 2 | 2 | 0 | 1.50 |
 | 2026-12 | 5 | 4 | 0 | 1.60 |
 | 2026-11 | 4 | 0 | 2 | -1.25 |
 | 2026-10 | 32 | 7 | 14 | -0.75 |
@@ -15,6 +15,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-02 | 1 | [Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump's 15% copper tariff sends prices soaring](https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html) | Mint | results | n460c9cae4a |
 | 2026-12-31 | 3 | [Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus](https://www.moneycontrol.com/news/business/markets/polycab-shares-rally-10-kei-industries-jumps-8-as-copper-prices-soar-earnings-outlook-in-focus-14114292.html) | Moneycontrol | results | n45a39fbc28 |
 | 2026-11-20 | -2 | [Polycab India faces near-term volume, margin pressure as metal prices fall](https://www.business-standard.com/companies/news/polycab-india-faces-near-term-volume-margin-pressure-as-metal-prices-fall-126112001025_1.html) | Business Standard | results | n0630915b6d |
 | 2026-10-30 | -3 | [NCLAT scraps insolvency proceedings against Polycab over ₹2.78 crore claim](https://www.livemint.com/news/nclat-scraps-insolvency-proceedings-against-polycab-over-2-78-crore-claim-11793351118535.html) | Mint | regulator | n0abc1048de |
@@ -38,6 +39,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 1 | [Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump's 15% copper tariff sends prices soaring](https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html) | Mint | n460c9cae4a |
 | 2027-01-01 | 2 | [Copper rally: Price hikes coming? How it will impact Polycab, Havells, RR Kabel](https://www.businesstoday.in/markets/stocks/story/copper-rally-price-hikes-coming-how-it-will-impact-polycab-havells-rr-kabel-576724-2027-01-01) | Business Today | na94c6b468d |
 | 2026-12-31 | 0 | [Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL](https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html) | Mint | n41fe4c8d5d |
 | 2026-12-31 | 1 | [Polycab shares jump 9% as US tariff lifts copper prices - The HinduBusinessLine](https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece) | BusinessLine | nafdb00334c |
