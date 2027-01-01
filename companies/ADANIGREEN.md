@@ -6,6 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 21 | 3 | 5 | -0.33 |
 | 2026-11 | 21 | 4 | 0 | 0.33 |
 | 2026-10 | 32 | 16 | 6 | 0.59 |
@@ -44,6 +45,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [TotalEnergies to invest Rs 1,550 crore more in Adani Green JV, partnership extended till 2031](https://www.moneycontrol.com/news/business/companies/totalenergies-to-invest-rs-1-550-crore-more-in-adani-green-jv-partnership-extended-till-2031-14114961.html) | Moneycontrol | nf1cb21a289 |
 | 2026-12-24 | 0 | [Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts](https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html) | Mint | n98af67dbbf |
 | 2026-12-22 | 0 | [Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle](https://www.thehindubusinessline.com/companies/adani-green-targets-30-gw-pumped-storage-portfolio-flags-regulatory-clearances-as-key-hurdle/article71846189.ece) | BusinessLine | nff5859f33a |
 | 2026-12-18 | 0 | [AEL, Adani Green, Adani Total Gas shares: What technical charts signal; key levels to watch](https://www.businesstoday.in/markets/stocks/story/ael-adani-green-adani-total-gas-shares-what-technical-charts-signal-key-levels-to-watch-574210-2026-12-18) | Business Today | n958a2bb917 |
@@ -103,4 +105,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-21 | 2 | [Adani Green Energy H1 EBITDA rises 41% to Rs 7,957 crore on higher renewable power sales](https://aninews.in/news/business/adani-green-energy-h1-ebitda-rises-41-to-rs-7957-crore-on-higher-renewable-power-sales20261021154851/) | aninews.in | n1be91648aa |
 | 2026-10-21 | 2 | [Adani Green Energy's EBITDA jumps 41 pc in first half this fiscal, energy sales rise 32 pc](https://ianslive.in/adani-green-energys-h1-ebitda-jumps-41-pc-energy-sales-rise-32-pc--20261021150912) | ianslive.in | na14c2d13c7 |
 | 2026-10-21 | 3 | [Adani Green Q2 Results: Profit rises 16% on higher power supply revenue](https://www.thehindubusinessline.com/companies/adani-green-q2-results-profit-rises-16-on-higher-power-supply-revenue/article71606955.ece) | BusinessLine | n94940a5cbc |
-| 2026-10-21 | 2 | [Adani Green Energy Q2 results: Net profit rises 15% to Rs Rs 673 crore; stock reacts](https://www.businesstoday.in/markets/stocks/story/adani-green-energy-q2-results-net-profit-rises-15-to-rs-rs-673-crore-stock-reacts-562820-2026-10-21) | Business Today | n93017d2d0b |

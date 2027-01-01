@@ -6,7 +6,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 1.00 |
+| 2027-01 | 2 | 1 | 0 | 0.50 |
 | 2026-12 | 3 | 1 | 0 | 0.33 |
 | 2026-11 | 4 | 0 | 0 | 0.00 |
 | 2026-10 | 13 | 6 | 0 | 0.69 |
@@ -26,6 +26,7 @@ Listed on NSE. IT. Headlines that name it, newest first. Tone runs from -3 (bad)
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [L&T Technology Services secures USD 68.62 million deal to deploy engineering intelligence across industrial operations](https://news.webindia123.com/news/Articles/Business/20270101/4539276.html) | webindia123.com | ne920887dda |
 | 2027-01-01 | 1 | [L&T Technology Services share in focus as firm wins inks five year agreement from a global player](https://www.businesstoday.in/markets/stocks/story/lt-technology-services-share-in-focus-as-firm-wins-inks-five-year-agreement-from-a-global-player-576718-2027-01-01) | Business Today | n9dea619fd1 |
 | 2026-12-15 | 0 | [L&T Technology Services Ltd secures $50 Mn cybersecurity engagement](https://www.equitybulls.com/news/380684/l-t-technology-services-ltd-secures-50-mn) | equitybulls.com | nb3d2fa8283 |
 | 2026-12-15 | 1 | [L&T Technology Services inks $50 million cybersecurity deal, shares rise 3%](https://www.businesstoday.in/markets/stocks/story/lt-technology-services-inks-50-million-cybersecurity-deal-shares-rise-573401-2026-12-15) | Business Today | n9c06c0a183 |

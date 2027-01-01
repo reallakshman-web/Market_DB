@@ -2,6 +2,20 @@
  "format": "market-db-official-v1",
  "items": [
   {
+   "id": "pib2358126",
+   "day": "2027-01-01",
+   "office": "Ministry of Finance",
+   "title": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358126&lang=1&reg=20"
+  },
+  {
+   "id": "pib2358114",
+   "day": "2027-01-01",
+   "office": "Ministry of Finance",
+   "title": "Government of India and ADB sign $200 million loan to improve road connectivity in Bihar",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358114&lang=1&reg=20"
+  },
+  {
    "id": "rbi64305",
    "day": "2026-12-31",
    "office": "Reserve Bank of India",
@@ -406,20 +420,6 @@
    "office": "Reserve Bank of India",
    "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251"
-  },
-  {
-   "id": "rbi64250",
-   "day": "2026-12-24",
-   "office": "Reserve Bank of India",
-   "title": "Government Stock - Full Auction Results",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250"
-  },
-  {
-   "id": "rbi64249",
-   "day": "2026-12-24",
-   "office": "Reserve Bank of India",
-   "title": "Government Stock - Auction Results: Cut-off",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249"
   }
  ]
 }

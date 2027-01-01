@@ -6,6 +6,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 3.00 |
 | 2026-12 | 2 | 1 | 0 | 0.50 |
 | 2026-11 | 5 | 1 | 1 | 0.00 |
 | 2026-10 | 5 | 0 | 1 | -0.40 |
@@ -27,6 +28,7 @@ Listed on NSE. Consumer goods. Headlines that name it, newest first. Tone runs f
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth](https://www.moneycontrol.com/news/business/markets/zydus-wellness-shares-rise-up-to-6-as-motilal-oswal-upbeat-on-long-term-growth-14114990.html) | Moneycontrol | neaadcbe829 |
 | 2026-12-22 | 1 | [Zydus Wellness to focus on new products, widen portfolio to drive growth: CEO Tarun Arora](https://www.moneycontrol.com/news/business/zydus-wellness-to-focus-on-new-products-widen-portfolio-to-drive-growth-ceo-tarun-arora-14109268.html) | Moneycontrol | n1ce029557f |
 | 2026-12-22 | 0 | [Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?](https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html) | Moneycontrol | ne12421ba9d |
 | 2026-11-21 | 0 | [NCLT disposes of dissolution plea for Zydus Wellness' erstwhile subsidiary Naturell India](https://www.thehindubusinessline.com/companies/nclt-disposes-of-dissolution-plea-for-zydus-wellness-erstwhile-subsidiary-naturell-india/article71727592.ece) | BusinessLine | n7852d43f71 |

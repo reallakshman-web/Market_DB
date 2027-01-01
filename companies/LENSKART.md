@@ -6,6 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 27 | 3 | 1 | 0.07 |
 | 2026-11 | 41 | 20 | 1 | 0.93 |
 | 2026-10 | 17 | 1 | 3 | -0.18 |
@@ -59,6 +60,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside](https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01) | Business Today | nb354ac6529 |
 | 2026-12-31 | 0 | [Lenskart's Japanese Honeycomb Lens technology explained: How the ₹5,000 anti-glare lenses work](https://www.livemint.com/technology/lenskarts-japanese-honeycomb-lens-technology-explained-how-the-rs-5-000-anti-glare-lenses-work-11798712523939.html) | Mint | n27579e02e6 |
 | 2026-12-30 | 0 | [NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today](https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-with-lot-size-groww-cupid-lenskart-and-others-join-nses-futures-and-options-segment-from-tod-11798598327403.html) | Mint | n8db6a2a442 |
 | 2026-12-28 | 0 | [Cupid, Groww, Lenskart to enter F&O segment from Dec 30: Check the complete list of stocks](https://www.businesstoday.in/markets/stocks/story/cupid-groww-lenskart-to-enter-fo-segment-from-dec-30-check-the-complete-list-of-stocks-575879-2026-12-28) | Business Today | nbafd040bed |
@@ -118,4 +120,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-05 | 0 | [GPU bidding norms eased; Lenskart CEO on profitability](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/gpu-bidding-norms-eased-lenskart-ceo-on-profitability/articleshow/135555615.cms) | Economic Times | n741235311c |
 | 2026-11-04 | 1 | [Lenskart Expands Ebitda Margin To 13.8% On Manufacturing Push](https://www.businessworld.in/article/lenskart-expands-ebitda-margin-to-13-8-on-manufacturing-push-632145) | businessworld.in | n84d18ff5c6 |
 | 2026-11-04 | 2 | [Lenskart net profit surges 125% to Rs 232 cr in Q2](https://timesofindia.indiatimes.com/business/india-business/lenskart-net-profit-surges-125-to-rs-232-cr-in-q2/articleshow/135545036.cms) | Times of India | n90214e0181 |
-| 2026-11-04 | 2 | [In our business, profitability also tends to improve as we grow: Lenskart's Peyush Bansal](https://economictimes.indiatimes.com/tech/startups/in-our-business-profitability-also-tends-to-improve-as-we-grow-lenskarts-peyush-bansal/articleshow/135544466.cms) | Economic Times | n8852606ac7 |

@@ -6,7 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 2.00 |
+| 2027-01 | 2 | 2 | 0 | 2.50 |
 | 2026-12 | 43 | 21 | 4 | 0.88 |
 | 2026-11 | 5 | 1 | 0 | 0.40 |
 | 2026-10 | 20 | 9 | 5 | 0.35 |
@@ -16,6 +16,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 3 | [Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-gains-marginally-as-rs-3-400-crore-buyback-opens-today-other-vedanta-demerger-stocks-rally-up-to-6-5-14115018.html) | Moneycontrol | deal, payout | nea8db6da2a |
 | 2027-01-01 | 2 | [Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7](https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece) | BusinessLine | payout | nfd5d257c2f |
 | 2026-12-31 | 2 | [Vedanta Aluminium to open Rs 3,400-crore share buyback on January 1](https://www.moneycontrol.com/news/business/companies/vedanta-aluminium-s-rs-3-400-crore-share-buyback-opens-on-january-1-here-s-what-shareholders-need-to-know-14114747.html) | Moneycontrol | payout | n54c8a2fd97 |
 | 2026-12-31 | 3 | [Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html) | Mint | payout | n19cf117abb |
@@ -55,12 +56,12 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-05 | -1 | [Vedanta Aluminium shares: CLSA sees muted medium term impact from Odisha HC order](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-shares-clsa-sees-muted-medium-term-impact-from-odisha-hc-order-559443-2026-10-05) | Business Today | order | n0bd6dd63e5 |
 | 2026-10-04 | 0 | [Best Vedanta share to buy amid Q2 results? Vedanta Power vs Hindustan Zinc vs Vedanta Aluminium vs Vedanta Oil & Gas](https://www.livemint.com/market/stock-market-news/best-vedanta-share-to-buy-amid-q2-results-vedanta-power-vs-hindustan-zinc-vs-vedanta-aluminium-vs-vedanta-oil-gas-11791089427498.html) | Mint | results | nbf4bd9c2b3 |
 | 2026-10-04 | 1 | [Vedanta Aluminium Metal Reports Record Q2 FY27 Production Driven by Smelter Expansion and Alumina Ramp-Up](https://www.equitybulls.com/category.php?id=376302) | equitybulls.com | results | n9d2f4efea4 |
-| 2026-10-02 | 1 | [Vedanta firms dividend comparison: Which firm is real king? Vedanta Iron, Vedanta Oil & Gas, or Vedanta Aluminium?](https://www.livemint.com/market/stock-market-news/vedanta-firms-dividend-comparison-which-firm-is-real-king-vedanta-iron-vedanta-oil-gas-or-vedanta-aluminium-11790935606361.html) | Mint | payout | ne1b84c554d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-gains-marginally-as-rs-3-400-crore-buyback-opens-today-other-vedanta-demerger-stocks-rally-up-to-6-5-14115018.html) | Moneycontrol | nea8db6da2a |
 | 2027-01-01 | 2 | [Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7](https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece) | BusinessLine | nfd5d257c2f |
 | 2026-12-31 | 2 | [Vedanta Aluminium to open Rs 3,400-crore share buyback on January 1](https://www.moneycontrol.com/news/business/companies/vedanta-aluminium-s-rs-3-400-crore-share-buyback-opens-on-january-1-here-s-what-shareholders-need-to-know-14114747.html) | Moneycontrol | n54c8a2fd97 |
 | 2026-12-31 | 3 | [Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html) | Mint | n19cf117abb |
@@ -120,4 +121,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-28 | 3 | [Vedanta Aluminium Q2 Results: Profit doubles to Rs 6,187 crore, revenue jumps 41%](https://economictimes.indiatimes.com/markets/stocks/earnings/vedanta-aluminium-q2-results-profit-doubles-to-rs-6187-crore-revenue-jumps-41/articleshow/135268184.cms) | Economic Times | na89e990013 |
 | 2026-10-28 | 1 | [Vedanta Aluminium Q2 results: Net profit more than doubles to Rs 5,167 crore; debt falls](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-q2-results-net-profit-more-than-doubles-to-rs-5167-crore-debt-falls-564307-2026-10-28) | Business Today | n66dc37e1ac |
 | 2026-10-23 | -3 | [Why are mid, small-caps bleeding? Indices crash up to 4% - Swiggy, Meesho, Vedanta Aluminium, MCX lose big](https://www.livemint.com/market/stock-market-news/why-are-mid-small-caps-bleeding-indices-crash-up-to-4-swiggy-meesho-vedanta-aluminium-mcx-lose-big-11792737065942.html) | Mint | n7872d98322 |
-| 2026-10-23 | -2 | [Vedanta Aluminium, NACL, Hindustan Copper, Vedanta shares slump as Nifty Metal slides over 3%](https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-nacl-hindustan-copper-vedanta-shares-slump-as-nifty-metal-slides-over-3-563214-2026-10-23) | Business Today | n2d4da2f8cf |

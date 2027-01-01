@@ -6,6 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 25 | 2 | 0 | 0.08 |
 | 2026-11 | 33 | 11 | 0 | 0.55 |
 | 2026-10 | 50 | 18 | 3 | 0.54 |
@@ -15,6 +16,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | order | nbb376033d9 |
 | 2026-12-24 | 0 | [Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power](https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html) | Mint | management | na2ffa650e8 |
 | 2026-12-13 | 0 | [Sai Urja Indo Ventures Declared L1 in Rs 24.96 Crore NTPC Facility Management Order](https://www.equitybulls.com/news/380569/sai-urja-indo-ventures-declared-l1-rs-24) | equitybulls.com | order | n82cd77fabc |
 | 2026-12-13 | 0 | [Srinibas Pradhan Constructions Ltd Receives ₹44.93 Cr Work Order for C&D Type Quarters at NTPC Mining's TLCMP Township](https://www.equitybulls.com/news/380575/srinibas-pradhan-constructions-ltd-receives-44-93-cr) | equitybulls.com | order | n7cd07c691a |
@@ -59,6 +61,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | nbb376033d9 |
 | 2026-12-31 | 0 | [IRFC signs ₹8,000-cr loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.thehindubusinessline.com/money-and-banking/irfc-signs-8000-cr-loan-agreements-with-ntpc-mining-sinnar-thermal-power/article71875069.ece) | BusinessLine | n559b1f2b22 |
 | 2026-12-31 | 0 | [IRFC stock in focus after signing ₹8,000 crore loan agreements with NTPC Mining, Sinnar Thermal Power](https://www.businesstoday.in/markets/stocks/story/irfc-stock-in-focus-after-signing-rs8000-crore-loan-agreements-with-ntpc-mining-sinnar-thermal-power-576529-2026-12-31) | Business Today | nb2f914420c |
 | 2026-12-30 | 0 | [IRFC Signs Loan Agreements Worth ₹8,000 Crore with NTPC Mining Limited and Sinnar Thermal Power Limited](https://www.equitybulls.com/news/381401/irfc-signs-loan-agreements-worth-8-000-crore) | equitybulls.com | n8142109a39 |
@@ -118,4 +121,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-02 | 0 | [Stocks to Watch Today: RIL, Maruti Suzuki, EAAA, NTPC, Affle, KIMS, NCC, Jio Platforms, Coal India, Granules, RBM Infracon, Bank of Baroda in focus on 2 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-ril-maruti-suzuki-eaaa-ntpc-affle-kims-ncc-jio-platforms-coal-india-granules-rbm-infracon-bank-of-baroda-in-focus-on-2-november-14065603.html) | Moneycontrol | n2817e3b1ba |
 | 2026-11-02 | 0 | [Stocks in news: Reliance Industries, Jio Platforms, M&M, CDSL, ITC, NTPC, IOCL and Hero MotoCorp](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-reliance-industries-jio-platforms-mm-cdsl-itc-ntpc-iocl-and-hero-motocorp/articleshow/135432220.cms) | Economic Times | n34c82f80f4 |
 | 2026-10-31 | 0 | [NTPC posts net profit of ₹7,351 Cr in Q2 FY27 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/ntpc-posts-net-profit-of-7351-cr-in-q2-fy27/article71649635.ece) | BusinessLine | nfe793a1da5 |
-| 2026-10-31 | 2 | [NTPC vs NTPC Green Energy Q2 results 2026 compared: Which PSU wins on Q2 profit, revenue, EBITDA, dividend? Details](https://www.livemint.com/market/stock-market-news/ntpc-vs-ntpc-green-energy-q2-results-2026-compared-which-psu-wins-on-q2-profit-revenue-ebitda-dividend-details-11793422791057.html) | Mint | ne2a2849379 |

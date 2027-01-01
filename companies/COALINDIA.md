@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 1 | 0 | 0.50 |
 | 2026-12 | 47 | 21 | 2 | 0.70 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
@@ -16,6 +16,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | order | nbb376033d9 |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
 | 2026-12-24 | 1 | [Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?](https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html) | Mint | payout | n571f24fd5a |
@@ -55,12 +56,12 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-15 | 0 | [Coal India's Mahanadi Coalfields IPO: Stage set for launch, price band tomorrow; GMP, allotment, listing, other details](https://www.livemint.com/market/ipo/coal-indias-mahanadi-coalfields-ipo-stage-set-for-launch-price-band-tomorrow-gmp-allotment-listing-other-details-11794731994241.html) | Mint | capital | nbc8df167a0 |
 | 2026-11-15 | 0 | [Mahanadi Coalfields IPO, Coal India Plans ₹9,500 Crore Share Sale Through 10% Stake Dilution](https://www.freepressjournal.in/business/mahanadi-coalfields-ipo-coal-india-plans-9500-crore-share-sale-through-10-stake-dilution) | freepressjournal.in | deal, capital | nb48a271c5b |
 | 2026-11-14 | 1 | [Beyond Coal India, ONGC: 10 lesser-known dividend stocks with up to 19% yield - Premco, GOCL, Accelya to D-Link](https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html) | Mint | payout | nd3c00d5fd9 |
-| 2026-11-14 | 0 | [Coal India arm Mahanadi Coalfields IPO to hit Dalal Street on November 19](https://www.moneycontrol.com/news/business/ipo/coal-india-arm-mahanadi-coalfields-ipo-to-hit-dalal-street-on-november-19-14080256.html) | Moneycontrol | capital | n3ab83f31d4 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | nbb376033d9 |
 | 2027-01-01 | 0 | [Who is Anand? Meet Mahanadi Coalfields' new Director (Technical), former Coal India executive](https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html) | Mint | nd9afc7b3a0 |
 | 2026-12-28 | 0 | [At five of seven Coal India arms, 80% of output is from private miners](https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html) | Business Standard | n4877248031 |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | na7e5650ac2 |
@@ -120,4 +121,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-27 | -1 | [Coal India unit Mahanadi Coalfields makes muted stock exchange debut](https://www.vccircle.com/coalindia-unit-mahanadi-coalfields-makes-muted-stock-exchange-debut) | vccircle.com | ne687d0ac85 |
 | 2026-11-26 | 0 | [Mahanadi Coalfield shares to list tomorrow; analysts recommend trading strategy for Coal India unit](https://www.moneycontrol.com/news/business/ipo/mahanadi-coalfield-shares-to-list-tomorrow-analysts-recommend-trading-strategy-for-coal-india-unit-14089505.html) | Moneycontrol | ne01efe0606 |
 | 2026-11-26 | 0 | [Mahanadi Coalfields to list on Nov 27: How Coal India's subsidiaries BCCL, CMPDI fared on D-Street](https://economictimes.indiatimes.com/markets/stocks/news/mahanadi-coalfields-to-list-on-nov-27-how-coal-indias-subsidiaries-bccl-cmpdi-fared-on-d-street/articleshow/136179117.cms) | Economic Times | nf8973e948c |
-| 2026-11-23 | 0 | [Coal India unit Mahanadi's IPO fully subscribed on final day, led by institutional investors](https://www.vccircle.com/coalindia-unit-mahanadi-s-ipo-fully-subscribed-on-final-day-led-by-institutional-investors) | vccircle.com | na935a5da85 |

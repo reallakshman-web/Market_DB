@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 70 | 12 | 13 | -0.07 |
 | 2026-11 | 58 | 20 | 2 | 0.57 |
 | 2026-10 | 74 | 11 | 21 | -0.24 |
@@ -60,6 +61,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Maruti Suzuki logs highest sales in 2026, domestic sales cross 20 lakh mark for first time](https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-logs-highest-sales-in-2026-domestic-sales-cross-20-lakh-mark-for-first-time-576748-2027-01-01) | Business Today | n398c045dc3 |
 | 2026-12-31 | 1 | [Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV](https://www.thehindubusinessline.com/companies/maruti-suzuki-targets-10-q4-growth-bets-on-small-cars-and-suv/article71876372.ece) | BusinessLine | n9c3dc51090 |
 | 2026-12-28 | 0 | [Maruti's strategic charge in SUVs - The HinduBusinessLine](https://www.thehindubusinessline.com/catalyst/marutis-strategic-charge-in-suvs/article71862219.ece) | BusinessLine | n1e82f27645 |
 | 2026-12-26 | 0 | [Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers](https://www.livemint.com/auto-news/maruti-e-vitara-toyota-urban-cruiser-ebella-get-discounts-of-up-to-7-lakh-check-prices-and-year-end-offers-11798212777944.html) | Mint | n175e7f1c48 |
@@ -119,4 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-02 | 0 | [Maruti Suzuki overtakes Mahindra in November SUV sales as battle for market leadership intensifies](https://www.moneycontrol.com/news/business/maruti-suzuki-overtakes-mahindra-in-november-suv-sales-as-battle-for-market-leadership-intensifies-14094086.html) | Moneycontrol | na57981da85 |
 | 2026-12-02 | 0 | [India's SUV race shifts gears as Maruti Suzuki overtakes Mahindra in November](https://economictimes.indiatimes.com/industry/auto/cars-uvs/maruti-overtakes-mahindra-in-november-suv-sales-but-the-race-is-far-from-over/articleshow/136370117.cms) | Economic Times | n513542e51a |
 | 2026-12-02 | 0 | [Maruti Overtakes Mahindra To Become India's Largest SUV Seller In Nov](https://www.freepressjournal.in/business/maruti-overtakes-mahindra-to-become-indias-largest-suv-seller-in-nov) | freepressjournal.in | n4f3f599921 |
-| 2026-12-02 | 1 | [Maruti gains ground in SUVs, TaMo rides EVs](https://timesofindia.indiatimes.com/business/india-business/maruti-gains-ground-in-suvs-tamo-rides-evs/articleshow/136351614.cms) | Times of India | na227bfbc00 |

@@ -6,6 +6,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 28 | 13 | 0 | 1.11 |
 | 2026-11 | 23 | 14 | 1 | 1.13 |
 | 2026-10 | 9 | 2 | 0 | 0.33 |
@@ -39,6 +40,7 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside](https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01) | Business Today | nb354ac6529 |
 | 2026-12-28 | 0 | [Stock to Watch, Dec 28: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA](https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece) | BusinessLine | nb5da57dd46 |
 | 2026-12-28 | 0 | [Stocks to Watch Today: Dr Reddys Labs, Anjali Labtech, Data Patterns, BEML, WeWork India, IOL Chemicals, Sterlite Technologies, Cyient DLM in focus on 28 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-dr-reddys-labs-anjali-labtech-data-patterns-beml-wework-india-iol-chemicals-sterlite-technologies-cyient-dlm-in-focus-on-28-december-14112063.html) | Moneycontrol | n562e160bc7 |
 | 2026-12-28 | 1 | [Bharat Forge, BEML, Data Patterns shares in focus after AMCA consortium wins L1 bid](https://www.businesstoday.in/markets/stocks/story/bharat-forge-beml-data-patterns-shares-in-focus-after-amca-consortium-wins-l1-bid-575820-2026-12-28) | Business Today | n08918abe94 |
@@ -98,4 +100,3 @@ Listed on NSE. Defence. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-12 | 0 | [BHEL, Cummins, HAL, Solar, BEL, Hitachi, L&T, BEML: Check fresh pric targets & Q2 previews](https://www.businesstoday.in/markets/stocks/story/bhel-cummins-hal-solar-industries-bel-hitachi-lt-ge-vernova-check-fresh-pric-targets-q2-previews-560981-2026-10-12) | Business Today | n0d5fc80087 |
 | 2026-10-09 | 0 | [BEML receives order worth Rs. 75.58 crores](https://www.equitybulls.com/category.php?id=376654) | equitybulls.com | na880c9be4e |
 | 2026-10-09 | 2 | [BEML stock in focus on Rs 76 crore order win from Southeast Asian region](https://www.businesstoday.in/markets/stocks/story/beml-stock-in-focus-on-rs-76-crore-order-win-from-southeast-asian-region-560554-2026-10-09) | Business Today | n2ddc23c982 |
-| 2026-10-02 | 0 | [From cars to mining trucks — BEML's 60-ton electric mining truck marks India's EV shift into heavy industry](https://www.livemint.com/companies/news/from-cars-to-mining-trucks-beml-s-60-ton-electric-mining-truck-marks-india-s-ev-shift-into-heavy-industry-11790952550374.html) | Mint | n3aabc43239 |

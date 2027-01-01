@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 0 | 0.00 |
+| 2027-01 | 3 | 0 | 0 | 0.00 |
 | 2026-12 | 62 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
@@ -61,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption](https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html) | Mint | nabb875eddc |
 | 2027-01-01 | 0 | [ICICI Bank restores digital banking services after technical glitch disrupts access on New Year's Eve](https://www.hindustantimes.com/business/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve-101798782549028.html) | Hindustan Times | n8fa37ce13d |
 | 2027-01-01 | 0 | [FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank](https://www.livemint.com/money/personal-finance/fd-interest-rates-2027-5-private-banks-offering-up-to-7-5-returns-on-fixed-deposits-beat-sbi-hdfc-bank-icici-bank-11798774230866.html) | Mint | n9f4143cbb1 |
 | 2026-12-31 | 0 | [ICICI Bank digital services down: How to process transactions amid outage? Check precautions, alternate ways to pay](https://www.livemint.com/money/personal-finance/icici-bank-digital-services-down-how-to-process-transactions-amid-outage-check-precautions-alternate-ways-to-pay-11798729493997.html) | Mint | neb7e39714f |
@@ -120,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-07 | 0 | [ICICI Bank To Stop SMS Alerts For Online Transactions Of ₹500 Or Less, Free Email Alerts To Continue](https://www.freepressjournal.in/business/icici-bank-to-stop-sms-alerts-for-online-transactions-of-500-or-less-free-email-alerts-to-continue) | freepressjournal.in | n3910093547 |
 | 2026-12-07 | 0 | [India a standout investment opportunity for 2027; Varun Beverages, ICICI Bank, Eternal among top picks: CLSA](https://www.businesstoday.in/markets/stocks/story/india-a-standout-investment-opportunity-for-2027-varun-beverages-icici-bank-eternal-among-top-picks-clsa-571515-2026-12-07) | Business Today | n5d24c5f29e |
 | 2026-12-04 | 0 | [HDFC Bank, ICICI Bank, other rate-sensitive stocks in focus ahead of RBI MPC decision. What to expect?](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-icici-bank-other-rate-sensitive-stocks-in-focus-ahead-of-rbi-mpc-decision-what-to-expect/articleshow/136439065.cms) | Economic Times | ne0a5c27aac |
-| 2026-12-03 | 0 | [Smallcap, midcaps may outperform; SBI, ICICI Bank, M&M, Cipla, Sterlite among Nirmal Bang's top picks](https://www.businesstoday.in/markets/trending-stocks/story/smallcap-midcaps-may-outperform-sbi-icici-bank-mm-cipla-sterlite-tech-among-nirmal-bangs-top-picks-570986-2026-12-03) | Business Today | nc92bb37b63 |

@@ -6,6 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 1.00 |
 | 2026-12 | 3 | 1 | 0 | 0.33 |
 | 2026-11 | 8 | 2 | 2 | 0.25 |
 | 2026-09 | 12 | 4 | 0 | 0.67 |
@@ -14,6 +15,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | order | nbb376033d9 |
 | 2026-12-07 | 1 | [KPI Green Energy Board Approves Rs 362 Crore Warrant Issue to Promoter Group Entity Quyosh Energia](https://www.equitybulls.com/news/380193/kpi-green-energy-board-approves-rs-362-crore) | equitybulls.com | owners | nc540d023ea |
 | 2026-12-03 | 0 | [KPI Green Energy allots 1.01 Crore shares to Promoter Group after Warrant Conversion](https://www.equitybulls.com/news/380027/kpi-green-energy-allots-1-01-crore-shares) | equitybulls.com | owners | nf9ab316fc1 |
 | 2026-11-13 | -2 | [KPI Green Energy Q2 net profit dips 21% to ₹92 cr - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/kpi-green-energy-q2-net-profit-dips-21-to-92-cr/article71697258.ece) | BusinessLine | results | n37727a7081 |
@@ -30,6 +32,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | nbb376033d9 |
 | 2026-12-09 | 0 | [Stocks in focus, Dec 9: Godrej Consumer, SpiceJet, Godrej Properties, Dhampur Bio, HUDCO, DCM Shriram, TTK Prestige, Tonbo Imaging, KPI Green Energy](https://www.thehindubusinessline.com/markets/stocks-in-focus-dec-9-godrej-consumer-spicejet-godrej-properties-dhampur-bio-hudco-dcm-shriram-ttk-prestige-tonbo-imaging-kpi-green-energy/article71793998.ece) | BusinessLine | n82918cfe05 |
 | 2026-12-07 | 1 | [KPI Green Energy Board Approves Rs 362 Crore Warrant Issue to Promoter Group Entity Quyosh Energia](https://www.equitybulls.com/news/380193/kpi-green-energy-board-approves-rs-362-crore) | equitybulls.com | nc540d023ea |
 | 2026-12-03 | 0 | [KPI Green Energy allots 1.01 Crore shares to Promoter Group after Warrant Conversion](https://www.equitybulls.com/news/380027/kpi-green-energy-allots-1-01-crore-shares) | equitybulls.com | nf9ab316fc1 |

@@ -6,6 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 1 | 0 | 2.00 |
 | 2026-12 | 14 | 10 | 0 | 1.86 |
 | 2026-11 | 4 | 3 | 0 | 1.00 |
 
@@ -29,6 +30,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 2 | [JBM Auto, Olectra Greentech shares jump up to 9% to kick off 2027. What's driving the positive sentiment towards EV stocks?](https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-olectra-greentech-shares-jump-up-to-9-to-kick-off-2027-whats-driving-the-positive-sentiment-towards-ev-stocks/articleshow/137217821.cms) | Economic Times | n730c2d3476 |
 | 2026-12-29 | 0 | [YES Bank, Cyient, Olectra Greentech: Top stocks to trade — Check key levels, targets & more](https://www.businesstoday.in/markets/trending-stocks/story/yes-bank-cyient-olectra-greentech-top-stocks-to-trade-check-key-levels-targets-more-576058-2026-12-29) | Business Today | n81d7ad5bc3 |
 | 2026-12-28 | 3 | [Olectra Greentech Shares Rally Over 8% After Subsidiary Bags Order For 700 Electric Buses From Bengaluru's BMTC](https://www.freepressjournal.in/business/olectra-greentech-shares-rally-over-8-after-subsidiary-bags-order-for-700-electric-buses-from-bengalurus-bmtc) | freepressjournal.in | naa832a9bd1 |
 | 2026-12-28 | 3 | [Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order](https://www.business-standard.com/markets/news/olectra-greentech-shares-jump-over-8-after-subsidiary-wins-700-e-bus-order-126122800154_1.html) | Business Standard | n24fe46e609 |

@@ -6,6 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 0 | 1 | -1.00 |
 | 2026-12 | 69 | 20 | 11 | 0.33 |
 | 2026-11 | 32 | 5 | 4 | 0.09 |
 | 2026-10 | 103 | 22 | 24 | -0.11 |
@@ -15,6 +16,8 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 0 | [Cake over salad! Swiggy's New Year's Eve orders reveal what Indians really ate before 2027  ](https://timesofindia.indiatimes.com/etimes/trending/cake-over-salad-swiggys-new-years-eve-orders-reveal-what-indians-really-ate-before-2027/articleshow/137218303.cms) | Times of India | order | n7cfb0bb3e7 |
+| 2027-01-01 | -2 | [Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why](https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html) | Moneycontrol | capital | n6aa5b25250 |
 | 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | regulator | n934b9c5baf |
 | 2026-12-22 | 1 | [Swiggy 2026 Report: India Orders 10.68 Crore Biryanis as Gulab Jamun Tops Dessert Charts, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/india-orders-10-68-crore-biryanis-on-swiggy-in-2026-gulab-jamun-tops-dessert-charts/136937506) | Economic Times | order | n18ad588833 |
 | 2026-12-21 | 0 | [Swiggy's most expensive order of 2026 came from a Delhi NCR customer who spent over ₹45,000 on sweets](https://www.hindustantimes.com/trending/swiggys-most-expensive-order-of-2026-came-from-a-delhi-ncr-customer-who-spent-over-45-000-on-sweets-101797851823069.html) | Hindustan Times | order | n7e2312cb65 |
@@ -53,13 +56,13 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-10-23 | -3 | [Swiggy shares crash 14%, hit 52-week low after Q2 results. Here's why Jefferies, Nomura, Bernstein cut target price](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-tumble-over-8-after-q2-results-heres-why-jefferies-nomura-bernstein-cut-target-price/articleshow/135133939.cms) | Economic Times | results, target | n2938ca6c29 |
 | 2026-10-23 | 1 | [Swiggy's Strategic Shift to Inventory Model: Anticipates 80 bps Margin Boost for Instamart, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/swiggy-to-shift-to-inventory-model-starting-q3-fy27-eyes-80-bps-instamart-margin-boost/135132060) | Economic Times | results | ne8f15ead93 |
 | 2026-10-23 | 0 | [Swiggy CEO Aims to Strengthen Business Amidst Blinkit's Competitive Edge, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/swiggy-ceo-sriharsha-majety-says-rival-blinkit-has-the-stronger-flywheel-aims-to-fix-basics-before-expanding/135132165) | Economic Times | management | ndac239a60c |
-| 2026-10-23 | 1 | [Swiggy narrows loss in Q2; eMudhra cofounder on what went wrong](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/swiggy-narrows-loss-in-q2-emudhra-cofounder-on-what-went-wrong/articleshow/135131640.cms) | Economic Times | results | n83b5fd727a |
-| 2026-10-23 | -1 | [Swiggy reports Rs 922 crore loss in Q2](https://www.newindianexpress.com/business/2026/Oct/22/swiggy-reports-rs-922-crore-loss-in-q2-2) | newindianexpress.com | results | naf1ed171ac |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Cake over salad! Swiggy's New Year's Eve orders reveal what Indians really ate before 2027  ](https://timesofindia.indiatimes.com/etimes/trending/cake-over-salad-swiggys-new-years-eve-orders-reveal-what-indians-really-ate-before-2027/articleshow/137218303.cms) | Times of India | n7cfb0bb3e7 |
+| 2027-01-01 | -2 | [Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here's why](https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html) | Moneycontrol | n6aa5b25250 |
 | 2026-12-29 | 0 | [HDFC Bank To Swiggy: Test Your Biz IQ!](https://www.rediff.com/business/report/hdfc-bank-to-swiggy-test-your-biz-iq/20261229.htm) | rediff.com | n6c6d5770a6 |
 | 2026-12-26 | 0 | [Swiggy's ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant](https://www.livemint.com/money/swiggys-17-platform-fee-costs-it-1-3-lakh-why-odisha-consumer-court-penalised-food-delivery-giant-11798304830589.html) | Mint | n934b9c5baf |
 | 2026-12-25 | 0 | [Why is Swiggy offering up to ₹1,000 in rewards for scanning red objects? How to participate in the campaign](https://www.livemint.com/news/india/why-is-swiggy-offering-up-to-1-000-in-rewards-for-scanning-red-objects-how-to-participate-in-the-campaign-11798203545274.html) | Mint | n529b08b64a |
@@ -118,5 +121,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-09 | 0 | [Instamart scaling back: Swiggy quick commerce exits 10 smaller cities and cuts 340 roles](https://www.deccanherald.com/business/companies/instamart-to-scale-back-operations-in-10-smaller-cities-4247171) | deccanherald.com | n753b8e02bb |
 | 2026-12-08 | 0 | [Swiggy Instamart plans to exit 10 smaller cities amid viability review](https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece) | BusinessLine | nc1872d8160 |
 | 2026-12-08 | 0 | [Swiggy's Instamart to shut operations in 10 tier-II, III cities days after trimming workforce](https://www.moneycontrol.com/news/business/startup/swiggy-s-instamart-to-shut-operations-in-10-tier-ii-iii-cities-days-after-trimming-workforce-14099076.html) | Moneycontrol | n99d35348ee |
-| 2026-12-08 | 0 | [Masters' Union University placements 2026: 4 students get ₹1 cr salary package offers; Swiggy, Zomato among top firms](https://www.livemint.com/companies/masters-union-university-placements-2026-4-students-get-1-cr-salary-package-offers-swiggy-zomato-among-top-firms-11796715471897.html) | Mint | n9e2fef1d01 |
-| 2026-12-04 | 0 | [Swiggy Share Price Today, Swiggy Stock Price Live NSE/BSE Updates](https://economictimes.indiatimes.com/swiggy-ltd/stocks/companyid-2232501.cms) | Economic Times | nabba2ee124 |

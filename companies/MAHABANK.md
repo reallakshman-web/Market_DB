@@ -6,6 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 61 | 3 | 32 | -1.28 |
 | 2026-11 | 8 | 1 | 1 | 0.00 |
 | 2026-10 | 12 | 7 | 2 | 0.67 |
@@ -34,6 +35,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Bank of Maharashtra says 'technical glitch' behind zero balances in Maharashtra govt employees' salary accounts](https://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-says-technical-glitch-behind-zero-balances-in-maharashtra-govt-employees-salary-accounts-14115006.html) | Moneycontrol | ne9f20f5fd9 |
 | 2026-12-29 | 1 | [Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine](https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html) | Mint | n89f915c979 |
 | 2026-12-26 | 0 | [Bank of Maharashtra's ₹92 cr cyberattack: What's Pune auto driver's connection to case? Details here](https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html) | Mint | nc091ccf0a2 |
 | 2026-12-25 | 0 | [Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html) | Mint | n67c90d5fd9 |
@@ -93,4 +95,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-07 | 0 | [Bank of Maharashtra hikes FD interest rates: Senior citizens can earn up to 7.60% on 400-day deposit; check rates of other deposits](https://economictimes.indiatimes.com/wealth/invest/bank-of-maharashtra-hikes-fd-interest-rates-senior-citizens-can-earn-up-to-7-60-on-400-day-deposit-check-rates-of-other-deposits/articleshow/136520792.cms) | Economic Times | n1c32f084b5 |
 | 2026-12-07 | -1 | [HDFC Bank, Bank of Maharashtra & CSB Bank revise FD rates; check latest returns after RBI repo rate hike](https://www.moneycontrol.com/explainers/personal-finanace/hdfc-bank-bank-of-maharashtra-csb-bank-revise-fd-rates-check-latest-returns-after-rbi-repo-rate-hike-article-14097781.html) | Moneycontrol | n6f2b517da1 |
 | 2026-12-07 | 0 | [Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%](https://www.livemint.com/money/personal-finance/bank-of-maharashtra-hikes-fd-interest-rates-by-up-to-125-bps-super-senior-citizens-to-get-76-11796575622622.html) | Mint | nf7a779be7f |
-| 2026-12-06 | 0 | [Bank of Maharashtra introduces 'FurEver' accounts for pet parents](https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-introduces-furever-accounts-for-pet-parents/article71784127.ece) | BusinessLine | n0d3e287adf |

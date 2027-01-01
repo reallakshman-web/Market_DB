@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 1.00 |
+| 2027-01 | 2 | 2 | 0 | 1.00 |
 | 2026-12 | 4 | 4 | 0 | 1.25 |
 | 2026-11 | 6 | 3 | 0 | 1.00 |
 | 2026-10 | 4 | 1 | 0 | 0.50 |
@@ -23,6 +23,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Force Motors shares rise 3% as December sales jump 27% YoY despite decline in exports](https://economictimes.indiatimes.com/markets/stocks/news/force-motors-shares-rise-3-as-december-sales-jump-27-yoy-despite-decline-in-exports/articleshow/137217697.cms) | Economic Times | na829019103 |
 | 2027-01-01 | 1 | [Hyundai, Kia, Force Motors achieve record growth in CY2026](https://www.thehindubusinessline.com/companies/hyundai-kia-force-motors-mark-record-growth-in-cy2026/article71879041.ece) | BusinessLine | neafa4eaac5 |
 | 2026-12-23 | 2 | [Force Motors Share Price: Force Motors zooms 35% in one month; stock hits new high in tepid market](https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html) | Business Standard | nd8dec6f9f1 |
 | 2026-12-01 | 1 | [Force Motors domestic wholesales rise 24% in November to 3,418 units](https://www.business-standard.com/companies/news/force-motors-domestic-wholesales-rise-24-in-november-to-3-418-units-126120100261_1.html) | Business Standard | n49d03d5fcc |

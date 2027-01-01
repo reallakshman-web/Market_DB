@@ -6,6 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 19 | 7 | 1 | 0.74 |
 | 2026-11 | 48 | 16 | 5 | 0.42 |
 | 2026-10 | 12 | 1 | 5 | -0.42 |
@@ -44,6 +45,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [Hindustan Copper vs Vedanta vs Hindalco Industries: Best copper stock to buy in new year 2027? Here's what experts say](https://www.livemint.com/market/stock-market-news/hindustan-copper-vs-vedanta-vs-hindalco-industries-best-copper-stock-to-buy-in-new-year-2027-heres-what-experts-say-11798785594779.html) | Mint | nfd3d922af2 |
 | 2026-12-31 | 3 | [Hindustan Copper Shares Surge 10%, Hindalco Gains 5% As Donald Trump Announces 15% Tariff On Refined Copper Imports](https://www.freepressjournal.in/business/hindustan-copper-shares-surge-10-hindalco-gains-5-as-donald-trump-announces-15-tariff-on-refined-copper-imports) | freepressjournal.in | nb05a4b3fce |
 | 2026-12-31 | 3 | [Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump's tariffs send copper prices soaring](https://www.moneycontrol.com/news/business/markets/hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring-14114285.html) | Moneycontrol | n0b9ae4247c |
 | 2026-12-31 | 0 | [Markets open higher; Hindalco gains, UltraTech Cement falls](https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece) | BusinessLine | nca07ba4b8c |
@@ -103,4 +105,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-06 | 0 | [Hindalco sees consolidated debt peak at ₹80,000 crore, targets Novelis leverage at 2.5x by FY31](https://www.thehindubusinessline.com/companies/hindalco-sees-consolidated-debt-peak-at-80000-crore-targets-novelis-leverage-at-25x-by-fy31/article71674345.ece) | BusinessLine | n39050fb740 |
 | 2026-11-06 | 0 | [Hindalco Reports Q2 FY27 results](https://www.equitybulls.com/news/378666/hindalco-reports-q2-fy27-results-record-results-driven-by-india-business-perform) | equitybulls.com | nccc0f63a66 |
 | 2026-11-06 | 1 | [Hindalco flags coal supply constraints, sees 5% rise in aluminium costs](https://www.business-standard.com/companies/news/hindalco-flags-coal-supply-constraints-sees-5-rise-in-aluminium-costs-126110601675_1.html) | Business Standard | n4aef14b261 |
-| 2026-11-06 | 3 | [Hindalco beats Q2 estimates as strong metal prices offset rising input costs](https://www.livemint.com/companies/company-results/hindalco-beats-q2-estimates-as-strong-metal-prices-offset-rising-input-costs-11793962947194.html) | Mint | nc9577c1363 |

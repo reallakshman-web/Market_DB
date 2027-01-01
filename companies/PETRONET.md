@@ -6,6 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 9 | 0 | 2 | -0.22 |
 | 2026-11 | 12 | 5 | 0 | 0.75 |
 | 2026-10 | 6 | 0 | 0 | 0.00 |
@@ -31,6 +32,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL](https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html) | Moneycontrol | n0ddeed5e73 |
 | 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
 | 2026-12-31 | 0 | [No communication from Qatar Energy on LNG supply from January: Petronet LNG](https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece) | BusinessLine | n28b7f05669 |
 | 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |

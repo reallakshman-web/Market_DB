@@ -6,6 +6,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 1 | 0 | 1.50 |
 | 2026-12 | 57 | 13 | 6 | 0.18 |
 | 2026-11 | 51 | 10 | 11 | 0.00 |
 | 2026-10 | 109 | 53 | 7 | 0.66 |
@@ -15,6 +16,7 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 3 | [Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-gains-marginally-as-rs-3-400-crore-buyback-opens-today-other-vedanta-demerger-stocks-rally-up-to-6-5-14115018.html) | Moneycontrol | deal, payout | nea8db6da2a |
 | 2026-12-31 | 1 | [Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html) | Mint | results | nd54298e209 |
 | 2026-12-31 | 0 | [Vedanta targets $50 billion revenue and $20 billion profit in two years](https://dailypioneer.com/india/vedanta-targets-50-billion-revenue-and-20-billion-profit-in-two-years) | dailypioneer.com | results | n1d65f84aea |
 | 2026-12-29 | 0 | [Two Vedanta Group companies announce CFO resignations - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/two-vedanta-group-companies-announce-cfo-resignations/article71869382.ece) | BusinessLine | management | n7a75147064 |
@@ -54,12 +56,13 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-30 | 0 | [Vedanta Oil & Gas posts net profit of ₹746 cr in Q2 FY27 - The HinduBusinessLine](https://www.thehindubusinessline.com/companies/vedanta-oil-gas-posts-net-profit-of-746-cr-in-q2-fy27/article71641356.ece) | BusinessLine | results | n5b99be4e23 |
 | 2026-10-30 | 1 | [Vedanta's metals and oil businesses post strong Q2, steel and power lag](https://www.livemint.com/companies/vedantas-metals-and-oil-businesses-post-strong-q2-steel-and-power-lag-11793283371470.html) | Mint | results | neb56cacc44 |
 | 2026-10-29 | 0 | [Vedanta investment: Vedanta lines up USD 25 bn investment over 3 years for organic growth; eyes USD 50 bn revenue](https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-lines-up-usd-25-bn-investment-over-3-years-for-organic-growth-eyes-usd-50-bn-revenue/articleshow/135325557.cms) | Economic Times | results | n310af720b3 |
-| 2026-10-29 | 0 | [Vedanta lines up $ 25 bn investment over 3 years for organic growth; eyes $50 bn revenue](https://www.moneycontrol.com/news/business/vedanta-lines-up-25-bn-investment-over-3-years-for-organic-growth-eyes-50-bn-revenue-14063778.html) | Moneycontrol | results | n3a7ef78b1d |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 3 | [Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%](https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-gains-marginally-as-rs-3-400-crore-buyback-opens-today-other-vedanta-demerger-stocks-rally-up-to-6-5-14115018.html) | Moneycontrol | nea8db6da2a |
+| 2027-01-01 | 0 | [Hindustan Copper vs Vedanta vs Hindalco Industries: Best copper stock to buy in new year 2027? Here's what experts say](https://www.livemint.com/market/stock-market-news/hindustan-copper-vs-vedanta-vs-hindalco-industries-best-copper-stock-to-buy-in-new-year-2027-heres-what-experts-say-11798785594779.html) | Mint | nfd3d922af2 |
 | 2026-12-31 | 1 | [Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html) | Mint | nd54298e209 |
 | 2026-12-31 | 0 | [SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss](https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html) | Mint | n66d85165ec |
 | 2026-12-31 | 0 | [Vedanta targets $50 billion revenue and $20 billion profit in two years](https://dailypioneer.com/india/vedanta-targets-50-billion-revenue-and-20-billion-profit-in-two-years) | dailypioneer.com | n1d65f84aea |
@@ -118,5 +121,3 @@ Listed on NSE. Metals. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-12-04 | 0 | ['Foreign firms only want to sell us gold': Vedanta's Anil Agarwal pitchs for private mine reform](https://www.businesstoday.in/india/story/foreign-firms-only-want-to-sell-us-gold-vedantas-anil-agarwal-pitchs-for-private-mine-reform-571225-2026-12-04) | Business Today | n5bf873ba6b |
 | 2026-12-02 | -1 | [Two top execs leave Vedanta's US company CopperTech after IPO delay](https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html) | Mint | n0e0bbc90ba |
 | 2026-11-29 | 1 | [Vedanta Resources Cuts Debt By $1.7 Bn, H1 Profit Reaches $2.14 Bn](https://www.businessworld.in/article/vedanta-resources-cuts-debt-by-1-7-bn-h1-profit-reaches-2-14-bn-635742) | businessworld.in | nd5854fb85e |
-| 2026-11-29 | 2 | [Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period](https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece) | BusinessLine | nb80e19785f |
-| 2026-11-29 | 2 | [Vedanta Resources profit jumps four fold to $2,139 mn in Apr-Sep period](https://www.business-standard.com/companies/news/vedanta-resources-profit-jumps-four-fold-to-2-139-mn-in-apr-sep-period-126112900293_1.html) | Business Standard | n97051d5cc1 |

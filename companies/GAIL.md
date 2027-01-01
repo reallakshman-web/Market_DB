@@ -6,6 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 1 | -1.00 |
 | 2026-12 | 25 | 9 | 5 | 0.04 |
 | 2026-11 | 21 | 5 | 0 | 0.48 |
 | 2026-10 | 19 | 6 | 1 | 0.42 |
@@ -50,6 +51,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | -1 | [Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL](https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html) | Moneycontrol | n0ddeed5e73 |
 | 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
 | 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |
 | 2026-12-25 | 0 | [GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices](https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html) | Mint | n2865f99dfc |
@@ -109,4 +111,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-30 | 1 | [Q2 Results 30th Oct Live: Reliance, Jio Platforms, Sun Pharma, Dixon, BEL, IOC, BoB, GAIL, GE Vernova, Lodha, Max Health, Delhivery, Aether, NTPC Green to announce Q2 results, Trent, IndiGo, Deepak Nitrite, Milky Mist shares gain after Q2,](https://www.thehindubusinessline.com/markets/q2-results-today-live-updates-reliance-ind-jio-platforms-sun-pharma-dixon-bel-ioc-bob-gail-ge-vernova-lodha-developers-max-healthcare-ntpc-delhivery-aether-company-results-30-october-2026/article71640116.ece) | BusinessLine | n072ddc563f |
 | 2026-10-28 | 0 | [GAIL India to invest $63 million in heating unit at Ratnagiri LNG terminal](https://www.thehindubusinessline.com/companies/gail-india-to-invest-63-million-in-heating-unit-at-ratnagiri-lng-terminal/article71634466.ece) | BusinessLine | n3d723bf6b8 |
 | 2026-10-28 | 0 | [GAIL India to invest $63 million in heating unit at Ratnagiri LNG terminal, executive says](https://economictimes.indiatimes.com/industry/energy/oil-gas/gail-india-to-invest-63-million-in-heating-unit-at-ratnagiri-lng-terminal-executive-says/articleshow/135253852.cms) | Economic Times | n3fab4df43c |
-| 2026-10-17 | 0 | [NMDC inks pact with GAIL arm to secure natural gas supplies for 2 MT pellet plant](https://www.thehindu.com/business/nmdc-inks-pact-with-gail-arm-to-secure-natural-gas-supplies-for-2-mt-pellet-plant/article71597144.ece) | The Hindu | n9fa7ffdb99 |

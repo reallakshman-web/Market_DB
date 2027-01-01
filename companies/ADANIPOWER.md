@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 1 | 0 | 1.00 |
+| 2027-01 | 2 | 1 | 0 | 0.50 |
 | 2026-12 | 35 | 8 | 6 | 0.14 |
 | 2026-11 | 37 | 13 | 2 | 0.70 |
 | 2026-10 | 41 | 15 | 5 | 0.49 |
@@ -61,6 +61,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside](https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01) | Business Today | nb354ac6529 |
 | 2027-01-01 | 1 | [Adani Power's ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors](https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html) | Mint | n7b0e8a2c4b |
 | 2026-12-30 | 0 | [After Adani Enterprises, Adani Power faces nearly Rs 17 crore GST demand](https://www.businesstoday.in/latest/corporate/story/after-adani-enterprises-adani-power-faces-nearly-rs-17-crore-gst-demand-576506-2026-12-30) | Business Today | n9b9a4559c4 |
 | 2026-12-27 | 0 | [Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power](https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html) | Mint | n9604ca294a |
@@ -120,4 +121,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-11-05 | 0 | [GIFT Nifty up 313 pts; Adani Power, BSE, Lenskart, Nykaa, Auro Pharma among stop stocks in focus](https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-313-pts-adani-power-bse-lenskart-nykaa-auro-pharma-among-stop-stocks-in-focus-565785-2026-11-05) | Business Today | n43e0d3d944 |
 | 2026-11-05 | 0 | [Adani Power inks thermal power pact with Uttarakhand Power Corp, stock in focus](https://www.businesstoday.in/markets/stocks/story/adani-power-inks-thermal-power-pact-with-uttarakhand-power-corp-stock-in-focus-565790-2026-11-05) | Business Today | n287bcfef70 |
 | 2026-11-05 | 0 | [Stocks to watch: Titan, Airtel, BSE, Nykaa, Dabur India, Adani Power, Cupid](https://www.business-standard.com/markets/news/stocks-to-watch-titan-airtel-bse-nykaa-dabur-india-adani-power-cupid-126110500092_1.html) | Business Standard | nde8eb8bfe1 |
-| 2026-11-05 | 0 | [Stocks to Watch Today: Adani Power, Cupid, Aurobindo Pharma, BSE, Apollo Hospitals, Lenskart, Nykaa, Dabur, Entero Healthcare, Shipping Corporation in focus on 5 November](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-adani-power-cupid-aurobindo-pharma-bse-apollo-hospitals-lenskart-nykaa-dabur-entero-healthcare-shipping-corporation-in-focus-on-5-november-14070409.html) | Moneycontrol | n4cfc0b18d6 |

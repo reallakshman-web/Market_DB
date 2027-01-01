@@ -6,6 +6,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 26 | 6 | 0 | 0.58 |
 | 2026-11 | 31 | 11 | 3 | 0.68 |
 | 2026-10 | 38 | 16 | 9 | 0.63 |
@@ -60,6 +61,7 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 0 | [BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside](https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01) | Business Today | nb354ac6529 |
 | 2026-12-31 | 1 | [BHEL gains 3% after receiving limited notice to proceed for Odisha power project](https://economictimes.indiatimes.com/markets/stocks/news/bhel-gains-3-after-receiving-limited-notice-to-proceed-for-odisha-power-project/articleshow/137188658.cms) | Economic Times | n5daaf1e3b5 |
 | 2026-12-31 | 0 | [Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences, Utkarsh SFB, VRL Logistics, IRFC, GSFC, BHEL in focus on 31 December](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gallantt-ispat-jsw-energy-tejas-networks-stove-kraft-zydus-lifesciences-utkarsh-sfb-vrl-logistics-irfc-gsfc-bhel-in-focus-on-31-december-14114141.html) | Moneycontrol | nc2cdf01df3 |
 | 2026-12-31 | 0 | [Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html) | Mint | n05bc87f68d |
@@ -119,4 +121,3 @@ Listed on NSE. Machinery and electricals. Headlines that name it, newest first. 
 | 2026-11-04 | 3 | [BHEL bags orders worth up to Rs 28,000 crore from Adani Power for four 1,600 MW projects](https://economictimes.indiatimes.com/industry/energy/power/bhel-bags-orders-worth-up-to-rs-28000-crore-from-adani-power-for-four-1600-mw-projects/articleshow/135522758.cms) | Economic Times | n5705483626 |
 | 2026-10-26 | -3 | [NGT Takes Suo Motu Cognisance Of BHEL Sewage Treatment Plant's Reported Six-Month Shutdown In Bhopal, Orders Probe Into Pollution Concerns](https://www.freepressjournal.in/bhopal/ngt-takes-suo-motu-cognisance-of-bhel-sewage-treatment-plants-reported-six-month-shutdown-in-bhopal-orders-probe-into-pollution-concerns) | freepressjournal.in | ndefaa24c4b |
 | 2026-10-25 | 0 | [BHEL Announces Senior Management Reshuffle, Rajeeva Srivastava & Amit Gupta Take Charge Of Key Divisions](https://www.freepressjournal.in/business/bhel-announces-senior-management-reshuffle-rajeeva-srivastava-amit-gupta-take-charge-of-key-divisions) | freepressjournal.in | n72dc954454 |
-| 2026-10-22 | 0 | [Coal India-BHEL's Rs 25,000-crore coal gasification project enters construction phase](https://www.moneycontrol.com/news/business/coal-india-bhel-s-rs-25-000-crore-coal-gasification-project-enters-construction-phase-14057855.html) | Moneycontrol | nbbe2af6982 |

@@ -6,6 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 2 | 1 | 1 | 0.00 |
 | 2026-12 | 47 | 4 | 11 | -0.17 |
 | 2026-11 | 49 | 10 | 9 | 0.02 |
 | 2026-10 | 47 | 11 | 14 | -0.23 |
@@ -15,6 +16,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-01 | 1 | [Ion Exchange shares gain 3% after bagging Rs 162 crore BPCL O&M order](https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms) | Economic Times | order | n6b57789263 |
 | 2026-12-31 | 0 | [Ion Exchange Bags ₹162.01 Crore Contract From BPCL, Secures Five-Year Refinery Maintenance Deal](https://www.freepressjournal.in/business/ion-exchange-bags-16201-crore-contract-from-bpcl-secures-five-year-refinery-maintenance-deal) | freepressjournal.in | order | nb09e1fa818 |
 | 2026-12-23 | -2 | [BPCL shares fall over 1% despite clarification on Rs 3,306 crore proposed tax penalty](https://www.moneycontrol.com/news/business/stocks/bpcl-shares-fall-over-1-despite-clarification-on-rs-3-306-crore-proposed-tax-penalty-14109926.html) | Moneycontrol | regulator | nd6645b203f |
 | 2026-12-23 | -1 | [BPCL to contest TN's Rs 3,306 crore penalty over petrol, diesel sales](https://dailypioneer.com/india/bpcl-to-contest-tns-rs-3306-crore-penalty-over-petrol-diesel-sales) | dailypioneer.com | regulator | n04cc3ab1e7 |
@@ -54,12 +56,13 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-10-24 | -2 | [BPCL consolidated net profit falls 21% YoY to Rs 4,863 crore in Q2FY27](https://www.moneycontrol.com/news/business/earnings/bpcl-consolidated-net-profit-falls-21-yoy-to-rs-4-863-crore-in-q2fy27-14058876.html) | Moneycontrol | results | n10661db2ba |
 | 2026-10-24 | -1 | [BPCL Q2 profit drops 21 pc to Rs 4,863 crore; revenue rises nearly 30 pc](https://news.webindia123.com/news/Articles/Business/20261024/4514465.html) | webindia123.com | results | n45c6384e99 |
 | 2026-10-24 | 0 | [Bharat Petroleum Corporation Limited Announces Financial Results for Q2 and H1 FY 2026-27](https://www.equitybulls.com/news/377614/bharat-petroleum-corporation-limited-announces-financial-results-for-q2-and-h1-f) | equitybulls.com | results | nbf91782a40 |
-| 2026-10-24 | -3 | [BPCL Q2 net profit falls 21.5% to ₹4,863 crore on weak marketing margins](https://www.business-standard.com/companies/quarterly-results/bpcl-q2-net-profit-falls-21-5-to-4-863-crore-on-weak-marketing-margins-126102301630_1.html) | Business Standard | results | ndfb8fe36b7 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-01 | 1 | [Ion Exchange shares gain 3% after bagging Rs 162 crore BPCL O&M order](https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms) | Economic Times | n6b57789263 |
+| 2027-01-01 | -1 | [Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL](https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html) | Moneycontrol | n0ddeed5e73 |
 | 2026-12-31 | 0 | [Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions](https://news.webindia123.com/news/Articles/Business/20261231/4539106.html) | webindia123.com | ne874f6f242 |
 | 2026-12-31 | 0 | [Ion Exchange Bags ₹162.01 Crore Contract From BPCL, Secures Five-Year Refinery Maintenance Deal](https://www.freepressjournal.in/business/ion-exchange-bags-16201-crore-contract-from-bpcl-secures-five-year-refinery-maintenance-deal) | freepressjournal.in | nb09e1fa818 |
 | 2026-12-31 | 0 | [Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL](https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece) | The Hindu | n7d179f6b67 |
@@ -118,5 +121,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-28 | 1 | [BPCL approves ₹1.27-lakh crore refinery and petrochemical project in Andhra Pradesh](https://www.thehindu.com/business/Industry/bpcl-approves-127-lakh-crore-refinery-and-petrochemical-project-in-andhra-pradesh/article71755031.ece) | The Hindu | n1b84dcbebf |
 | 2026-11-28 | 0 | [BPCL clears Rs 1.27 lakh crore AP refinery](https://dailypioneer.com/business/bpcl-board-approves-rs-127-lakh-crore-andhra-pradesh-refinery-project) | dailypioneer.com | ne8bfe7e1b0 |
 | 2026-11-28 | 0 | [BPCL Clears Rs 1.27 Lakh Cr Refinery, Petrochemical Project In Andhra Pradesh](https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698) | businessworld.in | n0a337d799a |
-| 2026-11-28 | 1 | [BPCL board approves ₹1.27 lakh crore refinery, petrochemical complex in Andhra Pradesh](https://www.businesstoday.in/latest/corporate/story/bpcl-board-approves-rs1-27-lakh-crore-refinery-petrochemical-complex-in-andhra-pradesh-570087-2026-11-28) | Business Today | ne31c8a7ab7 |
-| 2026-11-28 | 1 | [BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra](https://www.business-standard.com/companies/news/bpcl-approves-1-27-trillion-refinery-petrochemical-complex-in-andhra-126112800562_1.html) | Business Standard | n9e4cbc1bce |
