@@ -2,6 +2,97 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "nea321b5e1e",
+   "at": "2027-01-01T06:45+05:30",
+   "title": "Oil and gas navigated 'dire Straits' in 2026 as import costs surge 48%",
+   "url": "https://www.thehindu.com/business/Economy/oil-and-gas-navigated-dire-straits-in-2026-as-import-costs-surge-48/article71873608.ece",
+   "site": "The Hindu",
+   "tone": 2
+  },
+  {
+   "id": "nfc01a0ae81",
+   "at": "2027-01-01T05:15+05:30",
+   "title": "The Fed's risky retreat from transparency",
+   "url": "https://www.livemint.com/opinion/the-fed-s-risky-retreat-from-transparency-11798108834460.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nea522cf5d3",
+   "at": "2027-01-01T05:15+05:30",
+   "title": "Bitcoin Briefly Tops $50,000 on Quantum Security Plan Optimism",
+   "url": "https://www.livemint.com/market/bitcoin-briefly-tops-50-000-on-quantum-security-plan-optimism-11798751906080.html",
+   "site": "Mint",
+   "tone": 2
+  },
+  {
+   "id": "ncb86e7a130",
+   "at": "2027-01-01T05:15+05:30",
+   "title": "Can AI resolve the 'economic problem'?",
+   "url": "https://www.livemint.com/opinion/can-ai-resolve-the-economic-problem-11798109420235.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "n47100e53ad",
+   "at": "2027-01-01T05:15+05:30",
+   "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+   "url": "https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html",
+   "site": "Mint",
+   "tone": 0
+  },
+  {
+   "id": "nd9afc7b3a0",
+   "at": "2027-01-01T03:30+05:30",
+   "title": "Who is Anand? Meet Mahanadi Coalfields' new Director (Technical), former Coal India executive",
+   "url": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html",
+   "site": "Mint",
+   "companies": [
+    "COALINDIA"
+   ],
+   "tone": 0
+  },
+  {
+   "id": "n4cdaceab80",
+   "at": "2027-01-01T03:30+05:30",
+   "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+   "url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html",
+   "site": "Mint",
+   "tone": -3
+  },
+  {
+   "id": "n9666f436de",
+   "at": "2027-01-01T03:15+05:30",
+   "title": "US Bond market today: 10-year, 30-year, 2-year Treasuries yields see historic jump ahead of New Year",
+   "url": "https://economictimes.indiatimes.com/world/business/us-bond-market-today-10-year-30-year-2-year-treasuries-yields-saw-historic-jump-ahead-of-new-year/articleshow/137206715.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
+   "id": "n6ef9985cce",
+   "at": "2027-01-01T03:15+05:30",
+   "title": "Uber Fannie Mae Freddie Mac joining Trump Accounts: Elon Musk gives 9.2 million children $300 in SpaceX shares: These other companies are also joining the potential $20 billion Trump Accounts giveaway",
+   "url": "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
+   "site": "Economic Times",
+   "tone": 0
+  },
+  {
+   "id": "n668f2af1ea",
+   "at": "2027-01-01T03:15+05:30",
+   "title": "US stocks end 2026 lower as oil surge and AI worries weigh on Wall Street",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-2026-lower-as-oil-surge-and-ai-worries-weigh-on-wall-street/articleshow/137210397.cms",
+   "site": "Economic Times",
+   "tone": -1
+  },
+  {
+   "id": "n05bab01f69",
+   "at": "2027-01-01T03:15+05:30",
+   "title": "Relief for PhonePe, Google Pay as NPCI extends UPI market share cap deadline by a year",
+   "url": "https://economictimes.indiatimes.com/tech/technology/relief-for-phonepe-google-pay-as-npci-extends-upi-market-share-cap-deadline-by-a-year/articleshow/137207241.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
    "id": "n70c1948924",
    "at": "2027-01-01T03:00+05:30",
    "title": "New RBI Rules From Jan 1: Key Changes For Bank Customers",
@@ -1637,104 +1728,6 @@
    "url": "https://www.livemint.com/money/personal-finance/budget-2027-new-income-tax-act-replaced-60-year-old-law-in-2026-what-changes-can-taxpayers-expect-next-11798712603005.html",
    "site": "Mint",
    "tone": 0
-  },
-  {
-   "id": "nfdbfe58f9c",
-   "at": "2026-12-31T17:30+05:30",
-   "title": "India Household Debt Rises To 45.9% Of GDP: RBI Flags Rising Consumption Loans And Unsecured Borrowing Risks",
-   "url": "https://www.rediff.com/business/report/india-household-debt-rises-to-459-of-gdp-rbi-flags-rising-consumption-loans-and-unsecured-borrowing-risks/20261231.htm",
-   "site": "rediff.com",
-   "tone": 1
-  },
-  {
-   "id": "nf75e3fe9c6",
-   "at": "2026-12-31T17:30+05:30",
-   "title": "RBI Report Highlights Surging Policy Surrenders and Insurance Claims Risks",
-   "url": "https://www.rediff.com/business/report/rbi-report-highlights-surging-policy-surrenders-and-insurance-claims-risks/20261231.htm",
-   "site": "rediff.com",
-   "tone": 1
-  },
-  {
-   "id": "ne5808b318b",
-   "at": "2026-12-31T17:30+05:30",
-   "title": "RBI Flags Rising Stress In NBFC Gold Loan Portfolios Amid Price Corrections",
-   "url": "https://www.rediff.com/business/report/rbi-flags-rising-stress-in-nbfc-gold-loan-portfolios-amid-price-corrections/20261231.htm",
-   "site": "rediff.com",
-   "tone": 1
-  },
-  {
-   "id": "n98364099ac",
-   "at": "2026-12-31T17:30+05:30",
-   "title": "ICICI, SBI, BoI, Axis Bank Face Cyberattacks, Digital Banking Outages",
-   "url": "https://www.rediff.com/business/report/icici-bank-outage-and-other-banks-face-cyberattacks/20261231.htm",
-   "site": "rediff.com",
-   "companies": [
-    "SBIN",
-    "AXISBANK"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "n355ce4475f",
-   "at": "2026-12-31T17:30+05:30",
-   "title": "AI Cyber Threats Raise Alarm At RBI",
-   "url": "https://www.rediff.com/business/report/ai-cyber-threats-raise-alarm-at-rbi/20261231.htm",
-   "site": "rediff.com",
-   "tone": 0
-  },
-  {
-   "id": "n5cb1c46d26",
-   "at": "2026-12-31T17:15+05:30",
-   "title": "Markets wrap up last trading session of 2026 on bullish note; Sensex, Nifty down over 3% annually",
-   "url": "https://www.thehindu.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually/article71876382.ece",
-   "site": "The Hindu",
-   "tone": 1
-  },
-  {
-   "id": "n0d56fe3e6b",
-   "at": "2026-12-31T17:15+05:30",
-   "title": "India's economy was more resilient than previously anticipated; Covid-era GDP contraction revised down to 4.1%",
-   "url": "https://www.moneycontrol.com/news/business/economy/india-s-economy-was-more-resilient-than-previously-anticipated-covid-era-gdp-contraction-revised-down-to-4-1-14114632.html",
-   "site": "Moneycontrol",
-   "tone": 1
-  },
-  {
-   "id": "ne23bf5102d",
-   "at": "2026-12-31T17:00+05:30",
-   "title": "IPO-bound Quest Global's profit more than quadruples in two years as revenue crosses Rs 10,000 cr",
-   "url": "https://www.moneycontrol.com/news/business/ipo/ipo-bound-quest-global-s-profit-more-than-quadruples-in-two-years-as-revenue-crosses-rs-10-000-cr-14114564.html",
-   "site": "Moneycontrol",
-   "tone": 0
-  },
-  {
-   "id": "nc3b0b9fbc3",
-   "at": "2026-12-31T17:00+05:30",
-   "title": "3 Dhams, 11 Jyotirlingas, 10,000 km in 19 days: Inside IRCTC's ₹1.5 lakh pilgrimage package",
-   "url": "https://www.businesstoday.in/india/story/3-dhams-11-jyotirlingas-10000-km-in-19-days-inside-irctcs-rs1-5-lakh-pilgrimage-package-576618-2026-12-31",
-   "site": "Business Today",
-   "companies": [
-    "IRCTC"
-   ],
-   "tone": 0
-  },
-  {
-   "id": "nb9c37b2faf",
-   "at": "2026-12-31T17:00+05:30",
-   "title": "JSW Dulux Sees ₹23.13 Crore Cut In GST Demand, Tax Dispute Remains Unresolved",
-   "url": "https://www.freepressjournal.in/business/jsw-dulux-sees-2313-crore-cut-in-gst-demand-tax-dispute-remains-unresolved",
-   "site": "freepressjournal.in",
-   "companies": [
-    "JSWDULUX"
-   ],
-   "tone": -1
-  },
-  {
-   "id": "na53ba179ef",
-   "at": "2026-12-31T17:00+05:30",
-   "title": "Rupee ends 2026 at 93.45/U.S. dollar; registers ninth annual drop",
-   "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
-   "site": "The Hindu",
-   "tone": -1
   }
  ]
 }

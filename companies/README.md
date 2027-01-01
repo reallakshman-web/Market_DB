@@ -196,7 +196,7 @@
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 335 | 0.42 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 163 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 169 | 0.53 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 170 | 0.52 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 57 | 0.51 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 141 | -0.13 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 66 | -0.08 |
