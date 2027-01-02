@@ -2,6 +2,57 @@
  "format": "market-db-news-v1",
  "items": [
   {
+   "id": "n1e89aac6d0",
+   "at": "2027-01-02T06:00+05:30",
+   "title": "Budget outlay may rise 8-10%, pay award may test prudence",
+   "url": "https://www.livemint.com/budget/budget-fy28-govt-may-raise-spending-by-8-10-balance-growth-fiscal-discipline-11798781414379.html",
+   "site": "Mint",
+   "tone": 1
+  },
+  {
+   "id": "nf43a55a2b1",
+   "at": "2027-01-02T04:45+05:30",
+   "title": "Stock markets end first trading session of 2027 on bearish note",
+   "url": "https://dailypioneer.com/business/stock-markets-end-first-trading-session-of-2027-on-bearish-note",
+   "site": "dailypioneer.com",
+   "tone": -1
+  },
+  {
+   "id": "ne9649c6acc",
+   "at": "2027-01-02T04:45+05:30",
+   "title": "India's beer industry expects highest growth in Q4 2026: BAI reports",
+   "url": "https://dailypioneer.com/business/indias-beer-industry-expects-highest-growth-in-q4-2026-bai-reports",
+   "site": "dailypioneer.com",
+   "tone": 1
+  },
+  {
+   "id": "nbcdb0f5c16",
+   "at": "2027-01-02T04:45+05:30",
+   "title": "RBI imposes Rs 66 lakh penalty on The Karnataka Bank",
+   "url": "https://dailypioneer.com/india/rbi-imposes-rs-66-lakh-penalty-on-the-karnataka-bank",
+   "site": "dailypioneer.com",
+   "companies": [
+    "KTKBANK"
+   ],
+   "tone": -1
+  },
+  {
+   "id": "n7fc1835e29",
+   "at": "2027-01-02T04:45+05:30",
+   "title": "Rupee slips to 93.56 as crude prices surge, geopolitical tensions",
+   "url": "https://dailypioneer.com/business/rupee-slips-to-9356-as-crude-prices-surge-geopolitical-tensions",
+   "site": "dailypioneer.com",
+   "tone": 1
+  },
+  {
+   "id": "n299aea1252",
+   "at": "2027-01-02T03:30+05:30",
+   "title": "India's copper, steel ambitions align with BHP's growth strategy",
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-copper-steel-ambitions-align-with-bhps-growth-strategy/articleshow/137233154.cms",
+   "site": "Economic Times",
+   "tone": 1
+  },
+  {
    "id": "n62ff548bad",
    "at": "2027-01-02T03:00+05:30",
    "title": "Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their ₹12 crore brand",
@@ -1729,64 +1780,6 @@
     "M&M"
    ],
    "tone": 1
-  },
-  {
-   "id": "ncdd925dfc7",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Tata Motors' December CV sales rise 18% to 50,154 units - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "TMPV",
-    "TMCV"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "nc6105e3830",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
-   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "nae023bb0a7",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "RVNL shares edge up, stay near 52-week low - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "RVNL"
-   ],
-   "tone": -2
-  },
-  {
-   "id": "n9bf9fa19ff",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "Royal Enfield December sales grow 46% to 1.51 lakh units - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/companies/royal-enfield-december-sales-grow-46-to-151-lakh-units/article71879419.ece",
-   "site": "BusinessLine",
-   "companies": [
-    "EICHERMOT"
-   ],
-   "tone": 1
-  },
-  {
-   "id": "n97696441de",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "New Delhi to host 2-day Global Spice Summit from February 3",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/new-delhi-to-host-2-day-global-spice-summit-from-february-3/article71879425.ece",
-   "site": "BusinessLine",
-   "tone": 0
-  },
-  {
-   "id": "n841ee00377",
-   "at": "2027-01-01T16:30+05:30",
-   "title": "RBI to issue new ₹10 and ₹20 notes with enhanced security features; old notes remain valid",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-to-issue-new-10-20-notes-with-enhanced-security-features/article71879627.ece",
-   "site": "BusinessLine",
-   "tone": 0
   }
  ]
 }

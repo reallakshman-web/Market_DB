@@ -32,7 +32,7 @@
 | [Indian Overseas Bank (IOB)](IOB.md) | 17 | 0.53 |
 | [Jammu and Kashmir Bank (J&KBANK)](J_KBANK.md) | 11 | 0.82 |
 | [Karur Vysya Bank (KARURVYSYA)](KARURVYSYA.md) | 30 | 0.37 |
-| [Karnataka Bank (KTKBANK)](KTKBANK.md) | 23 | 0.13 |
+| [Karnataka Bank (KTKBANK)](KTKBANK.md) | 24 | 0.08 |
 | [Punjab & Sind Bank (PSB)](PSB.md) | 11 | 0.45 |
 | [South Indian Bank (SOUTHBANK)](SOUTHBANK.md) | 35 | 0.49 |
 | [Tamilnad Mercantile Bank (TMB)](TMB.md) | 15 | 0.73 |
