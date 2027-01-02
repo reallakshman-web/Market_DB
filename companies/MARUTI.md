@@ -6,7 +6,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 7 | 1 | 1 | 0.14 |
+| 2027-01 | 8 | 1 | 1 | 0.13 |
 | 2026-12 | 70 | 12 | 13 | -0.07 |
 | 2026-11 | 58 | 20 | 2 | 0.57 |
 | 2026-10 | 74 | 11 | 21 | -0.24 |
@@ -61,6 +61,7 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Supply disruptions drag Maruti sales lower as rivals clock strong Dec gains](https://www.newindianexpress.com/business/2027/Jan/02/supply-disruptions-drag-maruti-sales-lower-as-rivals-clock-strong-dec-gains) | newindianexpress.com | n66000e37f2 |
 | 2027-01-01 | -1 | [Tata, M&M, Škoda report double-digit growth in December wholesales, Maruti slips on output loss](https://www.thehindu.com/business/tata-mm-skoda-report-double-digit-growth-maruti-slides-on-production-loss/article71880852.ece) | The Hindu | nb5b29a147b |
 | 2027-01-01 | 0 | [Maruti Suzuki December Sales Fall 19.1 Per Cent To 1.76 Lakh Units Amid Component Supply Disruptions; Exports Rise 45 Pc](https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc) | freepressjournal.in | n51c109dfff |
 | 2027-01-01 | 2 | [Tata Motors Passenger Vehicles, Maruti Suzuki post record sales in 2026; Tata EV sales surge 93%](https://news.webindia123.com/news/Articles/Business/20270101/4539380.html) | webindia123.com | n298181295f |
@@ -120,4 +121,3 @@ Listed on NSE. Autos. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-10 | 0 | [Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal](https://www.moneycontrol.com/news/business/stocks/buy-maruti-suzuki-target-of-rs-16-200-motilal-oswal-14100720.html) | Moneycontrol | n7220dbc523 |
 | 2026-12-10 | -2 | [Stocks to buy: Kotak Neo picks JSW Steel, Indian Hotels and Maruti Suzuki as US Fed hikes rates; check target, stop loss](https://www.livemint.com/market/stock-market-news/stocks-to-buy-kotak-neo-picks-jsw-steel-indian-hotels-and-maruti-suzuki-as-us-fed-hikes-rates-check-target-stop-loss-11796888893425.html) | Mint | n85739a5c3e |
 | 2026-12-09 | 0 | [Hyundai to set up R&D centre in Telangana, India's second largest by any OEM, after Maruti Suzuki](https://www.thehindubusinessline.com/companies/hyundai-to-set-up-rd-centre-in-telangana-indias-second-largest-by-any-oem-after-maruti-suzuki/article71796433.ece) | BusinessLine | n385c946d69 |
-| 2026-12-07 | 0 | [Maruti Suzuki Swift, Dzire December 2026 offers: How much year-end discount can you get on India's popular hatchback and sedan?](https://economictimes.indiatimes.com/news/new-updates/maruti-suzuki-swift-dzire-december-2026-offers-how-much-year-end-discount-can-you-get-on-indias-popular-hatchback-and-sedan/articleshow/136514501.cms) | Economic Times | n94c4d27e8a |

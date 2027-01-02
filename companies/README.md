@@ -107,7 +107,7 @@
 | [Moneyview (MONEYVIEW)](MONEYVIEW.md) | 6 | 0.67 |
 | [New India Assurance (NIACL)](NIACL.md) | 5 | -0.40 |
 | [Niva Bupa (NIVABUPA)](NIVABUPA.md) | 14 | 0.07 |
-| [Nuvama Wealth (NUVAMA)](NUVAMA.md) | 70 | 0.36 |
+| [Nuvama Wealth (NUVAMA)](NUVAMA.md) | 71 | 0.35 |
 | [Paisalo Digital (PAISALO)](PAISALO.md) | 3 | -0.33 |
 | [Pine Labs (PINELABS)](PINELABS.md) | 33 | -0.58 |
 | [Piramal Finance (PIRAMALFIN)](PIRAMALFIN.md) | 28 | 1.00 |
@@ -272,7 +272,7 @@
 | [Usha Martin (USHAMART)](USHAMART.md) | 4 | -0.25 |
 | [Vedanta Aluminium (VAML)](VAML.md) | 66 | 0.76 |
 | [Welspun Corp (WELCORP)](WELCORP.md) | 32 | 1.34 |
-| [Maruti Suzuki (MARUTI)](MARUTI.md) | 197 | 0.05 |
+| [Maruti Suzuki (MARUTI)](MARUTI.md) | 198 | 0.05 |
 | [Mahindra & Mahindra (M&M)](M_M.md) | 88 | 0.56 |
 | [Bajaj Auto (BAJAJ-AUTO)](BAJAJ-AUTO.md) | 50 | 0.46 |
 | [Hero MotoCorp (HEROMOTOCO)](HEROMOTOCO.md) | 46 | 0.30 |
@@ -616,7 +616,7 @@
 | [MTAR Technologies (MTARTECH)](MTARTECH.md) | 17 | 1.00 |
 | [Paras Defence (PARAS)](PARAS.md) | 31 | 0.97 |
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
-| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 353 | 0.07 |
+| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 354 | 0.07 |
 | [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 62 | 0.03 |
 | [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 116 | 0.72 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |

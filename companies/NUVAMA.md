@@ -6,6 +6,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 29 | 6 | 4 | 0.10 |
 | 2026-11 | 24 | 10 | 4 | 0.29 |
 | 2026-10 | 23 | 14 | 5 | 0.83 |
@@ -51,6 +52,7 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [BSE, NSE daily options premium turnover stays 29 percent above July levels despite cooling VIX: Nuvama](https://www.moneycontrol.com/news/business/markets/bse-nse-daily-options-premium-turnover-stays-29-percent-above-july-levels-despite-cooling-vix-nuvama-14115329.html) | Moneycontrol | n354ba1aedc |
 | 2026-12-30 | 0 | [Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank](https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html) | Mint | n3760393acd |
 | 2026-12-29 | 1 | [Auto sales likely to remain mixed in December; two-wheelers, commercial vehicles to lead growth: Nuvama](https://news.webindia123.com/news/Articles/Business/20261229/4537974.html) | webindia123.com | n2333693392 |
 | 2026-12-25 | 0 | [Indian financial stocks back on global investors' radar. Why Nuvama prefers banks over NBFCs](https://www.moneycontrol.com/news/business/indian-financial-stocks-back-on-global-investors-radar-why-nuvama-prefers-banks-over-nbfcs-14111286.html) | Moneycontrol | n569c4b1ac4 |
@@ -110,4 +112,3 @@ Listed on NSE. Finance. Headlines that name it, newest first. Tone runs from -3 
 | 2026-10-25 | 0 | [Best auto stocks to buy ahead of Diwali 2026: Nuvama bets big on Eicher Motors, Hyundai and Tata Motors PV - Here's why](https://www.livemint.com/market/stock-market-news/best-auto-stocks-to-buy-ahead-of-diwali-2026-nuvama-bets-big-on-eicher-motors-hyundai-and-tata-motors-pv-heres-why-11792915931068.html) | Mint | n04867d96af |
 | 2026-10-17 | 1 | [Nuvama Rates HFCL as Buy: Anticipates 56% Growth Driven by AI and Telecom Demand, ETTelecom](https://telecom.economictimes.indiatimes.com/news/telecom-equipment/hfcls-ai-data-centre-exposure-drives-nuvamas-buy-call-target-implies-56-upside/135005859) | Economic Times | n87475858eb |
 | 2026-10-17 | 3 | [HFCL shares jump 277% in 2026 ahead of Reliance Jio IPO; Nuvama says buy rating. Check target price and Jio connection](https://www.livemint.com/market/stock-market-news/hfcl-shares-jump-277-in-2026-ahead-of-reliance-jio-ipo-nuvama-says-buy-rating-check-target-price-and-jio-connection-11792172068819.html) | Mint | n8eb3edc7e3 |
-| 2026-10-16 | 2 | [83% rally in six months: Why Nuvama expects 25% more upside in this pharma stock](https://www.businesstoday.in/markets/stocks/story/83-rally-in-six-months-why-nuvama-expects-25-more-upside-in-this-pharma-stock-562108-2026-10-16) | Business Today | n01e0a567f3 |
