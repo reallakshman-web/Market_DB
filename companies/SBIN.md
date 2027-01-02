@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 0 | 0.00 |
+| 2027-01 | 3 | 0 | 0 | 0.00 |
 | 2026-12 | 172 | 26 | 18 | 0.04 |
 | 2026-11 | 219 | 60 | 32 | 0.23 |
 | 2026-10 | 181 | 10 | 32 | -0.21 |
@@ -61,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Bank holiday today, 2 January: Are SBI, HDFC and ICICI Bank branches open or closed on Saturday? Check state-wise list](https://www.livemint.com/money/personal-finance/bank-holiday-today-2-january-are-sbi-hdfc-and-icici-bank-branches-open-or-closed-on-saturday-check-state-wise-list-11798850624153.html) | Mint | n108b138461 |
 | 2027-01-01 | 0 | [FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank](https://www.livemint.com/money/personal-finance/fd-interest-rates-2027-5-private-banks-offering-up-to-7-5-returns-on-fixed-deposits-beat-sbi-hdfc-bank-icici-bank-11798774230866.html) | Mint | n9f4143cbb1 |
 | 2027-01-01 | 0 | [Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list](https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html) | Mint | na4fbae75b6 |
 | 2026-12-31 | 0 | [Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down](https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down) | newindianexpress.com | n8907f9a3ef |
@@ -120,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-22 | 0 | [SBI to tap infrastructure bonds after 2-year hiatus, eyes $1.1 billion](https://www.business-standard.com/companies/news/sbi-to-tap-infrastructure-bonds-after-2-year-hiatus-eyes-1-1-billion-126122200239_1.html) | Business Standard | n8d83829522 |
 | 2026-12-21 | -3 | [SBI, Bank of Maharashtra, PNB, other PSU bank stocks tumble up to 7% amid multiple headwinds. Should you buy the dip?](https://economictimes.indiatimes.com/markets/stocks/news/sbi-bank-of-maharashtra-pnb-other-psu-bank-stocks-tumble-up-to-7-amid-multiple-headwinds-should-you-buy-the-dip/articleshow/136918721.cms) | Economic Times | n5c8a534b55 |
 | 2026-12-21 | 0 | [Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra](https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html) | Mint | n986f67df6f |
-| 2026-12-21 | -3 | [PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers](https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-crash-up-to-6-5-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers-14108468.html) | Moneycontrol | n379f72fb3a |

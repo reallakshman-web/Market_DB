@@ -5,8 +5,8 @@
 | Company | Stories | Tone |
 |---|---|---|
 | [HDFC Bank (HDFCBANK)](HDFCBANK.md) | 444 | 0.14 |
-| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 211 | 0.14 |
-| [State Bank of India (SBIN)](SBIN.md) | 551 | 0.04 |
+| [ICICI Bank (ICICIBANK)](ICICIBANK.md) | 212 | 0.14 |
+| [State Bank of India (SBIN)](SBIN.md) | 552 | 0.04 |
 | [Kotak Mahindra Bank (KOTAKBANK)](KOTAKBANK.md) | 115 | 0.54 |
 | [Axis Bank (AXISBANK)](AXISBANK.md) | 184 | 0.22 |
 | [IndusInd Bank (INDUSINDBK)](INDUSINDBK.md) | 77 | 0.13 |
@@ -196,7 +196,7 @@
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 335 | 0.42 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 163 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 177 | 0.54 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 178 | 0.54 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 57 | 0.51 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 142 | -0.13 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 67 | -0.07 |
@@ -418,7 +418,7 @@
 | [Crompton Greaves Consumer (CROMPTON)](CROMPTON.md) | 14 | 0.14 |
 | [Blue Star (BLUESTARCO)](BLUESTARCO.md) | 27 | 0.56 |
 | [Pidilite Industries (PIDILITIND)](PIDILITIND.md) | 20 | 0.35 |
-| [Kalyan Jewellers (KALYANKJIL)](KALYANKJIL.md) | 123 | 0.42 |
+| [Kalyan Jewellers (KALYANKJIL)](KALYANKJIL.md) | 124 | 0.42 |
 | [Amber Enterprises (AMBER)](AMBER.md) | 17 | 0.29 |
 | [Asahi India Glass (ASAHIINDIA)](ASAHIINDIA.md) | 2 | 0.50 |
 | [Atomberg (ATOMBERG)](ATOMBERG.md) | 67 | 0.28 |
@@ -475,7 +475,7 @@
 | [Welspun Living (WELSPUNLIV)](WELSPUNLIV.md) | 20 | 0.75 |
 | [UltraTech Cement (ULTRACEMCO)](ULTRACEMCO.md) | 65 | 0.29 |
 | [Grasim Industries (GRASIM)](GRASIM.md) | 36 | 0.22 |
-| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 45 | 0.13 |
+| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 46 | 0.13 |
 | ACC Ltd (ACC) | 0 | - |
 | [Shree Cement (SHREECEM)](SHREECEM.md) | 19 | -0.11 |
 | [Dalmia Bharat (DALBHARAT)](DALBHARAT.md) | 26 | 0.73 |

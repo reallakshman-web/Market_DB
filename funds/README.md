@@ -16,7 +16,7 @@ Stories and average tone cover the 90 days up to 2027-01-02.
 | [Capitalmind Mutual Fund](capitalmind.md) | 1 | 2.00 |
 | [DSP Mutual Fund](dsp.md) | 13 | 0.00 |
 | [Edelweiss Mutual Fund](edelweiss.md) | 8 | -0.13 |
-| [Franklin Templeton Mutual Fund](franklin-templeton.md) | 17 | 0.18 |
+| [Franklin Templeton Mutual Fund](franklin-templeton.md) | 18 | 0.17 |
 | [Groww Mutual Fund](groww.md) | 2 | -0.50 |
 | [HDFC Mutual Fund](hdfc.md) | 56 | 0.14 |
 | [Helios Mutual Fund](helios.md) | 5 | 0.20 |

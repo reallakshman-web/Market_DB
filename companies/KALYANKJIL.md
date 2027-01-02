@@ -6,6 +6,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 33 | 1 | 4 | -0.15 |
 | 2026-11 | 60 | 24 | 4 | 0.82 |
 | 2026-10 | 33 | 7 | 1 | 0.24 |
@@ -49,6 +50,7 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas 2 January; check latest 24k, 22k, 18k gold prices](https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-vs-joyalukkas-2-january-check-latest-24k-22k-18k-gold-prices-11798853496442.html) | Mint | n4cf5b18593 |
 | 2026-12-31 | -1 | [Kalyan Jewellers slides 9%, Titan falls 3% as gold correction rattles jewellery stocks](https://www.businesstoday.in/markets/stocks/story/kalyan-jewellers-slides-9-titan-falls-3-as-gold-correction-rattles-jewellery-stocks-576623-2026-12-31) | Business Today | n32f2cb6254 |
 | 2026-12-30 | 0 | [Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas December 30, Wednesday: How much does 22k gold cost](https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-vs-joyalukkas-december-30-wednesday-how-much-does-22k-gold-cost-11798601620007.html) | Mint | n6039eb312c |
 | 2026-12-29 | 0 | [Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year](https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-jewellers-december-29-tuesday-check-22k-gold-prices-ahead-of-new-year-11798517570529.html) | Mint | na2f7526aa9 |
@@ -108,4 +110,3 @@ Listed on NSE. Consumer durables. Headlines that name it, newest first. Tone run
 | 2026-11-13 | 0 | [Gold and silver rates today (November 13, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq](https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-november-13-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/135794161.cms) | Economic Times | nf770042cbe |
 | 2026-11-13 | 3 | [Kalyan Jewellers shares fall nearly 2% after 16% rally in two sessions; stock retreats from 52-week high](https://www.moneycontrol.com/news/business/markets/kalyan-jewellers-shares-fall-nearly-2-after-16-rally-in-two-sessions-stock-retreats-from-52-week-high-14079027.html) | Moneycontrol | n27274a3e45 |
 | 2026-11-13 | 1 | [Kalyan Jewellers gains 16% in two sessions; analysts see 13% upside](https://economictimes.indiatimes.com/markets/stocks/earnings/kalyan-jewellers-hits-52-week-high-on-64-profit-growth/articleshow/135785714.cms) | Economic Times | nf0f539f47b |
-| 2026-11-12 | 3 | [Strong festive demand, volume growth lift Kalyan Jewellers' growth outlook](https://www.thehindubusinessline.com/companies/strong-festive-demand-volume-growth-lift-kalyan-jewellers-growth-outlook/article71693030.ece) | BusinessLine | nc704c13794 |

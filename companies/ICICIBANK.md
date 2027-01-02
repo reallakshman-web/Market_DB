@@ -6,7 +6,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 6 | 0 | 1 | -0.17 |
+| 2027-01 | 7 | 0 | 1 | -0.14 |
 | 2026-12 | 62 | 6 | 9 | -0.10 |
 | 2026-11 | 77 | 15 | 10 | 0.09 |
 | 2026-10 | 76 | 22 | 10 | 0.34 |
@@ -61,6 +61,7 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Bank holiday today, 2 January: Are SBI, HDFC and ICICI Bank branches open or closed on Saturday? Check state-wise list](https://www.livemint.com/money/personal-finance/bank-holiday-today-2-january-are-sbi-hdfc-and-icici-bank-branches-open-or-closed-on-saturday-check-state-wise-list-11798850624153.html) | Mint | n108b138461 |
 | 2027-01-01 | 0 | [ICICI Bank Outage: Internet and Mobile Banking Services Hit by Technical Issue](https://www.rediff.com/business/report/icici-bank-outage-internet-and-mobile-banking-services-hit-by-technical-issue/20270101.htm) | rediff.com | n478dbd0ef3 |
 | 2027-01-01 | -1 | [ICICI Bank services restored after technical glitch; cyberattack concerns emerge](https://www.businesstoday.in/india/story/icici-bank-services-restored-after-technical-glitch-cyberattack-concerns-emerge-576763-2027-01-01) | Business Today | n26adb4fed8 |
 | 2027-01-01 | 0 | [ICICI Bank Restores Digital Banking Services After New Year's Eve Outage](https://dailypioneer.com/business/icici-bank-digital-banking-services-restored-after-outage) | dailypioneer.com | n2d8a4d27c0 |
@@ -120,4 +121,3 @@ Listed on NSE. Banks. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-12-08 | 0 | [HDFC Bank, ICICI Bank, Canara Bank & Airtel Payments Bank to stop SMS alerts for small transactions from January 2027](https://www.moneycontrol.com/news/business/personal-finance/hdfc-bank-icici-bank-canara-bank-airtel-payments-bank-to-stop-sms-alerts-for-small-transactions-from-january-2027-14098844.html) | Moneycontrol | ne2e00f3e44 |
 | 2026-12-08 | 0 | [HDFC Bank, ICICI Bank, Canara Bank revise SMS alert rules from January 2027: Which banking transactions will no longer trigger SMS notifications?](https://economictimes.indiatimes.com/wealth/save/hdfc-bank-icici-bank-canara-bank-revise-sms-alert-rules-from-january-2027-which-banking-transactions-will-no-longer-trigger-sms-notifications/articleshow/136553491.cms) | Economic Times | n88bed598a7 |
 | 2026-12-07 | 0 | [Bank lending rates rise after RBI repo rate hike — Check revised rates of Bank of Baroda, ICICI Bank and others](https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html) | Mint | n180f3bfcbe |
-| 2026-12-07 | 0 | [HDFC Bank, ICICI Bank to End SMS Alerts for Transactions Below Rs 500 Starting January 2027](https://dailypioneer.com/business/hdfc-icici-bank-stop-sms-alerts-transactions-rs-500-january-2027) | dailypioneer.com | n7d1fded989 |

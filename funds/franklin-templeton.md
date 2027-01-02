@@ -6,6 +6,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
+| 2027-01 | 1 | 0 | 0 | 0.00 |
 | 2026-12 | 8 | 2 | 0 | 0.25 |
 | 2026-11 | 6 | 0 | 0 | 0.00 |
 | 2026-10 | 3 | 1 | 0 | 0.33 |
@@ -14,6 +15,7 @@ Headlines that name it, newest first. Tone runs from -3 (bad) to 3 (good) and is
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Prosus exits BlueStone Jewellery; Franklin Templeton MF, Motilal Oswal emerge as buyers](https://www.moneycontrol.com/news/business/markets/prosus-exits-bluestone-jewellery-franklin-templeton-mf-motilal-oswal-emerge-as-buyers-14115163.html) | Moneycontrol | n701ae689f3 |
 | 2026-12-24 | 0 | [SAT lifts Rs 452 crore refund order against Franklin Templeton MF](https://economictimes.indiatimes.com/markets/stocks/news/sat-sets-aside-sebis-rs-452-crore-refund-order-against-franklin-templeton/articleshow/136999342.cms) | Economic Times | nd8f8d07ea8 |
 | 2026-12-24 | 1 | [Franklin Templeton gets SAT relief](https://www.newindianexpress.com/business/2026/Dec/24/franklin-templeton-gets-sat-relief) | newindianexpress.com | n25d681193f |
 | 2026-12-23 | 0 | [SAT sets aside SEBI's ₹512.5-crore refund order against Franklin Templeton](https://www.thehindubusinessline.com/markets/franklin-templeton-gets-major-relief-as-sat-overturns-sebis-5125-crore-fee-refund-order/article71848583.ece) | BusinessLine | n8632e10a26 |
