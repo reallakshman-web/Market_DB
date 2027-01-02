@@ -6,7 +6,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 1 | 0 | 0 | 0.00 |
+| 2027-01 | 2 | 0 | 0 | 0.00 |
 | 2026-12 | 19 | 2 | 8 | -0.68 |
 | 2026-11 | 30 | 6 | 8 | -0.10 |
 | 2026-10 | 51 | 7 | 21 | -0.51 |
@@ -55,6 +55,7 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Suzlon Energy: What should shareholders expect as stock trades at three year low?](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-what-should-shareholders-expect-as-stock-trades-at-three-year-low-576764-2027-01-02) | Business Today | nf0823416cd |
 | 2027-01-01 | 0 | [Rajesh Power signs ₹3,437-cr MoU with Gujarat; ReNew, Suzlon among other investors in power sector](https://www.thehindubusinessline.com/companies/rajesh-power-signs-3437-cr-mou-with-gujarat-renew-suzlon-among-other-investors-in-power-sector/article71876132.ece) | BusinessLine | n0b9e563534 |
 | 2026-12-31 | -2 | [Inox Wind, Suzlon shares sink to 52 week lows; both stocks down 48% in six months. What should investors do?](https://www.businesstoday.in/markets/stocks/story/inox-wind-suzlon-shares-sink-to-52-week-lows-both-stocks-down-48-in-six-months-what-should-investors-do-576565-2026-12-31) | Business Today | n57ff1a8395 |
 | 2026-12-29 | -1 | [Suzlon shareholders face biggest loss in seven years, here's what brokerages say](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shareholders-face-biggest-loss-in-seven-years-heres-what-brokerages-say-576103-2026-12-29) | Business Today | nb9cc5b04a6 |
@@ -114,4 +115,3 @@ Listed on NSE. Power. Headlines that name it, newest first. Tone runs from -3 (b
 | 2026-10-30 | -2 | [Suzlon Energy shares slide 10% to hit 52 week low after Q2 earnings; what's weighing on the stock?](https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shares-slide-10-to-hit-52-week-low-after-q2-earnings-whats-weighing-on-the-stock-564708-2026-10-30) | Business Today | n7bc458d7b3 |
 | 2026-10-30 | -3 | [Suzlon Energy shares crash 10% after Q2 results; JM Financial downgrades stock to add, revises target price](https://www.moneycontrol.com/news/business/markets/suzlon-energy-shares-crash-10-after-q2-results-jm-financial-downgrades-stock-to-add-revises-target-price-14064280.html) | Moneycontrol | n4df65cbf9e |
 | 2026-10-30 | -3 | [Fresh low for Suzlon Energy post Q2 results, stock tumbles 9%](https://www.businesstoday.in/markets/stocks/story/fresh-low-for-suzlon-energy-post-q2-results-stock-tumbles-564699-2026-10-30) | Business Today | n79ff90bddf |
-| 2026-10-30 | -1 | [Suzlon Energy shares fall 4% as Nuvama, others slash target prices after Q2 margins disappoint. What lies ahead?](https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-shares-fall-4-as-nuvama-others-slash-target-prices-after-q2-margins-disappoint-what-lies-ahead/articleshow/135342553.cms) | Economic Times | n00ccc6702b |

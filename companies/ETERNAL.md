@@ -6,7 +6,7 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 3 | 0 | 1 | -0.33 |
+| 2027-01 | 5 | 1 | 1 | 0.20 |
 | 2026-12 | 63 | 20 | 2 | 0.65 |
 | 2026-11 | 92 | 11 | 1 | 0.23 |
 | 2026-10 | 143 | 38 | 13 | 0.31 |
@@ -16,6 +16,8 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-02 | 2 | [New Year's Eve 2027: Zomato, Blinkit and Swiggy Record Surge in Orders, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/137237873) | Economic Times | order | nfc1a12e321 |
+| 2027-01-02 | 0 | [Eternal GST Demand Notice: Eternal Gets Rs 45.5 Crore GST Demand Notices from West Bengal and Gujarat, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/zomato-parent-eternal-receives-rs-45-5-crore-gst-demand-notices-from-two-states/137237880) | Economic Times | regulator | n14a3bf9d65 |
 | 2027-01-01 | 0 | [New Year's Eve 2027: Eternal Logs 11 Million Orders, Rs 635 Crore NOV Amid Record Food and Quick Commerce Demand](https://dailypioneer.com/business/new-years-eve-sees-record-demand-for-food-quick-commerce-eternal-logs-11-million-orders) | dailypioneer.com | order | n7bd1a7c225 |
 | 2027-01-01 | -1 | [Zomato and Blinkit's December 31 orders crossed ₹635 crore, yet fell short of Dhanteras sales](https://www.hindustantimes.com/trending/zomato-and-blinkit-s-december-31-orders-crossed-635-crore-yet-fell-short-of-dhanteras-sales-101798797910616.html) | Hindustan Times | order | n1a47068c9d |
 | 2026-12-31 | 0 | [Eternal Faces ₹44.48 Crore GST Demand From Two States, Zomato Parent Plans Legal Challenge](https://www.freepressjournal.in/business/eternal-faces-4448-crore-gst-demand-from-two-states-zomato-parent-plans-legal-challenge) | freepressjournal.in | regulator | n19c7238ee7 |
@@ -54,13 +56,13 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-11-10 | 0 | [Samir Arora-backed Helios Flexi Cap Fund increases stake in Eternal, ICICI Bank, MCX, and 7 others in October](https://economictimes.indiatimes.com/mf/analysis/samir-arora-backed-helios-flexi-cap-fund-increases-stake-in-eternal-icici-bank-mcx-and-7-others-in-october/articleshow/135702963.cms) | Economic Times | deal | n389a362c38 |
 | 2026-11-07 | 0 | [FDA Suspends 105 Food Business Licences, Including Blinkit and Zepto, Orders Closure of 7 Outlets, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/fda-suspends-105-food-business-licences-blinkit-zepto-among-them-orders-closure-of-7-outlets/135624691) | Economic Times | order | n1a948b1203 |
 | 2026-11-07 | 0 | [Zomato launches 40 km food delivery in seven cities: How to order from restaurants farther away](https://www.businesstoday.in/technology/news/story/zomato-launches-40-km-food-delivery-in-seven-cities-how-to-order-from-restaurants-farther-away-566226-2026-11-07) | Business Today | order | n16553ac9a0 |
-| 2026-11-06 | 0 | [Zomato founder Deepinder Goyal answers why he left his $35 billion company for Temple: A weekend project while I was still Zomato CEO ended in…](https://timesofindia.indiatimes.com/technology/tech-news/zomato-founder-deepinder-goyal-answers-why-he-left-35-billion-company-for-temple-a-weekend-project-while-i-was-still-zomato-ceo-ended-in/articleshow/135606008.cms) | Times of India | management | ncf5067053e |
-| 2026-11-06 | 0 | [Temple Run: Eternal CEO Deepinder Goyal In Face-Off With Doctors Over Wearable Device](https://www.freepressjournal.in/tech/temple-run-eternal-ceo-deepinder-goyal-in-face-off-with-doctors-over-wearable-device) | freepressjournal.in | management | n29afb314fd |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 2 | [New Year's Eve 2027: Zomato, Blinkit and Swiggy Record Surge in Orders, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/137237873) | Economic Times | nfc1a12e321 |
+| 2027-01-02 | 0 | [Eternal GST Demand Notice: Eternal Gets Rs 45.5 Crore GST Demand Notices from West Bengal and Gujarat, ETRetail](https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/zomato-parent-eternal-receives-rs-45-5-crore-gst-demand-notices-from-two-states/137237880) | Economic Times | n14a3bf9d65 |
 | 2027-01-01 | 0 | [Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal](https://www.livemint.com/companies/people/who-is-surobhi-das-iim-graduate-and-former-zomato-employee-building-aircraft-with-deepinder-goyal-11798810140091.html) | Mint | n34aed84cd8 |
 | 2027-01-01 | 0 | [New Year's Eve 2027: Eternal Logs 11 Million Orders, Rs 635 Crore NOV Amid Record Food and Quick Commerce Demand](https://dailypioneer.com/business/new-years-eve-sees-record-demand-for-food-quick-commerce-eternal-logs-11-million-orders) | dailypioneer.com | n7bd1a7c225 |
 | 2027-01-01 | -1 | [Zomato and Blinkit's December 31 orders crossed ₹635 crore, yet fell short of Dhanteras sales](https://www.hindustantimes.com/trending/zomato-and-blinkit-s-december-31-orders-crossed-635-crore-yet-fell-short-of-dhanteras-sales-101798797910616.html) | Hindustan Times | n1a47068c9d |
@@ -119,5 +121,3 @@ Listed on NSE. Internet. Headlines that name it, newest first. Tone runs from -3
 | 2026-12-04 | 0 | [Eternal swaps Adonmo stake for ₹156 crore worth of shares in Mygate](https://www.thehindubusinessline.com/markets/stock-markets/eternal-swaps-adonmo-stake-for-156-crore-worth-of-shares-in-mygate/article71776352.ece) | BusinessLine | nf697a18ffc |
 | 2026-12-03 | 2 | [Eternal shares close to record high after receipt of 'buy' rating from Jefferies India despite 51% returns in 6 months](https://www.livemint.com/market/stock-market-news/eternal-shares-close-to-record-high-after-receipt-of-buy-rating-from-jefferies-india-despite-51-returns-in-6-months-11796269422397.html) | Mint | n730ff2b80d |
 | 2026-12-03 | 0 | [Eternal shares: Jefferies says AI ventures can offer asymmetric upside; stock up 32% in 2026](https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03) | Business Today | n9f01899ac8 |
-| 2026-12-03 | 0 | [Deepinder Goyal opens Ether, AI platform built by 'rogue' Zomato engineers](https://www.business-standard.com/technology/artificial-intelligence/deepinder-goyal-opens-ether-ai-platform-built-by-rogue-zomato-engineers-126120201468_1.html) | Business Standard | nd33bf32c7b |
-| 2026-12-03 | 0 | [Eternal opens its internally developed enterprise AI platform Ether to external companies](https://news.webindia123.com/news/Articles/Business/20261202/4527561.html) | webindia123.com | n30c68746f5 |

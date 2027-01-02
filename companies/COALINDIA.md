@@ -6,7 +6,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 9 | 7 | 0 | 0.89 |
+| 2027-01 | 10 | 8 | 0 | 1.10 |
 | 2026-12 | 47 | 21 | 2 | 0.70 |
 | 2026-11 | 80 | 20 | 6 | 0.31 |
 | 2026-10 | 48 | 26 | 2 | 0.79 |
@@ -16,6 +16,7 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-02 | 3 | [Coal India Powers Ahead With 46% Q3 Production Jump, Strong Offtake Fuels Growth Prospects](https://www.freepressjournal.in/business/coal-india-powers-ahead-with-46-q3-production-jump-strong-offtake-fuels-growth-prospects) | freepressjournal.in | results | neacffb3490 |
 | 2027-01-01 | 1 | [KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm](https://www.moneycontrol.com/news/business/stocks/kpi-green-energy-shares-jump-nearly-5-on-525-mw-solar-orders-from-ntpc-coal-india-arm-14114998.html) | Moneycontrol | order | nbb376033d9 |
 | 2026-12-27 | 2 | [PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?](https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html) | Mint | payout | na7e5650ac2 |
 | 2026-12-27 | 1 | [10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch](https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html) | Mint | payout | n078d3fcc40 |
@@ -55,12 +56,12 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-16 | 0 | [Coal India's Mahanadi Coalfields seeks $9.55 billion valuation in IPO](https://www.business-standard.com/companies/news/coal-india-s-mahanadi-coalfields-seeks-9-55-billion-valuation-in-ipo-126111600061_1.html) | Business Standard | capital | n84314fed77 |
 | 2026-11-15 | 0 | [Coal India's Mahanadi Coalfields IPO: Stage set for launch, price band tomorrow; GMP, allotment, listing, other details](https://www.livemint.com/market/ipo/coal-indias-mahanadi-coalfields-ipo-stage-set-for-launch-price-band-tomorrow-gmp-allotment-listing-other-details-11794731994241.html) | Mint | capital | nbc8df167a0 |
 | 2026-11-15 | 0 | [Mahanadi Coalfields IPO, Coal India Plans ₹9,500 Crore Share Sale Through 10% Stake Dilution](https://www.freepressjournal.in/business/mahanadi-coalfields-ipo-coal-india-plans-9500-crore-share-sale-through-10-stake-dilution) | freepressjournal.in | deal, capital | nb48a271c5b |
-| 2026-11-14 | 1 | [Beyond Coal India, ONGC: 10 lesser-known dividend stocks with up to 19% yield - Premco, GOCL, Accelya to D-Link](https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html) | Mint | payout | nd3c00d5fd9 |
 
 ## Newest headlines
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 3 | [Coal India Powers Ahead With 46% Q3 Production Jump, Strong Offtake Fuels Growth Prospects](https://www.freepressjournal.in/business/coal-india-powers-ahead-with-46-q3-production-jump-strong-offtake-fuels-growth-prospects) | freepressjournal.in | neacffb3490 |
 | 2027-01-02 | 1 | [Coal India Q3FY27 production rises 46% QoQ to 220.9 mt, offtake up 17%: Emkay Research](https://www.tribuneindia.com/news/business/coal-india-q3fy27-production-rises-46-qoq-to-220-9-mt-offtake-up-17-emkay-research/) | tribuneindia.com | n508c05ba39 |
 | 2027-01-01 | 1 | [Coal India's production for 9MFY27 grows 2.4% at 541.6 mt](https://www.thehindubusinessline.com/companies/coal-indias-production-for-9mfy27-grows-24-at-5416-mt/article71881020.ece) | BusinessLine | n2f3ec2b060 |
 | 2027-01-01 | 0 | [Coal India incorporates subsidiary for renewable projects in Uttar Pradesh](https://www.thehindubusinessline.com/companies/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/article71879963.ece) | BusinessLine | n5199b4826b |
@@ -120,4 +121,3 @@ Listed on NSE. Energy. Headlines that name it, newest first. Tone runs from -3 (
 | 2026-11-30 | 3 | [BEML Bags Rs 320 Cr Coal India Order For 190-Tonne Mining Dumpers](https://www.businessworld.in/article/beml-bags-rs-320-cr-coal-india-order-for-190-tonne-mining-dumpers-635960) | businessworld.in | n51f7a0d456 |
 | 2026-11-30 | 0 | [Grapevine: BluPine, Coal India, 360 One, Accel, BDO India, GT Bharat in news](https://www.vccircle.com/grapevineblupine-coal-india-360-one-accel-bdo-india-gt-bharat-in-news) | vccircle.com | ne6ff9ac629 |
 | 2026-11-30 | 3 | [BEML Wins ₹320 Crore Coal India Order, Mining Dumper Deal Includes Maintenance](https://www.freepressjournal.in/business/beml-wins-320-crore-coal-india-order-mining-dumper-deal-includes-maintenance) | freepressjournal.in | n4687868371 |
-| 2026-11-30 | 1 | [BEML shares rise 4% as Coal India awards Rs 320 crore order for mining dumpers](https://www.businesstoday.in/markets/stocks/story/beml-stock-coal-india-awards-rs-320-crore-order-for-mining-dumpers-570242-2026-11-30) | Business Today | ndf34758fb3 |

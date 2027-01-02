@@ -6,7 +6,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 2 | 0 | 0 | 0.00 |
+| 2027-01 | 3 | 0 | 0 | 0.00 |
 | 2026-12 | 6 | 0 | 3 | -0.83 |
 | 2026-11 | 6 | 1 | 3 | -1.00 |
 | 2026-10 | 3 | 2 | 0 | 0.67 |
@@ -33,6 +33,7 @@ Listed on NSE. Retail and leisure. Headlines that name it, newest first. Tone ru
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Jubilant FoodWorks Shuts All Dunkin' Stores In India: Jubilant FoodWorks Closes All Dunkin' Stores in India After Franchise Agreement Ends, ETRetail](https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/jubilant-foodworks-shuts-all-dunkin-stores-in-india-after-franchise-agreement-expires/137237573) | Economic Times | n5c4468e163 |
 | 2027-01-01 | 0 | [Jubilant FoodWorks shuts all Dunkin' stores as agreement expires](https://www.thehindubusinessline.com/companies/jubilant-foodworks-shuts-all-dunkin-stores-as-agreement-expires/article71880392.ece) | BusinessLine | n710e0a30ed |
 | 2027-01-01 | 0 | [Jubilant FoodWorks shuts down all Dunkin' stores in India after 15-year agreement expires](https://www.moneycontrol.com/news/business/companies/jubilant-foodworks-shuts-down-all-dunkin-stores-in-india-after-15-year-agreement-expires-14115036.html) | Moneycontrol | n481515ce33 |
 | 2026-12-08 | 0 | [Godrej Consumer names Jubilant FoodWorks finance boss as CFO](https://www.thehindubusinessline.com/companies/godrej-consumer-names-jubilant-foodworks-finance-boss-as-cfo/article71792093.ece) | BusinessLine | n36fe5edec7 |

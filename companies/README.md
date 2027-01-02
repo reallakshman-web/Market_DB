@@ -159,8 +159,8 @@
 | [Sonata Software (SONATSOFTW)](SONATSOFTW.md) | 7 | 0.00 |
 | [Tanla Platforms (TANLA)](TANLA.md) | 10 | -0.20 |
 | [Zensar Technologies (ZENSARTECH)](ZENSARTECH.md) | 13 | 0.69 |
-| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 299 | 0.35 |
-| [Swiggy (SWIGGY)](SWIGGY.md) | 204 | 0.05 |
+| [Eternal (Zomato) (ETERNAL)](ETERNAL.md) | 301 | 0.36 |
+| [Swiggy (SWIGGY)](SWIGGY.md) | 205 | 0.06 |
 | [FSN E-Commerce (NYKAA)](NYKAA.md) | 96 | 0.61 |
 | [Info Edge (NAUKRI)](NAUKRI.md) | 52 | 0.37 |
 | [Lenskart (LENSKART)](LENSKART.md) | 86 | 0.43 |
@@ -196,7 +196,7 @@
 | [Saregama India (SAREGAMA)](SAREGAMA.md) | 6 | 1.00 |
 | [Reliance Industries (RELIANCE)](RELIANCE.md) | 335 | 0.42 |
 | [Oil and Natural Gas Corporation (ONGC)](ONGC.md) | 163 | 0.44 |
-| [Coal India (COALINDIA)](COALINDIA.md) | 178 | 0.54 |
+| [Coal India (COALINDIA)](COALINDIA.md) | 179 | 0.56 |
 | [Indian Oil Corporation (IOC)](IOC.md) | 57 | 0.51 |
 | [Bharat Petroleum (BPCL)](BPCL.md) | 142 | -0.13 |
 | [Hindustan Petroleum (HINDPETRO)](HINDPETRO.md) | 67 | -0.07 |
@@ -223,7 +223,7 @@
 | [SJVN (SJVN)](SJVN.md) | 23 | 0.74 |
 | [Torrent Power (TORNTPOWER)](TORNTPOWER.md) | 14 | 0.57 |
 | [NTPC Green Energy (NTPCGREEN)](NTPCGREEN.md) | 26 | 0.35 |
-| [Suzlon Energy (SUZLON)](SUZLON.md) | 100 | -0.40 |
+| [Suzlon Energy (SUZLON)](SUZLON.md) | 101 | -0.40 |
 | [Waaree Energies (WAAREEENER)](WAAREEENER.md) | 66 | -0.11 |
 | [Premier Energies (PREMIERENE)](PREMIERENE.md) | 28 | 0.32 |
 | [ACME Solar (ACMESOLAR)](ACMESOLAR.md) | 32 | 0.34 |
@@ -433,7 +433,7 @@
 | [Kansai Nerolac (KANSAINER)](KANSAINER.md) | 7 | 0.29 |
 | [Lalithaa Jewellery (LALITHAA)](LALITHAA.md) | 8 | 0.63 |
 | [LG Electronics India (LGEINDIA)](LGEINDIA.md) | 56 | 0.46 |
-| [PC Jeweller (PCJEWELLER)](PCJEWELLER.md) | 69 | 0.93 |
+| [PC Jeweller (PCJEWELLER)](PCJEWELLER.md) | 70 | 0.94 |
 | [PG Electroplast (PGEL)](PGEL.md) | 4 | 0.75 |
 | [PN Gadgil Jewellers (PNGJL)](PNGJL.md) | 1 | 0.00 |
 | [Safari Industries (SAFARI)](SAFARI.md) | 5 | 0.80 |
@@ -444,7 +444,7 @@
 | [Whirlpool of India (WHIRLPOOL)](WHIRLPOOL.md) | 4 | 0.00 |
 | [Avenue Supermarts (DMART)](DMART.md) | 52 | -0.02 |
 | [Trent (TRENT)](TRENT.md) | 103 | 0.83 |
-| [Jubilant FoodWorks (JUBLFOOD)](JUBLFOOD.md) | 17 | -0.53 |
+| [Jubilant FoodWorks (JUBLFOOD)](JUBLFOOD.md) | 18 | -0.50 |
 | [Indian Hotels (INDHOTEL)](INDHOTEL.md) | 40 | 0.57 |
 | [ITC Hotels (ITCHOTELS)](ITCHOTELS.md) | 52 | 0.73 |
 | [Page Industries (PAGEIND)](PAGEIND.md) | 12 | -0.42 |
@@ -475,7 +475,7 @@
 | [Welspun Living (WELSPUNLIV)](WELSPUNLIV.md) | 20 | 0.75 |
 | [UltraTech Cement (ULTRACEMCO)](ULTRACEMCO.md) | 65 | 0.29 |
 | [Grasim Industries (GRASIM)](GRASIM.md) | 36 | 0.22 |
-| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 46 | 0.13 |
+| [Ambuja Cements (AMBUJACEM)](AMBUJACEM.md) | 47 | 0.13 |
 | ACC Ltd (ACC) | 0 | - |
 | [Shree Cement (SHREECEM)](SHREECEM.md) | 19 | -0.11 |
 | [Dalmia Bharat (DALBHARAT)](DALBHARAT.md) | 26 | 0.73 |
@@ -616,8 +616,8 @@
 | [MTAR Technologies (MTARTECH)](MTARTECH.md) | 17 | 1.00 |
 | [Paras Defence (PARAS)](PARAS.md) | 31 | 0.97 |
 | [Zen Technologies (ZENTEC)](ZENTEC.md) | 19 | 1.16 |
-| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 351 | 0.07 |
-| [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 61 | 0.02 |
+| [InterGlobe Aviation (INDIGO)](INDIGO.md) | 353 | 0.07 |
+| [Indian Railway Catering and Tourism (IRCTC)](IRCTC.md) | 62 | 0.03 |
 | [Adani Ports (ADANIPORTS)](ADANIPORTS.md) | 116 | 0.72 |
 | [Container Corporation of India (CONCOR)](CONCOR.md) | 10 | 0.40 |
 | [Delhivery (DELHIVERY)](DELHIVERY.md) | 26 | 0.46 |

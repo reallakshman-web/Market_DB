@@ -6,7 +6,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Month | Stories | Good | Bad | Average tone |
 |---|---|---|---|---|
-| 2027-01 | 3 | 0 | 0 | 0.00 |
+| 2027-01 | 4 | 0 | 0 | 0.00 |
 | 2026-12 | 14 | 4 | 2 | 0.29 |
 | 2026-11 | 14 | 5 | 1 | 0.43 |
 | 2026-10 | 15 | 4 | 5 | -0.27 |
@@ -15,6 +15,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | About | Record |
 |---|---|---|---|---|---|
+| 2027-01-02 | 0 | [Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date](https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html) | Mint | deal, payout | nb7f1a8c7b5 |
 | 2026-12-26 | 0 | [Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal](https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece) | The Hindu | regulator | n9c6a92b1fe |
 | 2026-12-26 | -1 | [Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal](https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece) | BusinessLine | regulator | n1151164a22 |
 | 2026-12-21 | 2 | [LCC Projects shares rally 9% after bagging Rs 565 crore orders from Adani Cement and Ambuja Cements](https://economictimes.indiatimes.com/markets/stocks/news/lcc-projects-shares-rally-9-after-bagging-rs-565-crore-orders-from-adani-cement-and-ambuja-cements/articleshow/136912310.cms) | Economic Times | order | n53b9e82a73 |
@@ -40,6 +41,7 @@ Listed on NSE. Cement and building. Headlines that name it, newest first. Tone r
 
 | Date | Tone | Headline | Outlet | Record |
 |---|---|---|---|---|
+| 2027-01-02 | 0 | [Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date](https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html) | Mint | nb7f1a8c7b5 |
 | 2027-01-02 | 0 | [ACC merges with Ambuja Cements in 328:100 share-swap ratio](https://dailypioneer.com/business/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio-2) | dailypioneer.com | ne827fd5bb6 |
 | 2027-01-01 | 0 | [ACC Merges with Ambuja Cements: Adani Group Consolidates Cement Business](https://dailypioneer.com/business/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio) | dailypioneer.com | nc40a374f0c |
 | 2027-01-01 | 0 | [ACC merges with Ambuja Cements in 328:100 share-swap ratio](https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece) | BusinessLine | nf9d2a58035 |
